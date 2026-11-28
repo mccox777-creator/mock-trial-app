@@ -26,7 +26,7 @@ export function kFactor(rating: number, eventsPlayed: number) {
 /** Under this many competitions a rating is provisional, as in chess. */
 export const PROVISIONAL_UNDER = 5;
 
-/** Tiers inside a peer group (Chris, 2026-11-28): groups differ in size, so each tier covers a share of the group:
+/** Tiers inside a size division (Chris, 2026-11-28): divisions differ in size, so each tier covers a share of the group:
  * top 5% Tier 1, through 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5 (cutoffs rounded up). */
 export const GROUP_TIER_SHARES = [0.05, 0.13, 0.25, 0.5];
 /** Tier number for a place within a group of groupSize schools. */

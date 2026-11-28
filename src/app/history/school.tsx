@@ -7,7 +7,7 @@ import { useHistory, useStore } from '../../lib/store';
 import { isAdminFor } from '../../lib/types';
 import { circuitPoints, finishText, schoolHistory, seasonsOf } from '../../lib/history';
 import { START, eloFor, fmtChange, tierInGroup } from '../../lib/elo';
-import { ENROLLMENT_SOURCE, enrollmentOf, lsatOf, peerTiers } from '../../lib/divisions';
+import { ENROLLMENT_SOURCE, divisionTiers, enrollmentOf } from '../../lib/divisions';
 import { space } from '../../lib/theme';
 
 export default function SchoolHistoryScreen() {
@@ -31,7 +31,7 @@ export default function SchoolHistoryScreen() {
   const total = bySeason.reduce((a, s) => a + (s.row?.points ?? 0), 0);
   const mine = elo?.rows.get(name);
   const rank = mine ? elo!.ranked.indexOf(mine) + 1 : 0;
-  const peer = mine && elo ? peerTiers(elo.ranked, tierInGroup).get(name!) : undefined;
+  const peer = mine && elo ? divisionTiers(elo.ranked, tierInGroup).get(name!) : undefined;
 
   return (
     <Screen>
@@ -46,7 +46,7 @@ export default function SchoolHistoryScreen() {
           </Row>
           <Body muted>{`Peak ${Math.round(mine.peak)} · started at ${START} · ${mine.events} competitions rated`}</Body>
           {peer && (
-            <Body muted>{`${peer.group.label} · Tier ${peer.tier} (#${peer.place} of ${peer.of}) · ${enrollmentOf(name!)} JD students, median LSAT ${lsatOf(name!)} (ABA ${ENROLLMENT_SOURCE.year})`}</Body>
+            <Body muted>{`${peer.division.short} · Tier ${peer.tier} (#${peer.place} of ${peer.of}) · ${enrollmentOf(name!)} JD students (ABA ${ENROLLMENT_SOURCE.year})`}</Body>
           )}
         </Card>
       )}
