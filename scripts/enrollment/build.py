@@ -1,14 +1,13 @@
-"""Builds src/data/school-enrollment.json: each rated law school's total JD enrollment and its
-entering class's median LSAT and undergraduate GPA, from the ABA Standard 509 compilations (2025):
-"JD Enrollment and Ethnicity" (TotalGrandTotal) and "First Year Class" (All50thPercentileLSAT,
-All50thPercentileUGPA). Source TSV columns: ABA name, enrollment, median LSAT, median GPA.
+"""Builds src/data/school-enrollment.json: each rated law school's total JD enrollment, from the ABA
+Standard 509 compilation "JD Enrollment and Ethnicity" (TotalGrandTotal), 2025. Size is the only
+school fact the ratings use (Chris, 2026-11-28: no LSAT or GPA). Source TSV columns: ABA name, enrollment.
 Source TSV: scripts/enrollment/aba-2025-jd-enrollment.tsv. Run: python3 scripts/enrollment/build.py"""
 import csv, json, os, re, sys
 HERE = os.path.dirname(__file__)
 ROOT = os.path.join(HERE, '..', '..')
 aba = {}
-for name, n, lsat, gpa in csv.reader(open(os.path.join(HERE, 'aba-2025-jd-enrollment.tsv')), delimiter='\t'):
-    aba[name] = (int(n), int(lsat), float(gpa))
+for name, n in csv.reader(open(os.path.join(HERE, 'aba-2025-jd-enrollment.tsv')), delimiter='\t'):
+    aba[name] = int(n)
 
 # Rating name -> ABA name, where the obvious match doesn't work.
 MAP = {
@@ -93,17 +92,16 @@ for s in schools:
         c = [n for n in aba if norm(n).startswith(norm(s)) or norm(s + ' University') == norm(n) or norm(s) in norm(n)]
         a = c[0] if len(c) == 1 else 'AMBIG:' + '; '.join(c)
     if a is None:
-        out[s] = {'enrollment': None, 'lsat': None, 'gpa': None, 'note': UNRATED_NOTE[s]}
+        out[s] = {'enrollment': None, 'note': UNRATED_NOTE[s]}
     elif a not in aba:
         missing.append((s, a))
     else:
-        n, lsat, gpa = aba[a]
-        out[s] = {'enrollment': n, 'lsat': lsat, 'gpa': gpa, 'aba': a, **({'note': NOTE[s]} if s in NOTE else {})}
+        out[s] = {'enrollment': aba[a], 'aba': a, **({'note': NOTE[s]} if s in NOTE else {})}
 if missing:
     for m in missing: print('UNMATCHED', m)
     sys.exit(1)
 doc = {
-    'source': 'ABA Standard 509 Information Report compilations: "JD Enrollment and Ethnicity" (total JD enrollment, all years, full and part time) and "First Year Class" (median LSAT and undergraduate GPA of the entering class)',
+    'source': 'ABA Standard 509 Information Report compilations: "JD Enrollment and Ethnicity" (total JD enrollment, all years, full and part time)',
     'sourceUrl': 'https://www.abarequireddisclosures.org/requiredDisclosure/',
     'year': 2025,
     'schools': dict(sorted(out.items())),

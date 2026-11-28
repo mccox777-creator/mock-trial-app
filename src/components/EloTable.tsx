@@ -3,27 +3,26 @@ import { router } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Body, Button, Card, Label } from './ui';
 import { tierInGroup, type EloRow } from '../lib/elo';
-import { ENROLLMENT_SOURCE, GROUPINGS, groupingOfTier, inTier, peerTiers, type TierId } from '../lib/divisions';
+import { DIVISIONS, ENROLLMENT_SOURCE, divisionTiers, inDivision, type DivisionId } from '../lib/divisions';
 import { radius, space, useTheme } from '../lib/theme';
 
 const W = [32, undefined, 60, 64];
 
-/** School Elo ratings: overall top 25 with a button for the rest, plus a top 20 for each size division and LSAT tier, and a link to how they're calculated. */
+/** School Elo ratings: overall top 25 with a button for the rest, plus a top 20 for each size division, and a link to how they're calculated. */
 export function EloTable({ ranked, filter = '', title = 'Mock Trial ELO Ratings, as of the latest results' }: { ranked: EloRow[]; filter?: string; title?: string }) {
   const c = useTheme();
   const [showAll, setShowAll] = useState(false);
-  const [tier, setTier] = useState<TierId | 'all'>('all');
-  const peers = useMemo(() => peerTiers(ranked, tierInGroup), [ranked]);
+  const [tier, setTier] = useState<DivisionId | 'all'>('all');
+  const peers = useMemo(() => divisionTiers(ranked, tierInGroup), [ranked]);
   const sub = (school: string) => {
     const p = peers.get(school);
-    return p ? `${p.group.label} · Tier ${p.tier}` : undefined;
+    return p ? `${p.division.short} · Tier ${p.tier}` : undefined;
   };
-  const grouping = tier === 'all' ? null : groupingOfTier(tier);
-  const div = grouping?.tiers.find((t) => t.id === tier) ?? null;
-  const list = div ? inTier(ranked, div.id) : ranked;
+  const div = DIVISIONS.find((d) => d.id === tier) ?? null;
+  const list = div ? inDivision(ranked, div.id) : ranked;
   const top = div ? 20 : 25;
   const shown = filter ? list.filter((r) => r.school.toLowerCase().includes(filter)) : showAll ? list : list.slice(0, top);
-  const chip = (id: TierId | 'all', label: string) => {
+  const chip = (id: DivisionId | 'all', label: string) => {
     const on = id === tier;
     return (
       <Pressable
@@ -43,13 +42,10 @@ export function EloTable({ ranked, filter = '', title = 'Mock Trial ELO Ratings,
   return (
     <>
       <Label>{div ? `${title} · ${div.label}` : title}</Label>
-      {GROUPINGS.map((g, i) => (
-        <ScrollView key={g.id} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm, alignItems: 'center' }}>
-          {i === 0 && chip('all', 'All schools')}
-          <Text style={{ color: c.muted, fontSize: 12, fontWeight: '700', textTransform: 'uppercase' }}>{g.label}</Text>
-          {g.tiers.map((t) => chip(t.id, t.short))}
-        </ScrollView>
-      ))}
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm, alignItems: 'center' }}>
+        {chip('all', 'All schools')}
+        {DIVISIONS.map((d) => chip(d.id, d.short))}
+      </ScrollView>
       <Card style={{ padding: 0, overflow: 'hidden' }}>
         <PointsRow head cells={['#', 'School', 'ELO', div ? 'Overall' : 'Comps']} widths={W} />
         {shown.map((r) => (
@@ -70,13 +66,11 @@ export function EloTable({ ranked, filter = '', title = 'Mock Trial ELO Ratings,
       {!filter && list.length > top && <Button small kind="ghost" title={showAll ? `Show top ${top}` : `Show all ${list.length} schools`} onPress={() => setShowAll(!showAll)} />}
       {div ? (
         <Body muted>
-          {grouping?.id === 'lsat'
-            ? `LSAT groups compare schools that admit similar students, using the entering class's median LSAT from the ABA's ${ENROLLMENT_SOURCE.year} Standard 509 reports. Every school keeps one rating from all its competitions, so wins over schools in other groups still count. Overall is its place among all schools. Under each school: its peer group (size, split at a median LSAT of 160) and its tier in that group (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5).`
-            : `Divisions group schools by size, the way college football does. Size is total JD enrollment from the ABA's ${ENROLLMENT_SOURCE.year} Standard 509 reports. Every school keeps one rating from all its competitions, so wins over bigger or smaller schools still count. Overall is its place among all schools. Under each school: its peer group (size, split at a median LSAT of 160) and its tier in that group (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5).`}
+          {`Divisions group schools by size, the way college sports do: Division I has 800 or more JD students, Division II 500 to 799, Division III under 500 (total JD enrollment, ABA ${ENROLLMENT_SOURCE.year} Standard 509 reports). Every school keeps one rating from all its competitions, so wins over bigger or smaller schools still count. Overall is its place among all schools. Under each school: its division and its tier in that division (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5).`}
         </Body>
       ) : (
         <Body muted>
-          {`Every school starts at 2000 and gains or loses points for each of its teams finishing ahead of or behind other schools' teams, more for beating a higher-rated school. A 200-point gap means the higher school finishes ahead about 3 times in 4. * means provisional (under 5 competitions). Under each school: its peer group (size, split at a median LSAT of 160) and its tier in that group (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5). Competitions run in the app count as soon as they close with published results.`}
+          {`Every school starts at 2000 and gains or loses points for each of its teams finishing ahead of or behind other schools' teams, more for beating a higher-rated school. A 200-point gap means the higher school finishes ahead about 3 times in 4. * means provisional (under 5 competitions). Under each school: its size division (Division I 800+ JD students, II 500–799, III under 500) and its tier in that division (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5). Competitions run in the app count as soon as they close with published results.`}
         </Body>
       )}
       <Button small kind="secondary" title="How the Mock Trial ELO Ratings are calculated" onPress={() => router.push('/ratings')} />

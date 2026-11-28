@@ -53,7 +53,7 @@ const STEPS: { title: string; body: string[] }[] = [
   {
     title: '6. Classes',
     body: [
-      `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school is listed by its place among all schools, with its peer group and tier underneath. Peer groups: the three size divisions (total JD enrollment under 500, 500–799, 800+), each split at a median LSAT of 160, from the ABA Standard 509 reports. Within its group a school is Tier 1 (top 5%), Tier 2 (to 13%), Tier 3 (to 25%), Tier 4 (to 50%) or Tier 5 (the rest). Provisional schools get a tier like any other.`,
+      `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school is listed by its place among all schools, with its division and tier underneath. Divisions are by size only, total JD enrollment from the ABA Standard 509 reports: Division I 800 or more, Division II 500–799, Division III under 500. Within its division a school is Tier 1 (top 5%), Tier 2 (to 13%), Tier 3 (to 25%), Tier 4 (to 50%) or Tier 5 (the rest). Provisional schools get a tier like any other.`,
     ],
   },
 ];
@@ -72,7 +72,7 @@ const SUMMARY = [
   'Teams from the same school never count against each other. A school with several teams moves by the average of their results.',
   'Big competitions can’t count for much more than small ones, and a school’s rating moves less once it has a long record.',
   'The same rules apply to every school. Competitions are applied in date order, and competitions run in this app count as soon as they close with published results.',
-  `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school also has a peer group (its size, split at a median LSAT of 160, from the ABA Standard 509 reports) and a tier within that group: top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5.`,
+  `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school is also in a size division (total JD enrollment from the ABA Standard 509 reports: Division I 800+, Division II 500–799, Division III under 500) and has a tier within its division: top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5.`,
 ];
 
 export default function RatingsMethod() {

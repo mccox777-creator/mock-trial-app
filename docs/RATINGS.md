@@ -46,36 +46,26 @@ they are out of date.
 6. **Order.** Competitions are applied oldest first by start date. One with no date in the record takes the date of the one
    listed just before it in the same term. Competitions run in the app count once they close (finalized by the organizer,
    or 7 days after the last day) and their results are published.
-7. **Labels.** Fewer than 5 competitions is provisional (`*`). Each school with ABA data gets a peer group (its size division,
-   split at a median LSAT of 160) and a Tier 1–5 by its place in that group (see Peer groups and tiers, below).
+7. **Labels.** Fewer than 5 competitions is provisional (`*`). Each school with ABA data is in a size division (Division I, II or
+   III) and gets a Tier 1–5 by its place in that division (see Divisions, below).
 
 The code is in [`src/lib/elo.ts`](../src/lib/elo.ts).
 
-## Size divisions
+## Divisions
 
-Like college football, schools are also grouped by size, so a small school can see where it stands against schools its own size. **The rating math does not change.** Every school keeps one rating built from every competition it entered, so a small school's wins over large schools still count in full (and Elo already gives more points for beating a higher-rated school). Divisions only decide which extra list a school appears in, next to the overall list.
+Like college sports, schools are also grouped by size, so a small school can see where it stands against schools its own size. **The rating math does not change.** Every school keeps one rating built from every competition it entered, so a small school's wins over large schools still count in full (and Elo already gives more points for beating a higher-rated school). Divisions only decide which extra list a school appears in, next to the overall list.
 
 | Division | Total JD enrollment |
 | --- | --- |
-| Large | 800 and up |
-| Mid-size | 500 to 799 |
-| Small | under 500 |
+| Division I | 800 and up |
+| Division II | 500 to 799 |
+| Division III | under 500 |
 
 Size is total JD enrollment (all class years, full and part time) from the ABA's Standard 509 compilation, "JD Enrollment and Ethnicity", 2025 report (https://www.abarequireddisclosures.org/requiredDisclosure/). The figures and how each rated school was matched to the ABA's name are in `src/data/school-enrollment.json`, built by `python3 scripts/enrollment/build.py` from `scripts/enrollment/aba-2025-jd-enrollment.tsv`.
 
 Schools with no ABA figure appear only in the overall list: Purdue Global, West LA and Birmingham (not ABA-approved), Golden Gate and Thomas Jefferson (no 2025 report), and the record's unlabeled "Loyola" and "St. Thomas". Matching notes: Penn State and Penn State Dickinson use the merged school's 2025 figure; "Widener" is taken as Widener Delaware.
 
-### Selectivity tiers (by median LSAT)
-
-A second way to carve the same ratings, so "the elites are compared to the elites": schools grouped by the median LSAT of their entering class, from the ABA's 2025 Standard 509 "First Year Class" compilation (All50thPercentileLSAT; median GPA is shown too). As with size, the rating math does not change.
-
-| Tier | Median LSAT |
-| --- | --- |
-| Elite | 168 and up |
-| Selective | 160 to 167 |
-| Others | under 160 |
-
-The same 7 schools without ABA data appear only in the overall list. Cutoffs are `SELECTIVITY` in `src/lib/divisions.ts`.
+School size is the only school fact used. LSAT and GPA are not used anywhere (Chris, 28 November 2026; see the change note below).
 
 **Merged names (Chris, 28 November 2026):** the record named two schools two ways, so each was rated twice. "Yeshiva" is now Cardozo (Yeshiva University's law school) and "North Texas" is now UNT Dallas (the only University of North Texas law school), via `ALIASES` in parse_results.py. At the Spring 2026 AAJ New York regional this also fixes a team that was counted twice: the participant list said Yeshiva and the results said Cardozo (semifinalist). 196 schools are rated after the merge.
 
@@ -195,6 +185,15 @@ Chris replaced the US Chess class names (Expert, Class A and so on) with tiers, 
 - **Tier:** a school's place among the rated schools in its peer group, by shares because the groups differ in size: top 5% Tier 1, through 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5 (each cutoff rounded up; `tierInGroup` in elo.ts). For a group of 80 that is places 1–4, 5–11, 12–20, 21–40 and 41–80.
 - Schools without ABA data (for example Purdue Global and West LA) have no peer group and no tier; they still appear in the overall list.
 - Labels only: ratings are unchanged. `ratings.csv` drops the `class` column. `/api/ratings` sends `group` (`{id, label}`) and `groupTier` per row; the size and LSAT tab fields are unchanged.
+
+## Change, 28 November 2026: divisions by size only, no LSAT or GPA
+
+Chris took LSAT and GPA out of the Mock Trial ELO Ratings: "Just school size and I want divisions."
+
+- The size groups are now named divisions: **Division I** (800+ JD students), **Division II** (500–799), **Division III** (under 500). Same cutoffs as before.
+- Tiers are set within each division, with the same shares (top 5% Tier 1, through 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5; `divisionTiers` in divisions.ts). The line under each school reads, for example, "Division I · Tier 1". This replaces the six size-and-LSAT peer groups described above.
+- The "By LSAT" tabs are gone, and median LSAT and GPA are removed from `school-enrollment.json`, the source TSV and the API.
+- Labels only: ratings are unchanged. `/api/ratings` drops `lsat`, `gpa`, `selectivity`, `selectivityRank` and the top-level `selectivity` list. `group` is now the division (`{id: 'large', label: 'Division I'}`) and `groupTier` the tier in it; `division` ids stay `large`, `mid`, `small`.
 
 ## Fix, 28 November 2026: unlabeled "St. Thomas" and "Loyola" entries identified
 
