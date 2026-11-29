@@ -78,7 +78,7 @@ export function EloTable({ ranked, events, filter = '', title = 'Mock Trial ELO 
               key={r.school}
               widths={WD}
               cells={[shownRating ? String(place) : '–', r.school, shownRating ? String(Math.round(d.rating)) : '–', `${Math.round(r.rating)}${r.provisional ? '*' : ''}`]}
-              sub={`${n} division comp${n === 1 ? '' : 's'} · overall #${o?.rank ?? '–'}${peers.get(r.school) ? ` · Tier ${peers.get(r.school)!.tier}` : ''}`}
+              sub={`${n} div comp${n === 1 ? '' : 's'} · overall #${o?.rank ?? '–'}${peers.get(r.school) ? ` · Tier ${peers.get(r.school)!.tier}` : ''}`}
               onPress={go}
             />
           );
