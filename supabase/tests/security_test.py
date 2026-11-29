@@ -1,9 +1,9 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0013_hosting.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
-U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh']}
+U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh','coachC','coachD','judge3','stud','later']}
 LIMITED = ['tournaments', 'registrations', 'teams', 'cases', 'bulletins', 'messages', 'reports']
 FRESH = True  # most tests are not about rate limits: age every earlier row past the limit windows first
 def psql(sql, who=None, superuser=False):
@@ -27,9 +27,10 @@ def blocked(name, sql, who=None, rows_if_ok=None):
     print(('PASS ' if passed else 'FAIL ') + 'blocked: ' + name + ('' if passed else f'  -> {out}') + (f'   [{out[:90]}]' if passed and not good else ''))
     fails += not passed
 
-for n,u in U.items(): psql(f"insert into auth.users values ('{u}', '{n}@x.test')", superuser=True)
+for n,u in U.items():
+    if n != 'later': psql(f"insert into auth.users values ('{u}', '{n}@x.test')", superuser=True)
 # Everyone in the older tests chose law school (0009: one circuit per account), except 'fresh', who hasn't chosen yet.
-psql("update profiles set level='law_school' where id in (" + ','.join(f"'{u}'" for n,u in U.items() if n != 'fresh') + ")", superuser=True)
+psql("update profiles set level='law_school' where id in (" + ','.join(f"'{u}'" for n,u in U.items() if n not in ('fresh', 'later')) + ")", superuser=True)
 # The two organizers in the older tests are approved organizers; 'admin' is a platform admin (both set in the dashboard).
 for n in ('org', 'org2'): psql(f"insert into organizer_requests (user_id, name, school, role, status) values ('{U[n]}', '{n}', 'Harbor', 'Director', 'approved')", superuser=True)
 psql(f"insert into platform_admins (user_id, role) values ('{U['admin']}', 'owner')", superuser=True)
@@ -51,7 +52,7 @@ ok('organizer confirms judge', "update judge_signups set status='approved' where
 ok('organizer pairs round 1 with judge', "insert into matches (id, tournament_id, round, starts_at, courtroom, p_team_id, d_team_id, judge_ids) values ('m1','T1',1,'9am','A','tA','tB','{" + U['judge'] + "}')", 'org')
 ok('organizer pairs round 2 (no judge yet)', "insert into matches (id, tournament_id, round, starts_at, courtroom, p_team_id, d_team_id) values ('m2','T1',2,'1pm','B','tB','tA')", 'org')
 ok('judge scores line by line; totals computed by server', "insert into ballots (id, match_id, judge, judge_id, source, sheet, p_score, d_score, entered_by, entered_at) values ('b1','m1','J','" + U['judge'] + "','app','{\"p\":[8,9,7],\"d\":[6,7,8]}', 9999, 0, 'J','now') returning p_score||'-'||d_score", 'judge', '24-21')
-ok('coach adds competitor by email', "select add_team_member('tA','compA@x.test','competitor')", 'coachA', 't')
+ok('coach adds competitor by email', "select add_team_member('tA','compA@x.test','competitor')", 'coachA', 'added')
 ok('organizer enters a paper ballot by totals', "insert into ballots (id, match_id, judge, source, p_score, d_score, entered_by, entered_at) values ('b2','m1','Ballot 2','paper',80,75,'org','now')", 'org')
 
 print('--- attacks ---')
@@ -342,6 +343,57 @@ ok('high school report reached only the owner', "select count(*) from notificati
 blocked('law school admin changes a person\'s level', "with x as (update profiles set level='high_school' where id='" + U['newbie'] + "' returning 1) select count(*) from x", 'newbie', 0)
 ok('owner removes newbie', "select remove_admin('" + U['newbie'] + "')", 'admin')
 ok('newbie is no longer an admin', "select is_admin()", 'newbie', 'f')
+
+print('--- hosting day: fixing rounds, elimination rounds, notices, team members (0013) ---')
+REG = lambda id, t, team, who: f"insert into registrations (id, tournament_id, team_id, contact_name, contact_email, submitted_by, created_at) values ('{id}','{t}','{team}','x','x@x','{U[who]}','now')"
+MATCH = lambda id, rnd, p, d, judges='': f"insert into matches (id, tournament_id, round, starts_at, courtroom, p_team_id, d_team_id, judge_ids) values ('{id}','H1',{rnd},'2027-01-22T09:00','Room 101','{p}','{d}','{{{judges}}}')"
+ok('organizer creates a competition with a final', T('H1','org2', "prelim_rounds, elim_teams|2, 2"), 'org2')
+blocked('elimination field of 3 teams', "update tournaments set elim_teams=3 where id='H1'", 'org2')
+ok('coach C creates program and team', "insert into programs (id, name, level) values ('p19','Ridge','law_school'); insert into teams (id, program_id, name, level) values ('tR','p19','Ridge A','law_school')", 'coachC')
+ok('coach D creates team', "insert into programs (id, name, level) values ('p18','Bay','law_school'); insert into teams (id, program_id, name, level) values ('tS','p18','Bay A','law_school')", 'coachD')
+ok('both register', REG('hC','H1','tR','coachC'), 'coachC')
+ok('second registers', REG('hD','H1','tS','coachD'), 'coachD')
+ok('organizer was told about the new teams', "select count(*) from notifications where title like 'New team:%'", 'org2', 2)
+ok('organizer confirms both', "update registrations set status='approved' where tournament_id='H1'", 'org2')
+ok('coach C was told the team is confirmed', "select count(*) from notifications where title = 'Ridge A is confirmed for H1'", 'coachC', 1)
+ok('judge volunteers', "insert into judge_signups (id, tournament_id, user_id, name, email, background, rounds, created_at) values ('hj','H1','" + U['judge3'] + "','J3','j@x','attorney','{1,2,3}','now')", 'judge3')
+ok('organizer was told about the volunteer', "select count(*) from notifications where title like 'New judge volunteer:%'", 'org2', 1)
+ok('organizer confirms the judge', "update judge_signups set status='approved' where id='hj'", 'org2')
+ok('judge was told', "select count(*) from notifications where title like 'You''re confirmed to judge%'", 'judge3', 1)
+ok('organizer posts Round 1 with the judge', MATCH('h1', 1, 'tR', 'tS', U['judge3']), 'org2')
+ok('judge was told the courtroom', "select count(*) from notifications where title = 'You''re judging: Round 1, Room 101 at 2027-01-22 09:00'", 'judge3', 1)
+ok('organizer moves the trial to another room', "update matches set courtroom='Room 205' where id='h1'", 'org2')
+ok('teams hear about the move', "select count(*) from notifications where title like 'Changed: Round 1, Room 205%'", 'coachD', 1)
+ok('judge scores', "insert into ballots (id, match_id, judge, judge_id, source, sheet, p_score, d_score, entered_by, entered_at) values ('hb1','h1','J3','" + U['judge3'] + "','app','{\"p\":[9],\"d\":[7]}',0,0,'J3','now')", 'judge3')
+blocked('organizer swaps teams in a scored trial', "update matches set p_team_id='tS', d_team_id='tR' where id='h1'", 'org2')
+blocked('organizer deletes a scored trial', "delete from matches where id='h1'", 'org2')
+ok('organizer posts Round 2', MATCH('h2', 2, 'tS', 'tR'), 'org2')
+blocked('other organizer deletes it', "with x as (delete from matches where id='h2' returning 1) select count(*) from x", 'org2'.replace('org2','org'), 0)
+blocked('a team deletes it', "with x as (delete from matches where id='h2' returning 1) select count(*) from x", 'coachC', 0)
+ok('organizer deletes the unscored Round 2 to redo it', "with x as (delete from matches where id='h2' returning 1) select count(*) from x", 'org2', 1)
+blocked('organizer picks a winner in a prelim', "update matches set winner_team_id='tR' where id='h1'", 'org2')
+ok('organizer posts the final (Round 3)', MATCH('h3', 3, 'tR', 'tS'), 'org2')
+blocked('a Round 4 that the format does not have', MATCH('h4', 4, 'tR', 'tS'), 'org2')
+blocked('winner who is not in the trial', "update matches set winner_team_id='tA' where id='h3'", 'org2')
+ok('organizer decides a tied final', "update matches set winner_team_id='tS' where id='h3'", 'org2')
+blocked('a judge decides it', "update matches set winner_team_id='tR' where id='h3' returning id", 'judge3', '')
+ok('organizer records a bye', "update tournaments set byes='{\"2\":\"tR\"}' where id='H1'", 'org2')
+ok('coach adds a student who has an account', "select add_team_member('tR','STUD@x.test ','competitor')", 'coachC', 'added')
+ok('coach invites someone without an account yet', "select add_team_member('tR','later@x.test','competitor')", 'coachC', 'invited')
+blocked('add_team_member with a bad email', "select add_team_member('tR','not-an-email','competitor')", 'coachC')
+ok('coach sees members and the waiting invitation', "select count(*) from team_roster('tR')", 'coachC', 3)
+ok('student sees members without emails or invitations', "select count(*) || '/' || count(email) from team_roster('tR')", 'stud', '2/0')
+blocked('stranger reads the team roster', "select count(*) from team_roster('tR')", 'evil', 0)
+blocked('stranger reads invitations', "select count(*) from team_invites", 'evil', 0)
+blocked('stranger plants an invitation', "insert into team_invites (team_id, email, role) values ('tR','evil@x.test','coach')", 'evil')
+psql(f"insert into auth.users values ('{U['later']}', 'later@x.test')", superuser=True)
+ok('invited person signs in and joins', "select claim_team_invites()", 'later', 1)
+ok('they are on the team now', "select team_ids::text from profiles", 'later', '{tR}')
+ok('claiming twice does nothing', "select claim_team_invites()", 'later', 0)
+blocked('the only coach leaves the team', "delete from team_members where team_id='tR' and user_id='" + U['coachC'] + "'", 'coachC')
+ok('a student leaves the team', "with x as (delete from team_members where team_id='tR' and user_id='" + U['stud'] + "' returning 1) select count(*) from x", 'stud', 1)
+ok('organizer publishes results with a bulletin', "update tournaments set results_published=true where id='H1'; insert into bulletins (id, level, tournament_id, kind, title, body, posted_at, posted_by) values ('hbr','law_school','H1','results','H1: results posted','','now','" + U['org2'] + "')", 'org2')
+ok('teams hear about results once, not twice', "select count(*) from notifications where kind='results'", 'coachD', 1)
 
 print('--- rate limits ---')
 FRESH = False

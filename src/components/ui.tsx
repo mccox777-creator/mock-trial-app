@@ -2,7 +2,7 @@ import React from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View, type TextInputProps, type ViewStyle } from 'react-native';
 import { radius, space, useTheme } from '../lib/theme';
 import { LEVELS, type Level, type Tournament } from '../lib/types';
-import { todayLocal } from '../lib/format';
+import { fmtTime, todayLocal } from '../lib/format';
 import { useStore } from '../lib/store';
 
 const MONO = Platform.select({ ios: 'Menlo', android: 'monospace', default: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' });
@@ -12,6 +12,7 @@ export function Screen({ children, scroll = true }: { children: React.ReactNode;
   if (!scroll) return <View style={{ flex: 1, backgroundColor: c.bg, padding: space.lg }}>{children}</View>;
   return (
     <ScrollView style={{ flex: 1, backgroundColor: c.bg }} contentContainerStyle={{ padding: space.lg, gap: space.md, paddingBottom: 48 }} keyboardShouldPersistTaps="handled">
+      <ConnectionNotice />
       {children}
     </ScrollView>
   );
@@ -105,6 +106,7 @@ export function Field({ label, hint, error, ...props }: TextInputProps & { label
       <Text style={{ color: c.ink, fontWeight: '600', fontSize: 14 }}>{label}</Text>
       <TextInput
         placeholderTextColor={c.muted}
+        accessibilityLabel={label}
         {...props}
         style={[
           { borderWidth: 1, borderColor: error ? c.bad : c.line, borderRadius: radius.md, padding: 12, fontSize: 16, color: c.ink, backgroundColor: c.surface },
@@ -153,7 +155,42 @@ export function Row({ children, style }: { children: React.ReactNode; style?: Vi
   return <View style={[{ flexDirection: 'row', alignItems: 'center', gap: space.sm, flexWrap: 'wrap' }, style]}>{children}</View>;
 }
 
+/** Shown at the top of every page when the server can't be reached but earlier data is on screen. */
+export function ConnectionNotice() {
+  const c = useTheme();
+  const { error, data, loadedAt, refresh } = useStore();
+  const [busy, setBusy] = React.useState(false);
+  if (!error || !data) return null;
+  return (
+    <View accessibilityRole="alert" style={{ backgroundColor: c.surfaceAlt, borderRadius: radius.md, borderWidth: 1, borderColor: c.warn, padding: space.md, gap: 6 }}>
+      <Text style={{ color: c.ink, fontWeight: '700' }}>Offline</Text>
+      <Text style={{ color: c.ink, lineHeight: 20 }}>
+        {loadedAt ? `Showing what was loaded at ${fmtTime(loadedAt)}.` : 'Showing what this phone saved last time.'} Changes from others appear when you're back online.
+      </Text>
+      <Pressable
+        disabled={busy}
+        onPress={async () => { setBusy(true); await refresh(); setBusy(false); }}
+        accessibilityRole="button"
+        style={{ alignSelf: 'flex-start', paddingVertical: 4 }}
+      >
+        <Text style={{ color: c.accent, fontWeight: '700' }}>{busy ? 'Trying…' : 'Try again'}</Text>
+      </Pressable>
+    </View>
+  );
+}
+
+/** Waiting for the first data, or explaining why it can't come and offering to try again. */
 export function Loading() {
+  const { error, data, refresh } = useStore();
+  const [busy, setBusy] = React.useState(false);
+  if (error && !data)
+    return (
+      <Screen>
+        <H2>Can't reach Mock Trial Central</H2>
+        <Body muted>Check the Wi-Fi or mobile data on this device, then try again.</Body>
+        <Button title={busy ? 'Trying…' : 'Try again'} disabled={busy} onPress={async () => { setBusy(true); await refresh(); setBusy(false); }} />
+      </Screen>
+    );
   return (
     <Screen>
       <Body muted>Loading…</Body>

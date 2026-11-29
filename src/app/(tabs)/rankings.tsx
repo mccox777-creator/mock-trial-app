@@ -1,3 +1,4 @@
+import { placedStandings } from '../../lib/elims';
 import { useMemo, useState } from 'react';
 import { router } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
@@ -28,7 +29,9 @@ export default function ResultsScreen() {
   const standings = useMemo(() => {
     if (!d) return [];
     const ids = new Set(scope === 'season' ? published.filter((t) => seasonOf(t.startDate) === currentSeason).map((t) => t.id) : [scope]);
-    return computeStandings(d.matches.filter((m) => ids.has(m.tournamentId)), d.ballots);
+    // Season table: preliminary trials only, so every team is measured over the same kind of round.
+    const prelims = new Map(published.map((t) => [t.id, t.prelimRounds]));
+    return computeStandings(d.matches.filter((m) => ids.has(m.tournamentId) && m.round <= (prelims.get(m.tournamentId) ?? 99)), d.ballots);
   }, [d, scope, published, currentSeason]);
 
   if (!d || !data) return <Loading />;
@@ -89,7 +92,7 @@ export default function ResultsScreen() {
             {published
               .filter((t) => seasonOf(t.startDate) === season)
               .map((t) => {
-                const top = computeStandings(d.matches.filter((m) => m.tournamentId === t.id), d.ballots, t.rankBy ?? 'ballots')[0];
+                const top = placedStandings(t, d.matches, d.ballots)[0];
                 return (
                   <Card key={t.id} onPress={() => router.push(`/tournament/${t.id}`)}>
                     <View style={{ flexDirection: 'row', gap: space.md }}>

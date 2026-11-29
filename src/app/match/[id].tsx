@@ -11,6 +11,7 @@ import { VIS_LABEL } from '../../lib/labels';
 import { eligibleJudges, isLocked, isOrganizer, judgeName, resultsVisible, scoringOf, visibleBallots } from '../../lib/judging';
 import type { Ballot, VideoVisibility } from '../../lib/types';
 import { space, useTheme } from '../../lib/theme';
+import { elimOutcome, isElimRound, roundName } from '../../lib/elims';
 
 export default function MatchScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -31,6 +32,8 @@ export default function MatchScreen() {
   const showResult = resultsVisible(t, me);
   const allBallots = data.ballots.filter((b) => b.matchId === m.id);
   const r = resultFor(m.id, allBallots);
+  const elim = isElimRound(t, m.round);
+  const eo = elim ? elimOutcome(m, allBallots, t.ballotsPerRound) : null;
   const seen = visibleBallots(data, me).filter((b) => b.matchId === m.id).sort((a, b) => a.judge.localeCompare(b.judge));
   const amJudge = !!me && m.judgeIds.includes(me.id);
   const myBallot = me ? allBallots.find((b) => b.judgeId === me.id) : undefined;
@@ -58,7 +61,7 @@ export default function MatchScreen() {
   return (
     <Screen>
       <Mono muted>
-        {t.name} · Round {m.round}
+        {t.name} · {roundName(t, m.round)}
       </Mono>
       <Body muted>
         {m.courtroom} · {fmtDateTime(m.startsAt)}
@@ -67,7 +70,7 @@ export default function MatchScreen() {
       <Card>
         {(['p', 'd'] as const).map((side) => {
           const tid = side === 'p' ? m.pTeamId : m.dTeamId;
-          const won = showResult && r.winner === side;
+          const won = showResult && (eo ? eo.winner === (side === 'p' ? m.pTeamId : m.dTeamId) : r.winner === side);
           return (
             <Row key={side} style={{ flexWrap: 'nowrap' }}>
               <SideTag side={side} kind={cs?.kind} />
@@ -76,7 +79,12 @@ export default function MatchScreen() {
             </Row>
           );
         })}
-        {showResult && r.winner ? (
+        {showResult && eo?.winner ? (
+          <Body muted>
+            {`${teamName(data.teams, eo.winner)} ${m.winnerTeamId ? 'advances (organizer\'s decision on a split ballot)' : 'advances'}`}
+            {organizer && !t.resultsPublished ? ' · only you can see this' : ''}
+          </Body>
+        ) : showResult && r.winner ? (
           <Body muted>
             {r.winner === 'tie' ? 'Split decision' : `${teamName(data.teams, r.winner === 'p' ? m.pTeamId : m.dTeamId)} wins`} · point differential {signed(Math.abs(r.pointDiff))}
             {organizer && !t.resultsPublished ? ' · only you can see this' : ''}
@@ -85,6 +93,23 @@ export default function MatchScreen() {
           <Body muted>The organizer releases results after the competition.</Body>
         ) : null}
       </Card>
+
+      {organizer && elim && !locked && r.winner === 'tie' && (eo?.needsDecision || m.winnerTeamId) && (
+        <Card>
+          <H2>{m.winnerTeamId ? 'Who advances' : 'The ballots are split'}</H2>
+          <Body muted>
+            {m.winnerTeamId
+              ? 'You chose who advances on this split decision. Change it here if you need to.'
+              : 'An elimination trial needs a winner. Apply your tiebreak rule (often point differential, or a deciding ballot from the presiding judge), then choose who advances.'}
+          </Body>
+          {!m.winnerTeamId && <Body>{`Point differential: ${r.pointDiff === 0 ? 'even' : `${teamName(data.teams, r.pointDiff > 0 ? m.pTeamId : m.dTeamId)} +${Math.abs(r.pointDiff)}`}`}</Body>}
+          <Row>
+            {[m.pTeamId, m.dTeamId].map((tid) => (
+              <Button key={tid} small kind={m.winnerTeamId === tid ? 'primary' : 'secondary'} title={`${teamName(data.teams, tid)} advances`} onPress={() => save('matches', { ...m, winnerTeamId: tid })} />
+            ))}
+          </Row>
+        </Card>
+      )}
 
       <Button title="Open the trial timer" kind="secondary" onPress={() => router.push(`/timer?match=${m.id}`)} />
 
@@ -107,6 +132,7 @@ export default function MatchScreen() {
               allowTotals={false}
               askJudgeName={false}
               defaultJudge={myName}
+              draftKey={me ? `${m.id}.${me.id}` : undefined}
               onSubmit={async (b) => {
                 await saveBallot(myBallot, b, true);
                 setEditing(null);

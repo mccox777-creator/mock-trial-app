@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { roundName } from '../../lib/elims';
 import { router } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 import { Body, Card, Empty, H2, Label, LevelSwitcher, Loading, Mono, Screen } from '../../components/ui';
@@ -132,7 +133,7 @@ export default function StatsScreen() {
               {h2h.trials.map((x) => (
                 <Pressable key={x.m.id} onPress={() => router.push(`/match/${x.m.id}`)} accessibilityRole="button">
                   <Body>
-                    {`${x.t.name}, Round ${x.m.round}: ${teamName(d.teams, x.m.pTeamId)} (P) v ${teamName(d.teams, x.m.dTeamId)} (D) · `}
+                    {`${x.t.name}, ${roundName(x.t, x.m.round)}: ${teamName(d.teams, x.m.pTeamId)} (P) v ${teamName(d.teams, x.m.dTeamId)} (D) · `}
                     <Text style={{ fontWeight: '700', color: c.ink }}>{x.winner === 'tie' ? 'Tie' : `${teamName(d.teams, x.winner === 'p' ? x.m.pTeamId : x.m.dTeamId)} won`}</Text>
                   </Body>
                 </Pressable>
