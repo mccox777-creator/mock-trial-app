@@ -44,6 +44,8 @@ template includes `{{ .Token }}`, for example: `Your Mock Trial Central code is 
   (for example `Mock Trial Central <notices@mocktrialcentral.com>`) and `NOTIFY_CRON_SECRET`, and a schedule.
   Check the schedule in the SQL editor: `select jobname, schedule from cron.job;` should show `send-notifications`
   every minute. If not, the setup is at the top of `supabase/functions/send-notifications/index.ts`.
+  Its cron call signs in with `NOTIFY_CRON_SECRET`, not a user token, so turn **off** "Enforce JWT verification"
+  in the function's settings (or deploy with `supabase functions deploy send-notifications --no-verify-jwt`).
 - `read-ballot` reads photographed paper ballots. It needs the secret `ANTHROPIC_API_KEY`. Without it, paper
   ballots can still be typed in by hand.
 
