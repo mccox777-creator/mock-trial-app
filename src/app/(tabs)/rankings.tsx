@@ -78,7 +78,7 @@ export default function ResultsScreen() {
             </Body>
           </View>
           )}
-          {scope === 'season' && elo && <EloTable ranked={elo.ranked} title="Mock Trial ELO Ratings" />}
+          {scope === 'season' && elo && <EloTable ranked={elo.ranked} events={history!} title="Mock Trial ELO Ratings" />}
         </>
       ) : seasons.length === 0 ? (
         <Empty title="No past events yet" body="Competitions appear here, with final standings, as soon as their organizers publish results." />

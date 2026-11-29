@@ -7,6 +7,8 @@
 // reports (2025), built by scripts/enrollment/build.py into src/data/school-enrollment.json.
 // Chris (2026-11-28): school size only, no LSAT or GPA.
 import enrollmentData from '../data/school-enrollment.json';
+import { computeDivisionElo, type EloRow } from './elo';
+import type { PastEvent } from './types';
 
 export type DivisionId = 'd1' | 'd2' | 'd3' | 'd4' | 'd5';
 
@@ -99,4 +101,22 @@ export function divisionTiers<T extends { school: string }>(ranked: T[], tierInG
     out.set(r.school, { division: d, place, of: size.get(d.id)!, tier: tierInGroup(place, size.get(d.id)!) });
   }
   return out;
+}
+
+const divCache = new WeakMap<PastEvent[], { rows: Map<string, EloRow>; ranked: Map<DivisionId, EloRow[]> }>();
+/**
+ * Division Elo for a list of events, computed once per list: each school's rating from games inside its own division
+ * only, and each division's schools ranked by it (established ratings first, then provisional ones, each best first).
+ */
+export function divisionEloFor(events: PastEvent[]) {
+  let c = divCache.get(events);
+  if (!c) {
+    const rows = computeDivisionElo(events, (s) => divisionOf(s)?.id ?? null);
+    const ranked = new Map<DivisionId, EloRow[]>(DIVISIONS.map((d) => [d.id, []]));
+    for (const r of rows.values()) ranked.get(divisionOf(r.school)!.id)!.push(r);
+    for (const list of ranked.values()) list.sort((a, b) => Number(a.provisional) - Number(b.provisional) || b.rating - a.rating);
+    c = { rows, ranked };
+    divCache.set(events, c);
+  }
+  return c;
 }

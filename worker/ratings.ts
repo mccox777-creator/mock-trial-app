@@ -4,7 +4,7 @@ import type { Ballot, Level, Match, PastEvent, Program, Team, Tournament } from 
 import { eloFor, tierInGroup, chronological } from '../src/lib/elo';
 import { closedCompetitionEvents } from '../src/lib/closedCompetitions';
 import { schoolOfTeam } from '../src/lib/history';
-import { DIVISIONS, ENROLLMENT_SOURCE, divisionOf, divisionTiers, enrollmentOf, type DivisionId } from '../src/lib/divisions';
+import { DIVISIONS, ENROLLMENT_SOURCE, divisionEloFor, divisionOf, divisionTiers, enrollmentOf, type DivisionId } from '../src/lib/divisions';
 
 export interface LiveData {
   pastEvents: PastEvent[];
@@ -35,8 +35,15 @@ export interface RatingRow {
   enrollment: number | null;
   /** Size division, or null when enrollment is unknown (the school is then only in the overall list). */
   division: DivisionId | null;
-  /** Place within its division, or null. */
+  /** Place within its division by overall rating, or null. */
   divisionRank: number | null;
+  /** Division ELO: rating from games against schools in the same division only, or null before it has
+   * DIVISION_MIN_EVENTS (5) competitions inside the division, or with no division. */
+  divisionRating: number | null;
+  /** Competitions that counted toward the division ELO. */
+  divisionEvents: number;
+  /** Place within its division by division ELO, or null while divisionRating is null. */
+  divisionEloRank: number | null;
 }
 
 export interface DivisionBoard {
@@ -50,6 +57,8 @@ export interface DivisionBoard {
   schools: number;
   /** Top schools in the group, best first; rank is the overall rank, divisionRank the place in the division. */
   ratings: RatingRow[];
+  /** Top schools in the group by division ELO (only schools with a divisionRating), best first. */
+  byDivisionElo: RatingRow[];
 }
 
 export interface Leaderboard {
@@ -105,7 +114,11 @@ export function leaderboard(level: Level, events: PastEvent[], limit: number, li
     place.set(id, n);
     return n;
   };
+  const div = divisionEloFor(events);
+  const divRank = new Map<string, number>();
+  for (const list of div.ranked.values()) list.filter((r) => !r.provisional).forEach((r, i) => divRank.set(r.school, i + 1));
   const rows: RatingRow[] = ranked.map((r, i) => {
+    const d = div.rows.get(r.school);
     const h = r.history[r.history.length - 1];
     const division = divisionOf(r.school)?.id ?? null;
     return {
@@ -122,6 +135,9 @@ export function leaderboard(level: Level, events: PastEvent[], limit: number, li
       enrollment: enrollmentOf(r.school),
       division,
       divisionRank: next(division),
+      divisionRating: d && !d.provisional ? Math.round(d.rating) : null,
+      divisionEvents: d?.events ?? 0,
+      divisionEloRank: divRank.get(r.school) ?? null,
     };
   });
   const peers = divisionTiers(rows, tierInGroup);
@@ -141,7 +157,8 @@ export function leaderboard(level: Level, events: PastEvent[], limit: number, li
     ratings: rows.slice(0, limit),
     divisions: DIVISIONS.map((d) => {
       const mine = rows.filter((r) => r.division === d.id);
-      return { id: d.id, label: d.label, short: d.short, min: d.min, max: d.max, schools: mine.length, ratings: mine.slice(0, limit) };
+      const byDivisionElo = mine.filter((r) => r.divisionEloRank != null).sort((a, b) => a.divisionEloRank! - b.divisionEloRank!);
+      return { id: d.id, label: d.label, short: d.short, min: d.min, max: d.max, schools: mine.length, ratings: mine.slice(0, limit), byDivisionElo: byDivisionElo.slice(0, limit) };
     }),
     enrollmentSource: ENROLLMENT_SOURCE,
   };

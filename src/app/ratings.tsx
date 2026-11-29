@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { Linking, Platform } from 'react-native';
 import { router } from 'expo-router';
 import { Body, Button, Card, H1, H2, Label, Loading, Screen } from '../components/ui';
-import { chronological, eloFor, GAMES_PER_EVENT, PROVISIONAL_UNDER, SCALE_SHIFT, START } from '../lib/elo';
+import { chronological, DIVISION_MIN_EVENTS, eloFor, GAMES_PER_EVENT, PROVISIONAL_UNDER, SCALE_SHIFT, START } from '../lib/elo';
 import { DIVISIONS_TEXT } from '../lib/divisions';
 import { useHistory, useStore } from '../lib/store';
 import { isAdminFor } from '../lib/types';
@@ -57,6 +57,15 @@ const STEPS: { title: string; body: string[] }[] = [
       `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school is listed by its place among all schools, with its division and tier underneath. Divisions are by size only, total JD enrollment from the ABA Standard 509 reports: ${DIVISIONS_TEXT}. Within its division a school is Tier 1 (top 5%), Tier 2 (to 13%), Tier 3 (to 25%), Tier 4 (to 50%) or Tier 5 (the rest). Provisional schools get a tier like any other.`,
     ],
   },
+  {
+    title: '7. Division ELO',
+    body: [
+      `Next to the overall rating, each school has a division ELO that counts only games against schools in its own division. It is computed exactly like the overall rating (start ${START}, the same expected score, K values and ${GAMES_PER_EVENT}-game cap), except that teams from other divisions are left out of the field: they are not games, and they don't count toward n in the weight.`,
+      `A competition counts toward the division ELO only if one of the school's teams finished in a different round from a division rival's team. The division ELO is shown once a school has ${DIVISION_MIN_EVENTS} such competitions; before that the school is listed at the bottom of its division without a number. Every school starts its division ELO at ${START}, not at its overall rating, so cross-division results never leak in.`,
+      'Each division is its own pool, so division ELOs only compare schools in the same division. A Division II school rated 2,150 is not stronger or weaker than a Division I school rated 2,150. The overall rating stays the measure of strength across divisions; the division ELO answers who is best among schools their size.',
+      'Schools with no ABA enrollment figure have no division and no division ELO.',
+    ],
+  },
 ];
 
 const DATA_NOTES = [
@@ -74,6 +83,7 @@ const SUMMARY = [
   'Big competitions can’t count for much more than small ones, and a school’s rating moves less once it has a long record.',
   'The same rules apply to every school. Competitions are applied in date order, and competitions run in this app count as soon as they close with published results.',
   `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school is also in a size division (total JD enrollment from the ABA Standard 509 reports: ${DIVISIONS_TEXT}) and has a tier within its division: top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5.`,
+  `Each school also has a division ELO, worked out the same way but counting only results against schools in its own division. It shows who is best among schools their size. It appears once a school has ${DIVISION_MIN_EVENTS} competitions against division rivals, and it only compares schools within the same division.`,
 ];
 
 export default function RatingsMethod() {
