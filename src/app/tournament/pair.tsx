@@ -1,73 +1,204 @@
 import { useMemo, useState } from 'react';
 import { router, useLocalSearchParams } from 'expo-router';
-import { View } from 'react-native';
-import { Body, Button, Card, Field, H2, Label, Loading, Row, Screen, SideTag } from '../../components/ui';
+import { Pressable, Text, View } from 'react-native';
+import { Body, Button, Card, Field, H2, Label, Loading, Pill, Row, Screen, SideTag } from '../../components/ui';
+import { DateTimeField, daysBetween } from '../../components/DateField';
 import { newId, useStore } from '../../lib/store';
-import { computeStandings, describePairing, pairingSettings, suggestPairings, teamName } from '../../lib/scoring';
-import { autoAssign, isLocked } from '../../lib/judging';
-import type { Match } from '../../lib/types';
+import { describePairing, pairingSettings, suggestPairings, teamName } from '../../lib/scoring';
+import { autoAssign, hasConflict, isLocked } from '../../lib/judging';
+import { elimDraw, isElimRound, lastRound, prelimMatches, prelimStandings, roundName } from '../../lib/elims';
+import type { AppData, Match, Tournament } from '../../lib/types';
 import { isValidDateTime, nowLocal, todayLocal } from '../../lib/format';
-import { space } from '../../lib/theme';
+import { radius, space, useTheme } from '../../lib/theme';
 
+/** One trial on this screen: an existing one being edited (matchId set) or a new one. */
+interface Slot {
+  key: string;
+  matchId?: string;
+  courtroom: string;
+  /** Empty: the round's start time. */
+  startsAt: string;
+  pTeamId: string;
+  dTeamId: string;
+  judgeIds: string[];
+  /** Ballots are in, so the teams can't change. */
+  scored: boolean;
+}
+
+type Pick = { slot: number; side: 'p' | 'd' } | { sit: string };
+
+const letter = (i: number) => (i < 26 ? `Courtroom ${String.fromCharCode(65 + i)}` : `Courtroom ${i + 1}`);
+
+/**
+ * Pair a new round, or fix one already posted: move teams between trials, swap sides, rename courtrooms, change
+ * times, take a trial out, or delete the whole round. Trials with ballots in keep their teams.
+ */
 export default function PairRoundScreen() {
   const { id, round: roundParam } = useLocalSearchParams<{ id: string; round: string }>();
   const round = Number(roundParam) || 1;
-  const { data, me, canManage, save } = useStore();
-  const approvedJudges = data ? data.judgeSignups.filter((j) => j.tournamentId === id && j.status === 'approved' && j.rounds.includes(round)).length : 0;
+  const { data, me, canManage } = useStore();
   const t = data?.tournaments.find((x) => x.id === id);
+  if (!data) return <Loading />;
+  if (!t || !me || !canManage(t) || isLocked(t, todayLocal())) return <Screen><Body>Only the organizer can pair rounds, and only before the competition locks.</Body></Screen>;
+  if (round > lastRound(t)) return <Screen><Body>{`This competition has ${lastRound(t)} rounds in all.`}</Body></Screen>;
+  return <PairRound key={`${t.id}-${round}`} t={t} round={round} data={data} />;
+}
+
+function PairRound({ t, round, data }: { t: Tournament; round: number; data: AppData }) {
+  const { me, save, remove } = useStore();
+  const c = useTheme();
+  const elim = isElimRound(t, round);
+  const name = roundName(t, round);
+  const mine = data.matches.filter((m) => m.tournamentId === t.id);
+  const existing = mine.filter((m) => m.round === round).sort((a, b) => a.courtroom.localeCompare(b.courtroom, undefined, { numeric: true }));
+  const editing = existing.length > 0;
+  const confirmed = data.registrations.filter((r) => r.tournamentId === t.id && r.status === 'approved').map((r) => r.teamId);
+  const scoredIds = new Set(data.ballots.map((b) => b.matchId));
+  const prevRooms = mine.filter((m) => m.round === round - 1).map((m) => m.courtroom).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  const roomName = (i: number) => prevRooms[i] ?? letter(i);
+
   const [seed, setSeed] = useState(round * 31);
-  const [startsAt, setStartsAt] = useState(t ? `${t.startDate}T09:00` : '');
-  const [notify, setNotify] = useState(true);
+  const draw = useMemo(() => {
+    if (elim) {
+      const e = elimDraw(t, round, data.matches, data.ballots);
+      return { pairs: e.pairs, bye: null as string | null, notes: e.blocked ? [e.blocked] : [], blocked: !!e.blocked, seedOf: e.seedOf };
+    }
+    const prior = prelimMatches(t, mine).filter((m) => m.round < round);
+    const r = suggestPairings({
+      ...pairingSettings(t), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed,
+      schoolOf: (tid) => data.teams.find((x) => x.id === tid)?.programId,
+      nameOf: (tid) => teamName(data.teams, tid),
+      credit: { byes: t.byes, ballotsPerRound: t.ballotsPerRound },
+    });
+    return { ...r, blocked: false, seedOf: new Map<string, number>() };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [seed]);
+
+  const fromDraw = (): Slot[] => draw.pairs.map((p, i) => ({ key: `n${seed}-${i}`, courtroom: roomName(i), startsAt: '', judgeIds: [], scored: false, ...p }));
+  const fromExisting = (): Slot[] => existing.map((m) => ({ key: m.id, matchId: m.id, courtroom: m.courtroom, startsAt: m.startsAt, pTeamId: m.pTeamId, dTeamId: m.dTeamId, judgeIds: m.judgeIds, scored: scoredIds.has(m.id) }));
+  const [slots, setSlots] = useState<Slot[]>(() => (editing ? fromExisting() : fromDraw()));
+  const sittingOf = (ss: Slot[]) => (elim ? [] : confirmed.filter((tid) => !ss.some((s) => s.pTeamId === tid || s.dTeamId === tid)));
+  const [roundTime, setRoundTime] = useState(() =>
+    editing ? (existing.every((m) => m.startsAt === existing[0].startsAt) ? existing[0].startsAt : '') : mine.length ? '' : `${t.startDate}T09:00`,
+  );
+  const [picked, setPicked] = useState<Pick | null>(null);
+  // A changed trial already tells its own teams and judges, so a bulletin to everyone is opt-in when editing.
+  const [notify, setNotify] = useState(!editing);
   const [assignJudges, setAssignJudges] = useState(true);
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const sitting = sittingOf(slots);
+  const roundScored = existing.some((m) => scoredIds.has(m.id));
+  const anyRecordings = data.recordings.some((v) => existing.some((m) => m.id === v.matchId));
+  const laterRounds = mine.some((m) => m.round > round);
 
-  const draw = useMemo(() => {
-    if (!data || !t) return null;
-    const teamIds = data.registrations.filter((r) => r.tournamentId === t.id && r.status === 'approved').map((r) => r.teamId);
-    const prior = data.matches.filter((m) => m.tournamentId === t.id && m.round < round);
-    const standings = computeStandings(prior, data.ballots, t.rankBy ?? 'ballots');
-    const result = suggestPairings({
-      ...pairingSettings(t), teamIds, round, priorMatches: prior, ballots: data.ballots, seed,
-      schoolOf: (tid) => data.teams.find((x) => x.id === tid)?.programId,
-      nameOf: (tid) => teamName(data.teams, tid),
-    });
-    const powered = t.pairingMethod === 'power' && round > t.randomRounds;
-    const sides = new Map<string, string>();
-    for (const m of [...prior].sort((a, b) => a.round - b.round)) {
-      sides.set(m.pTeamId, (sides.get(m.pTeamId) ?? '') + 'P');
-      sides.set(m.dTeamId, (sides.get(m.dTeamId) ?? '') + 'D');
+  // The round before still has ballots out: power matching would use incomplete standings.
+  const prev = mine.filter((m) => m.round === round - 1);
+  const missing = prev.reduce((n, m) => n + Math.max(0, t.ballotsPerRound - data.ballots.filter((b) => b.matchId === m.id).length), 0);
+  const needsResults = !editing && round > 1 && missing > 0 && (elim || (t.pairingMethod === 'power' && round > t.randomRounds));
+
+  const nameOf = (tid: string) => teamName(data.teams, tid);
+  const notConfirmed = (tid: string) => !confirmed.includes(tid);
+  const days = daysBetween(t.startDate, t.endDate);
+
+  function tapTeam(target: Pick) {
+    setErr(null);
+    const teamAt = (p: Pick) => ('sit' in p ? p.sit : slots[p.slot][p.side === 'p' ? 'pTeamId' : 'dTeamId']);
+    const lockedAt = (p: Pick) => !('sit' in p) && slots[p.slot].scored;
+    if (lockedAt(target)) return setErr('Ballots are in for that trial, so its teams stay put. Delete its ballots first to change them.');
+    if (!picked) return setPicked(target);
+    const a = picked;
+    setPicked(null);
+    if (JSON.stringify(a) === JSON.stringify(target)) return;
+    if ('sit' in a && 'sit' in target) {
+      // Two teams sitting out: put them in a new trial.
+      setSlots((ss) => [...ss, { key: `x${Date.now()}`, courtroom: roomName(ss.length), startsAt: '', pTeamId: a.sit, dTeamId: target.sit, judgeIds: [], scored: false }]);
+      return;
     }
-    const info = (tid: string) => {
-      const s = standings.find((x) => x.teamId === tid);
-      const seedNo = result.order.indexOf(tid) + 1;
-      const rec = s ? `${s.wins}–${s.losses}${s.ties ? `–${s.ties}` : ''} · ${s.ballots} ballots` : '';
-      return [powered ? `#${seedNo}` : '', rec, sides.get(tid) ? `sides ${sides.get(tid)}` : ''].filter(Boolean).join(' · ');
-    };
-    return { ...result, info };
-  }, [data, t, round, seed]);
-  const [flips, setFlips] = useState<Record<number, boolean>>({});
-  const pairs = (draw?.pairs ?? []).map((p, i) => (flips[i] ? { pTeamId: p.dTeamId, dTeamId: p.pTeamId } : p));
+    const ta = teamAt(a);
+    const tb = teamAt(target);
+    setSlots((ss) =>
+      ss.map((s, i) => {
+        let next = s;
+        for (const [p, put] of [[a, tb], [target, ta]] as const) {
+          if (!('sit' in p) && p.slot === i) next = { ...next, [p.side === 'p' ? 'pTeamId' : 'dTeamId']: put };
+        }
+        return next;
+      }),
+    );
+  }
 
-  if (!data) return <Loading />;
-  if (!t || !me || !canManage(t) || isLocked(t, todayLocal())) return <Screen><Body>Only the organizer can pair rounds, and only before the competition locks.</Body></Screen>;
-  const cs = data.cases.find((c) => c.id === t.caseId);
-  const approvedCount = data.registrations.filter((r) => r.tournamentId === t.id && r.status === 'approved').length;
+  function TeamLine({ slot, side }: { slot: number; side: 'p' | 'd' }) {
+    const s = slots[slot];
+    const tid = side === 'p' ? s.pTeamId : s.dTeamId;
+    const on = !!picked && !('sit' in picked) && picked.slot === slot && picked.side === side;
+    const seedNo = draw.seedOf.get(tid);
+    return (
+      <Pressable
+        onPress={() => tapTeam({ slot, side })}
+        accessibilityRole="button"
+        accessibilityLabel={`${nameOf(tid)}. ${on ? 'Selected. Tap another team to swap.' : 'Tap to move.'}`}
+        style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, padding: 6, borderRadius: radius.sm, borderWidth: on ? 2 : 0, borderColor: c.accent, backgroundColor: on ? c.surfaceAlt : 'transparent' }}
+      >
+        <SideTag side={side} kind={data.cases.find((x) => x.id === t.caseId)?.kind} />
+        <Body style={{ flex: 1 }}>{seedNo ? `(${seedNo}) ` : ''}{nameOf(tid)}</Body>
+        {notConfirmed(tid) && <Pill text="Withdrawn" tone="bad" />}
+      </Pressable>
+    );
+  }
 
-  async function publish() {
-    if (!isValidDateTime(startsAt)) return setErr('Use the format YYYY-MM-DDTHH:MM, for example 2027-01-22T09:00.');
+  async function post() {
+    setErr(null);
+    if (!isValidDateTime(roundTime) && slots.some((s) => !isValidDateTime(s.startsAt))) return setErr('Pick a start time for the round.');
+    if (slots.some((s) => !s.courtroom.trim())) return setErr('Give every trial a courtroom.');
+    const teams = slots.flatMap((s) => [s.pTeamId, s.dTeamId]);
+    if (new Set(teams).size !== teams.length) return setErr('A team is in two trials. Move one of them.');
+    if (slots.some((s) => s.pTeamId === s.dTeamId)) return setErr('A team can\'t play itself.');
+    const withdrawn = teams.filter(notConfirmed);
+    if (withdrawn.length) return setErr(`${withdrawn.map(nameOf).join(', ')} withdrew. Move ${withdrawn.length === 1 ? 'that team' : 'those teams'} out first (tap the team, then a team sitting out), or take the trial out.`);
     setBusy(true);
     try {
-      let created: Match[] = pairs.map((p, i) => ({ id: newId('m'), tournamentId: t!.id, round, startsAt, courtroom: `Courtroom ${String.fromCharCode(65 + i)}`, judgeIds: [], ...p }));
-      if (assignJudges) created = autoAssign(round, t!, { ...data!, matches: [...data!.matches, ...created] });
-      for (const m of created) await save('matches', m);
-      if (t!.status === 'registration_open' || t!.status === 'registration_closed') await save('tournaments', { ...t!, status: 'in_progress' });
-      if (notify)
+      const time = (s: Slot) => (isValidDateTime(roundTime) ? roundTime : s.startsAt);
+      let next: Match[] = slots.map((s) => {
+        const old = s.matchId ? existing.find((m) => m.id === s.matchId) : undefined;
+        const base: Match = { id: s.matchId ?? newId('m'), tournamentId: t.id, round, startsAt: time(s), courtroom: s.courtroom.trim(), pTeamId: s.pTeamId, dTeamId: s.dTeamId, judgeIds: s.judgeIds, winnerTeamId: old?.winnerTeamId ?? null };
+        if (old && (old.pTeamId !== s.pTeamId || old.dTeamId !== s.dTeamId)) {
+          // New teams: drop a judge who listed either school as a conflict, and any decision about a split ballot.
+          base.winnerTeamId = null;
+          base.judgeIds = base.judgeIds.filter((j) => {
+            const signup = data.judgeSignups.find((x) => x.tournamentId === t.id && x.userId === j);
+            return !signup || !hasConflict(signup, base, data);
+          });
+        }
+        return base;
+      });
+      if (assignJudges) {
+        const others = data.matches.filter((m) => !(m.tournamentId === t.id && m.round === round));
+        next = autoAssign(round, t, { ...data, matches: [...others, ...next] });
+      }
+      const changed = next.filter((m) => {
+        const old = existing.find((x) => x.id === m.id);
+        return !old || JSON.stringify({ ...old, winnerTeamId: old.winnerTeamId ?? null }) !== JSON.stringify(m);
+      });
+      // Take out trials that are gone first, so their teams are free for the new ones.
+      for (const m of existing.filter((x) => !next.some((y) => y.id === x.id))) await remove('matches', m.id);
+      for (const m of changed) await save('matches', m);
+      const sit = sittingOf(slots);
+      const byes = { ...(t.byes ?? {}) };
+      if (!elim && sit.length === 1) byes[String(round)] = sit[0];
+      else delete byes[String(round)];
+      const status = t.status === 'registration_open' || t.status === 'registration_closed' ? 'in_progress' : t.status;
+      if (JSON.stringify(byes) !== JSON.stringify(t.byes ?? {}) || status !== t.status) await save('tournaments', { ...t, byes, status });
+      if (notify) {
+        const when = isValidDateTime(roundTime) ? ` starts ${roundTime.replace('T', ' at ')}` : '';
         await save('bulletins', {
-          id: newId('b'), level: t!.level, tournamentId: t!.id, caseId: null, kind: 'schedule',
-          title: `${t!.name}: Round ${round} pairings posted`, body: `Round ${round} starts ${startsAt.replace('T', ' at ')}. Check the Rounds tab for your courtroom and side.`,
+          id: newId('b'), level: t.level, tournamentId: t.id, caseId: null, kind: 'schedule',
+          title: editing ? `${t.name}: ${name} pairings changed` : `${t.name}: ${name} pairings posted`,
+          body: `${name}${when}. ${editing ? 'Check your courtroom, side and opponent again.' : 'Check the Pairings tab for your courtroom and side.'}${sit.length === 1 && !elim ? ` ${nameOf(sit[0])} has the bye.` : ''}`,
           postedAt: nowLocal(), postedBy: me!.id,
         });
+      }
       router.back();
     } catch (e) {
       setErr(e instanceof Error ? e.message : 'Could not post pairings.');
@@ -75,58 +206,131 @@ export default function PairRoundScreen() {
     }
   }
 
+  async function deleteRound() {
+    setBusy(true);
+    setErr(null);
+    try {
+      for (const m of existing) await remove('matches', m.id);
+      const byes = { ...(t.byes ?? {}) };
+      if (byes[String(round)]) {
+        delete byes[String(round)];
+        await save('tournaments', { ...t, byes });
+      }
+      if (notify)
+        await save('bulletins', {
+          id: newId('b'), level: t.level, tournamentId: t.id, caseId: null, kind: 'schedule',
+          title: `${t.name}: ${name} pairings withdrawn`, body: 'The organizer took these pairings down. New pairings will be posted.', postedAt: nowLocal(), postedBy: me!.id,
+        });
+      router.back();
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : 'Could not delete the round.');
+      setBusy(false);
+    }
+  }
+
   return (
     <Screen>
-      <H2>
-        Round {round} of {t.prelimRounds}
-      </H2>
+      <H2>{editing ? `Change ${name}` : elim ? name : `Round ${round} of ${t.prelimRounds}`}</H2>
       <Body muted>
-        {describePairing(t)}.
-        {approvedCount % 2 === 1 ? ' With an odd number of teams, one team has a bye this round.' : ''}
+        {elim ? 'Seeded from the preliminary standings. The higher seed is listed first; swap sides if your rules call for it.' : `${describePairing(t)}.`}
       </Body>
-      {draw && draw.notes.length > 0 && (
+      {needsResults && (
+        <Card style={{ borderColor: c.warn, borderWidth: 1 }}>
+          <Label>Ballots still out</Label>
+          <Body>{`${missing} ballot${missing === 1 ? ' is' : 's are'} still missing from ${roundName(t, round - 1)}. ${elim ? 'The bracket' : 'Power matching'} uses the results so far, so these pairings may change once they're in. You can still post now.`}</Body>
+        </Card>
+      )}
+      {draw.notes.length > 0 && !editing && (
         <Card>
-          <Label>Why the draw moved</Label>
+          <Label>{draw.blocked ? 'Not ready yet' : 'Why the draw moved'}</Label>
           {draw.notes.map((n) => (
             <Body key={n}>{n}</Body>
           ))}
         </Card>
       )}
-      <Body muted>
-        {approvedJudges} approved judge{approvedJudges === 1 ? '' : 's'} available this round. Judges are kept away from schools they listed as conflicts.
-      </Body>
-      <Field label="Start time" value={startsAt} onChangeText={setStartsAt} placeholder="2027-01-22T09:00" />
+      {editing && roundScored && <Body muted>Trials with ballots in keep their teams. You can still rename their courtroom or change their time.</Body>}
+      <DateTimeField label={editing ? 'Start time for every trial' : 'Start time'} value={roundTime} onChange={setRoundTime} days={days} hint={editing && !isValidDateTime(roundTime) ? 'Trials keep their own times until you pick one here.' : undefined} />
+      <Body muted>Tap a team, then another team, to swap them. Tap two teams sitting out to put them in a trial together.</Body>
 
-      {pairs.map((p, i) => (
-        <Card key={`${p.pTeamId}-${p.dTeamId}`}>
-          <Label>Courtroom {String.fromCharCode(65 + i)}</Label>
-          <Row style={{ flexWrap: 'nowrap' }}>
-            <SideTag side="p" kind={cs?.kind} />
+      {slots.map((s, i) => (
+        <Card key={s.key}>
+          <Row style={{ justifyContent: 'space-between' }}>
             <View style={{ flex: 1 }}>
-              <Body>{teamName(data.teams, p.pTeamId)}</Body>
-              {draw!.info(p.pTeamId) ? <Body muted>{draw!.info(p.pTeamId)}</Body> : null}
+              <Field label="Courtroom" value={s.courtroom} onChangeText={(v) => setSlots((ss) => ss.map((x, j) => (j === i ? { ...x, courtroom: v } : x)))} maxLength={100} />
             </View>
           </Row>
-          <Row style={{ flexWrap: 'nowrap' }}>
-            <SideTag side="d" kind={cs?.kind} />
-            <View style={{ flex: 1 }}>
-              <Body>{teamName(data.teams, p.dTeamId)}</Body>
-              {draw!.info(p.dTeamId) ? <Body muted>{draw!.info(p.dTeamId)}</Body> : null}
-            </View>
+          {s.scored && <Pill text="Ballots in" tone="good" />}
+          <TeamLine slot={i} side="p" />
+          <TeamLine slot={i} side="d" />
+          {!isValidDateTime(roundTime) && isValidDateTime(s.startsAt) && <Body muted>{`Starts ${s.startsAt.replace('T', ' at ')}`}</Body>}
+          <Row>
+            {!s.scored && <Button small kind="ghost" title="Swap sides" onPress={() => setSlots((ss) => ss.map((x, j) => (j === i ? { ...x, pTeamId: x.dTeamId, dTeamId: x.pTeamId } : x)))} />}
+            {!s.scored && !elim && <Button small kind="ghost" title="Take this trial out" onPress={() => { setPicked(null); setSlots((ss) => ss.filter((_, j) => j !== i)); }} />}
           </Row>
-          <View style={{ alignItems: 'flex-start' }}>
-            <Button small kind="ghost" title="Swap sides" onPress={() => setFlips((f) => ({ ...f, [i]: !f[i] }))} />
-          </View>
         </Card>
       ))}
 
+      {sitting.length > 0 && (
+        <Card>
+          <Label>{sitting.length === 1 ? 'Bye this round' : 'Not playing this round'}</Label>
+          {sitting.map((tid) => {
+            const on = !!picked && 'sit' in picked && picked.sit === tid;
+            return (
+              <Pressable key={tid} onPress={() => tapTeam({ sit: tid })} accessibilityRole="button" style={{ padding: 6, borderRadius: radius.sm, borderWidth: on ? 2 : 0, borderColor: c.accent, backgroundColor: on ? c.surfaceAlt : 'transparent' }}>
+                <Text style={{ color: c.ink, fontSize: 15 }}>{nameOf(tid)}</Text>
+              </Pressable>
+            );
+          })}
+          <Body muted>
+            {sitting.length === 1
+              ? 'A bye counts as a win with every ballot and the team\'s average point differential, so sitting out costs it nothing.'
+              : 'More than one team is sitting out. Pair them with each other, or swap them into a trial.'}
+          </Body>
+        </Card>
+      )}
+
       <View style={{ gap: space.sm }}>
-        <Button small kind="secondary" title="Redraw pairings" onPress={() => { setFlips({}); setSeed((s) => s + 1); }} />
-        <Button small kind="ghost" title={assignJudges ? 'Assign judges automatically: on' : 'Assign judges automatically: off'} onPress={() => setAssignJudges((n) => !n)} />
-        <Button small kind="ghost" title={notify ? 'Bulletin to teams: on' : 'Bulletin to teams: off'} onPress={() => setNotify((n) => !n)} />
+        {!elim && (!editing || !roundScored) && (
+          <Button small kind="secondary" title={editing ? 'Redraw this round' : 'Redraw pairings'} onPress={() => { const next = seed + 1; setPicked(null); setSeed(next); setSlots(fromDrawNext(next)); }} />
+        )}
+        <Button small kind="ghost" title={assignJudges ? 'Fill empty judge seats automatically: on' : 'Fill empty judge seats automatically: off'} onPress={() => setAssignJudges((n) => !n)} />
+        <Button small kind="ghost" title={notify ? 'Bulletin to teams and judges: on' : 'Bulletin to teams and judges: off'} onPress={() => setNotify((n) => !n)} />
       </View>
       {err && <Body style={{ color: '#B3261E' }}>{err}</Body>}
-      <Button title={`Post Round ${round} pairings`} onPress={publish} disabled={busy || pairs.length === 0} />
+      <Button title={editing ? 'Save changes' : `Post ${name} pairings`} onPress={post} disabled={busy || slots.length === 0 || (draw.blocked && !editing)} />
+
+      {editing && (
+        <Card>
+          <Label>Delete this round</Label>
+          {roundScored || anyRecordings || laterRounds ? (
+            <Body muted>
+              {laterRounds ? 'A later round is already paired. Delete that one first.' : roundScored ? 'Ballots are in for this round. Delete them on each trial first.' : 'A trial in this round has a recording. Remove it first.'}
+            </Body>
+          ) : confirmDelete ? (
+            <Row>
+              <Button small kind="danger" title={`Yes, delete ${name}`} disabled={busy} onPress={deleteRound} />
+              <Button small kind="ghost" title="Keep it" onPress={() => setConfirmDelete(false)} />
+            </Row>
+          ) : (
+            <>
+              <Body muted>Takes every trial in this round down, so you can pair it again from scratch.</Body>
+              <Button small kind="secondary" title={`Delete ${name}`} onPress={() => setConfirmDelete(true)} />
+            </>
+          )}
+        </Card>
+      )}
     </Screen>
   );
+
+  function fromDrawNext(nextSeed: number): Slot[] {
+    const prior = prelimMatches(t, mine).filter((m) => m.round < round);
+    const r = suggestPairings({
+      ...pairingSettings(t), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed: nextSeed,
+      schoolOf: (tid) => data.teams.find((x) => x.id === tid)?.programId,
+      nameOf: (tid) => teamName(data.teams, tid),
+      credit: { byes: t.byes, ballotsPerRound: t.ballotsPerRound },
+    });
+    // Keep the existing trials' ids, so judges and notices follow the courtroom.
+    return r.pairs.map((p, i) => ({ key: `n${nextSeed}-${i}`, matchId: existing[i]?.id, courtroom: existing[i]?.courtroom ?? roomName(i), startsAt: existing[i]?.startsAt ?? '', judgeIds: existing[i]?.judgeIds ?? [], scored: false, ...p }));
+  }
 }

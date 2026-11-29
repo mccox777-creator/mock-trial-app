@@ -1,4 +1,5 @@
 import { LEVELS } from '../../lib/types';
+import { roundName } from '../../lib/elims';
 import { useState } from 'react';
 import { Text } from 'react-native';
 import { router } from 'expo-router';
@@ -88,7 +89,7 @@ export default function AccountScreen() {
             return (
               <Card key={m.id} onPress={() => router.push(`/match/${m.id}`)}>
                 <H2>
-                  {t?.name} · Round {m.round}
+                  {t?.name} · {t ? roundName(t, m.round) : `Round ${m.round}`}
                 </H2>
                 <Body muted>
                   {m.courtroom} · {fmtDateTime(m.startsAt)}

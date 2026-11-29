@@ -109,8 +109,11 @@ export function hasConflict(j: JudgeSignup, m: Match, data: AppData): boolean {
 /** Approved judges who are free, available, and conflict-free for this trial. */
 export function eligibleJudges(m: Match, data: AppData): JudgeSignup[] {
   const busy = new Set(data.matches.filter((x) => x.tournamentId === m.tournamentId && x.round === m.round && x.id !== m.id).flatMap((x) => x.judgeIds));
+  const prelims = data.tournaments.find((t) => t.id === m.tournamentId)?.prelimRounds ?? Infinity;
+  // Someone who volunteered before elimination rounds were added never saw them offered: count them as free for those.
+  const available = (j: JudgeSignup) => j.rounds.includes(m.round) || (m.round > prelims && !j.rounds.some((r) => r > prelims));
   return data.judgeSignups.filter(
-    (j) => j.tournamentId === m.tournamentId && j.status === 'approved' && j.rounds.includes(m.round) && !busy.has(j.userId) && !m.judgeIds.includes(j.userId) && !hasConflict(j, m, data),
+    (j) => j.tournamentId === m.tournamentId && j.status === 'approved' && available(j) && !busy.has(j.userId) && !m.judgeIds.includes(j.userId) && !hasConflict(j, m, data),
   );
 }
 

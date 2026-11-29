@@ -63,11 +63,12 @@ export interface ElimOutcome {
 }
 
 export function elimOutcome(m: Match, ballots: Ballot[], ballotsPerRound: number): ElimOutcome {
-  if (m.winnerTeamId === m.pTeamId || m.winnerTeamId === m.dTeamId) {
+  const r = resultFor(m.id, ballots);
+  // The ballots decide. The organizer's choice only settles an even split.
+  if (r.winner === 'p' || r.winner === 'd') return { winner: r.winner === 'p' ? m.pTeamId : m.dTeamId, loser: r.winner === 'p' ? m.dTeamId : m.pTeamId, needsDecision: false };
+  if (r.winner === 'tie' && (m.winnerTeamId === m.pTeamId || m.winnerTeamId === m.dTeamId)) {
     return { winner: m.winnerTeamId, loser: m.winnerTeamId === m.pTeamId ? m.dTeamId : m.pTeamId, needsDecision: false };
   }
-  const r = resultFor(m.id, ballots);
-  if (r.winner === 'p' || r.winner === 'd') return { winner: r.winner === 'p' ? m.pTeamId : m.dTeamId, loser: r.winner === 'p' ? m.dTeamId : m.pTeamId, needsDecision: false };
   return { winner: null, loser: null, needsDecision: r.winner === 'tie' && r.ballotCount >= ballotsPerRound };
 }
 
