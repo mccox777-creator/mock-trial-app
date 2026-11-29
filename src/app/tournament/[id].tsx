@@ -10,7 +10,7 @@ import { regLabel } from '../../lib/labels';
 import { AUTO_LOCK_DAYS, BACKGROUND_LABEL, autoAssign, autoLockDate, canChange, isLocked, isOrganizer, resultsVisible, describeScoring, scoringOf, SHEET_PARTS } from '../../lib/judging';
 import type { AppData, Match, Registration, RegistrationStatus, Tournament } from '../../lib/types';
 import { radius, space, useTheme } from '../../lib/theme';
-import { LEVELS, type ScoringSetup } from '../../lib/types';
+import { LEVELS, isAdminFor, type ScoringSetup } from '../../lib/types';
 import { ChatPanel } from '../../components/ChatPanel';
 import { chatRole } from '../../lib/chat';
 import { describeRules, type RuleSet } from '../../lib/rules';
@@ -23,7 +23,7 @@ type Tab = 'overview' | 'teams' | 'pairings' | 'grid' | 'standings' | 'chat' | '
 
 export default function TournamentScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { data, me, save } = useStore();
+  const { data, me, save, backend, refresh } = useStore();
   const [tab, setTab] = useState<Tab>('overview');
   const t = data?.tournaments.find((x) => x.id === id);
   const matches = useMemo(
@@ -196,6 +196,13 @@ export default function TournamentScreen() {
             </View>
           )}
           {!organizer && <ReportButton kind="tournament" targetId={t.id} what="competition" />}
+          {isAdminFor(me, t.level) && t.status !== 'draft' && (
+            <Card>
+              <Label>Site admin</Label>
+              <Body muted>{t.hidden ? 'Taken down: hidden from everyone but its organizers and the admins, and left out of the ELO ratings.' : 'Taking it down hides it from everyone but its organizers and the admins, and leaves it out of the ELO ratings. Use it for test runs and fakes.'}</Body>
+              <Button small kind={t.hidden ? 'secondary' : 'danger'} title={t.hidden ? 'Put it back' : 'Take it down'} onPress={async () => { await backend.admin.setListing(t.id, { hidden: !t.hidden }); await refresh(); }} />
+            </Card>
+          )}
         </>
       )}
 
