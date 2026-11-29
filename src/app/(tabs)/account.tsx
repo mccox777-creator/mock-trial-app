@@ -1,5 +1,6 @@
 import { LEVELS } from '../../lib/types';
 import { useState } from 'react';
+import { Text } from 'react-native';
 import { router } from 'expo-router';
 import { Body, Button, Card, Field, H1, H2, Label, Loading, Pill, Row, Screen, Segmented } from '../../components/ui';
 import { useStore } from '../../lib/store';
@@ -8,6 +9,7 @@ import { fmtDateTime, fmtRange } from '../../lib/format';
 import { teamName } from '../../lib/scoring';
 import { DEMO_USERS } from '../../lib/sampleData';
 import { OrganizerCard } from '../../components/Moderation';
+import { useBlocked } from '../../lib/blocked';
 
 export default function AccountScreen() {
   const { me, data, backend, switchDemoUser, refreshUser, refresh } = useStore();
@@ -132,6 +134,7 @@ export default function AccountScreen() {
             );
           })}
 
+          <BlockedPeople />
           {backend.kind === 'supabase' && <Button title="Sign out" kind="ghost" onPress={async () => { await backend.signOut(); await refreshUser(); }} />}
           {backend.kind === 'supabase' && <DeleteAccount />}
         </>
@@ -141,8 +144,29 @@ export default function AccountScreen() {
         <Body muted>You are signed out. You can still browse schedules, rankings, case files, and bulletins.</Body>
       )}
       <Button title="Help and support" kind="ghost" onPress={() => router.push('/support')} />
+      <Button title="Terms of use" kind="ghost" onPress={() => router.push('/terms')} />
       <Button title="Privacy notice" kind="ghost" onPress={() => router.push('/privacy')} />
     </Screen>
+  );
+}
+
+/** People this person blocked in chat or bulletins, with a way to unblock each one. */
+function BlockedPeople() {
+  const { data } = useStore();
+  const { blocked, unblock } = useBlocked();
+  if (blocked.length === 0 || !data) return null;
+  const nameOf = (id: string) => data.messages?.find((m) => m.authorId === id)?.authorName || 'Someone you blocked';
+  return (
+    <Card>
+      <H2>People you blocked</H2>
+      <Body muted>You don't see their chat messages or bulletins.</Body>
+      {blocked.map((id) => (
+        <Row key={id} style={{ justifyContent: 'space-between' }}>
+          <Body>{nameOf(id)}</Body>
+          <Button small kind="ghost" title="Unblock" onPress={() => unblock(id)} />
+        </Row>
+      ))}
+    </Card>
   );
 }
 
@@ -200,6 +224,7 @@ function SignIn() {
       <Card>
         <H2>Sign in with a password</H2>
         <Body muted>Only for accounts that were given a password. Everyone else signs in with an emailed code.</Body>
+        <TermsLine />
         <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" autoComplete="email" />
         <Field label="Password" value={password} onChangeText={setPassword} secureTextEntry autoCapitalize="none" autoComplete="password" />
         {err && <Body style={{ color: '#B3261E' }}>{err}</Body>}
@@ -224,6 +249,7 @@ function SignIn() {
     <Card>
       <H2>Sign in</H2>
       <Body muted>We email you a six-digit code. No password needed.</Body>
+      <TermsLine />
       <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" autoComplete="email" />
       {sent && <Field label="Code from the email" value={code} onChangeText={setCode} keyboardType="number-pad" />}
       {err && <Body style={{ color: '#B3261E' }}>{err}</Body>}
@@ -246,5 +272,18 @@ function SignIn() {
       />
       {backend.signInWithPassword && <Button title="I have a password" kind="ghost" small onPress={() => { setUsePassword(true); setErr(null); }} />}
     </Card>
+  );
+}
+
+/** Signing in means agreeing to the terms, so say so where people sign in. */
+function TermsLine() {
+  return (
+    <Body muted>
+      {'By signing in you agree to the '}
+      <Text accessibilityRole="link" onPress={() => router.push('/terms')} style={{ textDecorationLine: 'underline' }}>
+        Terms of use
+      </Text>
+      {', including no tolerance for abusive content.'}
+    </Body>
   );
 }

@@ -6,7 +6,7 @@ import { canPost, channelsFor, chatRole, postingNote } from '../lib/chat';
 import { fmtDateTime } from '../lib/format';
 import type { ChatChannel, Message, Tournament } from '../lib/types';
 import { radius, space, useTheme } from '../lib/theme';
-import { useBlocked } from '../lib/blocked';
+import { blockAndTell, useBlocked } from '../lib/blocked';
 import { ReportButton } from './Moderation';
 
 const ROLE_LABEL: Record<string, string> = { organizer: 'Organizer', judge: 'Judge', coach: 'Coach', competitor: 'Competitor' };
@@ -14,7 +14,7 @@ const ROLE_LABEL: Record<string, string> = { organizer: 'Organizer', judge: 'Jud
 /** Group chat for one competition. Everyone, plus judges-only and coaches-only rooms. No private messages. */
 export function ChatPanel({ t }: { t: Tournament }) {
   const c = useTheme();
-  const { data, me, save, remove } = useStore();
+  const { data, me, save, remove, backend } = useStore();
   const [channel, setChannel] = useState<ChatChannel>('all');
   const [draft, setDraft] = useState('');
   const [err, setErr] = useState<string | null>(null);
@@ -61,8 +61,8 @@ export function ChatPanel({ t }: { t: Tournament }) {
       )}
       {hiddenCount > 0 && (
         <Row style={{ justifyContent: 'space-between', flexWrap: 'nowrap' }}>
-          <Body muted style={{ flex: 1 }}>{`${hiddenCount} message${hiddenCount === 1 ? '' : 's'} from people you hid.`}</Body>
-          <Button small kind="ghost" title="Show everyone" onPress={() => blocked.forEach((id) => unblock(id))} />
+          <Body muted style={{ flex: 1 }}>{`${hiddenCount} message${hiddenCount === 1 ? '' : 's'} from people you blocked.`}</Body>
+          <Button small kind="ghost" title="Unblock everyone" onPress={() => blocked.forEach((id) => unblock(id))} />
         </Row>
       )}
       {shown.length === 0 ? (
@@ -90,8 +90,8 @@ export function ChatPanel({ t }: { t: Tournament }) {
                 <Text style={{ color: c.muted, fontSize: 11 }}>{fmtDateTime(m.createdAt.slice(0, 16))}</Text>
                 {!mine && <ReportButton compact kind="message" targetId={m.id} what="message" />}
                 {!mine && m.authorId && (
-                  <Text accessibilityRole="button" onPress={() => block(m.authorId!)} style={{ color: c.muted, fontSize: 12, textDecorationLine: 'underline' }}>
-                    Hide this person
+                  <Text accessibilityRole="button" onPress={() => blockAndTell(block, backend.report, m.authorId!, 'competition chat')} style={{ color: c.muted, fontSize: 12, textDecorationLine: 'underline' }}>
+                    Block this person
                   </Text>
                 )}
               </Row>

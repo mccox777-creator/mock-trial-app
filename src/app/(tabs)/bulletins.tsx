@@ -5,12 +5,12 @@ import { useLevelData, useStore } from '../../lib/store';
 import { fmtDateTime } from '../../lib/format';
 import { KIND_LABEL } from '../../lib/labels';
 import { ReportButton } from '../../components/Moderation';
-import { useBlocked } from '../../lib/blocked';
+import { blockAndTell, useBlocked } from '../../lib/blocked';
 
 
 export default function BulletinsScreen() {
   const d = useLevelData();
-  const { me } = useStore();
+  const { me, backend } = useStore();
   const { blocked, block } = useBlocked();
   if (!d) return <Loading />;
   const directs = me ? d.tournaments.some((t) => t.directorIds.includes(me.id)) || d.cases.some((c) => c.createdBy === me.id) : false;
@@ -39,8 +39,8 @@ export default function BulletinsScreen() {
                 <Row style={{ gap: 12 }}>
                   <ReportButton compact kind="bulletin" targetId={b.id} what="bulletin" />
                   {b.postedBy && (
-                    <Text accessibilityRole="button" onPress={() => block(b.postedBy!)} style={{ color: '#8A94A6', fontSize: 12, textDecorationLine: 'underline' }}>
-                      Hide posts from this person
+                    <Text accessibilityRole="button" onPress={() => blockAndTell(block, backend.report, b.postedBy!, 'bulletins')} style={{ color: '#8A94A6', fontSize: 12, textDecorationLine: 'underline' }}>
+                      Block this person
                     </Text>
                   )}
                 </Row>
