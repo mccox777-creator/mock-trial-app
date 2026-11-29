@@ -107,6 +107,7 @@ export default function MatchScreen() {
               allowTotals={false}
               askJudgeName={false}
               defaultJudge={myName}
+              draftKey={me ? `${m.id}.${me.id}` : undefined}
               onSubmit={async (b) => {
                 await saveBallot(myBallot, b, true);
                 setEditing(null);

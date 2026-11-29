@@ -41,18 +41,27 @@ export interface Standing {
   rounds: number;
   pRounds: number;
   dRounds: number;
+  /** Byes credited as wins. */
+  byes: number;
 }
 
 /**
  * Standings ordered by wins, then ballots won, then combined strength,
  * then point differential. Teams with no scored rounds are left out.
  */
-export function computeStandings(matches: Match[], ballots: Ballot[], rankBy: 'ballots' | 'wins' = 'ballots'): Standing[] {
+export interface ByeCredit {
+  /** Which team sat out which round. */
+  byes?: Record<string, string>;
+  /** Ballots a full trial is worth, credited to a team with a bye. */
+  ballotsPerRound?: number;
+}
+
+export function computeStandings(matches: Match[], ballots: Ballot[], rankBy: 'ballots' | 'wins' = 'ballots', credit: ByeCredit = {}): Standing[] {
   const table = new Map<string, Standing & { opps: string[] }>();
   const row = (id: string) => {
     let r = table.get(id);
     if (!r) {
-      r = { teamId: id, rank: 0, wins: 0, losses: 0, ties: 0, ballots: 0, ballotsPossible: 0, cs: 0, pointDiff: 0, rounds: 0, pRounds: 0, dRounds: 0, opps: [] };
+      r = { teamId: id, rank: 0, wins: 0, losses: 0, ties: 0, ballots: 0, ballotsPossible: 0, cs: 0, pointDiff: 0, rounds: 0, pRounds: 0, dRounds: 0, byes: 0, opps: [] };
       table.set(id, r);
     }
     return r;
@@ -85,6 +94,22 @@ export function computeStandings(matches: Match[], ballots: Ballot[], rankBy: 'b
       P.ties += 1;
       D.ties += 1;
     }
+  }
+
+  // A bye counts as a win with every ballot, and the team's average point differential from the trials it played,
+  // so sitting out never costs a team its place. It adds nothing to combined strength (there is no opponent).
+  // Only rounds that have started scoring count, so a bye doesn't jump a team ahead before anyone else has played.
+  const scoredRounds = new Set(matches.filter((m) => ballots.some((b) => b.matchId === m.id)).map((m) => m.round));
+  const per = credit.ballotsPerRound ?? 0;
+  for (const [round, teamId] of Object.entries(credit.byes ?? {})) {
+    if (!scoredRounds.has(Number(round)) || !per) continue;
+    const r = row(teamId);
+    const avg = r.rounds ? Math.round(r.pointDiff / r.rounds) : 0;
+    r.wins += 1;
+    r.ballots += per;
+    r.ballotsPossible += per;
+    r.pointDiff += avg;
+    r.byes += 1;
   }
 
   const rows = [...table.values()];
@@ -151,6 +176,8 @@ export function suggestPairings(
     seed?: number;
     schoolOf?: (teamId: string) => string | undefined;
     nameOf?: (teamId: string) => string;
+    /** Byes so far, credited in the standings that seed a power-matched round. */
+    credit?: ByeCredit;
   },
 ): PairingResult {
   const { teamIds, round, priorMatches, ballots, method, sideConstraint } = opts;
@@ -163,7 +190,7 @@ export function suggestPairings(
 
   // Seed order: random, or by standings when power-matching.
   let order = shuffle([...teamIds], rand);
-  const standings = computeStandings(priorMatches, ballots, opts.rankBy ?? 'ballots');
+  const standings = computeStandings(priorMatches, ballots, opts.rankBy ?? 'ballots', opts.credit);
   const pos = new Map(standings.map((s, i) => [s.teamId, i]));
   const wins = new Map(standings.map((s) => [s.teamId, s.wins + s.ties / 2]));
   if (powered) order = order.sort((a, b) => (pos.get(a) ?? 999) - (pos.get(b) ?? 999));
@@ -186,7 +213,9 @@ export function suggestPairings(
     pCount.set(m.pTeamId, (pCount.get(m.pTeamId) ?? 0) + 1);
     dCount.set(m.dTeamId, (dCount.get(m.dTeamId) ?? 0) + 1);
   }
-  const roundsPlayed = (id: string) => (pCount.get(id) ?? 0) + (dCount.get(id) ?? 0);
+  const hadBye = new Set(Object.values(opts.credit?.byes ?? {}));
+  // A bye counts as a round played, so the same team doesn't sit out twice.
+  const roundsPlayed = (id: string) => (pCount.get(id) ?? 0) + (dCount.get(id) ?? 0) + (hadBye.has(id) ? 1 : 0);
 
   /** The side a team is owed this round, or null when either side is fine. */
   const owed = (id: string): 'p' | 'd' | null => {
@@ -203,7 +232,7 @@ export function suggestPairings(
   if (pool.length % 2 === 1) {
     const maxPlayed = Math.max(0, ...pool.map(roundsPlayed));
     const candidates = [...pool].reverse();
-    bye = candidates.find((id) => roundsPlayed(id) >= maxPlayed) ?? candidates[0];
+    bye = candidates.find((id) => !hadBye.has(id) && roundsPlayed(id) >= maxPlayed) ?? candidates.find((id) => !hadBye.has(id)) ?? candidates[0];
     pool = pool.filter((id) => id !== bye);
     notes.push(`${name(bye)} has the bye this round.`);
   }

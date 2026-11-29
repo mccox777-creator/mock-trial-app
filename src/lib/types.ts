@@ -159,6 +159,10 @@ export interface Tournament {
   hidden?: boolean;
   /** Most teams one school may enter; null for no limit. */
   maxTeamsPerSchool?: number | null;
+  /** Teams that break to elimination rounds after the prelims: 0 (none), 2 (a final), 4, 8 or 16. */
+  elimTeams?: number;
+  /** Which team sat out each preliminary round with a bye, by round number: { "3": "team-id" }. */
+  byes?: Record<string, string>;
 }
 
 export type RegistrationStatus = 'pending' | 'approved' | 'waitlisted' | 'declined' | 'withdrawn';
@@ -186,6 +190,8 @@ export interface Match {
   dTeamId: string;
   /** Judges the organizer assigned to this trial (user ids). */
   judgeIds: string[];
+  /** Elimination trials only: the team the organizer advanced when the ballots were split. */
+  winnerTeamId?: string | null;
 }
 
 export type SheetPart = 'pretrial' | 'opening' | 'direct' | 'witness' | 'cross' | 'evidence' | 'closing' | 'professionalism';

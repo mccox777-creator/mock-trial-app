@@ -66,11 +66,14 @@ export interface BallotReading {
 /** Storage-agnostic backend. The app talks only to this interface. */
 export interface Backend {
   kind: 'demo' | 'supabase';
-  load(): Promise<AppData>;
+  /** Everything this person may see, or (with `tables`) just those tables, for a quick update after a change. */
+  load(tables?: TableName[]): Promise<Partial<AppData>>;
+  /** The last data loaded on this device for this account, for opening without a connection. */
+  cached?(): Promise<AppData | null>;
   upsert<K extends TableName>(table: K, row: AppData[K][number]): Promise<void>;
   remove(table: TableName, id: string): Promise<void>;
-  /** Calls back when another device changes data. Returns an unsubscribe. */
-  subscribe(onChange: () => void): () => void;
+  /** Calls back with the changed table when another device changes data. Returns an unsubscribe. */
+  subscribe(onChange: (table: TableName | 'team_members' | null) => void): () => void;
   currentUser(): Promise<Profile | null>;
   signIn(email: string): Promise<{ needsCode: boolean }>;
   verifyCode?(email: string, code: string): Promise<void>;
@@ -152,31 +155,32 @@ const DEMO_ADMIN: Backend['admin'] = {
 
 function demoBackend(): Backend {
   let cache: AppData | null = null;
-  const listeners = new Set<() => void>();
+  const listeners = new Set<(table: TableName | null) => void>();
   const save = async () => {
     try {
       await AsyncStorage.setItem(DEMO_KEY, JSON.stringify(cache));
     } catch {}
-    listeners.forEach((l) => l());
+    listeners.forEach((l) => l(null));
   };
+  async function loadAll(): Promise<AppData> {
+    if (!cache) {
+      try {
+        const raw = await AsyncStorage.getItem(DEMO_KEY);
+        cache = raw ? { ...EMPTY, ...JSON.parse(raw) } : JSON.parse(JSON.stringify(sampleData)) as AppData;
+      } catch {
+        cache = JSON.parse(JSON.stringify(sampleData)) as AppData;
+      }
+    }
+    return cache!;
+  }
   return {
     kind: 'demo',
     async loadHistory(level) {
       return bundledHistory(level);
     },
-    async load() {
-      if (!cache) {
-        try {
-          const raw = await AsyncStorage.getItem(DEMO_KEY);
-          cache = raw ? { ...EMPTY, ...JSON.parse(raw) } : JSON.parse(JSON.stringify(sampleData)) as AppData;
-        } catch {
-          cache = JSON.parse(JSON.stringify(sampleData)) as AppData;
-        }
-      }
-      return cache!;
-    },
+    load: loadAll,
     async upsert(table, row) {
-      const data = await this.load();
+      const data = await loadAll();
       const list = data[table] as { id: string }[];
       const i = list.findIndex((r) => r.id === (row as { id: string }).id);
       const next = i === -1 ? [...list, row] : list.map((r, j) => (j === i ? row : r));
@@ -184,7 +188,7 @@ function demoBackend(): Backend {
       await save();
     },
     async remove(table, id) {
-      const data = await this.load();
+      const data = await loadAll();
       cache = { ...data, [table]: (data[table] as { id: string }[]).filter((r) => r.id !== id) };
       await save();
     },
@@ -270,29 +274,72 @@ const toCamel = (s: string) => s.replace(/_([a-z])/g, (_, c: string) => c.toUppe
 const mapKeys = (o: Record<string, unknown>, f: (k: string) => string) =>
   Object.fromEntries(Object.entries(o).map(([k, v]) => [f(k), v]));
 
+const SNAPSHOT_KEY = 'mocktrial.snapshot.v1';
+const ME_KEY = 'mocktrial.me.v1';
+
 function supabaseBackend(url: string, anonKey: string): Backend {
   const sb: SupabaseClient = createClient(url, anonKey, {
     auth: { storage: sessionStorage, autoRefreshToken: true, persistSession: true, detectSessionInUrl: false },
   });
+  // Keep the last full load on the device, so the app opens with the day's pairings even without a connection.
+  let snapTimer: ReturnType<typeof setTimeout> | null = null;
+  const saveSnapshot = (data: AppData) => {
+    if (snapTimer) clearTimeout(snapTimer);
+    snapTimer = setTimeout(async () => {
+      try {
+        const { data: s } = await sb.auth.getSession();
+        await AsyncStorage.setItem(SNAPSHOT_KEY, JSON.stringify({ user: s.session?.user.id ?? null, data }));
+      } catch {
+        // storage full or unavailable: the app still works online
+      }
+    }, 2000);
+  };
+  const forget = async () => {
+    try {
+      await AsyncStorage.multiRemove([SNAPSHOT_KEY, ME_KEY]);
+    } catch {}
+  };
   return {
     kind: 'supabase',
-    async load() {
-      const entries = await Promise.all(
-        (Object.keys(TABLES) as TableName[]).map(async (k) => {
-          const { data, error } = await sb.from(TABLES[k]).select('*');
+    async load(tables) {
+      // Publishing changes which ballots a person can read, so a change to competitions reloads ballots too.
+      const want = new Set<TableName>(tables ?? (Object.keys(TABLES) as TableName[]));
+      if (want.has('tournaments')) want.add('ballots');
+      const all = async (name: string) => {
+        const rows: Record<string, unknown>[] = [];
+        // Page through: Supabase returns at most 1,000 rows per request.
+        for (let from = 0; ; from += 1000) {
+          const { data, error } = await sb.from(name).select('*').range(from, from + 999);
           if (error) throw error;
-          return [k, (data ?? []).map((r) => mapKeys(r, toCamel))] as const;
-        }),
-      );
-      const data = Object.fromEntries(entries) as unknown as AppData;
-      // Public standings: ballots you can't read in full still count, as totals only, once results are published.
-      const { data: pub } = await sb.from('published_results').select('*');
-      const have = new Set(data.ballots.map((b) => b.id));
-      for (const r of pub ?? []) {
-        if (have.has(r.id)) continue;
-        data.ballots.push({ id: r.id, matchId: r.match_id, judge: 'Ballot', judgeId: null, source: 'paper', sheet: null, comments: null, pScore: Number(r.p_score), dScore: Number(r.d_score), enteredBy: '', enteredAt: '' });
+          rows.push(...(data ?? []));
+          if (!data || data.length < 1000) return rows;
+        }
+      };
+      const entries = await Promise.all([...want].map(async (k) => [k, (await all(TABLES[k])).map((r) => mapKeys(r, toCamel))] as const));
+      const data = Object.fromEntries(entries) as unknown as Partial<AppData>;
+      if (data.ballots) {
+        // Public standings: ballots you can't read in full still count, as totals only, once results are published.
+        const pub = await all('published_results');
+        const have = new Set(data.ballots.map((b) => b.id));
+        for (const r of pub) {
+          if (have.has(r.id as string)) continue;
+          data.ballots.push({ id: r.id as string, matchId: r.match_id as string, judge: 'Ballot', judgeId: null, source: 'paper', sheet: null, comments: null, pScore: Number(r.p_score), dScore: Number(r.d_score), enteredBy: '', enteredAt: '' });
+        }
       }
+      if (!tables) saveSnapshot(data as AppData);
       return data;
+    },
+    async cached() {
+      try {
+        const { data: s } = await sb.auth.getSession();
+        const raw = await AsyncStorage.getItem(SNAPSHOT_KEY);
+        if (!raw) return null;
+        const snap = JSON.parse(raw) as { user: string | null; data: AppData };
+        // Never show one account's private data (ballots, contacts) to another account on a shared device.
+        return snap.user === (s.session?.user.id ?? null) ? { ...EMPTY, ...snap.data } : null;
+      } catch {
+        return null;
+      }
     },
     async loadHistory(level) {
       const out: PastEvent[] = [];
@@ -317,18 +364,35 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       if (error) throw error;
     },
     subscribe(fn) {
+      const byName = new Map(Object.entries(TABLES).map(([k, v]) => [v, k as TableName]));
       const ch = sb
         .channel('mocktrial-changes')
-        .on('postgres_changes', { event: '*', schema: 'public' }, () => fn())
+        .on('postgres_changes', { event: '*', schema: 'public' }, (p: { table: string }) => {
+          if (p.table === 'team_members') fn('team_members');
+          else if (byName.has(p.table)) fn(byName.get(p.table)!);
+        })
         .subscribe();
       return () => {
         sb.removeChannel(ch);
       };
     },
     async currentUser() {
-      const { data } = await sb.auth.getUser();
+      const { data, error: authError } = await sb.auth.getUser();
+      if (authError && !(authError.status && authError.status < 500)) {
+        // No connection: keep the signed-in person from last time instead of signing them out.
+        const { data: s } = await sb.auth.getSession();
+        if (!s.session) return null;
+        try {
+          const raw = await AsyncStorage.getItem(ME_KEY);
+          const saved = raw ? (JSON.parse(raw) as Profile) : null;
+          if (saved?.id === s.session.user.id) return saved;
+        } catch {}
+        return { id: s.session.user.id, email: s.session.user.email ?? '', name: s.session.user.email ?? 'Member', teamIds: [], coachOf: [], isAdmin: false, organizer: 'none', level: null };
+      }
       const u = data.user;
       if (!u) return null;
+      // Join any team whose coach invited this email before the account existed.
+      await sb.rpc('claim_team_invites').then(() => undefined, () => undefined);
       const { data: prof } = await sb.from('profiles').select('*').eq('id', u.id).maybeSingle();
       const [{ data: mine }, { data: req }, { data: admin }] = await Promise.all([
         sb.from('team_members').select('team_id, role').eq('user_id', u.id),
@@ -336,7 +400,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         sb.rpc('is_admin'),
       ]);
       const { data: adminLevel } = admin === true ? await sb.rpc('my_admin_level') : { data: null };
-      return {
+      const me: Profile = {
         id: u.id,
         email: u.email ?? '',
         name: (prof?.name as string) || u.email || 'Member',
@@ -348,6 +412,8 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         organizer: (req?.status as Profile['organizer']) ?? 'none',
         level: (prof?.level as Level | null) ?? null,
       };
+      AsyncStorage.setItem(ME_KEY, JSON.stringify(me)).catch(() => {});
+      return me;
     },
     async signIn(email) {
       const { error } = await sb.auth.signInWithOtp({ email });
@@ -363,11 +429,13 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       if (error) throw error;
     },
     async signOut() {
+      await forget();
       await sb.auth.signOut();
     },
     async deleteAccount() {
       const { error } = await sb.rpc('delete_my_account');
       if (error) throw error;
+      await forget();
       await sb.auth.signOut({ scope: 'local' });
     },
     async getPrefs() {
