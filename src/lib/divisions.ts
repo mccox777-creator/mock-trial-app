@@ -8,26 +8,39 @@
 // Chris (2026-11-28): school size only, no LSAT or GPA.
 import enrollmentData from '../data/school-enrollment.json';
 
-export type DivisionId = 'large' | 'mid' | 'small';
+export type DivisionId = 'd1' | 'd2' | 'd3' | 'd4' | 'd5';
 
 export interface Division {
   id: DivisionId;
-  /** e.g. "Division I (800+ JD students)" */
+  /** e.g. "Division I (1,200+ JD students)" */
   label: string;
   /** Short label for chips, tabs and the line under each school, e.g. "Division I". */
   short: string;
+  /** e.g. "1,200+", "800–1,199", "under 500" (JD students). */
+  range: string;
   /** Inclusive lower bound of total JD enrollment. */
   min: number;
   /** Exclusive upper bound, or null for no limit. */
   max: number | null;
 }
 
-/** Largest first. Cutoffs: under 500, 500 to 799, 800 and up. */
-export const DIVISIONS: Division[] = [
-  { id: 'large', label: 'Division I (800+ JD students)', short: 'Division I', min: 800, max: null },
-  { id: 'mid', label: 'Division II (500–799 JD students)', short: 'Division II', min: 500, max: 800 },
-  { id: 'small', label: 'Division III (under 500 JD students)', short: 'Division III', min: 0, max: 500 },
-];
+/** Lower bounds of each division, largest first; the last division takes everything below the last cutoff.
+ * Chris (2026-11-29): Harvard shouldn't share a division with schools half its size, and divisions should be even.
+ * The 8 biggest schools form Division I; the rest split into four divisions of 39–49 schools. */
+export const DIVISION_CUTOFFS = [1200, 725, 550, 420];
+
+const ROMAN = ['I', 'II', 'III', 'IV', 'V'];
+const n = (v: number) => v.toLocaleString('en-US');
+/** Largest first. */
+export const DIVISIONS: Division[] = [...DIVISION_CUTOFFS, 0].map((min, i) => {
+  const max = i === 0 ? null : DIVISION_CUTOFFS[i - 1];
+  const range = max == null ? `${n(min)}+` : min === 0 ? `under ${n(max)}` : `${n(min)}–${n(max - 1)}`;
+  const short = `Division ${ROMAN[i]}`;
+  return { id: `d${i + 1}` as DivisionId, label: `${short} (${range} JD students)`, short, range, min, max };
+});
+
+/** "Division I 1,200+, Division II 800–1,199, ..." for explanations. */
+export const DIVISIONS_TEXT = DIVISIONS.map((d) => `${d.short} ${d.range}`).join(', ');
 
 interface SchoolFacts {
   enrollment: number | null;

@@ -24,7 +24,7 @@ export interface RatingRow {
   events: number;
   /** Under 5 competitions, as in chess. */
   provisional: boolean;
-  /** The school's size division, e.g. { id: 'large', label: 'Division I' }; null without ABA data. Same as division, kept for older clients. */
+  /** The school's size division, e.g. { id: 'd1', label: 'Division I' }; null without ABA data. Same as division, kept for older clients. */
   group: { id: string; label: string } | null;
   /** Tier within the division: top 5% = 1, to 13% = 2, to 25% = 3, to 50% = 4, rest = 5. */
   groupTier: number | null;
