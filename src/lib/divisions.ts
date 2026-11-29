@@ -25,9 +25,8 @@ export interface Division {
 }
 
 /** Lower bounds of each division, largest first; the last division takes everything below the last cutoff.
- * Chris (2026-11-29): Harvard shouldn't share a division with schools half its size, and divisions should be even.
- * The 8 biggest schools form Division I; the rest split into four divisions of 39–49 schools. */
-export const DIVISION_CUTOFFS = [1200, 725, 550, 420];
+ * Chris (2026-11-29): completely even divisions. Four divisions of 46–49 rated schools each (189 with ABA data). */
+export const DIVISION_CUTOFFS = [725, 550, 420];
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V'];
 const n = (v: number) => v.toLocaleString('en-US');
