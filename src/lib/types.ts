@@ -34,6 +34,16 @@ export interface Profile {
 
 export type OrganizerStatus = 'none' | 'pending' | 'approved' | 'rejected' | 'suspended';
 
+/** Someone on a team, or (pending) an email the coach invited who hasn't signed in yet. */
+export interface TeamMember {
+  userId: string | null;
+  name: string;
+  /** Shown to coaches only. */
+  email: string | null;
+  role: 'coach' | 'competitor';
+  pending: boolean;
+}
+
 export interface AdminMember {
   userId: string;
   name: string;

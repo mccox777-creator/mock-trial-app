@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import 'react-native-url-polyfill/auto';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { sessionStorage } from './secureStorage';
-import type { AdminMember, AppData, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
+import type { AdminMember, TeamMember, AppData, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
 import { Platform } from 'react-native';
 import { sampleData, DEMO_USERS } from './sampleData';
 
@@ -104,6 +104,12 @@ export interface Backend {
   requestOrganizer(r: { name: string; school: string; role: string; note: string }): Promise<void>;
   /** Choose this account's circuit. Allowed once; after that only a site admin can change it. */
   setMyLevel(level: Level): Promise<void>;
+  /** A team's members (and, for its coaches, emails and waiting invitations). */
+  teamRoster(teamId: string): Promise<TeamMember[]>;
+  /** Coach only: add someone by email. 'invited' when they have no account yet; they join on first sign-in. */
+  addTeamMember(teamId: string, email: string, role: TeamMember['role']): Promise<'added' | 'invited'>;
+  /** Coach removes a member, or a member leaves. A team always keeps one coach. */
+  removeTeamMember(teamId: string, who: { userId: string | null; email: string | null }): Promise<void>;
   /** Flag something to the platform admins. */
   report(kind: ReportKind, targetId: string, reason: ReportReason, details: string): Promise<void>;
   /** Platform admins only; the database refuses everyone else. */
@@ -155,6 +161,7 @@ const DEMO_ADMIN: Backend['admin'] = {
 
 function demoBackend(): Backend {
   let cache: AppData | null = null;
+  const demoMembers = new Map<string, TeamMember[]>();
   const listeners = new Set<(table: TableName | null) => void>();
   const save = async () => {
     try {
@@ -252,6 +259,21 @@ function demoBackend(): Backend {
     async resetDemo() {
       cache = JSON.parse(JSON.stringify(sampleData)) as AppData;
       await save();
+    },
+    async teamRoster(teamId) {
+      const me = await this.currentUser();
+      return [
+        { userId: me?.id ?? 'demo-coach', name: me?.name ?? 'Demo Coach', email: me?.email ?? null, role: 'coach', pending: false },
+        ...(demoMembers.get(teamId) ?? []),
+      ];
+    },
+    async addTeamMember(teamId, email, role) {
+      const list = demoMembers.get(teamId) ?? [];
+      demoMembers.set(teamId, [...list.filter((m) => m.email !== email.trim().toLowerCase()), { userId: null, name: email.trim().toLowerCase(), email: email.trim().toLowerCase(), role, pending: true }]);
+      return 'invited';
+    },
+    async removeTeamMember(teamId, who) {
+      demoMembers.set(teamId, (demoMembers.get(teamId) ?? []).filter((m) => m.email !== who.email));
     },
     async requestOrganizer() {},
     async setMyLevel() {},
@@ -488,6 +510,22 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       const { data: had } = await sb.from('organizer_requests').select('status').eq('user_id', u.user.id).maybeSingle();
       const { error } = had ? await sb.from('organizer_requests').update(row).eq('user_id', u.user.id) : await sb.from('organizer_requests').insert(row);
       if (error) throw error;
+    },
+    async teamRoster(teamId) {
+      const { data, error } = await sb.rpc('team_roster', { p_team: teamId });
+      if (error) throw new Error(error.message);
+      return ((data ?? []) as Record<string, unknown>[]).map((r) => mapKeys(r, toCamel) as unknown as TeamMember);
+    },
+    async addTeamMember(teamId, email, role) {
+      const { data, error } = await sb.rpc('add_team_member', { p_team: teamId, p_email: email.trim(), p_role: role });
+      if (error) throw new Error(error.message);
+      return data === 'added' ? 'added' : 'invited';
+    },
+    async removeTeamMember(teamId, who) {
+      const { error } = who.userId
+        ? await sb.from('team_members').delete().eq('team_id', teamId).eq('user_id', who.userId)
+        : await sb.from('team_invites').delete().eq('team_id', teamId).eq('email', who.email ?? '');
+      if (error) throw new Error(error.message);
     },
     async report(kind, targetId, reason, details) {
       const { error } = await sb.from('reports').insert({ kind, target_id: targetId, reason, details: details.trim() });

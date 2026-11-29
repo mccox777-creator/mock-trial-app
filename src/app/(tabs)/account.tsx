@@ -115,9 +115,10 @@ export default function AccountScreen() {
 
           {myTeams.length > 0 && <Label>Your teams</Label>}
           {myTeams.map((t) => (
-            <Card key={t.id}>
+            <Card key={t.id} onPress={() => router.push(`/team/${t.id}`)}>
               <H2>{t.name}</H2>
               <Body muted>{data.programs.find((p) => p.id === t.programId)?.name}</Body>
+              {me.coachOf?.includes(t.id) && <Body muted>Coach · tap to add students and coaches</Body>}
             </Card>
           ))}
 
