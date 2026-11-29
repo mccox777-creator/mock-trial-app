@@ -57,11 +57,10 @@ Like college sports, schools are also grouped by size, so a small school can see
 
 | Division | Total JD enrollment | Schools |
 | --- | --- | --- |
-| Division I | 1,200 and up | 8 |
-| Division II | 725 to 1,199 | 39 |
-| Division III | 550 to 724 | 47 |
-| Division IV | 420 to 549 | 46 |
-| Division V | under 420 | 49 |
+| Division I | 725 and up | 47 |
+| Division II | 550 to 724 | 47 |
+| Division III | 420 to 549 | 46 |
+| Division IV | under 420 | 49 |
 
 Cutoffs are `DIVISION_CUTOFFS` in `src/lib/divisions.ts`; labels and explanations are built from them.
 
@@ -202,6 +201,10 @@ Chris took LSAT and GPA out of the Mock Trial ELO Ratings: "Just school size and
 ## Change, 29 November 2026: five divisions, even in size
 
 Chris: "harvard is in the same division with schools almost half its size" and "can we get something that makes it more even in number within divisions?" The old Division I ran from 800 to 2,266 students, and the three divisions held 37, 72 and 80 schools. Now the 8 biggest schools (1,200+: Georgetown, Harvard, George Washington, NYU, Columbia, Fordham, Rutgers, Suffolk; the smallest is three quarters of Harvard's size) form Division I, and the rest split into four divisions of 39 to 49 schools (725, 550 and 420 cutoffs). `/api/ratings` division ids are now `d1`–`d5`. Ratings unchanged.
+
+## Change, 29 November 2026 (later): four even divisions
+
+After seeing the five-division version, Chris asked to "go back to completely even divisions": four divisions of 47, 47, 46 and 49 schools (cutoffs 725, 550 and 420 JD students). The top division now runs from 725 to Georgetown's 2,266. `/api/ratings` division ids are `d1`–`d4`. Ratings unchanged.
 
 ## Fix, 28 November 2026: unlabeled "St. Thomas" and "Loyola" entries identified
 
