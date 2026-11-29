@@ -55,11 +55,15 @@ The code is in [`src/lib/elo.ts`](../src/lib/elo.ts).
 
 Like college sports, schools are also grouped by size, so a small school can see where it stands against schools its own size. **The rating math does not change.** Every school keeps one rating built from every competition it entered, so a small school's wins over large schools still count in full (and Elo already gives more points for beating a higher-rated school). Divisions only decide which extra list a school appears in, next to the overall list.
 
-| Division | Total JD enrollment |
-| --- | --- |
-| Division I | 800 and up |
-| Division II | 500 to 799 |
-| Division III | under 500 |
+| Division | Total JD enrollment | Schools |
+| --- | --- | --- |
+| Division I | 1,200 and up | 8 |
+| Division II | 725 to 1,199 | 39 |
+| Division III | 550 to 724 | 47 |
+| Division IV | 420 to 549 | 46 |
+| Division V | under 420 | 49 |
+
+Cutoffs are `DIVISION_CUTOFFS` in `src/lib/divisions.ts`; labels and explanations are built from them.
 
 Size is total JD enrollment (all class years, full and part time) from the ABA's Standard 509 compilation, "JD Enrollment and Ethnicity", 2025 report (https://www.abarequireddisclosures.org/requiredDisclosure/). The figures and how each rated school was matched to the ABA's name are in `src/data/school-enrollment.json`, built by `python3 scripts/enrollment/build.py` from `scripts/enrollment/aba-2025-jd-enrollment.tsv`.
 
@@ -194,6 +198,10 @@ Chris took LSAT and GPA out of the Mock Trial ELO Ratings: "Just school size and
 - Tiers are set within each division, with the same shares (top 5% Tier 1, through 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5; `divisionTiers` in divisions.ts). The line under each school reads, for example, "Division I · Tier 1". This replaces the six size-and-LSAT peer groups described above.
 - The "By LSAT" tabs are gone, and median LSAT and GPA are removed from `school-enrollment.json`, the source TSV and the API.
 - Labels only: ratings are unchanged. `/api/ratings` drops `lsat`, `gpa`, `selectivity`, `selectivityRank` and the top-level `selectivity` list. `group` is now the division (`{id: 'large', label: 'Division I'}`) and `groupTier` the tier in it; `division` ids stay `large`, `mid`, `small`.
+
+## Change, 29 November 2026: five divisions, even in size
+
+Chris: "harvard is in the same division with schools almost half its size" and "can we get something that makes it more even in number within divisions?" The old Division I ran from 800 to 2,266 students, and the three divisions held 37, 72 and 80 schools. Now the 8 biggest schools (1,200+: Georgetown, Harvard, George Washington, NYU, Columbia, Fordham, Rutgers, Suffolk; the smallest is three quarters of Harvard's size) form Division I, and the rest split into four divisions of 39 to 49 schools (725, 550 and 420 cutoffs). `/api/ratings` division ids are now `d1`–`d5`. Ratings unchanged.
 
 ## Fix, 28 November 2026: unlabeled "St. Thomas" and "Loyola" entries identified
 
