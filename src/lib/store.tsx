@@ -136,6 +136,8 @@ export function newId(prefix: string) {
 }
 
 const historyCache = new Map<string, Promise<PastEvent[]>>();
+/** Load the record again next time (after an admin adds or removes an emailed result). */
+export const clearHistoryCache = () => historyCache.clear();
 /** Past competitions for the selected circuit, loaded once per level. */
 export function useHistory() {
   const { backend, level } = useStore();

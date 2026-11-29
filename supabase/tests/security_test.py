@@ -1,6 +1,6 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0012_emailed_results.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
 U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh']}
@@ -342,6 +342,36 @@ ok('high school report reached only the owner', "select count(*) from notificati
 blocked('law school admin changes a person\'s level', "with x as (update profiles set level='high_school' where id='" + U['newbie'] + "' returning 1) select count(*) from x", 'newbie', 0)
 ok('owner removes newbie', "select remove_admin('" + U['newbie'] + "')", 'admin')
 ok('newbie is no longer an admin', "select is_admin()", 'newbie', 'f')
+
+print('--- results by email: admin approves every one (0012) ---')
+def svc(sql):
+    return psql(f"set local role service_role; {sql}", superuser=True)
+EV = '{"id":"2026-27-fall-harbor-invitational","season":"2026-27","term":"Fall","name":"Harbor Invitational","dates":"October 2-4","ord":20261002,"results":[{"school":"Harbor","team":"Harbor A","finish":"winner","place":1},{"school":"Bayside","team":"Bayside","finish":"finalist","place":2}],"participants":["Harbor A","Bayside","Coastal"]}'
+good, eid = svc("""select receive_emailed_result('{"fromAddress":"org@x.test","fromVerified":true,"subject":"Results","draft":""" + EV + "}'::jsonb)")
+print(('PASS ' if good else 'FAIL ') + 'allowed: Worker files an emailed result' + ('' if good else f'  -> {eid}')); fails += not good
+blocked('signed-out visitor files an emailed result', """select receive_emailed_result('{"fromAddress":"a@b.c"}'::jsonb)""")
+blocked('organizer files one directly', """select receive_emailed_result('{"fromAddress":"a@b.c"}'::jsonb)""", 'org')
+blocked('organizer inserts into emailed_results', "insert into emailed_results (from_address) values ('a@b.c')", 'org')
+blocked('organizer reads the queue', "select count(*) from emailed_results", 'org', 0)
+blocked('signed-out visitor reads the queue', "select count(*) from emailed_results", None, 0)
+ok('sender matched to their account and organizer approval', f"select (sender_user_id = '{U['org']}')::text || sender_is_organizer::text || level from emailed_results where id = {eid}", 'admin', 'truetruelaw_school')
+ok('admins are told', f"select count(*) > 0 from notifications where title like 'Emailed results to review%'", 'admin', 't')
+blocked('organizer approves their own email', f"select approve_emailed_result({eid}, '{EV}'::jsonb)", 'org')
+blocked('organizer marks it approved directly', f"with x as (update emailed_results set status='approved' where id={eid} returning 1) select count(*) from x", 'org', 0)
+blocked('another non-admin approves it', f"select approve_emailed_result({eid}, '{EV}'::jsonb)", 'evil')
+ok('nothing in the record before approval', "select count(*) from past_events where id='2026-27-fall-harbor-invitational'", 'admin', 0)
+ok('owner approves it', f"select approve_emailed_result({eid}, '{EV}'::jsonb)", 'admin', '2026-27-fall-harbor-invitational')
+ok('it is in the record', "select team_count || '|' || school_count || '|' || jsonb_array_length(results) from past_events where id='2026-27-fall-harbor-invitational'", None, '3|3|2')
+ok('sender is told', "select count(*) from notifications where title like 'Your emailed results were added%'", 'org', 1)
+blocked('approving twice', f"select approve_emailed_result({eid}, '{EV}'::jsonb)", 'admin')
+blocked('organizer undoes it', f"select undo_emailed_result({eid})", 'org')
+ok('owner undoes it', f"select undo_emailed_result({eid})", 'admin')
+ok('gone from the record', "select count(*) from past_events where id='2026-27-fall-harbor-invitational'", None, 0)
+blocked('bad finish refused', f"select approve_emailed_result({eid}, '" + EV.replace('"finalist"', '"champion"') + "'::jsonb)", 'admin')
+ok('owner turns it down', f"select reject_emailed_result({eid}, 'duplicate')", 'admin')
+good, bad = svc("""select receive_emailed_result('{"fromAddress":"stranger@else.test","subject":"hi"}'::jsonb)""")
+ok('an email with nothing readable is filed as unreadable, no account', f"select status || coalesce(sender_user_id::text, 'none') from emailed_results where id = {bad}", 'admin', 'unreadablenone')
+blocked('unreadable email cannot be approved without results', f"select approve_emailed_result({bad}, '" + EV.replace('"results":[', '"results":[],"x":[') .replace('"id":"2026-27-fall-harbor-invitational"', '"id":"2026-27-fall-other"') + "'::jsonb)", 'admin')
 
 print('--- rate limits ---')
 FRESH = False

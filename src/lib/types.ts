@@ -67,6 +67,32 @@ export interface Report {
   createdAt: string;
 }
 
+/** Results an organizer emailed to results@mocktrialcentral.com, read into a draft. Admins only; nothing counts until approved. */
+export interface EmailedResult {
+  id: number;
+  receivedAt: string;
+  level: Level;
+  fromAddress: string;
+  fromName: string | null;
+  /** Cloudflare's check (DMARC) proved the email really came from this address. */
+  fromVerified: boolean;
+  /** The account that signs in with this address, if any, and whether it's an approved organizer. */
+  senderUserId: string | null;
+  senderIsOrganizer: boolean;
+  subject: string | null;
+  bodyExcerpt: string | null;
+  files: { name: string; type: string; size: number; path: string | null }[];
+  /** The record entry as read; null when nothing could be read. */
+  draft: PastEvent | null;
+  /** Schools in the draft that aren't in the record yet. */
+  unmatched: string[];
+  readerNotes: string | null;
+  status: 'pending' | 'approved' | 'rejected' | 'unreadable' | 'withdrawn';
+  adminNote: string | null;
+  decidedAt: string | null;
+  pastEventId: string | null;
+}
+
 export type ChatChannel = 'all' | 'judges' | 'coaches';
 export type ChatRole = 'organizer' | 'judge' | 'coach' | 'competitor';
 

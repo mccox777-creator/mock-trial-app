@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import 'react-native-url-polyfill/auto';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { sessionStorage } from './secureStorage';
-import type { AdminMember, AppData, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
+import type { AdminMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
 import { Platform } from 'react-native';
 import { sampleData, DEMO_USERS } from './sampleData';
 
@@ -117,6 +117,15 @@ export interface Backend {
     addAdmin(email: string): Promise<void>;
     /** Owner only. The owner can't be removed. */
     removeAdmin(userId: string): Promise<void>;
+    /** Results emailed to results@mocktrialcentral.com, newest first. */
+    emailedResults(): Promise<EmailedResult[]>;
+    /** Adds the (corrected) draft to the record, so the ratings count it. Returns the record entry's id. */
+    approveEmailedResult(id: number, event: PastEvent, replace?: boolean): Promise<string>;
+    rejectEmailedResult(id: number, note?: string): Promise<void>;
+    /** Takes an approved one back out of the record. */
+    undoEmailedResult(id: number): Promise<void>;
+    /** A short-lived link to a file that came with an email. */
+    emailedFileLink(path: string): Promise<string>;
   };
 }
 
@@ -148,6 +157,35 @@ const DEMO_ADMIN: Backend['admin'] = {
     throw new Error('In the demo, admins can\'t be added. This works once you sign in on the live app.');
   },
   removeAdmin: async () => {},
+  // One sample, so the review screen can be tried in the demo.
+  emailedResults: async () => [
+    {
+      id: 1, receivedAt: '2026-11-28T18:20:00', level: 'law_school', fromAddress: 'director@example.edu', fromName: 'Demo Director',
+      fromVerified: true, senderUserId: 'demo-director', senderIsOrganizer: true, subject: 'Harbor Invitational final results',
+      bodyExcerpt: 'Final results are attached. Thanks to everyone who came to Tampa!', files: [{ name: 'results.xlsx', type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', size: 18234, path: null }],
+      draft: {
+        id: '2026-27-fall-harbor-invitational', level: 'law_school', season: '2026-27', term: 'Fall', name: 'Harbor Invitational', host: 'Harbor Law', region: 'Tampa, FL', dates: 'October 2-4',
+        teamCount: 6, schoolCount: 5, needsReview: false, ord: 20261002,
+        results: [
+          { school: 'Stetson', team: 'Stetson', finish: 'winner', place: 1 },
+          { school: 'UCLA', team: 'UCLA 2', finish: 'finalist', place: 2 },
+          { school: 'Mercer', team: 'Mercer', finish: 'semifinalist', place: null },
+          { school: 'Harbor Law', team: 'Harbor Law', finish: 'semifinalist', place: null },
+        ],
+        participants: ['Stetson', 'UCLA 1', 'UCLA 2', 'Mercer', 'Harbor Law', 'Cumberland'],
+      },
+      unmatched: ['Harbor Law'], readerNotes: 'The spreadsheet listed "Harbor" without saying which school; read as Harbor Law.', status: 'pending',
+      adminNote: null, decidedAt: null, pastEventId: null,
+    },
+  ],
+  approveEmailedResult: async () => {
+    throw new Error('In the demo, emailed results can\'t be approved. This works once you sign in on the live app.');
+  },
+  rejectEmailedResult: async () => {},
+  undoEmailedResult: async () => {},
+  emailedFileLink: async () => {
+    throw new Error('Not in the demo.');
+  },
 };
 
 function demoBackend(): Backend {
@@ -465,6 +503,32 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       async removeAdmin(userId) {
         const { error } = await sb.rpc('remove_admin', { p_user: userId });
         if (error) throw new Error(error.message);
+      },
+      async emailedResults() {
+        const { data, error } = await sb.from('emailed_results').select('*').order('received_at', { ascending: false }).limit(200);
+        // Before migration 0012 runs, the table isn't there: show an empty list rather than breaking the admin page.
+        if (error && (error.code === '42P01' || error.code === 'PGRST205')) return [];
+        if (error) throw error;
+        // draft is stored as the app's own camelCase PastEvent, so only the top-level columns are renamed.
+        return (data ?? []).map((r) => ({ ...(mapKeys({ ...r, draft: null }, toCamel) as unknown as EmailedResult), draft: (r.draft as PastEvent | null) ?? null }));
+      },
+      async approveEmailedResult(id, event, replace = false) {
+        const { data, error } = await sb.rpc('approve_emailed_result', { p_id: id, p_event: event, p_replace: replace });
+        if (error) throw new Error(error.message);
+        return String(data);
+      },
+      async rejectEmailedResult(id, note) {
+        const { error } = await sb.rpc('reject_emailed_result', { p_id: id, p_note: note ?? null });
+        if (error) throw new Error(error.message);
+      },
+      async undoEmailedResult(id) {
+        const { error } = await sb.rpc('undo_emailed_result', { p_id: id });
+        if (error) throw new Error(error.message);
+      },
+      async emailedFileLink(path) {
+        const { data, error } = await sb.storage.from('emailed-results').createSignedUrl(path, 600);
+        if (error || !data) throw new Error(error?.message ?? 'Could not open the file.');
+        return data.signedUrl;
       },
     },
     async fileLink(ref) {

@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
     "@expo/metro-runtime": "~58.0.17",
     "@expo/vector-icons": "^15.0.2",
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -20,13 +21,16 @@
     "expo-status-bar": "~58.0.5",
     "expo-updates": "~58.0.23",
     "expo-web-browser": "~58.1.0",
+    "fflate": "^0.8.3",
+    "postal-mime": "^4.2.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-native": "0.88.1",
     "react-native-safe-area-context": "~5.11.1",
     "react-native-screens": "~4.30.1",
     "react-native-url-polyfill": "^4.0.0",
-    "react-native-web": "~0.21.4"
+    "react-native-web": "~0.21.4",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
@@ -41,6 +45,7 @@
     "restore": "node scripts/restore.mjs",
     "import-history": "node scripts/import-history.mjs",
     "check:elo": "node --experimental-strip-types --no-warnings scripts/check-elo.ts",
+    "check:email": "node --experimental-strip-types --no-warnings scripts/check-email.ts",
     "check:pairings": "node --experimental-strip-types --no-warnings scripts/check-pairings.ts",
     "ratings:export": "node --experimental-strip-types --no-warnings scripts/export-ratings.ts",
     "ios:build": "npx eas-cli@latest build --platform ios --profile production --auto-submit",
