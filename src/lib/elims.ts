@@ -38,10 +38,21 @@ export const prelimMatches = (t: Pick<Tournament, 'prelimRounds'>, matches: Matc
 
 /** Preliminary standings for one competition, with byes credited. */
 export function prelimStandings(t: Tournament, matches: Match[], ballots: Ballot[]): Standing[] {
-  return computeStandings(prelimMatches(t, matches.filter((m) => m.tournamentId === t.id)), ballots, t.rankBy ?? 'ballots', {
+  const s = computeStandings(prelimMatches(t, matches.filter((m) => m.tournamentId === t.id)), ballots, t.rankBy ?? 'ballots', {
     byes: t.byes,
     ballotsPerRound: t.ballotsPerRound,
   });
+  // Teams level on every tiebreak share a rank; list them in a fixed order so every screen seeds them the same way.
+  return s.sort((a, b) => a.rank - b.rank || (a.teamId < b.teamId ? -1 : a.teamId > b.teamId ? 1 : 0));
+}
+
+/** Teams level with the last team in, on every tiebreak, but left out of the break. */
+export function tiedAtCutoff(t: Tournament, matches: Match[], ballots: Ballot[]): string[] {
+  const s = prelimStandings(t, matches, ballots);
+  const n = elimTeamsOf(t);
+  if (!n || s.length <= n) return [];
+  const cut = s[n - 1].rank;
+  return s.slice(n).filter((x) => x.rank === cut).map((x) => x.teamId);
 }
 
 /** Bracket order of seeds: 8 -> [1, 8, 4, 5, 2, 7, 3, 6]. Neighbours meet first; the top two seeds only in the final. */
@@ -139,7 +150,10 @@ export function finalPlaces(t: Tournament, matches: Match[], ballots: Ballot[]):
   const n = elimTeamsOf(t);
   if (!n || !mine.some((m) => isElimRound(t, m.round))) return prelim.map((s) => ({ teamId: s.teamId, place: s.rank, finish: 'place' }));
   const out = new Map<string, FinalPlace>();
-  const alive = new Set(prelim.slice(0, n).map((s) => s.teamId));
+  // The teams actually in the bracket (the organizer may have swapped in a team tied at the cutoff).
+  const first = mine.filter((m) => m.round === t.prelimRounds + 1);
+  const alive = new Set(first.length ? first.flatMap((m) => [m.pTeamId, m.dTeamId]) : prelim.slice(0, n).map((s) => s.teamId));
+  const inBracket = new Set(alive);
   for (let round = t.prelimRounds + 1; round <= lastRound(t); round++) {
     const left = teamsInRound(t, round);
     for (const m of mine.filter((x) => x.round === round)) {
@@ -155,8 +169,8 @@ export function finalPlaces(t: Tournament, matches: Match[], ballots: Ballot[]):
   }
   // Unfinished bracket (a final that never happened): the teams still in share first place.
   for (const id of alive) out.set(id, { teamId: id, place: 1, finish: 'winner' });
-  let next = n + 1;
-  for (const s of prelim.slice(n)) out.set(s.teamId, { teamId: s.teamId, place: next++, finish: 'place' });
+  let next = inBracket.size + 1;
+  for (const s of prelim.filter((x) => !inBracket.has(x.teamId))) out.set(s.teamId, { teamId: s.teamId, place: next++, finish: 'place' });
   return [...out.values()].sort((a, b) => a.place - b.place || prelim.findIndex((s) => s.teamId === a.teamId) - prelim.findIndex((s) => s.teamId === b.teamId));
 }
 

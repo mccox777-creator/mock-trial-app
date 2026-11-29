@@ -6,7 +6,7 @@ import { DateTimeField, daysBetween } from '../../components/DateField';
 import { newId, useStore } from '../../lib/store';
 import { describePairing, pairingSettings, suggestPairings, teamName } from '../../lib/scoring';
 import { autoAssign, hasConflict, isLocked } from '../../lib/judging';
-import { elimDraw, isElimRound, lastRound, prelimMatches, prelimStandings, roundName } from '../../lib/elims';
+import { elimDraw, isElimRound, lastRound, prelimMatches, roundName, tiedAtCutoff } from '../../lib/elims';
 import type { AppData, Match, Tournament } from '../../lib/types';
 import { isValidDateTime, nowLocal, todayLocal } from '../../lib/format';
 import { radius, space, useTheme } from '../../lib/theme';
@@ -77,7 +77,12 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const fromDraw = (): Slot[] => draw.pairs.map((p, i) => ({ key: `n${seed}-${i}`, courtroom: roomName(i), startsAt: '', judgeIds: [], scored: false, ...p }));
   const fromExisting = (): Slot[] => existing.map((m) => ({ key: m.id, matchId: m.id, courtroom: m.courtroom, startsAt: m.startsAt, pTeamId: m.pTeamId, dTeamId: m.dTeamId, judgeIds: m.judgeIds, scored: scoredIds.has(m.id) }));
   const [slots, setSlots] = useState<Slot[]>(() => (editing ? fromExisting() : fromDraw()));
-  const sittingOf = (ss: Slot[]) => (elim ? [] : confirmed.filter((tid) => !ss.some((s) => s.pTeamId === tid || s.dTeamId === tid)));
+  // Elimination rounds: only the first one can take in a team that didn't break (to settle a tie at the cutoff).
+  const firstElim = round === t.prelimRounds + 1;
+  const tied = firstElim ? tiedAtCutoff(t, data.matches, data.ballots) : [];
+  const out = (ss: Slot[]) => confirmed.filter((tid) => !ss.some((s) => s.pTeamId === tid || s.dTeamId === tid));
+  // In the first elimination round, only teams tied for the last spot are offered (and anyone swapped out for one).
+  const sittingOf = (ss: Slot[]) => (!elim ? out(ss) : firstElim ? out(ss).filter((tid) => tied.includes(tid) || existing.some((m) => m.pTeamId === tid || m.dTeamId === tid) || draw.pairs.some((p) => p.pTeamId === tid || p.dTeamId === tid)) : []);
   const [roundTime, setRoundTime] = useState(() =>
     editing ? (existing.every((m) => m.startsAt === existing[0].startsAt) ? existing[0].startsAt : '') : mine.length ? '' : `${t.startDate}T09:00`,
   );
@@ -112,6 +117,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
     setPicked(null);
     if (JSON.stringify(a) === JSON.stringify(target)) return;
     if ('sit' in a && 'sit' in target) {
+      if (elim) return setErr('In an elimination round, swap a team that didn\'t break with one in the bracket instead.');
       // Two teams sitting out: put them in a new trial.
       setSlots((ss) => [...ss, { key: `x${Date.now()}`, courtroom: roomName(ss.length), startsAt: '', pTeamId: a.sit, dTeamId: target.sit, judgeIds: [], scored: false }]);
       return;
@@ -272,7 +278,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
 
       {sitting.length > 0 && (
         <Card>
-          <Label>{sitting.length === 1 ? 'Bye this round' : 'Not playing this round'}</Label>
+          <Label>{elim ? "Didn't break" : sitting.length === 1 ? 'Bye this round' : 'Not playing this round'}</Label>
           {sitting.map((tid) => {
             const on = !!picked && 'sit' in picked && picked.sit === tid;
             return (
@@ -282,7 +288,11 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
             );
           })}
           <Body muted>
-            {sitting.length === 1
+            {elim
+              ? tied.length
+                ? `${tied.map(nameOf).join(', ')} ${tied.length === 1 ? 'is' : 'are'} level on every tiebreak with the last team in. Settle it by your rules; to put a tied team in, tap it, then the team it replaces.`
+                : 'Swapped out of the bracket. Tap it, then a team, to put it back.'
+              : sitting.length === 1
               ? 'A bye counts as a win with every ballot and the team\'s average point differential, so sitting out costs it nothing.'
               : 'More than one team is sitting out. Pair them with each other, or swap them into a trial.'}
           </Body>
