@@ -193,20 +193,24 @@ export function computeElo(events: PastEvent[]): Map<string, EloRow> {
 /** Chance that school A finishes ahead of school B, from their ratings. */
 export const expectedScore = (a: number, b: number) => 1 / (1 + 10 ** ((b - a) / 400));
 
-const cache = new WeakMap<PastEvent[], { rows: Map<string, EloRow>; ranked: EloRow[]; byEvent: Map<string, Map<string, EloChange>> }>();
+const cache = new WeakMap<PastEvent[], { rows: Map<string, EloRow>; ranked: EloRow[]; provisional: EloRow[]; byEvent: Map<string, Map<string, EloChange>> }>();
 /** Ratings for a list of events, computed once per list. */
 export function eloFor(events: PastEvent[]) {
   let c = cache.get(events);
   if (!c) {
     const rows = computeElo(events);
-    const ranked = [...rows.values()].sort((a, b) => b.rating - a.rating);
+    const all = [...rows.values()].sort((a, b) => b.rating - a.rating);
+    // Only schools with PROVISIONAL_UNDER or more competitions are ranked (Chris, 2026-11-30). Provisional schools are
+    // listed separately, so a school with one good weekend can't sit above established programs.
+    const ranked = all.filter((r) => !r.provisional);
+    const provisional = all.filter((r) => r.provisional);
     const byEvent = new Map<string, Map<string, EloChange>>();
     for (const r of rows.values())
       for (const h of r.history) {
         if (!byEvent.has(h.eventId)) byEvent.set(h.eventId, new Map());
         byEvent.get(h.eventId)!.set(r.school, h);
       }
-    c = { rows, ranked, byEvent };
+    c = { rows, ranked, provisional, byEvent };
     cache.set(events, c);
   }
   return c;
@@ -216,3 +220,45 @@ export const fmtChange = (h: EloChange) => {
   const d = Math.round(h.after - h.before);
   return d > 0 ? `+${d}` : d < 0 ? `−${Math.abs(d)}` : '±0';
 };
+
+export type Term = { season: string; term: 'Fall' | 'Spring' };
+
+/** The current term and the ones before it, newest first. Fall runs August to December (season 2026-27 = Fall 2026, Spring 2027). */
+export function lastTerms(today: string, n = 3): Term[] {
+  const y = Number(today.slice(0, 4));
+  const fall = Number(today.slice(5, 7)) >= 8;
+  let start = fall ? y : y - 1; // first year of the season
+  let term: Term['term'] = fall ? 'Fall' : 'Spring';
+  const out: Term[] = [];
+  for (let i = 0; i < n; i++) {
+    out.push({ season: `${start}-${String(start + 1).slice(2)}`, term });
+    if (term === 'Spring') term = 'Fall';
+    else {
+      term = 'Spring';
+      start -= 1;
+    }
+  }
+  return out;
+}
+
+/** "Fall 2025": a term by its calendar year. */
+export const termLabel = (t: Term) => `${t.term} ${Number(t.season.slice(0, 4)) + (t.term === 'Spring' ? 1 : 0)}`;
+
+const recentCache = new WeakMap<PastEvent[], Map<string, ReturnType<typeof eloFor> & { terms: Term[] }>>();
+/**
+ * Recent form (Chris, 2026-11-30): the same rating rules, run from scratch on only the last few terms (the current
+ * term, as results come in, plus the two before it), so every school starts again at START.
+ */
+export function recentElo(events: PastEvent[], today: string, n = 3) {
+  const terms = lastTerms(today, n);
+  const key = terms.map((t) => `${t.season} ${t.term}`).join('|');
+  let m = recentCache.get(events);
+  if (!m) recentCache.set(events, (m = new Map()));
+  let c = m.get(key);
+  if (!c) {
+    const keep = new Set(terms.map((t) => `${t.season} ${t.term}`));
+    c = { ...eloFor(events.filter((e) => keep.has(`${e.season} ${e.term}`))), terms };
+    m.set(key, c);
+  }
+  return c;
+}

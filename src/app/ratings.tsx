@@ -56,7 +56,7 @@ const STEPS: { title: string; body: string[] }[] = [
   {
     title: '6. Classes',
     body: [
-      `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school is listed by its place among all schools, with its division and tier underneath. Divisions are by size only, total JD enrollment from the ABA Standard 509 reports: ${DIVISIONS_TEXT}. Within its division a school is Tier 1 (top 5%), Tier 2 (to 13%), Tier 3 (to 25%), Tier 4 (to 50%) or Tier 5 (the rest). Provisional schools get a tier like any other.`,
+      `Under ${PROVISIONAL_UNDER} competitions a rating is provisional: the school is listed separately, without a rank or tier, until it has ${PROVISIONAL_UNDER}. Each ranked school is listed by its place among ranked schools, with its division and tier underneath. Divisions are by size only, total JD enrollment from the ABA Standard 509 reports: ${DIVISIONS_TEXT}. Within its division a school is Tier 1 (top 5%), Tier 2 (to 13%), Tier 3 (to 25%), Tier 4 (to 50%) or Tier 5 (the rest). Tiers and division places count ranked schools only.`,
     ],
   },
 ];

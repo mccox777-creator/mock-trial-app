@@ -46,8 +46,12 @@ export const RATINGS_FAQ: { q: string; a: string }[] = [
     a: 'Every new result moves the rating from where it stands, so a school that has improved climbs as it keeps winning. Older results are not deleted or discounted on a schedule. New programs move faster at first, and ratings move less once a school has a long record.',
   },
   {
-    q: 'What does the * next to a rating mean?',
-    a: `The rating is provisional: the school has played fewer than ${PROVISIONAL_UNDER} competitions in the record, so it can still move a lot.`,
+    q: 'What is the “Last 3 terms” view?',
+    a: `Recent form. It runs the same rules from scratch on only the current term and the two before it (this fall, last spring and the fall before), with every school starting again at ${START}. Results from the current term count as they come in. The main ratings use every result since Spring 2023.`,
+  },
+  {
+    q: 'Why are some schools listed as provisional?',
+    a: `A school with fewer than ${PROVISIONAL_UNDER} competitions in the record has a provisional rating that can still move a lot. Provisional schools are listed separately, without a rank or tier, so one good weekend can’t put a new program above established ones. A school joins the rankings once it has ${PROVISIONAL_UNDER} competitions.`,
   },
   {
     q: 'Do you have every trial from past competitions?',
@@ -67,7 +71,7 @@ export const RATINGS_FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Are some ratings less certain than others?',
-    a: `Yes. A school with only a few competitions can swing a lot, which is why ratings under ${PROVISIONAL_UNDER} competitions are marked provisional with a *.`,
+    a: `Yes. A school with only a few competitions can swing a lot, which is why schools with fewer than ${PROVISIONAL_UNDER} competitions are listed as provisional and not ranked yet.`,
   },
   {
     q: 'Does the strength of the field matter?',
