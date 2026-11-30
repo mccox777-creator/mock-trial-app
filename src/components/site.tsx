@@ -387,12 +387,13 @@ export function CaseCountdown({ cs }: { cs: TrialCase }) {
 /** The latest circuit bulletins as a headline list. */
 export function NewsList({ items, d }: { items: Bulletin[]; d: AppData }) {
   const c = useTheme();
+  const wide = useWide();
   return (
     <View style={{ backgroundColor: c.surface, borderRadius: radius.lg, borderWidth: 1, borderColor: c.line, overflow: 'hidden', ...shadow }}>
       {items.map((b, i) => {
         const t = b.tournamentId ? d.tournaments.find((x) => x.id === b.tournamentId) : null;
         const cs = b.caseId ? d.cases.find((x) => x.id === b.caseId) : null;
-        const go = t ? () => router.push(`/tournament/${t.id}`) : cs ? () => router.push(`/case/${cs.id}`) : () => router.push('/bulletins');
+        const go = t ? () => router.push(`/tournament/${t.id}`) : cs ? () => router.push(`/case/${cs.id}`) : () => router.push(wide ? '/bulletins' : '/news');
         return (
           <Pressable key={b.id} onPress={go} accessibilityRole="link" style={(s) => ({ padding: space.lg, gap: 4, borderTopWidth: i ? 1 : 0, borderTopColor: c.line, backgroundColor: (s as { hovered?: boolean }).hovered ? c.surfaceAlt : 'transparent' })}>
             <Text style={{ color: '#8A6D10', fontSize: 11, fontWeight: '800', letterSpacing: 1.2, textTransform: 'uppercase' }}>{`${KIND_LABEL[b.kind]} · ${fmtDate(b.postedAt)}`}</Text>

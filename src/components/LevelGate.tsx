@@ -35,6 +35,8 @@ export function LevelGate({ children }: { children: React.ReactNode }) {
       await refreshUser();
     } catch (e) {
       setErr(e instanceof Error ? e.message : 'Could not save. Try again.');
+    } finally {
+      // If the saved details haven't come back yet, this screen stays up: keep the button usable so it never sits greyed out.
       setBusy(false);
     }
   }

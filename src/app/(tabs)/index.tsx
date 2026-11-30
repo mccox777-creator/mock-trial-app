@@ -102,7 +102,7 @@ export default function HomeScreen() {
           ) : null}
           {news.length > 0 ? (
             <>
-              <SectionHead kicker="Bulletins" title="Latest news" link="All news" onLink={() => router.push('/bulletins')} />
+              <SectionHead kicker="Bulletins" title="Latest news" link="All news" onLink={() => router.push(wide ? '/bulletins' : '/news')} />
               <NewsList items={news} d={d} />
             </>
           ) : null}
