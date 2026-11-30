@@ -90,7 +90,7 @@ export function ChatPanel({ t }: { t: Tournament }) {
                 <Text style={{ color: c.muted, fontSize: 11 }}>{fmtDateTime(m.createdAt.slice(0, 16))}</Text>
                 {!mine && <ReportButton compact kind="message" targetId={m.id} what="message" />}
                 {!mine && m.authorId && (
-                  <Text accessibilityRole="button" onPress={() => blockAndTell(block, backend.report, m.authorId!, 'competition chat')} style={{ color: c.muted, fontSize: 12, textDecorationLine: 'underline' }}>
+                  <Text accessibilityRole="button" onPress={() => blockAndTell(block, backend.report, m.authorId!, 'competition chat')} style={{ color: '#C9D3E3', fontSize: 13, fontWeight: '600', textDecorationLine: 'underline' }}>
                     Block this person
                   </Text>
                 )}

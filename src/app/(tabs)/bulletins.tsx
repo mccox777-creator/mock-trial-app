@@ -1,4 +1,3 @@
-import { Text } from 'react-native';
 import { router } from 'expo-router';
 import { Body, Button, Card, Empty, H2, Label, LevelSwitcher, Loading, Pill, Row, Screen } from '../../components/ui';
 import { useLevelData, useStore } from '../../lib/store';
@@ -37,11 +36,9 @@ export default function BulletinsScreen() {
               {(t || cs) && <Body muted>{t ? t.name : cs!.title}</Body>}
               {me && b.postedBy !== me.id && (
                 <Row style={{ gap: 12 }}>
-                  <ReportButton compact kind="bulletin" targetId={b.id} what="bulletin" />
+                  <ReportButton kind="bulletin" targetId={b.id} what="post" />
                   {b.postedBy && (
-                    <Text accessibilityRole="button" onPress={() => blockAndTell(block, backend.report, b.postedBy!, 'bulletins')} style={{ color: '#8A94A6', fontSize: 12, textDecorationLine: 'underline' }}>
-                      Block this person
-                    </Text>
+                    <Button small kind="ghost" title="Block this person" onPress={() => blockAndTell(block, backend.report, b.postedBy!, 'bulletins')} />
                   )}
                 </Row>
               )}
