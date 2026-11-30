@@ -108,11 +108,11 @@ const reading: Reading = {
   start_date: '2026-10-02',
   end_date: '2026-10-04',
   teams: [
-    { team_as_written: 'Stetson', school: 'Stetson', school_is_known: true, team_number: null, finish: 'winner', place: 1 },
+    { team_as_written: 'Stetson', school: 'Stetson', school_is_known: true, team_number: 0, finish: 'winner', place: 1 },
     { team_as_written: 'UCLA Team 2', school: 'UCLA', school_is_known: true, team_number: 2, finish: 'finalist', place: 2 },
-    { team_as_written: 'UCLA Team 1', school: 'UCLA', school_is_known: true, team_number: 1, finish: 'semifinalist', place: null },
-    { team_as_written: 'Harbor Law', school: 'Harbor Law', school_is_known: false, team_number: null, finish: 'entered', place: null },
-    { team_as_written: 'Third place: Mercer', school: 'Mercer', school_is_known: true, team_number: null, finish: 'place', place: 3 },
+    { team_as_written: 'UCLA Team 1', school: 'UCLA', school_is_known: true, team_number: 1, finish: 'semifinalist', place: 0 },
+    { team_as_written: 'Harbor Law', school: 'Harbor Law', school_is_known: false, team_number: 0, finish: 'entered', place: 0 },
+    { team_as_written: 'Third place: Mercer', school: 'Mercer', school_is_known: true, team_number: 0, finish: 'place', place: 3 },
   ],
   notes: '',
 };
