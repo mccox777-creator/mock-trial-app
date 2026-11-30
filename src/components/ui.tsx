@@ -1,6 +1,6 @@
 import React from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View, type TextInputProps, type ViewStyle } from 'react-native';
-import { radius, space, useTheme } from '../lib/theme';
+import { CONTENT_MAX, display, radius, shadow, space, tint, useTheme, useWide } from '../lib/theme';
 import { LEVELS, type Level, type Tournament } from '../lib/types';
 import { fmtTime, todayLocal } from '../lib/format';
 import { useStore } from '../lib/store';
@@ -9,9 +9,12 @@ const MONO = Platform.select({ ios: 'Menlo', android: 'monospace', default: 'ui-
 
 export function Screen({ children, scroll = true }: { children: React.ReactNode; scroll?: boolean }) {
   const c = useTheme();
-  if (!scroll) return <View style={{ flex: 1, backgroundColor: c.bg, padding: space.lg }}>{children}</View>;
+  const wide = useWide();
+  // On a desktop browser the page is a centered column, like a league site, instead of stretching edge to edge.
+  const column: ViewStyle = { width: '100%', maxWidth: CONTENT_MAX, alignSelf: 'center', padding: wide ? space.xl : space.lg };
+  if (!scroll) return <View style={{ flex: 1, backgroundColor: c.bg }}><View style={[column, { flex: 1 }]}>{children}</View></View>;
   return (
-    <ScrollView style={{ flex: 1, backgroundColor: c.bg }} contentContainerStyle={{ padding: space.lg, gap: space.md, paddingBottom: 48 }} keyboardShouldPersistTaps="handled">
+    <ScrollView style={{ flex: 1, backgroundColor: c.bg }} contentContainerStyle={[column, { gap: space.md, paddingBottom: 56 }]} keyboardShouldPersistTaps="handled">
       <ConnectionNotice />
       {children}
     </ScrollView>
@@ -20,10 +23,18 @@ export function Screen({ children, scroll = true }: { children: React.ReactNode;
 
 export function Card({ children, style, onPress }: { children: React.ReactNode; style?: ViewStyle; onPress?: () => void }) {
   const c = useTheme();
-  const base: ViewStyle = { backgroundColor: c.surface, borderRadius: radius.lg, borderWidth: StyleSheet.hairlineWidth, borderColor: c.line, padding: space.lg, gap: space.sm };
+  const base: ViewStyle = { backgroundColor: c.surface, borderRadius: radius.lg, borderWidth: StyleSheet.hairlineWidth, borderColor: c.line, padding: space.lg, gap: space.sm, ...shadow };
   if (onPress)
     return (
-      <Pressable onPress={onPress} style={({ pressed }) => [base, style, pressed && { opacity: 0.75 }]} accessibilityRole="button">
+      <Pressable
+        onPress={onPress}
+        style={(state) => {
+          const { pressed } = state;
+          const hovered = (state as { hovered?: boolean }).hovered; // web only
+          return [base, style, hovered && { borderColor: c.accent }, pressed && { opacity: 0.8 }];
+        }}
+        accessibilityRole="button"
+      >
         {children}
       </Pressable>
     );
@@ -34,11 +45,11 @@ type TxtProps = { children: React.ReactNode; muted?: boolean; style?: object; nu
 
 export function H1({ children, style }: TxtProps) {
   const c = useTheme();
-  return <Text style={[{ fontSize: 24, fontWeight: '800', color: c.ink, letterSpacing: -0.3 }, style]}>{children}</Text>;
+  return <Text style={[{ fontSize: 32, lineHeight: 36, fontFamily: display.heavy, fontWeight: '800', color: c.ink, letterSpacing: 0.2, textTransform: 'uppercase' }, style]}>{children}</Text>;
 }
 export function H2({ children, style, numberOfLines }: TxtProps) {
   const c = useTheme();
-  return <Text numberOfLines={numberOfLines} style={[{ fontSize: 17, fontWeight: '700', color: c.ink }, style]}>{children}</Text>;
+  return <Text numberOfLines={numberOfLines} style={[{ fontSize: 21, lineHeight: 25, fontFamily: display.bold, fontWeight: '700', color: c.ink, letterSpacing: 0.1 }, style]}>{children}</Text>;
 }
 export function Body({ children, muted, style, numberOfLines }: TxtProps) {
   const c = useTheme();
@@ -46,7 +57,7 @@ export function Body({ children, muted, style, numberOfLines }: TxtProps) {
 }
 export function Label({ children, style }: TxtProps) {
   const c = useTheme();
-  return <Text style={[{ fontSize: 12, fontWeight: '700', letterSpacing: 0.8, color: c.muted, textTransform: 'uppercase' }, style]}>{children}</Text>;
+  return <Text style={[{ fontSize: 12, fontWeight: '800', letterSpacing: 1.2, color: c.muted, textTransform: 'uppercase' }, style]}>{children}</Text>;
 }
 export function Mono({ children, muted, style }: TxtProps) {
   const c = useTheme();
@@ -57,23 +68,25 @@ export function Button({ title, onPress, kind = 'primary', disabled, small }: { 
   const c = useTheme();
   const bg = kind === 'primary' ? c.accent : kind === 'danger' ? c.bad : kind === 'secondary' ? c.surfaceAlt : 'transparent';
   const fg = kind === 'primary' ? c.accentInk : kind === 'danger' ? '#FFFFFF' : c.accent;
+  const filled = kind === 'primary' || kind === 'danger';
   return (
     <Pressable
       onPress={onPress}
       disabled={disabled}
       accessibilityRole="button"
-      style={({ pressed }) => ({
+      style={(state) => ({
         backgroundColor: bg,
-        borderRadius: radius.md,
-        paddingVertical: small ? 8 : 13,
-        paddingHorizontal: small ? 12 : 18,
+        borderRadius: radius.sm,
+        paddingVertical: small ? 7 : 12,
+        paddingHorizontal: small ? 14 : 20,
         alignItems: 'center',
-        opacity: disabled ? 0.45 : pressed ? 0.8 : 1,
+        opacity: disabled ? 0.45 : state.pressed ? 0.8 : (state as { hovered?: boolean }).hovered ? 0.92 : 1,
         borderWidth: kind === 'ghost' ? 1 : 0,
         borderColor: c.line,
+        ...(filled && !disabled ? shadow : null),
       })}
     >
-      <Text style={{ color: fg, fontWeight: '700', fontSize: small ? 14 : 16 }}>{title}</Text>
+      <Text style={{ color: fg, fontFamily: display.bold, fontWeight: '700', fontSize: small ? 15 : 18, letterSpacing: 0.8, textTransform: 'uppercase' }}>{title}</Text>
     </Pressable>
   );
 }
@@ -82,8 +95,8 @@ export function Pill({ text, tone = 'neutral' }: { text: string; tone?: 'neutral
   const c = useTheme();
   const color = tone === 'good' ? c.good : tone === 'warn' ? c.warn : tone === 'bad' ? c.bad : tone === 'accent' ? c.accent : c.muted;
   return (
-    <View style={{ borderRadius: 999, borderWidth: 1, borderColor: color, paddingHorizontal: 8, paddingVertical: 2, alignSelf: 'flex-start' }}>
-      <Text style={{ color, fontSize: 12, fontWeight: '700' }}>{text}</Text>
+    <View style={{ borderRadius: radius.sm, backgroundColor: tint(color, 0.12), paddingHorizontal: 8, paddingVertical: 3, alignSelf: 'flex-start' }}>
+      <Text style={{ color, fontSize: 11, fontWeight: '800', letterSpacing: 0.6, textTransform: 'uppercase' }}>{text}</Text>
     </View>
   );
 }
@@ -125,8 +138,8 @@ export function Segmented<T extends string>({ value, options, onChange }: { valu
       {options.map((o) => {
         const on = o.id === value;
         return (
-          <Pressable key={o.id} onPress={() => onChange(o.id)} accessibilityRole="button" accessibilityState={{ selected: on }} style={{ flex: 1, paddingVertical: 8, borderRadius: radius.sm, backgroundColor: on ? c.surface : 'transparent', alignItems: 'center' }}>
-            <Text style={{ fontWeight: on ? '700' : '500', color: on ? c.ink : c.muted, fontSize: 14 }}>{o.label}</Text>
+          <Pressable key={o.id} onPress={() => onChange(o.id)} accessibilityRole="button" accessibilityState={{ selected: on }} style={{ flex: 1, paddingVertical: 8, borderRadius: radius.sm, backgroundColor: on ? c.brand : 'transparent', alignItems: 'center' }}>
+            <Text style={{ fontFamily: display.bold, fontWeight: '700', color: on ? c.brandInk : c.muted, fontSize: 16, letterSpacing: 0.6, textTransform: 'uppercase' }}>{o.label}</Text>
           </Pressable>
         );
       })}
@@ -214,9 +227,52 @@ export function DateBlock({ date }: { date: string }) {
   const [, m, d] = date.split('-').map(Number);
   const mon = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'][m - 1];
   return (
-    <View style={{ width: 52, borderRadius: radius.md, backgroundColor: c.surfaceAlt, alignItems: 'center', paddingVertical: 6 }}>
-      <Text style={{ fontSize: 11, fontWeight: '800', color: c.accent, letterSpacing: 0.8 }}>{mon}</Text>
-      <Text style={{ fontSize: 22, fontWeight: '800', color: c.ink }}>{d}</Text>
+    <View style={{ width: 56, borderRadius: radius.md, overflow: 'hidden', borderWidth: 1, borderColor: c.line, backgroundColor: c.surface, alignItems: 'center', alignSelf: 'flex-start' }}>
+      <View style={{ alignSelf: 'stretch', backgroundColor: c.brand, paddingVertical: 3, alignItems: 'center' }}>
+        <Text style={{ fontSize: 11, fontWeight: '800', color: c.brandInk, letterSpacing: 1.2 }}>{mon}</Text>
+      </View>
+      <Text style={{ fontSize: 28, lineHeight: 34, fontFamily: display.heavy, fontWeight: '800', color: c.ink, paddingBottom: 2 }}>{d}</Text>
+    </View>
+  );
+}
+
+/**
+ * Navy page banner with a gold rule: the top of a competition page or a tab's landing view.
+ * `stats` show as scoreboard numbers along the bottom.
+ */
+export function Hero({ overline, title, subtitle, children, stats }: { overline?: string; title: string; subtitle?: string; children?: React.ReactNode; stats?: { value: string | number; label: string }[] }) {
+  const c = useTheme();
+  const wide = useWide();
+  return (
+    <View style={{ backgroundColor: c.brand, borderRadius: radius.lg, overflow: 'hidden', ...shadow }}>
+      <View style={{ padding: wide ? space.xl : space.lg, gap: 6 }}>
+        {overline ? <Text style={{ color: c.gold, fontSize: 12, fontWeight: '800', letterSpacing: 1.6, textTransform: 'uppercase' }}>{overline}</Text> : null}
+        <Text style={{ color: c.brandInk, fontFamily: display.heavy, fontWeight: '800', fontSize: wide ? 40 : 30, lineHeight: wide ? 44 : 34, letterSpacing: 0.2, textTransform: 'uppercase' }}>{title}</Text>
+        {subtitle ? <Text style={{ color: c.brandMuted, fontSize: 15, lineHeight: 21 }}>{subtitle}</Text> : null}
+        {children ? <Row style={{ marginTop: 4 }}>{children}</Row> : null}
+      </View>
+      {stats && stats.length > 0 ? (
+        <View style={{ flexDirection: 'row', backgroundColor: c.brandAlt, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)' }}>
+          {stats.map((st, i) => (
+            <View key={st.label} style={{ flex: 1, paddingVertical: space.md, paddingHorizontal: space.md, borderLeftWidth: i ? 1 : 0, borderLeftColor: 'rgba(255,255,255,0.08)' }}>
+              <Text style={{ color: c.brandInk, fontFamily: display.heavy, fontWeight: '800', fontSize: wide ? 32 : 26, lineHeight: wide ? 36 : 30 }}>{st.value}</Text>
+              <Text numberOfLines={1} style={{ color: c.brandMuted, fontSize: 11, fontWeight: '800', letterSpacing: 1, textTransform: 'uppercase' }}>{st.label}</Text>
+            </View>
+          ))}
+        </View>
+      ) : null}
+      <View style={{ height: 4, backgroundColor: c.gold }} />
+    </View>
+  );
+}
+
+/** Status tag on a navy banner: light text on a translucent fill. */
+export function HeroPill({ text, tone = 'neutral' }: { text: string; tone?: 'neutral' | 'good' | 'warn' | 'bad' | 'accent' }) {
+  const c = useTheme();
+  const color = tone === 'good' ? '#7FE0A8' : tone === 'warn' ? '#F5C26B' : tone === 'bad' ? '#FF9B92' : tone === 'accent' ? c.gold : c.brandMuted;
+  return (
+    <View style={{ borderRadius: radius.sm, backgroundColor: 'rgba(255,255,255,0.08)', borderWidth: 1, borderColor: tint(color, 0.5), paddingHorizontal: 8, paddingVertical: 3 }}>
+      <Text style={{ color, fontSize: 11, fontWeight: '800', letterSpacing: 0.6, textTransform: 'uppercase' }}>{text}</Text>
     </View>
   );
 }
