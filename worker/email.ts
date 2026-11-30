@@ -167,7 +167,9 @@ export async function handleEmail(message: IncomingEmail, env: EmailEnv): Promis
     } else readerNotes = 'The reader declined this email.';
   } catch (e) {
     console.error('email: reading failed', e);
-    readerNotes = 'The results could not be read automatically (the reader was unavailable). Open the files to enter them by hand.';
+    // Say why, so an admin can tell a key or billing problem from a bad email (the message never holds the key).
+    const why = e instanceof Error ? e.message.replace(/sk-ant-[\w-]+/g, '[key]').slice(0, 400) : String(e).slice(0, 400);
+    readerNotes = `The results could not be read automatically (${why}). Open the files to enter them by hand.`;
   }
   const skipped = parts.filter((p) => p.kind === 'skipped').map((p) => `${p.name}: ${(p as Extract<Part, { kind: 'skipped' }>).why}`);
   if (skipped.length) readerNotes = [readerNotes, `Not opened: ${skipped.join('; ')}`].filter(Boolean).join(' ');

@@ -20,9 +20,9 @@ const Reading = z.object({
       team_as_written: z.string().describe('Team name exactly as the results give it, e.g. "UCLA Team 2" or "Team 1043 (Stetson)"'),
       school: z.string().describe('The school, spelled exactly as in the known-school list when it is one of them; otherwise the school name as written'),
       school_is_known: z.boolean().describe('True only if school is copied from the known-school list'),
-      team_number: z.number().int().nullable().describe('2 for a school\'s second team, 3 for its third; null for its only or first team'),
+      team_number: z.number().describe('2 for a school\'s second team, 3 for its third; 0 for its only or first team'),
       finish: z.enum(FINISHES).describe('Best round reached: winner (champion), finalist (runner-up), semifinalist, quarterfinalist, octofinalist; "advanced" for qualifying out of a regional; "place" when only a numbered place is given; "entered" when the team competed but did not advance'),
-      place: z.number().int().nullable().describe('Numbered place when given (1 = champion), else null'),
+      place: z.number().describe('Numbered place when given (1 = champion), else 0'),
     }),
   ),
   notes: z.string().describe('Anything ambiguous or hard to read, or why there are no results; empty if none'),
@@ -128,7 +128,7 @@ export function toDraft(r: Reading, known: Set<string>, level: PastEvent['level'
     .filter((t) => t.school.trim())
     .map((t) => {
       const school = t.school.trim();
-      const n = t.team_number && t.team_number > 1 ? t.team_number : null;
+      const n = t.team_number && t.team_number > 1 ? Math.round(t.team_number) : null;
       return { ...t, school, n };
     });
   for (const t of teams) perSchool.set(t.school, (perSchool.get(t.school) ?? 0) + 1);
@@ -139,8 +139,8 @@ export function toDraft(r: Reading, known: Set<string>, level: PastEvent['level'
     .map((t) => ({
       school: t.school,
       team: teamName(t).replace(/ 1$/, ''),
-      finish: (t.finish === 'place' && t.place === 1 ? 'winner' : t.finish === 'place' && t.place === 2 ? 'finalist' : t.finish) as PastFinish,
-      place: t.place ?? (t.finish === 'winner' ? 1 : t.finish === 'finalist' ? 2 : null),
+      finish: (t.finish === 'place' && t.place === 1 ? 'winner' : t.finish === 'place' && t.place === 2 ? 'finalist' : t.finish === 'place' && !(t.place > 0) ? 'advanced' : t.finish) as PastFinish,
+      place: (t.place && t.place > 0 ? Math.round(t.place) : null) ?? (t.finish === 'winner' ? 1 : t.finish === 'finalist' ? 2 : null),
     }));
   const participants = teams.map(teamName);
   const start = r.start_date.match(/^(\d{4})-(\d{2})-(\d{2})$/);
