@@ -48,8 +48,8 @@ export function Wordmark({ size = 22 }: { size?: number }) {
   const c = useTheme();
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }} accessibilityRole="header" accessibilityLabel="Mock Trial Central">
-      <View style={{ height: size + 8, paddingHorizontal: 5, borderRadius: 4, backgroundColor: c.gold, alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: c.brand, fontFamily: display.heavy, fontWeight: '800', fontSize: size - 3, letterSpacing: 0.5 }}>MTC</Text>
+      <View style={{ height: size + 8, paddingHorizontal: 5, borderRadius: 4, backgroundColor: '#000000', borderWidth: 1, borderColor: 'rgba(255,255,255,0.35)', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#FFFFFF', fontFamily: display.heavy, fontWeight: '800', fontSize: size - 3, letterSpacing: 0.5 }}>MTC</Text>
       </View>
       <Text style={{ color: c.brandInk, fontFamily: display.heavy, fontWeight: '800', fontSize: size, letterSpacing: 0.8, textTransform: 'uppercase' }}>
         Mock Trial <Text style={{ color: c.gold }}>Central</Text>
