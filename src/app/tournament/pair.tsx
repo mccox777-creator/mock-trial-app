@@ -8,7 +8,7 @@ import { describePairing, pairingSettings, suggestPairings, teamName } from '../
 import { autoAssign, hasConflict, isLocked } from '../../lib/judging';
 import { elimDraw, isElimRound, lastRound, prelimMatches, roundName, tiedAtCutoff } from '../../lib/elims';
 import type { AppData, Match, Tournament } from '../../lib/types';
-import { isValidDateTime, nowLocal, todayLocal } from '../../lib/format';
+import { fmtDateTime, isValidDateTime, nextRoundTime, nowLocal, todayLocal } from '../../lib/format';
 import { radius, space, useTheme } from '../../lib/theme';
 
 /** One trial on this screen: an existing one being edited (matchId set) or a new one. */
@@ -83,8 +83,9 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const out = (ss: Slot[]) => confirmed.filter((tid) => !ss.some((s) => s.pTeamId === tid || s.dTeamId === tid));
   // In the first elimination round, only teams tied for the last spot are offered (and anyone swapped out for one).
   const sittingOf = (ss: Slot[]) => (!elim ? out(ss) : firstElim ? out(ss).filter((tid) => tied.includes(tid) || existing.some((m) => m.pTeamId === tid || m.dTeamId === tid) || draw.pairs.some((p) => p.pTeamId === tid || p.dTeamId === tid)) : []);
+  const days = daysBetween(t.startDate, t.endDate);
   const [roundTime, setRoundTime] = useState(() =>
-    editing ? (existing.every((m) => m.startsAt === existing[0].startsAt) ? existing[0].startsAt : '') : mine.length ? '' : `${t.startDate}T09:00`,
+    editing ? (existing.every((m) => m.startsAt === existing[0].startsAt) ? existing[0].startsAt : '') : mine.length ? nextRoundTime(mine, round, days) : `${t.startDate}T09:00`,
   );
   const [picked, setPicked] = useState<Pick | null>(null);
   // A changed trial already tells its own teams and judges, so a bulletin to everyone is opt-in when editing.
@@ -105,7 +106,6 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
 
   const nameOf = (tid: string) => teamName(data.teams, tid);
   const notConfirmed = (tid: string) => !confirmed.includes(tid);
-  const days = daysBetween(t.startDate, t.endDate);
 
   function tapTeam(target: Pick) {
     setErr(null);
@@ -197,7 +197,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
       const status = t.status === 'registration_open' || t.status === 'registration_closed' ? 'in_progress' : t.status;
       if (JSON.stringify(byes) !== JSON.stringify(t.byes ?? {}) || status !== t.status) await save('tournaments', { ...t, byes, status });
       if (notify) {
-        const when = isValidDateTime(roundTime) ? ` starts ${roundTime.replace('T', ' at ')}` : '';
+        const when = isValidDateTime(roundTime) ? ` starts ${fmtDateTime(roundTime)}` : '';
         await save('bulletins', {
           id: newId('b'), level: t.level, tournamentId: t.id, caseId: null, kind: 'schedule',
           title: editing ? `${t.name}: ${name} pairings changed` : `${t.name}: ${name} pairings posted`,
@@ -268,7 +268,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
           {s.scored && <Pill text="Ballots in" tone="good" />}
           <TeamLine slot={i} side="p" />
           <TeamLine slot={i} side="d" />
-          {!isValidDateTime(roundTime) && isValidDateTime(s.startsAt) && <Body muted>{`Starts ${s.startsAt.replace('T', ' at ')}`}</Body>}
+          {!isValidDateTime(roundTime) && isValidDateTime(s.startsAt) && <Body muted>{`Starts ${fmtDateTime(s.startsAt)}`}</Body>}
           <Row>
             {!s.scored && <Button small kind="ghost" title="Swap sides" onPress={() => setSlots((ss) => ss.map((x, j) => (j === i ? { ...x, pTeamId: x.dTeamId, dTeamId: x.pTeamId } : x)))} />}
             {!s.scored && !elim && <Button small kind="ghost" title="Take this trial out" onPress={() => { setPicked(null); setSlots((ss) => ss.filter((_, j) => j !== i)); }} />}

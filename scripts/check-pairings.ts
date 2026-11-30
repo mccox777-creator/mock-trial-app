@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { computeStandings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
 import { bracketOrder, elimDraw, elimOutcome, finalPlaces, roundName } from '../src/lib/elims.ts';
 import { ballotsBack, released } from '../src/lib/judging.ts';
+import { nextRoundTime } from '../src/lib/format.ts';
 import type { Ballot, Match, Tournament } from '../src/lib/types.ts';
 
 let passed = 0;
@@ -244,6 +245,14 @@ check('ballots go back to teams after the competition, each round, or each trial
   const auto = { ...base, ballotRelease: 'auto' as const };
   assert.equal(released(auto, m, one), false);
   assert.equal(released(auto, m, [...one, { ...one[0], id: 'x2' }]), true);
+});
+
+check('a new round starts three hours after the last, or the next morning', () => {
+  const days = ['2027-01-22', '2027-01-23'];
+  assert.equal(nextRoundTime([], 1, days), '');
+  assert.equal(nextRoundTime([{ round: 1, startsAt: '2027-01-22T09:00' }], 2, days), '2027-01-22T12:00');
+  assert.equal(nextRoundTime([{ round: 1, startsAt: '2027-01-22T09:00' }, { round: 2, startsAt: '2027-01-22T16:30' }], 3, days), '2027-01-23T09:00');
+  assert.equal(nextRoundTime([{ round: 3, startsAt: '2027-01-23T16:00' }], 4, days), '');
 });
 
 console.log(`\n${passed} pairing checks passed`);

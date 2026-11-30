@@ -113,6 +113,8 @@ export interface Backend {
   requestOrganizer(r: { name: string; school: string; role: string; note: string }): Promise<void>;
   /** Choose this account's circuit. Allowed once; after that only a site admin can change it. */
   setMyLevel(level: Level): Promise<void>;
+  /** The name others see on chat posts and admin lists. */
+  setMyName(name: string): Promise<void>;
   /** A team's members (and, for its coaches, emails and waiting invitations). */
   teamRoster(teamId: string): Promise<TeamMember[]>;
   /** Coach only: add someone by email. 'invited' when they have no account yet; they join on first sign-in. */
@@ -286,6 +288,7 @@ function demoBackend(): Backend {
     },
     async requestOrganizer() {},
     async setMyLevel() {},
+    async setMyName() {},
     async report() {},
     admin: DEMO_ADMIN,
   };
@@ -523,6 +526,12 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       const { error } = await sb.storage.from('case-files').upload(path, body, { contentType: mimeType });
       if (error) throw asError(error);
       return `storage:case-files/${path}`;
+    },
+    async setMyName(name) {
+      const { data } = await sb.auth.getUser();
+      if (!data.user) throw new Error('Sign in first.');
+      const { error } = await sb.from('profiles').update({ name: name.trim().slice(0, 80) }).eq('id', data.user.id);
+      if (error) throw asError(error);
     },
     async setMyLevel(level) {
       const { data } = await sb.auth.getUser();

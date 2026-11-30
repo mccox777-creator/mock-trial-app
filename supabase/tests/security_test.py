@@ -1,6 +1,6 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql -f supabase/migrations/0016_dry_run_fixes.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
 U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh','coachC','coachD','judge3','stud','later']}
@@ -361,7 +361,7 @@ ok('organizer was told about the volunteer', "select count(*) from notifications
 ok('organizer confirms the judge', "update judge_signups set status='approved' where id='hj'", 'org2')
 ok('judge was told', "select count(*) from notifications where title like 'You''re confirmed to judge%'", 'judge3', 1)
 ok('organizer posts Round 1 with the judge', MATCH('h1', 1, 'tR', 'tS', U['judge3']), 'org2')
-ok('judge was told the courtroom', "select count(*) from notifications where title = 'You''re judging: Round 1, Room 101 at 2027-01-22 09:00'", 'judge3', 1)
+ok('judge was told the courtroom', "select count(*) from notifications where title = 'You''re judging: Round 1, Room 101 at Fri, Jan 22, 9:00 AM'", 'judge3', 1)
 ok('organizer moves the trial to another room', "update matches set courtroom='Room 205' where id='h1'", 'org2')
 ok('teams hear about the move', "select count(*) from notifications where title like 'Changed: Round 1, Room 205%'", 'coachD', 1)
 ok('judge scores', "insert into ballots (id, match_id, judge, judge_id, source, sheet, p_score, d_score, entered_by, entered_at) values ('hb1','h1','J3','" + U['judge3'] + "','app','{\"p\":[9],\"d\":[7]}',0,0,'J3','now')", 'judge3')
@@ -433,6 +433,14 @@ ok('Round 2 with 1 of 2 ballots stays hidden', "select count(*) from ballots whe
 ok('second Round 2 ballot comes in', B2('kb4','k2'), 'admin')
 ok('the whole trial is visible to the team at once', "select count(*) from ballots where match_id='k2'", 'coachD', 2)
 ok('the team was told about Round 2', "select count(*) from notifications where title = 'Ballots are back: Round 2'", 'coachC', 1)
+
+print('\n-- 0016 dry-run fixes')
+psql("insert into team_members (team_id, user_id, role) values ('tR','" + U['later'] + "','coach'), ('tR','" + U['fresh'] + "','competitor') on conflict (team_id, user_id) do update set role = excluded.role", superuser=True)
+ok('a second coach sees the team entry', "select count(*) from registrations where id='h2c'", 'later', 1)
+ok('a competitor does not see the entry contact', "select count(*) from registrations where id='h2c'", 'fresh', 0)
+ok('a second coach can withdraw the team', "update registrations set status='withdrawn' where id='h2c' returning id", 'later', 'h2c')
+blocked('a second coach cannot re-approve it', "update registrations set status='approved' where id='h2c' returning id", 'later', '')
+blocked("a coach can't see another team's entry", "select count(*) from registrations where id='h2d'", 'later', 0)
 
 print(f'\n{fails} failing')
 sys.exit(1 if fails else 0)
