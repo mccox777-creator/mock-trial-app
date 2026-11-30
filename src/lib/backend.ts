@@ -357,6 +357,17 @@ function supabaseBackend(url: string, anonKey: string): Backend {
           data.ballots.push({ id: r.id as string, matchId: r.match_id as string, judge: 'Ballot', judgeId: null, source: 'paper', sheet: null, comments: null, pScore: Number(r.p_score), dScore: Number(r.d_score), enteredBy: '', enteredAt: '' });
         }
       }
+      if (data.registrations) {
+        // Confirmed teams are public, but row rules show each registration only to its submitter and the organizer.
+        // Without this, everyone else saw "Teams 0" and "0 of 16 slots filled".
+        const have = new Set(data.registrations.map((r) => `${r.tournamentId}|${r.teamId}`));
+        for (const r of await all('confirmed_teams')) {
+          const key = `${r.tournament_id}|${r.team_id}`;
+          if (have.has(key)) continue;
+          have.add(key);
+          data.registrations.push({ id: `confirmed-${key}`, tournamentId: r.tournament_id as string, teamId: r.team_id as string, status: 'approved', contactName: '', contactEmail: '', submittedBy: '', createdAt: '' });
+        }
+      }
       if (!tables) saveSnapshot(data as AppData);
       return data;
     },

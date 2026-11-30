@@ -8,7 +8,7 @@ import { newId, useStore } from '../../lib/store';
 import { resultFor, teamName } from '../../lib/scoring';
 import { ballotsText, fmtDateTime, nowLocal, signed, todayLocal, youtubeLink } from '../../lib/format';
 import { VIS_LABEL } from '../../lib/labels';
-import { eligibleJudges, isLocked, isOrganizer, judgeName, resultsVisible, scoringOf, visibleBallots } from '../../lib/judging';
+import { eligibleJudges, isLocked, isOrganizer, judgeName, released, resultsVisible, scoringOf, visibleBallots } from '../../lib/judging';
 import type { Ballot, VideoVisibility } from '../../lib/types';
 import { space, useTheme } from '../../lib/theme';
 import { elimOutcome, isElimRound, roundName } from '../../lib/elims';
@@ -120,7 +120,7 @@ export default function MatchScreen() {
           ) : myBallot && editing !== 'mine' ? (
             <>
               <BallotView ballot={myBallot} witnesses={t.witnessesPerSide} scoring={scoringOf(t)} kind={cs?.kind} />
-              {!t.resultsPublished && !locked && <Button title="Change my scores" kind="secondary" onPress={() => setEditing('mine')} />}
+              {!t.resultsPublished && !locked && !released(t, m, data.ballots) && <Button title="Change my scores" kind="secondary" onPress={() => setEditing('mine')} />}
             </>
           ) : (
             <BallotForm

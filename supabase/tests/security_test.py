@@ -1,6 +1,6 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
 U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh','coachC','coachD','judge3','stud','later']}
@@ -405,6 +405,34 @@ ok('admins are not limited', ';'.join(T(f'RA{i}','admin') for i in range(4)), 'a
 print('--- an admin own competition is approved at once (0014) ---')
 ok('owner competition is approved', "select approved from tournaments where id='RA0'", 'admin', 't')
 ok('no review notice for it', "select count(*) from notifications where kind='admin' and title like '%RA0%'", 'admin', 0)
+
+print('--- read-only views; ballots back after each round or automatically (0015) ---')
+blocked('stranger deletes a confirmed team through the view', "delete from confirmed_teams where tournament_id='H1' returning team_id", 'evil')
+blocked('stranger rewrites a confirmed team through the view', "update confirmed_teams set team_id='tA' where tournament_id='H1' returning team_id", 'evil')
+blocked('stranger adds a team through the view', "insert into confirmed_teams values ('H1','tA')", 'evil')
+blocked('stranger writes public results', "insert into published_results (match_id, p_score, d_score) values ('h1', 1, 2)", 'evil')
+ok('confirmed teams are still readable', "select count(*) from confirmed_teams where tournament_id='H1'", None, 2)
+ok('admin creates a competition with 2 ballots a trial', T('H2','admin', "ballots_per_round|2"), 'admin')
+psql("insert into registrations (id, tournament_id, team_id, status, contact_name, contact_email, submitted_by, created_at) values ('h2c','H2','tR','approved','x','x@x','" + U['coachC'] + "','now'), ('h2d','H2','tS','approved','x','x@x','" + U['coachD'] + "','now')", superuser=True)
+psql("insert into judge_signups (id, tournament_id, user_id, name, email, background, rounds, status, created_at) values ('h2j','H2','" + U['judge3'] + "','J3','j@x','attorney','{1,2,3}','approved','now')", superuser=True)
+M2 = lambda id, rnd: f"insert into matches (id, tournament_id, round, starts_at, courtroom, p_team_id, d_team_id, judge_ids) values ('{id}','H2',{rnd},'2027-01-22T09:00','A','tR','tS','{{{U['judge3']}}}')"
+B2 = lambda id, m: f"insert into ballots (id, match_id, judge, judge_id, source, sheet, p_score, d_score, entered_by, entered_at) values ('{id}','{m}','Paper',null,'paper','{{\"p\":[9],\"d\":[7]}}',0,0,'org','now')"
+ok('two rounds posted', M2('k1', 1) + ';' + M2('k2', 2), 'admin')
+ok('judge scores Round 1', "insert into ballots (id, match_id, judge, judge_id, source, sheet, p_score, d_score, entered_by, entered_at) values ('kb1','k1','J3','" + U['judge3'] + "','app','{\"p\":[9],\"d\":[7]}',0,0,'J3','now')", 'judge3')
+ok('organizer enters the other Round 1 ballot and one for Round 2', B2('kb2','k1') + ';' + B2('kb3','k2'), 'admin')
+ok('after the competition (default): the team sees nothing yet', "select count(*) from ballots where match_id in ('k1','k2')", 'coachD', 0)
+ok('organizer switches to after each round', "update tournaments set ballot_release='round' where id='H2'", 'admin')
+blocked('a coach returns ballots', "update tournaments set ballots_returned_through=2 where id='H2' returning id", 'coachD', '')
+ok('organizer returns Round 1', "update tournaments set ballots_returned_through=1 where id='H2'", 'admin')
+ok('the team sees Round 1 ballots only', "select count(*) from ballots where match_id in ('k1','k2')", 'coachD', 2)
+ok('the team was told', "select count(*) from notifications where title = 'Ballots are back: Round 1'", 'coachD', 1)
+blocked('another team does not see them', "select count(*) from ballots where match_id='k1'", 'coachA', 0)
+blocked('the judge can no longer change a returned ballot', "update ballots set comments='x' where id='kb1' returning id", 'judge3', '')
+ok('organizer switches to automatic', "update tournaments set ballot_release='auto' where id='H2'", 'admin')
+ok('Round 2 with 1 of 2 ballots stays hidden', "select count(*) from ballots where match_id='k2'", 'coachD', 0)
+ok('second Round 2 ballot comes in', B2('kb4','k2'), 'admin')
+ok('the whole trial is visible to the team at once', "select count(*) from ballots where match_id='k2'", 'coachD', 2)
+ok('the team was told about Round 2', "select count(*) from notifications where title = 'Ballots are back: Round 2'", 'coachC', 1)
 
 print(f'\n{fails} failing')
 sys.exit(1 if fails else 0)

@@ -79,9 +79,22 @@ export function visibleBallots(data: AppData, me: Profile | null): Ballot[] {
     if (!m || !t) return false;
     if (isOrganizer(t, me)) return true;
     if (me && b.judgeId === me.id) return true;
-    if (t.resultsPublished && t.ballotsReturned && me && (me.teamIds.includes(m.pTeamId) || me.teamIds.includes(m.dTeamId))) return true;
+    if (me && (me.teamIds.includes(m.pTeamId) || me.teamIds.includes(m.dTeamId)) && ballotsBack(t, m, data.ballots)) return true;
     return false;
   });
+}
+
+/** True once a trial's teams may read its ballots (mirrors the "read ballots" rule on the server). */
+export function ballotsBack(t: Tournament, m: Match, ballots: Ballot[]): boolean {
+  if (t.resultsPublished && t.ballotsReturned) return true;
+  return released(t, m, ballots);
+}
+
+/** Returned early, by round or automatically. After this the judge can no longer change the ballot. */
+export function released(t: Tournament, m: Match, ballots: Ballot[]): boolean {
+  if (t.ballotRelease === 'round') return m.round <= (t.ballotsReturnedThrough ?? 0);
+  if (t.ballotRelease === 'auto') return ballots.filter((b) => b.matchId === m.id).length >= t.ballotsPerRound;
+  return false;
 }
 
 /** Ballots that count toward public results: those of published competitions (plus everything for its organizer). */
