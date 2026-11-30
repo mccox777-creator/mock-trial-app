@@ -8,9 +8,10 @@ import { newId, useStore } from '../../lib/store';
 import { resultFor, teamName } from '../../lib/scoring';
 import { ballotsText, fmtDateTime, nowLocal, signed, todayLocal, youtubeLink } from '../../lib/format';
 import { VIS_LABEL } from '../../lib/labels';
-import { eligibleJudges, isLocked, isOrganizer, judgeName, resultsVisible, scoringOf, visibleBallots } from '../../lib/judging';
+import { eligibleJudges, isLocked, isOrganizer, judgeName, released, resultsVisible, scoringOf, visibleBallots } from '../../lib/judging';
 import type { Ballot, VideoVisibility } from '../../lib/types';
 import { space, useTheme } from '../../lib/theme';
+import { elimOutcome, isElimRound, roundName } from '../../lib/elims';
 
 export default function MatchScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -31,6 +32,8 @@ export default function MatchScreen() {
   const showResult = resultsVisible(t, me);
   const allBallots = data.ballots.filter((b) => b.matchId === m.id);
   const r = resultFor(m.id, allBallots);
+  const elim = isElimRound(t, m.round);
+  const eo = elim ? elimOutcome(m, allBallots, t.ballotsPerRound) : null;
   const seen = visibleBallots(data, me).filter((b) => b.matchId === m.id).sort((a, b) => a.judge.localeCompare(b.judge));
   const amJudge = !!me && m.judgeIds.includes(me.id);
   const myBallot = me ? allBallots.find((b) => b.judgeId === me.id) : undefined;
@@ -58,7 +61,7 @@ export default function MatchScreen() {
   return (
     <Screen>
       <Mono muted>
-        {t.name} · Round {m.round}
+        {t.name} · {roundName(t, m.round)}
       </Mono>
       <Body muted>
         {m.courtroom} · {fmtDateTime(m.startsAt)}
@@ -67,7 +70,7 @@ export default function MatchScreen() {
       <Card>
         {(['p', 'd'] as const).map((side) => {
           const tid = side === 'p' ? m.pTeamId : m.dTeamId;
-          const won = showResult && r.winner === side;
+          const won = showResult && (eo ? eo.winner === (side === 'p' ? m.pTeamId : m.dTeamId) : r.winner === side);
           return (
             <Row key={side} style={{ flexWrap: 'nowrap' }}>
               <SideTag side={side} kind={cs?.kind} />
@@ -76,15 +79,36 @@ export default function MatchScreen() {
             </Row>
           );
         })}
-        {showResult && r.winner ? (
+        {showResult && eo?.winner ? (
           <Body muted>
-            {r.winner === 'tie' ? 'Split decision' : `${teamName(data.teams, r.winner === 'p' ? m.pTeamId : m.dTeamId)} wins`} · point differential {signed(Math.abs(r.pointDiff))}
+            {`${teamName(data.teams, eo.winner)} advances${eo.by === 'points' ? ` (split ballots, won on point differential ${signed(Math.abs(r.pointDiff))})` : eo.by === 'organizer' ? " (organizer's decision: ballots and points even)" : ''}`}
+            {organizer && !t.resultsPublished ? ' · only you can see this' : ''}
+          </Body>
+        ) : showResult && r.winner ? (
+          <Body muted>
+            {r.trialWinner === 'tie' ? 'Tied: ballots and points even' : `${teamName(data.teams, r.trialWinner === 'p' ? m.pTeamId : m.dTeamId)} wins${r.winner === 'tie' ? ' on point differential (split ballots)' : ''}`} · point differential {signed(Math.abs(r.pointDiff))}
             {organizer && !t.resultsPublished ? ' · only you can see this' : ''}
           </Body>
         ) : !showResult ? (
           <Body muted>The organizer releases results after the competition.</Body>
         ) : null}
       </Card>
+
+      {organizer && elim && !locked && (eo?.needsDecision || eo?.by === 'organizer') && (
+        <Card>
+          <H2>{m.winnerTeamId ? 'Who advances' : 'Ballots and points are even'}</H2>
+          <Body muted>
+            {m.winnerTeamId
+              ? 'Ballots and points were even, so you chose who advances. Change it here if you need to.'
+              : 'The ballots are split and the point differential is even, so you decide who advances (for example by a deciding ballot from the presiding judge).'}
+          </Body>
+          <Row>
+            {[m.pTeamId, m.dTeamId].map((tid) => (
+              <Button key={tid} small kind={m.winnerTeamId === tid ? 'primary' : 'secondary'} title={`${teamName(data.teams, tid)} advances`} onPress={() => save('matches', { ...m, winnerTeamId: tid })} />
+            ))}
+          </Row>
+        </Card>
+      )}
 
       <Button title="Open the trial timer" kind="secondary" onPress={() => router.push(`/timer?match=${m.id}`)} />
 
@@ -96,7 +120,7 @@ export default function MatchScreen() {
           ) : myBallot && editing !== 'mine' ? (
             <>
               <BallotView ballot={myBallot} witnesses={t.witnessesPerSide} scoring={scoringOf(t)} kind={cs?.kind} />
-              {!t.resultsPublished && !locked && <Button title="Change my scores" kind="secondary" onPress={() => setEditing('mine')} />}
+              {!t.resultsPublished && !locked && !released(t, m, data.ballots) && <Button title="Change my scores" kind="secondary" onPress={() => setEditing('mine')} />}
             </>
           ) : (
             <BallotForm
@@ -107,6 +131,7 @@ export default function MatchScreen() {
               allowTotals={false}
               askJudgeName={false}
               defaultJudge={myName}
+              draftKey={me ? `${m.id}.${me.id}` : undefined}
               onSubmit={async (b) => {
                 await saveBallot(myBallot, b, true);
                 setEditing(null);

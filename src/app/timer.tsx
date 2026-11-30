@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { roundName } from '../lib/elims';
 import { useLocalSearchParams } from 'expo-router';
 import { Body, Loading, Mono, Screen } from '../components/ui';
 import { TrialTimer } from '../components/TrialTimer';
@@ -33,7 +34,7 @@ export default function TimerScreen() {
     const n = Math.max(1, Math.min(12, t.witnessesPerSide || 3));
     const side = cs?.kind === 'criminal' ? 'Prosecution' : 'Plaintiff';
     return {
-      title: `${t.name} · Round ${m.round} · ${m.courtroom}`,
+      title: `${t.name} · ${roundName(t, m.round)} · ${m.courtroom}`,
       base: freshTimer({
         ...limitsFrom(t.rules),
         labels: { p: `${side}: ${teamName(data.teams, m.pTeamId)}`, d: `Defense: ${teamName(data.teams, m.dTeamId)}` },

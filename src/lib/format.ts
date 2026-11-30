@@ -75,3 +75,17 @@ export function youtubeLink(raw: string): string | null {
   else if (host === 'youtube.com') id = u.searchParams.get('v') ?? (u.pathname.match(/^\/(live|shorts|embed)\/([^/]+)/)?.[2] ?? null);
   return id && /^[A-Za-z0-9_-]{6,20}$/.test(id) ? `https://www.youtube.com/watch?v=${id}` : null;
 }
+
+/**
+ * A starting guess for a new round's time: three hours after the latest trial of the round before, or 9 AM the next
+ * competition day when that would run past 6 PM. Empty when there's nothing to go on; the organizer can change it.
+ */
+export function nextRoundTime(matches: { round: number; startsAt: string }[], round: number, days: string[]): string {
+  const prev = matches.filter((m) => m.round < round && isValidDateTime(m.startsAt)).map((m) => m.startsAt).sort().pop();
+  if (!prev) return '';
+  const day = prev.slice(0, 10);
+  const hour = Number(prev.slice(11, 13)) + 3;
+  if (hour <= 18) return `${day}T${String(hour).padStart(2, '0')}${prev.slice(13, 16)}`;
+  const next = days.find((d) => d > day);
+  return next ? `${next}T09:00` : '';
+}

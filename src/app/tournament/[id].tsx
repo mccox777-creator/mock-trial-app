@@ -1,28 +1,30 @@
 import { useMemo, useState } from 'react';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
-import { Body, Button, Card, Empty, Field, H1, H2, Label, Loading, Mono, Pill, Row, Screen, SideTag, effectiveStatus } from '../../components/ui';
+import { Body, Button, Card, Empty, Field, H2, Hero, HeroPill, Label, Loading, Mono, Pill, Row, Screen, SideTag, effectiveStatus } from '../../components/ui';
 import { StandingsTable } from '../../components/StandingsTable';
 import { newId, useStore } from '../../lib/store';
-import { computeStandings, describePairing, resultFor, teamName } from '../../lib/scoring';
+import { describePairing, resultFor, teamName } from '../../lib/scoring';
 import { ballotsText, fmtDate, fmtDateTime, fmtRange, fmtTime, nowLocal, todayLocal } from '../../lib/format';
 import { regLabel } from '../../lib/labels';
 import { AUTO_LOCK_DAYS, BACKGROUND_LABEL, autoAssign, autoLockDate, canChange, isLocked, isOrganizer, resultsVisible, describeScoring, scoringOf, SHEET_PARTS } from '../../lib/judging';
-import type { AppData, Match, Registration, RegistrationStatus, Tournament } from '../../lib/types';
-import { radius, space, useTheme } from '../../lib/theme';
-import { LEVELS, type ScoringSetup } from '../../lib/types';
+import type { AppData, BallotRelease, Match, Registration, RegistrationStatus, Tournament } from '../../lib/types';
+import { display, radius, space, useTheme } from '../../lib/theme';
+import { LEVELS, isAdminFor, type ScoringSetup } from '../../lib/types';
 import { ChatPanel } from '../../components/ChatPanel';
 import { chatRole } from '../../lib/chat';
 import { describeRules, type RuleSet } from '../../lib/rules';
 import { ReportButton } from '../../components/Moderation';
+import { Chips } from '../../components/Chips';
 import { RosterList } from '../../components/Roster';
 import { awardTitle } from '../../lib/stats';
+import { ELIM_OPTIONS, elimOutcome, elimTeamsOf, finalPlaces, isElimRound, lastRound as lastRoundOf, prelimStandings, roundName } from '../../lib/elims';
 
 type Tab = 'overview' | 'teams' | 'pairings' | 'grid' | 'standings' | 'chat' | 'judges';
 
 export default function TournamentScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { data, me, save } = useStore();
+  const { data, me, save, backend, refresh } = useStore();
   const [tab, setTab] = useState<Tab>('overview');
   const t = data?.tournaments.find((x) => x.id === id);
   const matches = useMemo(
@@ -58,21 +60,15 @@ export default function TournamentScreen() {
   return (
     <Screen>
       <Stack.Screen options={{ title: t.name }} />
-      <View style={{ gap: 6 }}>
-        <H1>{t.name}</H1>
-        <Body muted>
-          {fmtRange(t.startDate, t.endDate)} · {[t.venue, t.city].filter(Boolean).join(', ')}
-        </Body>
-        <Row>
-          <Pill text={status.text} tone={status.tone} />
-          <Pill text={invitational ? 'Invitational' : 'Open'} />
-          {organizer && <Pill text="You organize this" tone="accent" />}
-          {organizer && t.status !== 'draft' && t.approved === false && !t.hidden && <Pill text="Unlisted until approved" tone="warn" />}
-          {t.hidden && <Pill text="Taken down" tone="bad" />}
-          {locked && <Pill text="Final and locked" />}
-          {myJudging?.status === 'approved' && <Pill text="You're judging" tone="accent" />}
-        </Row>
-      </View>
+      <Hero overline={t.hostName || 'Competition'} title={t.name} subtitle={`${fmtRange(t.startDate, t.endDate)} · ${[t.venue, t.city].filter(Boolean).join(', ')}`}>
+        <HeroPill text={status.text} tone={status.tone} />
+        <HeroPill text={invitational ? 'Invitational' : 'Open'} />
+        {organizer && <HeroPill text="You organize this" tone="accent" />}
+        {organizer && t.status !== 'draft' && t.approved === false && !t.hidden && <HeroPill text="Unlisted until approved" tone="warn" />}
+        {t.hidden && <HeroPill text="Taken down" tone="bad" />}
+        {locked && <HeroPill text="Final and locked" />}
+        {myJudging?.status === 'approved' && <HeroPill text="You're judging" tone="accent" />}
+      </Hero>
 
       <TabBar tabs={tabs} value={tab} onChange={setTab} />
 
@@ -120,13 +116,13 @@ export default function TournamentScreen() {
           )}
           {organizer && <ResultsControls t={t} />}
           <AwardsCard t={t} organizer={organizer} locked={locked} />
-          {regOpen && !organizer && (
+          {!organizer && (regOpen || (myReg && !locked)) && (
             <Card>
               {myReg ? (
                 <>
                   <H2>{teamName(data.teams, myReg.teamId)}</H2>
                   <Pill text={regLabel(myReg.status, invitational)} tone={myReg.status === 'approved' ? 'good' : myReg.status === 'declined' || myReg.status === 'withdrawn' ? 'bad' : 'warn'} />
-                  {me?.coachOf?.includes(myReg.teamId) && myReg.status !== 'declined' && myReg.status !== 'withdrawn' && (
+                  {me?.coachOf?.includes(myReg.teamId) && !myReg.id.startsWith('confirmed-') && myReg.status !== 'declined' && myReg.status !== 'withdrawn' && (
                     <Button small kind="ghost" title="Withdraw this team" onPress={() => save('registrations', { ...myReg, status: 'withdrawn' })} />
                   )}
                   {(me?.coachOf?.includes(myReg.teamId) || myReg.submittedBy === me?.id) && myReg.status !== 'declined' && myReg.status !== 'withdrawn' && (
@@ -164,6 +160,7 @@ export default function TournamentScreen() {
             <Body>
               {t.prelimRounds} preliminary rounds · {t.ballotsPerRound} judges per trial · {t.witnessesPerSide} witnesses per side
             </Body>
+            {elimTeamsOf(t) > 0 && <Body>{`Then ${ELIM_OPTIONS.find((o) => o.teams === elimTeamsOf(t))?.label.toLowerCase()}: the top ${elimTeamsOf(t)} teams break, seeded from the prelims.`}</Body>}
             <Body>
               {describePairing(t)}
             </Body>
@@ -194,6 +191,13 @@ export default function TournamentScreen() {
             </View>
           )}
           {!organizer && <ReportButton kind="tournament" targetId={t.id} what="competition" />}
+          {isAdminFor(me, t.level) && t.status !== 'draft' && (
+            <Card>
+              <Label>Site admin</Label>
+              <Body muted>{t.hidden ? 'Taken down: hidden from everyone but its organizers and the admins, and left out of the ELO ratings.' : 'Taking it down hides it from everyone but its organizers and the admins, and leaves it out of the ELO ratings. Use it for test runs and fakes.'}</Body>
+              <Button small kind={t.hidden ? 'secondary' : 'danger'} title={t.hidden ? 'Put it back' : 'Take it down'} onPress={async () => { await backend.admin.setListing(t.id, { hidden: !t.hidden }); await refresh(); }} />
+            </Card>
+          )}
         </>
       )}
 
@@ -209,12 +213,12 @@ export default function TournamentScreen() {
 function TabBar({ tabs, value, onChange }: { tabs: { id: Tab; label: string }[]; value: Tab; onChange: (t: Tab) => void }) {
   const c = useTheme();
   return (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm }}>
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, borderBottomWidth: 1, borderBottomColor: c.line }} contentContainerStyle={{ gap: space.xs }}>
       {tabs.map((x) => {
         const on = x.id === value;
         return (
-          <Pressable key={x.id} onPress={() => onChange(x.id)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={{ paddingHorizontal: 14, paddingVertical: 8, borderRadius: radius.md, backgroundColor: on ? c.accent : c.surfaceAlt }}>
-            <Text style={{ color: on ? c.accentInk : c.ink, fontWeight: '600' }}>{x.label}</Text>
+          <Pressable key={x.id} onPress={() => onChange(x.id)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={{ paddingHorizontal: 14, paddingVertical: 10, borderBottomWidth: 3, marginBottom: -1, borderBottomColor: on ? c.accent : 'transparent' }}>
+            <Text style={{ color: on ? c.ink : c.muted, fontFamily: display.bold, fontWeight: '700', fontSize: 17, letterSpacing: 0.8, textTransform: 'uppercase' }}>{x.label}</Text>
           </Pressable>
         );
       })}
@@ -223,7 +227,7 @@ function TabBar({ tabs, value, onChange }: { tabs: { id: Tab; label: string }[];
 }
 
 function ResultsControls({ t }: { t: Tournament }) {
-  const { save, me } = useStore();
+  const { save, me, data } = useStore();
   const [confirm, setConfirm] = useState(false);
   if (isLocked(t, todayLocal()))
     return (
@@ -236,6 +240,8 @@ function ResultsControls({ t }: { t: Tournament }) {
       </Card>
     );
   return (
+    <>
+    <BallotReturnControls t={t} data={data} />
     <Card>
       <Label>Results</Label>
       {t.resultsPublished ? (
@@ -278,6 +284,40 @@ function ResultsControls({ t }: { t: Tournament }) {
         </>
       )}
     </Card>
+    </>
+  );
+}
+
+const RELEASE_OPTIONS: { id: BallotRelease; label: string; body: string }[] = [
+  { id: 'end', label: 'After the competition', body: 'Teams get their ballots when you publish results and return them.' },
+  { id: 'round', label: 'After each round', body: 'You return each round when it is done. Results and standings stay private until you publish.' },
+  { id: 'auto', label: 'Automatically', body: 'Each trial goes back to both teams as soon as all its ballots are in.' },
+];
+
+/** When teams get their own score sheets back: after the competition, round by round, or as each trial finishes. */
+function BallotReturnControls({ t, data }: { t: Tournament; data: AppData | null }) {
+  const { save } = useStore();
+  const mode = t.ballotRelease ?? 'end';
+  const through = t.ballotsReturnedThrough ?? 0;
+  const rounds = [...new Set((data?.matches ?? []).filter((m) => m.tournamentId === t.id).map((m) => m.round))].sort((a, b) => a - b);
+  const next = rounds.find((r) => r > through);
+  const option = RELEASE_OPTIONS.find((o) => o.id === mode)!;
+  return (
+    <Card>
+      <Label>Return ballots to teams</Label>
+      <Chips value={mode} options={RELEASE_OPTIONS} onChange={(v) => save('tournaments', { ...t, ballotRelease: v })} />
+      <Body muted>{option.body} Once a team can see a ballot, its judge can no longer change it. You still can.</Body>
+      {mode === 'round' && (
+        <>
+          {through > 0 && <Body>{through === 1 ? `${roundName(t, 1)} ballots are back with the teams.` : `Ballots through ${roundName(t, through)} are back with the teams.`}</Body>}
+          {next !== undefined ? (
+            <Button small title={`Return ${roundName(t, next)} ballots`} onPress={() => save('tournaments', { ...t, ballotsReturnedThrough: next })} />
+          ) : (
+            <Body muted>{rounds.length ? 'Every round so far is returned.' : 'Pair a round first.'}</Body>
+          )}
+        </>
+      )}
+    </Card>
   );
 }
 
@@ -301,45 +341,63 @@ function PairingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
   const editable = canChange(t, me, todayLocal());
   const showResult = resultsVisible(t, me);
   const cs = data.cases.find((c) => c.id === t.caseId);
-  const rounds = [...new Set(matches.map((m) => m.round))];
+  const rounds = [...new Set(matches.map((m) => m.round))].sort((a, b) => a - b);
   const nextRound = rounds.length ? Math.max(...rounds) + 1 : 1;
   const approved = data.registrations.filter((r) => r.tournamentId === t.id && r.status === 'approved').length;
+  const prev = matches.filter((m) => m.round === nextRound - 1);
+  const missing = prev.reduce((n, m) => n + Math.max(0, t.ballotsPerRound - data.ballots.filter((b) => b.matchId === m.id).length), 0);
   return (
     <>
-      {editable && nextRound <= t.prelimRounds && approved >= 2 && (
-        <Button title={`Pair Round ${nextRound}${nextRound <= t.randomRounds ? ' (random draw)' : ''}`} onPress={() => router.push(`/tournament/pair?id=${t.id}&round=${nextRound}`)} />
+      {editable && nextRound <= lastRoundOf(t) && approved >= 2 && (
+        <View style={{ gap: 6 }}>
+          <Button
+            title={`Pair ${isElimRound(t, nextRound) ? `the ${roundName(t, nextRound).toLowerCase()}` : `Round ${nextRound}`}${nextRound <= t.randomRounds ? ' (random draw)' : ''}`}
+            onPress={() => router.push(`/tournament/pair?id=${t.id}&round=${nextRound}`)}
+          />
+          {missing > 0 && <Body muted>{`${missing} ballot${missing === 1 ? ' is' : 's are'} still out from ${roundName(t, nextRound - 1)}. ${isElimRound(t, nextRound) || (t.pairingMethod === 'power' && nextRound > t.randomRounds) ? 'Pairing waits on results, so it\'s best to pair once they\'re in.' : ''}`}</Body>}
+        </View>
       )}
       {rounds.length === 0 ? (
         <Empty title="No rounds posted yet" body="Pairings, courtrooms, sides, and start times appear here as soon as the organizer posts them." />
       ) : (
-        rounds.map((round) => (
-          <View key={round} style={{ gap: space.sm }}>
-            <Label>Round {round}</Label>
-            {matches
-              .filter((m) => m.round === round)
-              .map((m) => {
-                const r = resultFor(m.id, data.ballots);
-                const ballotsIn = data.ballots.filter((b) => b.matchId === m.id).length;
-                const mine = !!me && m.judgeIds.includes(me.id);
-                return (
-                  <Card key={m.id} onPress={() => router.push(`/match/${m.id}`)}>
-                    <Row style={{ justifyContent: 'space-between' }}>
-                      <Body muted style={{ fontSize: 13 }}>
-                        {m.courtroom} · {fmtTime(m.startsAt)}
-                      </Body>
-                      {organizer ? (
-                        <Pill text={`${ballotsIn}/${t.ballotsPerRound} ballots · ${m.judgeIds.length} judges`} tone={ballotsIn >= t.ballotsPerRound ? 'good' : 'warn'} />
-                      ) : mine ? (
-                        <Pill text="You're judging" tone="accent" />
-                      ) : null}
-                    </Row>
-                    <MatchLine side="p" kind={cs?.kind} name={teamName(data.teams, m.pTeamId)} ballots={showResult && r.winner ? r.pBallots : null} won={showResult && r.winner === 'p'} />
-                    <MatchLine side="d" kind={cs?.kind} name={teamName(data.teams, m.dTeamId)} ballots={showResult && r.winner ? r.dBallots : null} won={showResult && r.winner === 'd'} />
-                  </Card>
-                );
-              })}
-          </View>
-        ))
+        rounds.map((round) => {
+          const bye = t.byes?.[String(round)];
+          const elim = isElimRound(t, round);
+          return (
+            <View key={round} style={{ gap: space.sm }}>
+              <Row style={{ justifyContent: 'space-between' }}>
+                <Label>{roundName(t, round)}</Label>
+                {editable && <Button small kind="ghost" title="Change" onPress={() => router.push(`/tournament/pair?id=${t.id}&round=${round}`)} />}
+              </Row>
+              {matches
+                .filter((m) => m.round === round)
+                .map((m) => {
+                  const r = resultFor(m.id, data.ballots);
+                  const ballotsIn = data.ballots.filter((b) => b.matchId === m.id).length;
+                  const mine = !!me && m.judgeIds.includes(me.id);
+                  const eo = elim ? elimOutcome(m, data.ballots, t.ballotsPerRound) : null;
+                  const won = (side: 'p' | 'd') => showResult && (eo ? eo.winner === (side === 'p' ? m.pTeamId : m.dTeamId) : r.trialWinner === side);
+                  return (
+                    <Card key={m.id} onPress={() => router.push(`/match/${m.id}`)}>
+                      <Row style={{ justifyContent: 'space-between' }}>
+                        <Body muted style={{ fontSize: 13 }}>
+                          {m.courtroom} · {fmtTime(m.startsAt)}
+                        </Body>
+                        {organizer ? (
+                          eo?.needsDecision ? <Pill text="Split: you decide" tone="bad" /> : <Pill text={`${ballotsIn}/${t.ballotsPerRound} ballots · ${m.judgeIds.length} judges`} tone={ballotsIn >= t.ballotsPerRound ? 'good' : 'warn'} />
+                        ) : mine ? (
+                          <Pill text="You're judging" tone="accent" />
+                        ) : null}
+                      </Row>
+                      <MatchLine side="p" kind={cs?.kind} name={teamName(data.teams, m.pTeamId)} ballots={showResult && r.winner ? r.pBallots : null} won={won('p')} />
+                      <MatchLine side="d" kind={cs?.kind} name={teamName(data.teams, m.dTeamId)} ballots={showResult && r.winner ? r.dBallots : null} won={won('d')} />
+                    </Card>
+                  );
+                })}
+              {bye && !elim && <Body muted>{`Bye: ${teamName(data.teams, bye)}`}</Body>}
+            </View>
+          );
+        })
       )}
     </>
   );
@@ -354,7 +412,9 @@ function GridTab({ t, matches }: { t: Tournament; matches: Match[] }) {
   const cs = data.cases.find((x) => x.id === t.caseId);
   const teamIds = data.registrations.filter((r) => r.tournamentId === t.id && r.status === 'approved').map((r) => r.teamId);
   if (teamIds.length === 0) return <Empty title="No confirmed teams yet" body="Each team's rounds, sides, and opponents appear here once teams are confirmed and rounds are paired." />;
-  const rounds = Array.from({ length: t.prelimRounds }, (_, i) => i + 1);
+  const paired = new Set(matches.map((m) => m.round));
+  // Every prelim round, and elimination rounds once they're paired.
+  const rounds = Array.from({ length: lastRoundOf(t) }, (_, i) => i + 1).filter((r) => r <= t.prelimRounds || paired.has(r));
   const sorted = [...teamIds].sort((a, b) => teamName(data.teams, a).localeCompare(teamName(data.teams, b)));
   const mineFirst = me ? [...sorted.filter((x) => me.teamIds.includes(x)), ...sorted.filter((x) => !me.teamIds.includes(x))] : sorted;
   return (
@@ -375,17 +435,18 @@ function GridTab({ t, matches }: { t: Tournament; matches: Match[] }) {
               if (!m)
                 return (
                   <Row key={round} style={{ flexWrap: 'nowrap', borderTopWidth: 1, borderTopColor: c.line, paddingTop: 6 }}>
-                    <Mono muted style={{ width: 28 }}>{`R${round}`}</Mono>
-                    <Body muted>{matches.some((x) => x.round === round) ? 'Bye' : 'Not paired yet'}</Body>
+                    <Mono muted style={{ width: 28 }}>{isElimRound(t, round) ? roundName(t, round).slice(0, 1) : `R${round}`}</Mono>
+                    <Body muted>{!paired.has(round) ? 'Not paired yet' : isElimRound(t, round) ? '—' : t.byes?.[String(round)] === tid ? 'Bye (counts as a win)' : 'Not playing'}</Body>
                   </Row>
                 );
               const side = m.pTeamId === tid ? 'p' : 'd';
               const opp = side === 'p' ? m.dTeamId : m.pTeamId;
               const r = resultFor(m.id, data.ballots);
-              const outcome = showResult && r.winner ? (r.winner === 'tie' ? 'T' : r.winner === side ? 'W' : 'L') : null;
+              const eo = isElimRound(t, round) ? elimOutcome(m, data.ballots, t.ballotsPerRound) : null;
+              const outcome = !showResult ? null : eo ? (eo.winner ? (eo.winner === tid ? 'W' : 'L') : null) : r.trialWinner ? (r.trialWinner === 'tie' ? 'T' : r.trialWinner === side ? 'W' : 'L') : null;
               return (
                 <Pressable key={round} onPress={() => router.push(`/match/${m.id}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, borderTopWidth: 1, borderTopColor: c.line, paddingTop: 6 }}>
-                  <Mono muted style={{ width: 28 }}>{`R${round}`}</Mono>
+                  <Mono muted style={{ width: 28 }}>{isElimRound(t, round) ? roundName(t, round).slice(0, 1) : `R${round}`}</Mono>
                   <SideTag side={side} kind={cs?.kind} />
                   <View style={{ flex: 1, minWidth: 0 }}>
                     <Body numberOfLines={1}>vs {teamName(data.teams, opp)}</Body>
@@ -407,8 +468,9 @@ function GridTab({ t, matches }: { t: Tournament; matches: Match[] }) {
 function StandingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
   const { data, me } = useStore();
   if (!data) return null;
-  const s = computeStandings(matches, data.ballots, t.rankBy ?? 'ballots');
-  const scored = matches.filter((m) => data.ballots.some((b) => b.matchId === m.id));
+  const s = prelimStandings(t, matches, data.ballots);
+  const scored = matches.filter((m) => m.round <= t.prelimRounds && data.ballots.some((b) => b.matchId === m.id));
+  const places = elimTeamsOf(t) > 0 && matches.some((m) => isElimRound(t, m.round)) ? finalPlaces(t, matches, data.ballots) : null;
   const lastRound = scored.reduce((a, m) => Math.max(a, m.round), 0);
   const inRound = data.ballots.filter((b) => matches.some((m) => m.id === b.matchId && m.round === lastRound)).length;
   const dueRound = matches.filter((m) => m.round === lastRound).length * t.ballotsPerRound;
@@ -423,6 +485,20 @@ function StandingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
           </Body>
         </Row>
       )}
+      {places && (
+        <Card>
+          <H2>Final places</H2>
+          {places.slice(0, elimTeamsOf(t)).map((p) => (
+            <Row key={p.teamId} style={{ flexWrap: 'nowrap' }}>
+              <Mono muted style={{ width: 32 }}>{ordinal(p.place)}</Mono>
+              <Body style={{ flex: 1, fontWeight: p.place === 1 ? '800' : '500' }} numberOfLines={1}>{teamName(data.teams, p.teamId)}</Body>
+              <Body muted>{FINISH_LABEL[p.finish] ?? ''}</Body>
+            </Row>
+          ))}
+          <Body muted>Teams that didn't break follow in their preliminary order below. Final places are what count toward the ELO ratings.</Body>
+        </Card>
+      )}
+      {places && <Label>Preliminary rounds</Label>}
       {s.length === 0 ? (
         <Empty title="No scores yet" body="Standings fill in as ballots come in." />
       ) : (
@@ -548,7 +624,7 @@ function JudgesTab({ t, matches }: { t: Tournament; matches: Match[] }) {
         return (
           <Card key={round} style={{ paddingVertical: space.md }}>
             <Row style={{ justifyContent: 'space-between', flexWrap: 'nowrap' }}>
-              <Body style={{ fontWeight: '600' }}>Round {round}</Body>
+              <Body style={{ fontWeight: '600' }}>{roundName(t, round)}</Body>
               <Pill text={`${have} of ${need} seats filled`} tone={have >= need ? 'good' : 'warn'} />
             </Row>
             {have < need && !isLocked(t, todayLocal()) && (
@@ -627,6 +703,9 @@ function RulesCard({ rules, custom }: { rules: RuleSet; custom: string }) {
   );
 }
 
+const FINISH_LABEL: Record<string, string> = { winner: 'Champion', finalist: 'Finalist', semifinalist: 'Semifinalist', quarterfinalist: 'Quarterfinalist', octofinalist: 'Octofinalist' };
+const ordinal = (n: number) => `${n}${n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th'}`;
+
 function sheetSummary(scoring: ScoringSetup) {
   const parts = SHEET_PARTS.filter((p) => scoring.parts.includes(p.id)).map((p) => p.label);
   return [...parts, ...scoring.extra].join(', ');
@@ -636,7 +715,9 @@ function sheetSummary(scoring: ScoringSetup) {
 function AskForJudges({ t, confirmed }: { t: Tournament; confirmed: number }) {
   const { data, me, save } = useStore();
   const [open, setOpen] = useState(false);
-  const need = t.prelimRounds * t.ballotsPerRound * Math.ceil(Math.max(2, data?.registrations.filter((r) => r.tournamentId === t.id && r.status === 'approved').length ?? 2) / 2);
+  const teamsIn = Math.max(2, data?.registrations.filter((r) => r.tournamentId === t.id && r.status === 'approved').length ?? 2);
+  // Ballots to cover: every prelim trial, plus one trial fewer than the teams that break (8 teams: 4 + 2 + 1).
+  const need = (t.prelimRounds * Math.ceil(teamsIn / 2) + Math.max(0, elimTeamsOf(t) - 1)) * t.ballotsPerRound;
   const [body, setBody] = useState('');
   const [busy, setBusy] = useState(false);
   const last = data?.bulletins.filter((b) => b.tournamentId === t.id && b.kind === 'judges_needed').sort((a, b) => b.postedAt.localeCompare(a.postedAt))[0];
@@ -649,7 +730,7 @@ function AskForJudges({ t, confirmed }: { t: Tournament; confirmed: number }) {
         </Body>
         {last && <Body muted>{`Last call posted ${fmtDateTime(last.postedAt.slice(0, 16))}.`}</Body>}
         <Button title="Ask for judges" kind="secondary" onPress={() => {
-          setBody(`We need judges for ${t.prelimRounds} rounds, ${fmtRange(t.startDate, t.endDate)}${t.city ? ` in ${t.city}` : ''}. About ${Math.max(0, need - confirmed)} more ballots to cover. Practitioners, judges, and alumni welcome.`);
+          setBody(`We need judges for ${lastRoundOf(t)} rounds, ${fmtRange(t.startDate, t.endDate)}${t.city ? ` in ${t.city}` : ''}. About ${Math.max(0, need - confirmed)} more ballots to cover. Practitioners, judges, and alumni welcome.`);
           setOpen(true);
         }} />
       </Card>

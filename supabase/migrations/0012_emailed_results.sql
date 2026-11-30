@@ -1,4 +1,4 @@
--- Results by email. Run after 0011_admin_levels.sql.
+-- Results by email. Run after 0011_admin_levels.sql. It doesn't overlap 0013-0016, so it can also run after them.
 --
 -- Organizers email results to results@mocktrialcentral.com. Cloudflare hands each email to the website's Worker
 -- (worker/email.ts), which reads the results (text, spreadsheets, PDFs, photos) and files them here as a draft.

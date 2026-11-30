@@ -79,9 +79,22 @@ export function visibleBallots(data: AppData, me: Profile | null): Ballot[] {
     if (!m || !t) return false;
     if (isOrganizer(t, me)) return true;
     if (me && b.judgeId === me.id) return true;
-    if (t.resultsPublished && t.ballotsReturned && me && (me.teamIds.includes(m.pTeamId) || me.teamIds.includes(m.dTeamId))) return true;
+    if (me && (me.teamIds.includes(m.pTeamId) || me.teamIds.includes(m.dTeamId)) && ballotsBack(t, m, data.ballots)) return true;
     return false;
   });
+}
+
+/** True once a trial's teams may read its ballots (mirrors the "read ballots" rule on the server). */
+export function ballotsBack(t: Tournament, m: Match, ballots: Ballot[]): boolean {
+  if (t.resultsPublished && t.ballotsReturned) return true;
+  return released(t, m, ballots);
+}
+
+/** Returned early, by round or automatically. After this the judge can no longer change the ballot. */
+export function released(t: Tournament, m: Match, ballots: Ballot[]): boolean {
+  if (t.ballotRelease === 'round') return m.round <= (t.ballotsReturnedThrough ?? 0);
+  if (t.ballotRelease === 'auto') return ballots.filter((b) => b.matchId === m.id).length >= t.ballotsPerRound;
+  return false;
 }
 
 /** Ballots that count toward public results: those of published competitions (plus everything for its organizer). */
@@ -109,8 +122,11 @@ export function hasConflict(j: JudgeSignup, m: Match, data: AppData): boolean {
 /** Approved judges who are free, available, and conflict-free for this trial. */
 export function eligibleJudges(m: Match, data: AppData): JudgeSignup[] {
   const busy = new Set(data.matches.filter((x) => x.tournamentId === m.tournamentId && x.round === m.round && x.id !== m.id).flatMap((x) => x.judgeIds));
+  const prelims = data.tournaments.find((t) => t.id === m.tournamentId)?.prelimRounds ?? Infinity;
+  // Someone who volunteered before elimination rounds were added never saw them offered: count them as free for those.
+  const available = (j: JudgeSignup) => j.rounds.includes(m.round) || (m.round > prelims && !j.rounds.some((r) => r > prelims));
   return data.judgeSignups.filter(
-    (j) => j.tournamentId === m.tournamentId && j.status === 'approved' && j.rounds.includes(m.round) && !busy.has(j.userId) && !m.judgeIds.includes(j.userId) && !hasConflict(j, m, data),
+    (j) => j.tournamentId === m.tournamentId && j.status === 'approved' && available(j) && !busy.has(j.userId) && !m.judgeIds.includes(j.userId) && !hasConflict(j, m, data),
   );
 }
 

@@ -1,5 +1,6 @@
 // Student, coach and school stats from rosters and individual awards.
 // Only competitions with published results count, so nothing leaks before the organizer is ready.
+import { placedStandings } from './elims';
 import { computeStandings, resultFor } from './scoring';
 import { ordinal } from './history';
 import { AWARD_KINDS, type AppData, type Award, type AwardKind, type ClassYear, type Match, type RosterEntry, type Tournament, type TrialRole } from './types';
@@ -27,7 +28,7 @@ export function publishedMatches(data: AppData): PlayedMatch[] {
     const t = published.get(m.tournamentId);
     if (!t) continue;
     const r = resultFor(m.id, data.ballots);
-    if (r.winner) out.push({ m, t, winner: r.winner });
+    if (r.trialWinner) out.push({ m, t, winner: r.trialWinner });
   }
   return out;
 }
@@ -105,7 +106,7 @@ export function peopleStats(data: AppData): Map<string, PersonStats> {
   const standingsOf = (t: Tournament) => {
     let s = tables.get(t.id);
     if (!s) {
-      s = computeStandings(data.matches.filter((m) => m.tournamentId === t.id), data.ballots, t.rankBy ?? 'ballots');
+      s = placedStandings(t, data.matches, data.ballots);
       tables.set(t.id, s);
     }
     return s;
@@ -250,7 +251,7 @@ export function schoolRecords(data: AppData): SchoolRecord[] {
     }
   }
   for (const t of data.tournaments.filter((x) => x.resultsPublished)) {
-    const table = computeStandings(data.matches.filter((m) => m.tournamentId === t.id), data.ballots, t.rankBy ?? 'ballots');
+    const table = placedStandings(t, data.matches, data.ballots);
     const seen = new Set<string>();
     for (const s of table.filter((x) => x.rank <= 3)) {
       const prog = programOf.get(s.teamId);

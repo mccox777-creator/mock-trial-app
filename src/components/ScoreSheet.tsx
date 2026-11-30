@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as ImagePicker from 'expo-image-picker';
 import type { BallotReading } from '../lib/backend';
 import { Text, TextInput, View } from 'react-native';
@@ -25,6 +26,7 @@ export function BallotForm({
   onSubmit,
   onCancel,
   onScan,
+  draftKey,
 }: {
   title: string;
   witnesses: number;
@@ -38,6 +40,8 @@ export function BallotForm({
   onCancel?: () => void;
   /** Organizer only: read a photographed paper ballot into the form. */
   onScan?: (imageBase64: string, mediaType: string, lines: string[]) => Promise<BallotReading>;
+  /** Keep unsent scores on this device under this key, so a closed app or a dead battery doesn't lose them. */
+  draftKey?: string;
 }) {
   const c = useTheme();
   const lines = sheetLines(witnesses, scoring);
@@ -58,6 +62,39 @@ export function BallotForm({
   const [busy, setBusy] = useState(false);
   const [scan, setScan] = useState<{ state: 'idle' | 'reading' | 'done'; notes: string[] }>({ state: 'idle', notes: [] });
   const [flagged, setFlagged] = useState<Set<string>>(new Set());
+  const [restored, setRestored] = useState(false);
+  const draftReady = useRef(!draftKey);
+
+  // Bring back a ballot this judge started on this device but didn't submit.
+  useEffect(() => {
+    if (!draftKey) return;
+    AsyncStorage.getItem(`mocktrial.draft.${draftKey}`)
+      .then((raw) => {
+        const x = raw ? (JSON.parse(raw) as { p: string[]; d: string[]; pc: string[]; dc: string[]; overall: string; savedAt: string }) : null;
+        if (x && x.p?.length === lines.length && (!initial || x.savedAt > (initial.enteredAt ?? ''))) {
+          setMode('lines');
+          setP(x.p);
+          setD(x.d);
+          setPc(x.pc ?? lines.map(() => ''));
+          setDc(x.dc ?? lines.map(() => ''));
+          setOverall(x.overall ?? '');
+          setRestored(true);
+        }
+      })
+      .catch(() => {})
+      .finally(() => {
+        draftReady.current = true;
+      });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [draftKey]);
+  useEffect(() => {
+    if (!draftKey || !draftReady.current || mode !== 'lines') return;
+    if (![...p, ...d].some((x) => x.trim()) && !overall.trim()) return;
+    const t = setTimeout(() => {
+      AsyncStorage.setItem(`mocktrial.draft.${draftKey}`, JSON.stringify({ p, d, pc, dc, overall, savedAt: new Date().toISOString().slice(0, 16) })).catch(() => {});
+    }, 400);
+    return () => clearTimeout(t);
+  }, [draftKey, mode, p, d, pc, dc, overall]);
 
   async function scanBallot(fromCamera: boolean) {
     if (!onScan) return;
@@ -142,8 +179,10 @@ export function BallotForm({
     setBusy(true);
     try {
       await onSubmit(out);
+      if (draftKey) AsyncStorage.removeItem(`mocktrial.draft.${draftKey}`).catch(() => {});
     } catch (e) {
-      setErr(e instanceof Error ? e.message : 'Could not save the ballot.');
+      const offline = e instanceof Error && /fetch|network/i.test(e.message);
+      setErr(offline ? 'No connection, so the ballot wasn\'t sent. Your scores are saved on this phone. Submit again when you\'re back online.' : e instanceof Error ? e.message : 'Could not save the ballot.');
     }
     setBusy(false);
   }
@@ -153,6 +192,7 @@ export function BallotForm({
   return (
     <Card>
       <H2>{title}</H2>
+      {restored && <Body muted>Picked up where you left off on this phone. Nothing has been sent yet.</Body>}
       {askJudgeName && <Field label="Judge or ballot label" value={judge} onChangeText={setJudge} placeholder="Ballot 1, or the judge's name" />}
       {onScan && (
         <View style={{ gap: space.sm }}>

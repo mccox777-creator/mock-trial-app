@@ -1,8 +1,9 @@
+import { placedStandings } from '../../lib/elims';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import { View } from 'react-native';
 import { Body, Card, Empty, H1, H2, Label, Loading, Mono, Pill, Row, Screen } from '../../components/ui';
 import { useStore } from '../../lib/store';
-import { computeStandings } from '../../lib/scoring';
+import { TeamMembers } from '../../components/TeamMembers';
 import { ballotsText, fmtRange, signed } from '../../lib/format';
 import { seasonOf } from '../../lib/judging';
 import { space } from '../../lib/theme';
@@ -20,7 +21,7 @@ export default function TeamScreen() {
     .filter((t) => t.resultsPublished && data.matches.some((m) => m.tournamentId === t.id && (m.pTeamId === id || m.dTeamId === id)))
     .sort((a, b) => b.startDate.localeCompare(a.startDate))
     .map((t) => {
-      const table = computeStandings(data.matches.filter((m) => m.tournamentId === t.id), data.ballots, t.rankBy ?? 'ballots');
+      const table = placedStandings(t, data.matches, data.ballots);
       return { t, row: table.find((s) => s.teamId === id), of: table.length };
     });
   const totals = events.reduce((a, e) => ({ w: a.w + (e.row?.wins ?? 0), l: a.l + (e.row?.losses ?? 0) }), { w: 0, l: 0 });
@@ -35,6 +36,7 @@ export default function TeamScreen() {
         <Pill text={`${events.length} event${events.length === 1 ? '' : 's'}`} />
         <Pill text={`${totals.w}-${totals.l} all time`} tone="accent" />
       </Row>
+      <TeamMembers team={team} />
       {events.length === 0 && <Empty title="No published results yet" body="Events show up here once their organizers publish results." />}
       {seasons.map((season) => (
         <View key={season} style={{ gap: space.sm }}>

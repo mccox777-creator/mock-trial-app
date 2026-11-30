@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { lastRound, roundName } from '../../lib/elims';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 import { Body, Button, Card, Field, H2, Label, Loading, Row, Screen, Segmented } from '../../components/ui';
@@ -16,7 +17,7 @@ export default function JudgeSignupScreen() {
   const [name, setName] = useState(me?.name ?? '');
   const [email, setEmail] = useState(me?.email ?? '');
   const [background, setBackground] = useState<JudgeBackground>('attorney');
-  const [rounds, setRounds] = useState<number[]>(() => Array.from({ length: t?.prelimRounds ?? 4 }, (_, i) => i + 1));
+  const [rounds, setRounds] = useState<number[]>(() => Array.from({ length: t ? lastRound(t) : 4 }, (_, i) => i + 1));
   const [conflicts, setConflicts] = useState('');
   const [err, setErr] = useState<string | null>(null);
 
@@ -52,17 +53,17 @@ export default function JudgeSignupScreen() {
       <View style={{ gap: 6 }}>
         <Label>Rounds you can judge</Label>
         <Row>
-          {Array.from({ length: t.prelimRounds }, (_, i) => i + 1).map((r) => {
+          {Array.from({ length: lastRound(t) }, (_, i) => i + 1).map((r) => {
             const on = rounds.includes(r);
             return (
               <Pressable
                 key={r}
                 accessibilityRole="checkbox"
                 accessibilityState={{ checked: on }}
-                onPress={() => setRounds((x) => (on ? x.filter((y) => y !== r) : [...x, r].sort()))}
+                onPress={() => setRounds((x) => (on ? x.filter((y) => y !== r) : [...x, r].sort((a, b) => a - b)))}
                 style={{ paddingHorizontal: 16, paddingVertical: 10, borderRadius: radius.md, borderWidth: on ? 2 : 1, borderColor: on ? c.accent : c.line, backgroundColor: c.surface }}
               >
-                <Text style={{ color: on ? c.accent : c.ink, fontWeight: '700' }}>Round {r}</Text>
+                <Text style={{ color: on ? c.accent : c.ink, fontWeight: '700' }}>{roundName(t, r)}</Text>
               </Pressable>
             );
           })}

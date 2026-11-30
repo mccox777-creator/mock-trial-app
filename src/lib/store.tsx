@@ -6,7 +6,7 @@ import type { AppData, Level, PastEvent, Profile, Tournament } from './types';
 import { DEMO_USERS } from './sampleData';
 import { closedCompetitionEvents } from './closedCompetitions';
 import { schoolOfTeam } from './history';
-import { todayLocal } from './format';
+import { nowLocal, todayLocal } from './format';
 
 interface StoreValue {
   backend: Backend;
@@ -18,12 +18,19 @@ interface StoreValue {
   save: <K extends TableName>(table: K, row: AppData[K][number]) => Promise<void>;
   remove: (table: TableName, id: string) => Promise<void>;
   refresh: () => Promise<void>;
+  /** When data last arrived from the server (local time), for the offline notice. */
+  loadedAt: string | null;
   refreshUser: () => Promise<void>;
   canManage: (t: Tournament | undefined) => boolean;
   switchDemoUser?: (who: keyof typeof DEMO_USERS | null) => Promise<void>;
 }
 
 const Ctx = createContext<StoreValue | null>(null);
+
+const EMPTY_DATA: AppData = {
+  programs: [], teams: [], tournaments: [], registrations: [], judgeSignups: [], matches: [], ballots: [],
+  cases: [], caseFiles: [], bulletins: [], recordings: [], messages: [], rosterEntries: [], awards: [],
+};
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
   const backend = useRef(createBackend()).current;
@@ -34,23 +41,55 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   // A signed-in account sees only its own circuit; visitors who aren't signed in can look around.
   const level = me?.level ?? picked;
 
-  const refresh = useCallback(async () => {
+  const [loadedAt, setLoadedAt] = useState<string | null>(null);
+  const fullyLoaded = useRef(false);
+  const merge = useCallback((part: Partial<AppData>, whole: boolean) => {
+    if (whole) fullyLoaded.current = true;
+    setData((prev) => ({ ...(prev ?? EMPTY_DATA), ...part }) as AppData);
+    setLoadedAt(nowLocal());
+    setError(null);
+  }, []);
+
+  /** Everything, or just the tables that changed. On a failure the data already on screen stays. */
+  const refresh = useCallback(async (tables?: TableName[]) => {
     try {
-      setData({ ...(await backend.load()) });
-      setError(null);
+      // Until one full load has worked, any update loads everything.
+      const only = fullyLoaded.current ? tables : undefined;
+      merge(await backend.load(only), !only);
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Could not load data.');
+      setError(e instanceof Error && !/fetch|network/i.test(e.message) ? e.message : 'No connection');
     }
-  }, [backend]);
+  }, [backend, merge]);
 
   const refreshUser = useCallback(async () => {
     setMe(await backend.currentUser());
   }, [backend]);
 
   useEffect(() => {
+    // Open with what this device loaded last time, then catch up.
+    backend.cached?.().then((snap) => snap && setData((prev) => prev ?? snap), () => {});
     refresh();
     refreshUser();
-    const stop = backend.subscribe(refresh);
+    // Changes arrive one row at a time, often in bursts (a round of ballots). Gather them for a moment and
+    // reload only the tables that changed, instead of everything for every row.
+    const pending = new Set<TableName>();
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    let whole = false;
+    const stop = backend.subscribe((table) => {
+      if (table === 'team_members') {
+        refreshUser();
+        return;
+      }
+      if (table) pending.add(table);
+      else whole = true;
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(() => {
+        const tables = whole ? undefined : [...pending];
+        pending.clear();
+        whole = false;
+        refresh(tables);
+      }, 700);
+    });
     // A phone pauses the live connection while the app is in the background, so catch up on anything
     // changed elsewhere (the website or another phone) as soon as the app is opened again.
     const sub = AppState.addEventListener('change', (state) => {
@@ -60,6 +99,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       }
     });
     return () => {
+      if (timer) clearTimeout(timer);
       stop();
       sub.remove();
     };
@@ -80,13 +120,14 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       setLevel,
       save: async (table, row) => {
         await backend.upsert(table, row);
-        await refresh();
+        await refresh([table]);
       },
       remove: async (table, id) => {
         await backend.remove(table, id);
-        await refresh();
+        await refresh([table]);
       },
-      refresh,
+      refresh: () => refresh(),
+      loadedAt,
       refreshUser,
       canManage: (t) => !!t && !!me && t.directorIds.includes(me.id),
       switchDemoUser: backend.switchDemoUser
@@ -96,7 +137,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
           }
         : undefined,
     }),
-    [backend, data, error, me, level, refresh, refreshUser],
+    [backend, data, error, me, level, refresh, refreshUser, loadedAt],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

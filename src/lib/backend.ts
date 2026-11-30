@@ -2,9 +2,18 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import 'react-native-url-polyfill/auto';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { sessionStorage } from './secureStorage';
-import type { AdminMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
+import type { AdminMember, TeamMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
 import { Platform } from 'react-native';
 import { sampleData, DEMO_USERS } from './sampleData';
+
+// Supabase hands back plain error objects, not Error instances, so screens that show `e.message` for an Error fell
+// back to "check your connection" and hid the database's own reason (for example "Dates cannot change once the
+// competition is over"). Network failures still read as connection problems.
+function asError(e: { message?: string } | Error): Error {
+  if (e instanceof Error) return e;
+  const msg = e?.message ?? '';
+  return new Error(!msg || /fetch|network/i.test(msg) ? 'No connection. Check your connection and try again.' : msg);
+}
 
 /** The circuit record that ships with the app: read only when someone opens the history. */
 function bundledHistory(level: Level): PastEvent[] {
@@ -66,11 +75,14 @@ export interface BallotReading {
 /** Storage-agnostic backend. The app talks only to this interface. */
 export interface Backend {
   kind: 'demo' | 'supabase';
-  load(): Promise<AppData>;
+  /** Everything this person may see, or (with `tables`) just those tables, for a quick update after a change. */
+  load(tables?: TableName[]): Promise<Partial<AppData>>;
+  /** The last data loaded on this device for this account, for opening without a connection. */
+  cached?(): Promise<AppData | null>;
   upsert<K extends TableName>(table: K, row: AppData[K][number]): Promise<void>;
   remove(table: TableName, id: string): Promise<void>;
-  /** Calls back when another device changes data. Returns an unsubscribe. */
-  subscribe(onChange: () => void): () => void;
+  /** Calls back with the changed table when another device changes data. Returns an unsubscribe. */
+  subscribe(onChange: (table: TableName | 'team_members' | null) => void): () => void;
   currentUser(): Promise<Profile | null>;
   signIn(email: string): Promise<{ needsCode: boolean }>;
   verifyCode?(email: string, code: string): Promise<void>;
@@ -101,6 +113,14 @@ export interface Backend {
   requestOrganizer(r: { name: string; school: string; role: string; note: string }): Promise<void>;
   /** Choose this account's circuit. Allowed once; after that only a site admin can change it. */
   setMyLevel(level: Level): Promise<void>;
+  /** The name others see on chat posts and admin lists. */
+  setMyName(name: string): Promise<void>;
+  /** A team's members (and, for its coaches, emails and waiting invitations). */
+  teamRoster(teamId: string): Promise<TeamMember[]>;
+  /** Coach only: add someone by email. 'invited' when they have no account yet; they join on first sign-in. */
+  addTeamMember(teamId: string, email: string, role: TeamMember['role']): Promise<'added' | 'invited'>;
+  /** Coach removes a member, or a member leaves. A team always keeps one coach. */
+  removeTeamMember(teamId: string, who: { userId: string | null; email: string | null }): Promise<void>;
   /** Flag something to the platform admins. */
   report(kind: ReportKind, targetId: string, reason: ReportReason, details: string): Promise<void>;
   /** Platform admins only; the database refuses everyone else. */
@@ -190,31 +210,33 @@ const DEMO_ADMIN: Backend['admin'] = {
 
 function demoBackend(): Backend {
   let cache: AppData | null = null;
-  const listeners = new Set<() => void>();
+  const demoMembers = new Map<string, TeamMember[]>();
+  const listeners = new Set<(table: TableName | null) => void>();
   const save = async () => {
     try {
       await AsyncStorage.setItem(DEMO_KEY, JSON.stringify(cache));
     } catch {}
-    listeners.forEach((l) => l());
+    listeners.forEach((l) => l(null));
   };
+  async function loadAll(): Promise<AppData> {
+    if (!cache) {
+      try {
+        const raw = await AsyncStorage.getItem(DEMO_KEY);
+        cache = raw ? { ...EMPTY, ...JSON.parse(raw) } : JSON.parse(JSON.stringify(sampleData)) as AppData;
+      } catch {
+        cache = JSON.parse(JSON.stringify(sampleData)) as AppData;
+      }
+    }
+    return cache!;
+  }
   return {
     kind: 'demo',
     async loadHistory(level) {
       return bundledHistory(level);
     },
-    async load() {
-      if (!cache) {
-        try {
-          const raw = await AsyncStorage.getItem(DEMO_KEY);
-          cache = raw ? { ...EMPTY, ...JSON.parse(raw) } : JSON.parse(JSON.stringify(sampleData)) as AppData;
-        } catch {
-          cache = JSON.parse(JSON.stringify(sampleData)) as AppData;
-        }
-      }
-      return cache!;
-    },
+    load: loadAll,
     async upsert(table, row) {
-      const data = await this.load();
+      const data = await loadAll();
       const list = data[table] as { id: string }[];
       const i = list.findIndex((r) => r.id === (row as { id: string }).id);
       const next = i === -1 ? [...list, row] : list.map((r, j) => (j === i ? row : r));
@@ -222,7 +244,7 @@ function demoBackend(): Backend {
       await save();
     },
     async remove(table, id) {
-      const data = await this.load();
+      const data = await loadAll();
       cache = { ...data, [table]: (data[table] as { id: string }[]).filter((r) => r.id !== id) };
       await save();
     },
@@ -287,8 +309,24 @@ function demoBackend(): Backend {
       cache = JSON.parse(JSON.stringify(sampleData)) as AppData;
       await save();
     },
+    async teamRoster(teamId) {
+      const me = await this.currentUser();
+      return [
+        { userId: me?.id ?? 'demo-coach', name: me?.name ?? 'Demo Coach', email: me?.email ?? null, role: 'coach', pending: false },
+        ...(demoMembers.get(teamId) ?? []),
+      ];
+    },
+    async addTeamMember(teamId, email, role) {
+      const list = demoMembers.get(teamId) ?? [];
+      demoMembers.set(teamId, [...list.filter((m) => m.email !== email.trim().toLowerCase()), { userId: null, name: email.trim().toLowerCase(), email: email.trim().toLowerCase(), role, pending: true }]);
+      return 'invited';
+    },
+    async removeTeamMember(teamId, who) {
+      demoMembers.set(teamId, (demoMembers.get(teamId) ?? []).filter((m) => m.email !== who.email));
+    },
     async requestOrganizer() {},
     async setMyLevel() {},
+    async setMyName() {},
     async report() {},
     admin: DEMO_ADMIN,
   };
@@ -308,36 +346,90 @@ const toCamel = (s: string) => s.replace(/_([a-z])/g, (_, c: string) => c.toUppe
 const mapKeys = (o: Record<string, unknown>, f: (k: string) => string) =>
   Object.fromEntries(Object.entries(o).map(([k, v]) => [f(k), v]));
 
+const SNAPSHOT_KEY = 'mocktrial.snapshot.v1';
+const ME_KEY = 'mocktrial.me.v1';
+
 function supabaseBackend(url: string, anonKey: string): Backend {
   const sb: SupabaseClient = createClient(url, anonKey, {
     auth: { storage: sessionStorage, autoRefreshToken: true, persistSession: true, detectSessionInUrl: false },
   });
+  // Keep the last full load on the device, so the app opens with the day's pairings even without a connection.
+  let snapTimer: ReturnType<typeof setTimeout> | null = null;
+  const saveSnapshot = (data: AppData) => {
+    if (snapTimer) clearTimeout(snapTimer);
+    snapTimer = setTimeout(async () => {
+      try {
+        const { data: s } = await sb.auth.getSession();
+        await AsyncStorage.setItem(SNAPSHOT_KEY, JSON.stringify({ user: s.session?.user.id ?? null, data }));
+      } catch {
+        // storage full or unavailable: the app still works online
+      }
+    }, 2000);
+  };
+  const forget = async () => {
+    try {
+      await AsyncStorage.multiRemove([SNAPSHOT_KEY, ME_KEY]);
+    } catch {}
+  };
   return {
     kind: 'supabase',
-    async load() {
-      const entries = await Promise.all(
-        (Object.keys(TABLES) as TableName[]).map(async (k) => {
-          const { data, error } = await sb.from(TABLES[k]).select('*');
-          if (error) throw error;
-          return [k, (data ?? []).map((r) => mapKeys(r, toCamel))] as const;
-        }),
-      );
-      const data = Object.fromEntries(entries) as unknown as AppData;
-      // Public standings: ballots you can't read in full still count, as totals only, once results are published.
-      const { data: pub } = await sb.from('published_results').select('*');
-      const have = new Set(data.ballots.map((b) => b.id));
-      for (const r of pub ?? []) {
-        if (have.has(r.id)) continue;
-        data.ballots.push({ id: r.id, matchId: r.match_id, judge: 'Ballot', judgeId: null, source: 'paper', sheet: null, comments: null, pScore: Number(r.p_score), dScore: Number(r.d_score), enteredBy: '', enteredAt: '' });
+    async load(tables) {
+      // Publishing changes which ballots a person can read, so a change to competitions reloads ballots too.
+      const want = new Set<TableName>(tables ?? (Object.keys(TABLES) as TableName[]));
+      if (want.has('tournaments')) want.add('ballots');
+      const all = async (name: string) => {
+        const rows: Record<string, unknown>[] = [];
+        // Page through: Supabase returns at most 1,000 rows per request.
+        for (let from = 0; ; from += 1000) {
+          const { data, error } = await sb.from(name).select('*').range(from, from + 999);
+          if (error) throw asError(error);
+          rows.push(...(data ?? []));
+          if (!data || data.length < 1000) return rows;
+        }
+      };
+      const entries = await Promise.all([...want].map(async (k) => [k, (await all(TABLES[k])).map((r) => mapKeys(r, toCamel))] as const));
+      const data = Object.fromEntries(entries) as unknown as Partial<AppData>;
+      if (data.ballots) {
+        // Public standings: ballots you can't read in full still count, as totals only, once results are published.
+        const pub = await all('published_results');
+        const have = new Set(data.ballots.map((b) => b.id));
+        for (const r of pub) {
+          if (have.has(r.id as string)) continue;
+          data.ballots.push({ id: r.id as string, matchId: r.match_id as string, judge: 'Ballot', judgeId: null, source: 'paper', sheet: null, comments: null, pScore: Number(r.p_score), dScore: Number(r.d_score), enteredBy: '', enteredAt: '' });
+        }
       }
+      if (data.registrations) {
+        // Confirmed teams are public, but row rules show each registration only to its submitter and the organizer.
+        // Without this, everyone else saw "Teams 0" and "0 of 16 slots filled".
+        const have = new Set(data.registrations.map((r) => `${r.tournamentId}|${r.teamId}`));
+        for (const r of await all('confirmed_teams')) {
+          const key = `${r.tournament_id}|${r.team_id}`;
+          if (have.has(key)) continue;
+          have.add(key);
+          data.registrations.push({ id: `confirmed-${key}`, tournamentId: r.tournament_id as string, teamId: r.team_id as string, status: 'approved', contactName: '', contactEmail: '', submittedBy: '', createdAt: '' });
+        }
+      }
+      if (!tables) saveSnapshot(data as AppData);
       return data;
+    },
+    async cached() {
+      try {
+        const { data: s } = await sb.auth.getSession();
+        const raw = await AsyncStorage.getItem(SNAPSHOT_KEY);
+        if (!raw) return null;
+        const snap = JSON.parse(raw) as { user: string | null; data: AppData };
+        // Never show one account's private data (ballots, contacts) to another account on a shared device.
+        return snap.user === (s.session?.user.id ?? null) ? { ...EMPTY, ...snap.data } : null;
+      } catch {
+        return null;
+      }
     },
     async loadHistory(level) {
       const out: PastEvent[] = [];
       // Page through: a season list runs to several hundred rows.
       for (let from = 0; ; from += 1000) {
         const { data, error } = await sb.from('past_events').select('*').eq('level', level).order('ord', { ascending: true }).range(from, from + 999);
-        if (error) throw error;
+        if (error) throw asError(error);
         out.push(...(data ?? []).map((r) => mapKeys(r, toCamel) as unknown as PastEvent));
         if (!data || data.length < 1000) break;
       }
@@ -347,26 +439,50 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       return [...(await latestHistory(level)).filter((e) => !have.has(e.id)), ...out];
     },
     async upsert(table, row) {
-      const { error } = await sb.from(TABLES[table]).upsert(mapKeys(row as unknown as Record<string, unknown>, toSnake));
-      if (error) throw error;
+      // Update first, insert only when the row is new. A Postgres upsert also checks the table's INSERT rule on rows
+      // that already exist, so an organizer confirming a coach's registration (or a judge's sign-up) was refused
+      // even though the UPDATE rule allows it.
+      const rec = mapKeys(row as unknown as Record<string, unknown>, toSnake);
+      const upd = await sb.from(TABLES[table]).update(rec).eq('id', rec.id as string).select('id');
+      if (upd.error) throw asError(upd.error);
+      if (upd.data && upd.data.length > 0) return;
+      const { error } = await sb.from(TABLES[table]).insert(rec);
+      if (error) throw asError(error.code === '23505' ? { message: "You can't change this." } : error);
     },
     async remove(table, id) {
       const { error } = await sb.from(TABLES[table]).delete().eq('id', id);
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     subscribe(fn) {
+      const byName = new Map(Object.entries(TABLES).map(([k, v]) => [v, k as TableName]));
       const ch = sb
         .channel('mocktrial-changes')
-        .on('postgres_changes', { event: '*', schema: 'public' }, () => fn())
+        .on('postgres_changes', { event: '*', schema: 'public' }, (p: { table: string }) => {
+          if (p.table === 'team_members') fn('team_members');
+          else if (byName.has(p.table)) fn(byName.get(p.table)!);
+        })
         .subscribe();
       return () => {
         sb.removeChannel(ch);
       };
     },
     async currentUser() {
-      const { data } = await sb.auth.getUser();
+      const { data, error: authError } = await sb.auth.getUser();
+      if (authError && !(authError.status && authError.status < 500)) {
+        // No connection: keep the signed-in person from last time instead of signing them out.
+        const { data: s } = await sb.auth.getSession();
+        if (!s.session) return null;
+        try {
+          const raw = await AsyncStorage.getItem(ME_KEY);
+          const saved = raw ? (JSON.parse(raw) as Profile) : null;
+          if (saved?.id === s.session.user.id) return saved;
+        } catch {}
+        return { id: s.session.user.id, email: s.session.user.email ?? '', name: s.session.user.email ?? 'Member', teamIds: [], coachOf: [], isAdmin: false, organizer: 'none', level: null };
+      }
       const u = data.user;
       if (!u) return null;
+      // Join any team whose coach invited this email before the account existed.
+      await sb.rpc('claim_team_invites').then(() => undefined, () => undefined);
       const { data: prof } = await sb.from('profiles').select('*').eq('id', u.id).maybeSingle();
       const [{ data: mine }, { data: req }, { data: admin }] = await Promise.all([
         sb.from('team_members').select('team_id, role').eq('user_id', u.id),
@@ -374,7 +490,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         sb.rpc('is_admin'),
       ]);
       const { data: adminLevel } = admin === true ? await sb.rpc('my_admin_level') : { data: null };
-      return {
+      const me: Profile = {
         id: u.id,
         email: u.email ?? '',
         name: (prof?.name as string) || u.email || 'Member',
@@ -386,26 +502,30 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         organizer: (req?.status as Profile['organizer']) ?? 'none',
         level: (prof?.level as Level | null) ?? null,
       };
+      AsyncStorage.setItem(ME_KEY, JSON.stringify(me)).catch(() => {});
+      return me;
     },
     async signIn(email) {
       const { error } = await sb.auth.signInWithOtp({ email });
-      if (error) throw error;
+      if (error) throw asError(error);
       return { needsCode: true };
     },
     async verifyCode(email, code) {
       const { error } = await sb.auth.verifyOtp({ email, token: code, type: 'email' });
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async signInWithPassword(email, password) {
       const { error } = await sb.auth.signInWithPassword({ email, password });
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async signOut() {
+      await forget();
       await sb.auth.signOut();
     },
     async deleteAccount() {
       const { error } = await sb.rpc('delete_my_account');
-      if (error) throw error;
+      if (error) throw asError(error);
+      await forget();
       await sb.auth.signOut({ scope: 'local' });
     },
     async getPrefs() {
@@ -416,7 +536,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       const { data: u } = await sb.auth.getUser();
       if (!u.user) throw new Error('Sign in first.');
       const { error } = await sb.from('notification_prefs').upsert({ ...mapKeys(p as unknown as Record<string, unknown>, toSnake), user_id: u.user.id, updated_at: new Date().toISOString() });
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async registerPushToken(token, platform) {
       const { data: u } = await sb.auth.getUser();
@@ -432,7 +552,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
     },
     async readBallot(matchId, imageBase64, mediaType, lines) {
       const { data, error } = await sb.functions.invoke('read-ballot', { body: { matchId, imageBase64, mediaType, lines } });
-      if (error) throw error;
+      if (error) throw asError(error);
       if (data?.error) throw new Error(data.error);
       return data as BallotReading;
     },
@@ -442,14 +562,20 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       // upload there, and lets nobody else download until the release time.
       const path = `${caseId}/${Date.now().toString(36)}${Math.random().toString(36).slice(2, 10)}-${name.replace(/[^A-Za-z0-9._-]/g, '_').slice(-80)}`;
       const { error } = await sb.storage.from('case-files').upload(path, body, { contentType: mimeType });
-      if (error) throw error;
+      if (error) throw asError(error);
       return `storage:case-files/${path}`;
+    },
+    async setMyName(name) {
+      const { data } = await sb.auth.getUser();
+      if (!data.user) throw new Error('Sign in first.');
+      const { error } = await sb.from('profiles').update({ name: name.trim().slice(0, 80) }).eq('id', data.user.id);
+      if (error) throw asError(error);
     },
     async setMyLevel(level) {
       const { data } = await sb.auth.getUser();
       if (!data.user) throw new Error('Sign in first.');
       const { error } = await sb.from('profiles').update({ level }).eq('id', data.user.id);
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async requestOrganizer(r) {
       const { data: u } = await sb.auth.getUser();
@@ -457,43 +583,59 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       const row = { user_id: u.user.id, name: r.name.trim(), school: r.school.trim(), role: r.role.trim(), note: r.note.trim(), status: 'pending' };
       const { data: had } = await sb.from('organizer_requests').select('status').eq('user_id', u.user.id).maybeSingle();
       const { error } = had ? await sb.from('organizer_requests').update(row).eq('user_id', u.user.id) : await sb.from('organizer_requests').insert(row);
-      if (error) throw error;
+      if (error) throw asError(error);
+    },
+    async teamRoster(teamId) {
+      const { data, error } = await sb.rpc('team_roster', { p_team: teamId });
+      if (error) throw new Error(error.message);
+      return ((data ?? []) as Record<string, unknown>[]).map((r) => mapKeys(r, toCamel) as unknown as TeamMember);
+    },
+    async addTeamMember(teamId, email, role) {
+      const { data, error } = await sb.rpc('add_team_member', { p_team: teamId, p_email: email.trim(), p_role: role });
+      if (error) throw new Error(error.message);
+      return data === 'added' ? 'added' : 'invited';
+    },
+    async removeTeamMember(teamId, who) {
+      const { error } = who.userId
+        ? await sb.from('team_members').delete().eq('team_id', teamId).eq('user_id', who.userId)
+        : await sb.from('team_invites').delete().eq('team_id', teamId).eq('email', who.email ?? '');
+      if (error) throw new Error(error.message);
     },
     async report(kind, targetId, reason, details) {
       const { error } = await sb.from('reports').insert({ kind, target_id: targetId, reason, details: details.trim() });
       if (error && error.code === '23505') throw new Error('You have already reported this. The admins will look at it.');
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     admin: {
       async organizerRequests() {
         const { data, error } = await sb.from('organizer_requests').select('*').order('requested_at', { ascending: false });
-        if (error) throw error;
+        if (error) throw asError(error);
         return (data ?? []).map((r) => mapKeys(r, toCamel) as unknown as OrganizerRequest);
       },
       async decideOrganizer(userId, status) {
         const { error } = await sb.from('organizer_requests').update({ status }).eq('user_id', userId);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async reports() {
         const { data, error } = await sb.from('reports').select('id, kind, target_id, reason, details, status, created_at').order('created_at', { ascending: false }).limit(200);
-        if (error) throw error;
+        if (error) throw asError(error);
         return (data ?? []).map((r) => mapKeys(r, toCamel) as unknown as Report);
       },
       async resolveReport(id, status) {
         const { error } = await sb.from('reports').update({ status }).eq('id', id);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async setListing(tournamentId, patch) {
         const { error } = await sb.from('tournaments').update(patch).eq('id', tournamentId);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async removePost(kind, id) {
         const { error } = await sb.from(kind === 'bulletin' ? 'bulletins' : 'messages').delete().eq('id', id);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async admins() {
         const { data, error } = await sb.rpc('list_admins');
-        if (error) throw error;
+        if (error) throw asError(error);
         return ((data ?? []) as Record<string, unknown>[]).map((r) => mapKeys(r, toCamel) as unknown as AdminMember);
       },
       async addAdmin(email) {

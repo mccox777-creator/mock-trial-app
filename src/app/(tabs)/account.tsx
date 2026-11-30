@@ -1,4 +1,5 @@
 import { LEVELS } from '../../lib/types';
+import { roundName } from '../../lib/elims';
 import { useState } from 'react';
 import { Text } from 'react-native';
 import { router } from 'expo-router';
@@ -88,7 +89,7 @@ export default function AccountScreen() {
             return (
               <Card key={m.id} onPress={() => router.push(`/match/${m.id}`)}>
                 <H2>
-                  {t?.name} · Round {m.round}
+                  {t?.name} · {t ? roundName(t, m.round) : `Round ${m.round}`}
                 </H2>
                 <Body muted>
                   {m.courtroom} · {fmtDateTime(m.startsAt)}
@@ -114,9 +115,10 @@ export default function AccountScreen() {
 
           {myTeams.length > 0 && <Label>Your teams</Label>}
           {myTeams.map((t) => (
-            <Card key={t.id}>
+            <Card key={t.id} onPress={() => router.push(`/team/${t.id}`)}>
               <H2>{t.name}</H2>
               <Body muted>{data.programs.find((p) => p.id === t.programId)?.name}</Body>
+              {me.coachOf?.includes(t.id) && <Body muted>Coach · tap to add students and coaches</Body>}
             </Card>
           ))}
 
@@ -248,7 +250,7 @@ function SignIn() {
   return (
     <Card>
       <H2>Sign in</H2>
-      <Body muted>We email you a six-digit code. No password needed.</Body>
+      <Body muted>We email you a sign-in code. No password needed.</Body>
       <TermsLine />
       <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" autoComplete="email" />
       {sent && <Field label="Code from the email" value={code} onChangeText={setCode} keyboardType="number-pad" />}

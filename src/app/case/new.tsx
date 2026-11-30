@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { router } from 'expo-router';
 import { View } from 'react-native';
 import { Body, Button, Field, Label, Screen, Segmented } from '../../components/ui';
+import { DateTimeField } from '../../components/DateField';
 import { newId, useStore } from '../../lib/store';
 import { isValidDateTime } from '../../lib/format';
 import { LEVELS, type CaseKind, type Level } from '../../lib/types';
@@ -30,7 +31,7 @@ export default function NewCaseScreen() {
       <Field label="Docket number" value={docket} onChangeText={setDocket} placeholder="No. 2026-CV-1187" />
       <Segmented<CaseKind> value={kind} onChange={setKind} options={[{ id: 'civil', label: 'Civil' }, { id: 'criminal', label: 'Criminal' }]} />
       <Field label="Summary teams see before release" value={summary} onChangeText={setSummary} multiline />
-      <Field label="Release date and time" value={releaseAt} onChangeText={setReleaseAt} placeholder="2026-12-15T12:00" hint="Files stay hidden from teams until this moment, then unlock for everyone at once." />
+      <DateTimeField label="Release date and time" value={releaseAt} onChange={setReleaseAt} hint="Files stay hidden from teams until this moment, then unlock for everyone at once." />
       {err && <Body style={{ color: '#B3261E' }}>{err}</Body>}
       <Button
         title="Create case"

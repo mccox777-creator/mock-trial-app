@@ -4,6 +4,7 @@
   "main": "index.ts",
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
+    "@expo-google-fonts/barlow-condensed": "^0.4.1",
     "@expo/metro-runtime": "~58.0.17",
     "@expo/vector-icons": "^15.0.2",
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -12,6 +13,7 @@
     "expo-clipboard": "~58.0.4",
     "expo-constants": "~58.0.16",
     "expo-document-picker": "~58.0.5",
+    "expo-font": "~58.0.12",
     "expo-image-picker": "~58.0.10",
     "expo-keep-awake": "~58.0.4",
     "expo-linking": "~58.0.17",
@@ -45,8 +47,9 @@
     "restore": "node scripts/restore.mjs",
     "import-history": "node scripts/import-history.mjs",
     "check:elo": "node --experimental-strip-types --no-warnings scripts/check-elo.ts",
+    "simulate": "node --experimental-strip-types --no-warnings --import ./scripts/resolve-ts.mjs scripts/simulate.ts",
     "check:email": "node --experimental-strip-types --no-warnings scripts/check-email.ts",
-    "check:pairings": "node --experimental-strip-types --no-warnings scripts/check-pairings.ts",
+    "check:pairings": "node --experimental-strip-types --no-warnings --import ./scripts/resolve-ts.mjs scripts/check-pairings.ts",
     "ratings:export": "node --experimental-strip-types --no-warnings scripts/export-ratings.ts",
     "ios:build": "npx eas-cli@latest build --platform ios --profile production --auto-submit",
     "ios:update": "npx eas-cli@latest update --channel production --auto --non-interactive"

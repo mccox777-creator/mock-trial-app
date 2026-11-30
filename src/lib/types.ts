@@ -34,6 +34,16 @@ export interface Profile {
 
 export type OrganizerStatus = 'none' | 'pending' | 'approved' | 'rejected' | 'suspended';
 
+/** Someone on a team, or (pending) an email the coach invited who hasn't signed in yet. */
+export interface TeamMember {
+  userId: string | null;
+  name: string;
+  /** Shown to coaches only. */
+  email: string | null;
+  role: 'coach' | 'competitor';
+  pending: boolean;
+}
+
 export interface AdminMember {
   userId: string;
   name: string;
@@ -125,6 +135,8 @@ export interface Team {
 
 export type TournamentStatus = 'draft' | 'registration_open' | 'registration_closed' | 'in_progress' | 'final';
 
+export type BallotRelease = 'end' | 'round' | 'auto';
+
 export interface Tournament {
   id: string;
   level: Level;
@@ -176,6 +188,14 @@ export interface Tournament {
   resultsPublished: boolean;
   /** After publishing, the organizer may also return each team's own ballots to it. */
   ballotsReturned: boolean;
+  /**
+   * When teams get their own ballots back before results are published: 'end' (only with ballotsReturned, the
+   * default), 'round' (each round once the organizer returns it, see ballotsReturnedThrough), or 'auto' (each trial
+   * as soon as all its ballots are in). Set by the server's default when missing.
+   */
+  ballotRelease?: BallotRelease;
+  /** In 'round' mode, the last round whose ballots the organizer returned (0 for none). */
+  ballotsReturnedThrough?: number;
   /** When the organizer finalized results. After that (or AUTO_LOCK_DAYS after the last day) nothing can change. */
   finalizedAt: string | null;
   createdAt: string;
@@ -185,6 +205,10 @@ export interface Tournament {
   hidden?: boolean;
   /** Most teams one school may enter; null for no limit. */
   maxTeamsPerSchool?: number | null;
+  /** Teams that break to elimination rounds after the prelims: 0 (none), 2 (a final), 4, 8 or 16. */
+  elimTeams?: number;
+  /** Which team sat out each preliminary round with a bye, by round number: { "3": "team-id" }. */
+  byes?: Record<string, string>;
 }
 
 export type RegistrationStatus = 'pending' | 'approved' | 'waitlisted' | 'declined' | 'withdrawn';
@@ -212,6 +236,8 @@ export interface Match {
   dTeamId: string;
   /** Judges the organizer assigned to this trial (user ids). */
   judgeIds: string[];
+  /** Elimination trials only: the team the organizer advanced when the ballots were split. */
+  winnerTeamId?: string | null;
 }
 
 export type SheetPart = 'pretrial' | 'opening' | 'direct' | 'witness' | 'cross' | 'evidence' | 'closing' | 'professionalism';

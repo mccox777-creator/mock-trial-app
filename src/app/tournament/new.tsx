@@ -8,6 +8,8 @@ import { isLocked } from '../../lib/judging';
 import { LEVELS, type Level, type Tournament } from '../../lib/types';
 import { radius, space, useTheme } from '../../lib/theme';
 import { CheckRow, RulesChecklist } from '../../components/RulesChecklist';
+import { DateField } from '../../components/DateField';
+import { ELIM_OPTIONS } from '../../lib/elims';
 import { POWER_STYLES, SIDE_RULES, describePairing } from '../../lib/scoring';
 import { ALL_RULES, describeRules } from '../../lib/rules';
 import { MAX_EXTRA_LINES, ScoringSetupForm, parseExtraLines } from '../../components/ScoringSetupForm';
@@ -15,7 +17,7 @@ import { DEFAULT_SCORING, describeScoring, sheetLines } from '../../lib/judging'
 
 const STEPS = ['Basics', 'Dates & venue', 'Format', 'Score sheet', 'Rules', 'Case', 'Registration', 'Review'] as const;
 
-type Draft = { extraLines: string; perSchool: string } & Omit<Tournament, 'id' | 'createdAt' | 'directorIds' | 'status' | 'resultsPublished' | 'ballotsReturned' | 'finalizedAt' | 'witnessesPerSide' | 'hostProgramId' | 'teamCap' | 'entryFee' | 'prelimRounds' | 'ballotsPerRound' | 'randomRounds' | 'maxTeamsPerSchool' | 'approved' | 'hidden'> & {
+type Draft = { extraLines: string; perSchool: string } & Omit<Tournament, 'id' | 'createdAt' | 'directorIds' | 'status' | 'resultsPublished' | 'ballotsReturned' | 'finalizedAt' | 'witnessesPerSide' | 'hostProgramId' | 'teamCap' | 'entryFee' | 'prelimRounds' | 'ballotsPerRound' | 'randomRounds' | 'maxTeamsPerSchool' | 'approved' | 'hidden' | 'byes'> & {
   randomRounds: string;
   witnessesPerSide: string;
   teamCap: string;
@@ -33,11 +35,11 @@ export default function TournamentWizard() {
   const [busy, setBusy] = useState(false);
   const [d, setD] = useState<Draft>(() =>
     existing
-      ? { ...existing, teamCap: String(existing.teamCap), entryFee: String(existing.entryFee), prelimRounds: String(existing.prelimRounds), ballotsPerRound: String(existing.ballotsPerRound), witnessesPerSide: String(existing.witnessesPerSide), randomRounds: String(existing.randomRounds), rankBy: existing.rankBy ?? 'ballots', powerStyle: existing.powerStyle ?? 'high_high', bracketed: existing.bracketed ?? false, avoidSameSchool: existing.avoidSameSchool ?? true, rules: existing.rules ?? {}, customRules: existing.customRules ?? '', scoring: existing.scoring ?? DEFAULT_SCORING, extraLines: (existing.scoring?.extra ?? []).join('\n'), perSchool: existing.maxTeamsPerSchool ? String(existing.maxTeamsPerSchool) : '' }
+      ? { ...existing, teamCap: String(existing.teamCap), entryFee: String(existing.entryFee), prelimRounds: String(existing.prelimRounds), ballotsPerRound: String(existing.ballotsPerRound), witnessesPerSide: String(existing.witnessesPerSide), randomRounds: String(existing.randomRounds), rankBy: existing.rankBy ?? 'ballots', powerStyle: existing.powerStyle ?? 'high_high', bracketed: existing.bracketed ?? false, avoidSameSchool: existing.avoidSameSchool ?? true, rules: existing.rules ?? {}, customRules: existing.customRules ?? '', scoring: existing.scoring ?? DEFAULT_SCORING, extraLines: (existing.scoring?.extra ?? []).join('\n'), perSchool: existing.maxTeamsPerSchool ? String(existing.maxTeamsPerSchool) : '', elimTeams: existing.elimTeams ?? 0 }
       : {
           level, name: '', hostName: '', city: '', venue: '', startDate: '', endDate: '', registrationDeadline: '',
           teamCap: '16', entryFee: '350', prelimRounds: '4', ballotsPerRound: '3', witnessesPerSide: '3', randomRounds: '1', sideConstraint: 'alternate', pairingMethod: 'power', powerStyle: 'high_high', bracketed: false, avoidSameSchool: true,
-          entryType: 'open', requireApproval: true, caseId: null, description: '', rankBy: 'ballots', chatReplies: true, rules: {}, customRules: '', scoring: DEFAULT_SCORING, extraLines: '', perSchool: '',
+          entryType: 'open', requireApproval: true, caseId: null, description: '', rankBy: 'ballots', chatReplies: true, rules: {}, customRules: '', scoring: DEFAULT_SCORING, extraLines: '', perSchool: '', elimTeams: 0,
         },
   );
   const set = <K extends keyof Draft>(k: K, v: Draft[K]) => setD((x) => ({ ...x, [k]: v }));
@@ -65,8 +67,8 @@ export default function TournamentWizard() {
       if (!d.hostName.trim()) e.hostName = 'Name the host school or organization.';
     }
     if (s === 1) {
-      if (!isValidDate(d.startDate)) e.startDate = 'Use the format YYYY-MM-DD.';
-      if (!isValidDate(d.endDate)) e.endDate = 'Use the format YYYY-MM-DD.';
+      if (!isValidDate(d.startDate)) e.startDate = 'Pick the first day.';
+      if (!isValidDate(d.endDate)) e.endDate = 'Pick the last day.';
       else if (isValidDate(d.startDate) && d.endDate < d.startDate) e.endDate = 'The last day must be on or after the first day.';
       if (!d.city.trim()) e.city = 'Add the city so teams can plan travel.';
     }
@@ -80,6 +82,8 @@ export default function TournamentWizard() {
       const rr = Number(d.randomRounds);
       if (!Number.isInteger(rr) || rr < 1 || rr > 4) e.randomRounds = 'Between 1 and 4.';
       else if (Number.isInteger(r) && rr > r) e.randomRounds = 'Cannot be more than the number of rounds.';
+      if ((d.elimTeams ?? 0) > 0 && Number(d.teamCap) > 0 && (d.elimTeams ?? 0) > Number(d.teamCap)) e.elimTeams = `That breaks more teams than the team limit (${d.teamCap}).`;
+      if (Number.isInteger(r) && r + Math.round(Math.log2(d.elimTeams || 1)) > 12) e.elimTeams = 'Too many rounds in all. Use fewer prelims or a smaller break.';
     }
     if (s === 3) {
       const extra = parseExtraLines(d.extraLines);
@@ -97,7 +101,7 @@ export default function TournamentWizard() {
       }
     }
     if (s === 6) {
-      if (!isValidDate(d.registrationDeadline)) e.registrationDeadline = 'Use the format YYYY-MM-DD.';
+      if (!isValidDate(d.registrationDeadline)) e.registrationDeadline = 'Pick the day registration closes.';
       else if (isValidDate(d.startDate) && d.registrationDeadline > d.startDate) e.registrationDeadline = 'Registration must close before the competition starts.';
       const cap = Number(d.teamCap);
       if (!Number.isInteger(cap) || cap < 2) e.teamCap = 'At least 2 teams.';
@@ -150,10 +154,11 @@ export default function TournamentWizard() {
 
       {step === 0 && (
         <>
-          <View style={{ gap: 6 }}>
+          {/* An account belongs to one circuit, so only an account that hasn't chosen yet picks here. */}
+          {!me.level && <View style={{ gap: 6 }}>
             <Label>Circuit</Label>
             <Segmented<Level> value={d.level} onChange={(v) => set('level', v)} options={LEVELS.map((l) => ({ id: l.id, label: l.label }))} />
-          </View>
+          </View>}
           <Field label="Competition name" value={d.name} onChangeText={(v) => set('name', v)} placeholder="Winter Trial Classic" error={errors.name} />
           <Field label="Host school or organization" value={d.hostName} onChangeText={(v) => set('hostName', v)} placeholder="Pinecrest Law Center" error={errors.hostName} />
           <Field label="Description for teams (optional)" value={d.description} onChangeText={(v) => set('description', v)} multiline placeholder="Awards, team limits per school, anything teams should know." />
@@ -162,14 +167,8 @@ export default function TournamentWizard() {
 
       {step === 1 && (
         <>
-          <Row style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}>
-            <View style={{ flex: 1 }}>
-              <Field label="First day" value={d.startDate} onChangeText={(v) => set('startDate', v)} placeholder="2027-01-22" error={errors.startDate} />
-            </View>
-            <View style={{ flex: 1 }}>
-              <Field label="Last day" value={d.endDate} onChangeText={(v) => set('endDate', v)} placeholder="2027-01-24" error={errors.endDate} />
-            </View>
-          </Row>
+          <DateField label="First day" value={d.startDate} onChange={(v) => setD((x) => ({ ...x, startDate: v, endDate: !isValidDate(x.endDate) || x.endDate < v ? v : x.endDate }))} min={existing ? undefined : todayLocal()} error={errors.startDate} />
+          <DateField label="Last day" value={d.endDate} onChange={(v) => set('endDate', v)} min={isValidDate(d.startDate) ? d.startDate : undefined} error={errors.endDate} />
           <Field label="Venue" value={d.venue} onChangeText={(v) => set('venue', v)} placeholder="Pinecrest Justice Center" />
           <Field label="City" value={d.city} onChangeText={(v) => set('city', v)} placeholder="Pinecrest" error={errors.city} />
         </>
@@ -216,6 +215,15 @@ export default function TournamentWizard() {
             on={d.avoidSameSchool}
             onToggle={() => set('avoidSameSchool', !d.avoidSameSchool)}
           />
+          <View style={{ gap: 6 }}>
+            <Label>Elimination rounds after the prelims</Label>
+            <Segmented value={String(d.elimTeams ?? 0)} onChange={(v) => set('elimTeams', Number(v))} options={ELIM_OPTIONS.map((o) => ({ id: String(o.teams), label: o.label }))} />
+            <Body muted>
+              {ELIM_OPTIONS.find((o) => o.teams === (d.elimTeams ?? 0))!.body}
+              {(d.elimTeams ?? 0) > 0 ? ' Seeded from the prelim standings (1 v 8, 4 v 5, 2 v 7, 3 v 6), and split ballots go to the point differential (you decide only if that is even too).' : ''}
+            </Body>
+            {errors.elimTeams && <Body style={{ color: '#B3261E' }}>{errors.elimTeams}</Body>}
+          </View>
           <View style={{ gap: 6 }}>
             <Label>Rank teams by</Label>
             <Segmented value={d.rankBy} onChange={(v) => set('rankBy', v)} options={[{ id: 'ballots', label: 'Ballots won' }, { id: 'wins', label: 'Trials won' }]} />
@@ -271,7 +279,7 @@ export default function TournamentWizard() {
 
       {step === 6 && (
         <>
-          <Field label={d.entryType === 'invitational' ? 'Requests close' : 'Registration closes'} value={d.registrationDeadline} onChangeText={(v) => set('registrationDeadline', v)} placeholder="2026-12-18" error={errors.registrationDeadline} />
+          <DateField label={d.entryType === 'invitational' ? 'Requests close' : 'Registration closes'} value={d.registrationDeadline} onChange={(v) => set('registrationDeadline', v)} error={errors.registrationDeadline} />
           <Row style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}>
             <View style={{ flex: 1 }}>
               <Field label="Team limit" value={d.teamCap} onChangeText={(v) => set('teamCap', v)} keyboardType="number-pad" error={errors.teamCap} />
@@ -306,7 +314,7 @@ export default function TournamentWizard() {
           <Body muted>{LEVELS.find((l) => l.id === d.level)!.label} · hosted by {d.hostName || '—'}</Body>
           <Body>{isValidDate(d.startDate) && isValidDate(d.endDate) ? fmtRange(d.startDate, d.endDate) : 'Dates not set'} · {[d.venue, d.city].filter(Boolean).join(', ')}</Body>
           <Body>
-            {d.prelimRounds} rounds, {d.ballotsPerRound} ballots each · {describePairing({ ...(d as unknown as Tournament), randomRounds: Number(d.randomRounds) || 1 })}
+            {d.prelimRounds} rounds, {d.ballotsPerRound} ballots each{(d.elimTeams ?? 0) > 0 ? `, then ${ELIM_OPTIONS.find((o) => o.teams === d.elimTeams)!.label.toLowerCase()}` : ''} · {describePairing({ ...(d as unknown as Tournament), randomRounds: Number(d.randomRounds) || 1 })}
           </Body>
           <Body>
             {(() => {

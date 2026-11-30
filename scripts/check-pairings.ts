@@ -1,7 +1,10 @@
 // Checks for the pairing engine. Run with: npm run check:pairings
 import assert from 'node:assert/strict';
-import { suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
-import type { Ballot, Match } from '../src/lib/types.ts';
+import { computeStandings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
+import { bracketOrder, elimDraw, elimOutcome, finalPlaces, roundName } from '../src/lib/elims.ts';
+import { ballotsBack, released } from '../src/lib/judging.ts';
+import { nextRoundTime } from '../src/lib/format.ts';
+import type { Ballot, Match, Tournament } from '../src/lib/types.ts';
 
 let passed = 0;
 function check(name: string, fn: () => void) {
@@ -135,6 +138,136 @@ check('odd field: lowest seed gets the bye, and not twice in a row', () => {
   assert.equal(r.bye, 't8');
   assert.ok(r.pairs.some((p) => p.pTeamId === 't9' || p.dTeamId === 't9'));
   assert.equal(r.pairs.length, 4);
+});
+
+check('a bye counts as a win with every ballot, and the same team never sits out twice', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const r2 = played(2, [['t3', 't1']]);
+  const m = [...r1.m, ...r2.m];
+  const b = [...r1.b, ...r2.b];
+  const s = computeStandings(m, b, 'ballots', { byes: { '1': 't3', '2': 't2' }, ballotsPerRound: 1 });
+  const row = (id: string) => s.find((x) => x.teamId === id)!;
+  assert.equal(row('t3').wins, 2); // won round 2, bye in round 1
+  assert.equal(row('t3').byes, 1);
+  assert.equal(row('t2').wins, 1); // lost round 1, bye in round 2
+  assert.equal(row('t2').losses, 1);
+  const next = suggestPairings({ ...base, teamIds: ['t1', 't2', 't3'], round: 3, priorMatches: m, ballots: b, seed: 1, credit: { byes: { '1': 't3', '2': 't2' }, ballotsPerRound: 1 } });
+  assert.equal(next.bye, 't1'); // t2 and t3 already had one
+});
+
+const tour = (extra: Partial<Tournament> = {}): Tournament => ({ id: 'x', prelimRounds: 2, ballotsPerRound: 1, rankBy: 'ballots', elimTeams: 4, byes: {}, ...extra } as Tournament);
+
+check('bracket order keeps the top two seeds apart until the final', () => {
+  assert.deepEqual(bracketOrder(4), [1, 4, 2, 3]);
+  assert.deepEqual(bracketOrder(8), [1, 8, 4, 5, 2, 7, 3, 6]);
+  assert.equal(roundName(tour({ elimTeams: 8 }), 3), 'Quarterfinals');
+  assert.equal(roundName(tour({ elimTeams: 8 }), 5), 'Final');
+});
+
+check('elimination rounds: seeds from prelims, winners advance, places come from the bracket', () => {
+  // 6 teams, 2 prelims. After prelims t1 > t2 > t3 > t4 by ballots.
+  const r1 = played(1, [['t1', 't6'], ['t2', 't5'], ['t3', 't4']]);
+  const r2 = played(2, [['t1', 't5'], ['t2', 't4'], ['t6', 't3']], 'p');
+  const extra = [...r1.b.slice(0, 1), ...r1.b.slice(0, 1), ...r1.b.slice(1, 2)].map((x, i) => ({ ...x, id: `${x.id}-x${i}` }));
+  let m = [...r1.m, ...r2.m];
+  let b = [...r1.b, ...r2.b, ...extra];
+  const t = tour();
+  const semis = elimDraw(t, 3, m, b);
+  assert.equal(semis.blocked, null);
+  assert.equal(semis.pairs.length, 2);
+  assert.ok(semis.pairs.every((p) => (semis.seedOf.get(p.pTeamId) ?? 0) < (semis.seedOf.get(p.dTeamId) ?? 0)));
+  const s1 = semis.seedOf;
+  const top = [...s1.entries()].find(([, v]) => v === 1)![0];
+  assert.ok(semis.pairs.some((p) => p.pTeamId === top && s1.get(p.dTeamId) === 4));
+  // Semifinals: higher seeds win (P side wins in played()).
+  const sf = played(3, semis.pairs.map((p) => [p.pTeamId, p.dTeamId] as [string, string]));
+  m = [...m, ...sf.m];
+  b = [...b, ...sf.b];
+  const fin = elimDraw(t, 4, m, b);
+  assert.equal(fin.pairs.length, 1);
+  // Final: the defense (seed 2) wins.
+  const f = played(4, fin.pairs.map((p) => [p.pTeamId, p.dTeamId] as [string, string]), 'd');
+  m = [...m, ...f.m];
+  b = [...b, ...f.b];
+  const places = finalPlaces(t, m, b);
+  const seed = (n: number) => [...s1.entries()].find(([, v]) => v === n)![0];
+  assert.equal(places.find((p) => p.place === 1)!.teamId, seed(2));
+  assert.equal(places.find((p) => p.place === 2)!.teamId, seed(1));
+  assert.deepEqual(places.filter((p) => p.place === 3).map((p) => p.finish), ['semifinalist', 'semifinalist']);
+  assert.deepEqual(places.filter((p) => p.place > 4).map((p) => p.place), [5, 6]);
+});
+
+check('elimination ballots split and points even: the organizer decides', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const t = tour({ prelimRounds: 1, elimTeams: 2, ballotsPerRound: 2 });
+  const fm: Match = { id: 'f', tournamentId: 'x', round: 2, startsAt: '', courtroom: '', judgeIds: [], pTeamId: 't1', dTeamId: 't2' };
+  const split: Ballot[] = [
+    { ...r1.b[0], id: 'f1', matchId: 'f', pScore: 90, dScore: 80 },
+    { ...r1.b[0], id: 'f2', matchId: 'f', pScore: 80, dScore: 90 },
+  ];
+  const before = finalPlaces(t, [...r1.m, fm], [...r1.b, ...split]);
+  assert.deepEqual(before.map((p) => p.place), [1, 1]); // undecided: both still in
+  const after = finalPlaces(t, [...r1.m, { ...fm, winnerTeamId: 't2' }], [...r1.b, ...split]);
+  assert.equal(after.find((p) => p.place === 1)!.teamId, 't2');
+});
+
+check('split elimination ballots go to the point differential', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const t = tour({ prelimRounds: 1, elimTeams: 2, ballotsPerRound: 2 });
+  const fm: Match = { id: 'f', tournamentId: 'x', round: 2, startsAt: '', courtroom: '', judgeIds: [], pTeamId: 't1', dTeamId: 't2' };
+  const split: Ballot[] = [
+    { ...r1.b[0], id: 'f1', matchId: 'f', pScore: 80, dScore: 90 },
+    { ...r1.b[0], id: 'f2', matchId: 'f', pScore: 95, dScore: 82 },
+  ];
+  // Ballots 1-1, points t1 +3: t1 wins, and an organizer pick doesn't override the points.
+  const eo = elimOutcome({ ...fm, winnerTeamId: 't2' }, split, 2);
+  assert.equal(eo.winner, 't1');
+  assert.equal(eo.by, 'points');
+  assert.equal(eo.needsDecision, false);
+  const places = finalPlaces(t, [...r1.m, fm], [...r1.b, ...split]);
+  assert.equal(places.find((p) => p.place === 1)!.teamId, 't1');
+  // Split 1-1 with a third ballot still out: nothing is decided yet.
+  const waiting = elimOutcome(fm, split, 3);
+  assert.equal(waiting.winner, null);
+  assert.equal(waiting.needsDecision, false);
+});
+
+check('ballots go back to teams after the competition, each round, or each trial', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const m = r1.m[0];
+  const one = r1.b.filter((b) => b.matchId === m.id).slice(0, 1);
+  const base = tour({ ballotsPerRound: 2 });
+  assert.equal(ballotsBack(base, m, r1.b), false);
+  assert.equal(ballotsBack({ ...base, resultsPublished: true, ballotsReturned: true }, m, r1.b), true);
+  const byRound = { ...base, ballotRelease: 'round' as const };
+  assert.equal(ballotsBack(byRound, m, r1.b), false);
+  assert.equal(ballotsBack({ ...byRound, ballotsReturnedThrough: 1 }, m, r1.b), true);
+  const auto = { ...base, ballotRelease: 'auto' as const };
+  assert.equal(released(auto, m, one), false);
+  assert.equal(released(auto, m, [...one, { ...one[0], id: 'x2' }]), true);
+});
+
+check('split prelim ballots go to the point differential in the standings', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const split: Ballot[] = [
+    { ...r1.b[0], id: 's1', pScore: 80, dScore: 90 },
+    { ...r1.b[0], id: 's2', pScore: 95, dScore: 82 },
+  ];
+  const st = computeStandings(r1.m, split, 'ballots');
+  const t1 = st.find((x) => x.teamId === 't1')!;
+  assert.equal(t1.wins, 1);
+  assert.equal(t1.ties, 0);
+  assert.equal(t1.ballots, 1);
+  const even = computeStandings(r1.m, [{ ...split[0], pScore: 80, dScore: 90 }, { ...split[1], pScore: 90, dScore: 80 }], 'ballots');
+  assert.equal(even.find((x) => x.teamId === 't1')!.ties, 1);
+});
+
+check('a new round starts three hours after the last, or the next morning', () => {
+  const days = ['2027-01-22', '2027-01-23'];
+  assert.equal(nextRoundTime([], 1, days), '');
+  assert.equal(nextRoundTime([{ round: 1, startsAt: '2027-01-22T09:00' }], 2, days), '2027-01-22T12:00');
+  assert.equal(nextRoundTime([{ round: 1, startsAt: '2027-01-22T09:00' }, { round: 2, startsAt: '2027-01-22T16:30' }], 3, days), '2027-01-23T09:00');
+  assert.equal(nextRoundTime([{ round: 3, startsAt: '2027-01-23T16:00' }], 4, days), '');
 });
 
 console.log(`\n${passed} pairing checks passed`);

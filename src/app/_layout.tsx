@@ -1,24 +1,40 @@
 import { Stack } from 'expo-router';
+import { Text, useWindowDimensions } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { StoreProvider } from '../lib/store';
-import { useTheme } from '../lib/theme';
+import { useFonts } from 'expo-font';
+import { BarlowCondensed_600SemiBold } from '@expo-google-fonts/barlow-condensed/600SemiBold';
+import { BarlowCondensed_700Bold } from '@expo-google-fonts/barlow-condensed/700Bold';
+import { BarlowCondensed_800ExtraBold } from '@expo-google-fonts/barlow-condensed/800ExtraBold';
+import { display, useTheme, useWide } from '../lib/theme';
 import { PrivacyBanner } from '../components/PrivacyBanner';
 import { LevelGate } from '../components/LevelGate';
-import { BackButton, HomeButton } from '../components/NavButtons';
+import { BackButton, HomeButton, SiteHeader } from '../components/NavButtons';
 
 function Nav() {
   const c = useTheme();
+  const wide = useWide();
+  const { width } = useWindowDimensions();
   return (
     <Stack
       screenOptions={{
-        headerStyle: { backgroundColor: c.surface },
-        headerTintColor: c.accent,
-        headerTitleStyle: { color: c.ink, fontWeight: '700' },
+        headerStyle: { backgroundColor: c.brand },
+        headerTintColor: c.brandInk,
+        headerShadowVisible: false,
+        headerTitleStyle: { color: c.brandInk, fontFamily: display.bold, fontWeight: '700', fontSize: 21 },
         contentStyle: { backgroundColor: c.bg },
         headerBackButtonDisplayMode: 'minimal',
         // Every page gets Back (one step) and Home, including pages opened straight from a link.
         headerLeft: () => <BackButton />,
         headerRight: () => <HomeButton />,
+        // One line, cut off with an ellipsis: a long competition name otherwise ran under Home on small phones.
+        headerTitle: ({ children }: { children: string }) => (
+          <Text numberOfLines={1} style={{ color: c.brandInk, fontFamily: display.bold, fontWeight: '700', fontSize: 21, maxWidth: Math.max(120, width - 200) }}>
+            {children}
+          </Text>
+        ),
+        // Desktop browsers: the full site bar instead of the phone-style header.
+        ...(wide ? { header: ({ options }: { options: { title?: string } }) => <SiteHeader title={options.title} /> } : null),
       }}
     >
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
@@ -51,9 +67,11 @@ function Nav() {
 }
 
 export default function RootLayout() {
+  // Headings use a condensed display face. Pages render right away with the system face and switch when it loads.
+  useFonts({ BarlowCondensed_600SemiBold, BarlowCondensed_700Bold, BarlowCondensed_800ExtraBold });
   return (
     <StoreProvider>
-      <StatusBar style="auto" />
+      <StatusBar style="light" />
       <PrivacyBanner />
       <LevelGate>
         <Nav />

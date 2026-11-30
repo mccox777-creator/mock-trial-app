@@ -2,7 +2,7 @@
 // when the organizer finalizes them, or on their own 7 days after the last day. Only published results
 // count, so a rating never gives away results that teams can't see yet.
 import type { Ballot, Match, PastEvent, Program, Team, Tournament } from './types';
-import { computeStandings } from './scoring';
+import { finalPlaces, placedStandings } from './elims';
 import { isLocked, seasonOf } from './judging';
 
 const SUFFIXES = /\b(school of law|college of law|law school|law center|university school of law|school of law at)\b/g;
@@ -40,7 +40,8 @@ export function closedCompetitionEvents(d: Data, today: string, known: Iterable<
     // Only listed competitions count: an unapproved organizer's competition, or one an admin took down, never reaches the ratings.
     .filter((t) => t.resultsPublished && isLocked(t, today) && t.approved !== false && !t.hidden)
     .map((t): PastEvent => {
-      const standings = computeStandings(d.matches.filter((m) => m.tournamentId === t.id), d.ballots, t.rankBy ?? 'ballots');
+      const standings = placedStandings(t, d.matches, d.ballots);
+      const finishOf = new Map(finalPlaces(t, d.matches, d.ballots).map((p) => [p.teamId, p.finish]));
       const month = Number(t.startDate.slice(5, 7));
       const schools = new Set(standings.map((s) => schoolOf(s.teamId)));
       return {
@@ -55,7 +56,7 @@ export function closedCompetitionEvents(d: Data, today: string, known: Iterable<
         dates: t.startDate === t.endDate ? t.startDate : `${t.startDate} to ${t.endDate}`,
         teamCount: standings.length,
         schoolCount: schools.size,
-        results: standings.map((s) => ({ school: schoolOf(s.teamId), team: teams.get(s.teamId)?.name ?? s.teamId, finish: 'place', place: s.rank })),
+        results: standings.map((s) => ({ school: schoolOf(s.teamId), team: teams.get(s.teamId)?.name ?? s.teamId, finish: finishOf.get(s.teamId) ?? 'place', place: s.rank })),
         participants: [],
         needsReview: false,
         // After every imported event in its term, oldest first by last day.
