@@ -1,6 +1,6 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0013_hosting.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
 U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh','coachC','coachD','judge3','stud','later']}
@@ -401,6 +401,10 @@ ok('organizer makes a few competitions', ';'.join(T(f'RL{i}','org2') for i in ra
 blocked('then too many in an hour', T('RL9','org2'), 'org2')
 blocked('backdating inserted_at does not help', T('RL8','org2', "inserted_at|now() - interval '2 days'"), 'org2')
 ok('admins are not limited', ';'.join(T(f'RA{i}','admin') for i in range(4)), 'admin')
+
+print('--- an admin own competition is approved at once (0014) ---')
+ok('owner competition is approved', "select approved from tournaments where id='RA0'", 'admin', 't')
+ok('no review notice for it', "select count(*) from notifications where kind='admin' and title like '%RA0%'", 'admin', 0)
 
 print(f'\n{fails} failing')
 sys.exit(1 if fails else 0)
