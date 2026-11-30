@@ -63,6 +63,8 @@ export interface Leaderboard {
   live: boolean;
   /** Overall top schools, best first. */
   ratings: RatingRow[];
+  /** Schools with fewer than 5 competitions: not ranked and left out of ratings and divisions, best first. */
+  provisional: { school: string; rating: number; events: number; division: DivisionId | null }[];
   /** The same ratings grouped by school size into Division I, II and III, each with its own top list. */
   divisions: DivisionBoard[];
   /** Where school sizes come from. */
@@ -94,9 +96,9 @@ export function allEvents(level: Level, bundled: PastEvent[], d: LiveData | null
 }
 
 export function leaderboard(level: Level, events: PastEvent[], limit: number, live: boolean, now = new Date()): Leaderboard {
-  const { ranked } = eloFor(events);
+  const { ranked, provisional } = eloFor(events);
   const byId = new Map(events.map((e) => [e.id, e]));
-  const counted = new Set(ranked.flatMap((r) => r.history.map((h) => h.eventId)));
+  const counted = new Set([...ranked, ...provisional].flatMap((r) => r.history.map((h) => h.eventId)));
   const latest = chronological(events).filter((e) => counted.has(e.id)).at(-1) ?? null;
   const place = new Map<DivisionId, number>();
   const next = (id: DivisionId | null) => {
@@ -139,6 +141,7 @@ export function leaderboard(level: Level, events: PastEvent[], limit: number, li
     latest: latest ? { name: latest.name, season: latest.season, term: latest.term } : null,
     live,
     ratings: rows.slice(0, limit),
+    provisional: provisional.map((r) => ({ school: r.school, rating: Math.round(r.rating), events: r.events, division: divisionOf(r.school)?.id ?? null })),
     divisions: DIVISIONS.map((d) => {
       const mine = rows.filter((r) => r.division === d.id);
       return { id: d.id, label: d.label, short: d.short, min: d.min, max: d.max, schools: mine.length, ratings: mine.slice(0, limit) };
