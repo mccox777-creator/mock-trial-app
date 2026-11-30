@@ -387,8 +387,15 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       return [...(await latestHistory(level)).filter((e) => !have.has(e.id)), ...out];
     },
     async upsert(table, row) {
-      const { error } = await sb.from(TABLES[table]).upsert(mapKeys(row as unknown as Record<string, unknown>, toSnake));
-      if (error) throw asError(error);
+      // Update first, insert only when the row is new. A Postgres upsert also checks the table's INSERT rule on rows
+      // that already exist, so an organizer confirming a coach's registration (or a judge's sign-up) was refused
+      // even though the UPDATE rule allows it.
+      const rec = mapKeys(row as unknown as Record<string, unknown>, toSnake);
+      const upd = await sb.from(TABLES[table]).update(rec).eq('id', rec.id as string).select('id');
+      if (upd.error) throw asError(upd.error);
+      if (upd.data && upd.data.length > 0) return;
+      const { error } = await sb.from(TABLES[table]).insert(rec);
+      if (error) throw asError(error.code === '23505' ? { message: "You can't change this." } : error);
     },
     async remove(table, id) {
       const { error } = await sb.from(TABLES[table]).delete().eq('id', id);
