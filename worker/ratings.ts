@@ -1,7 +1,7 @@
 // The public school Elo leaderboard, built with the same code the app uses (src/lib/elo.ts and
 // src/lib/closedCompetitions.ts), so a site that shows it always matches the app.
 import type { Ballot, Level, Match, PastEvent, Program, Team, Tournament } from '../src/lib/types';
-import { eloFor, tierInGroup, chronological } from '../src/lib/elo';
+import { START, eloFor, recentElo, termLabel, tierInGroup, chronological, type EloRow } from '../src/lib/elo';
 import { closedCompetitionEvents } from '../src/lib/closedCompetitions';
 import { schoolOfTeam } from '../src/lib/history';
 import { DIVISIONS, ENROLLMENT_SOURCE, divisionOf, divisionTiers, enrollmentOf, type DivisionId } from '../src/lib/divisions';
@@ -52,7 +52,17 @@ export interface DivisionBoard {
   ratings: RatingRow[];
 }
 
-export interface Leaderboard {
+/** One ranked list: the overall top, provisional schools, and each size division's top. */
+export interface Board {
+  /** Overall top schools, best first. Schools with fewer than 5 competitions are left out. */
+  ratings: RatingRow[];
+  /** Schools with fewer than 5 competitions: not ranked and left out of ratings and divisions, best first. */
+  provisional: { school: string; rating: number; events: number; division: DivisionId | null }[];
+  /** The same ratings grouped by school size into Divisions I to IV, each with its own top list. */
+  divisions: DivisionBoard[];
+}
+
+export interface Leaderboard extends Board {
   level: Level;
   updatedAt: string;
   /** Competitions counted in all: the bundled record, database rows, and closed app competitions. */
@@ -61,12 +71,8 @@ export interface Leaderboard {
   latest: { name: string; season: string; term: string } | null;
   /** False when the live database could not be reached and only the shipped record was used. */
   live: boolean;
-  /** Overall top schools, best first. */
-  ratings: RatingRow[];
-  /** Schools with fewer than 5 competitions: not ranked and left out of ratings and divisions, best first. */
-  provisional: { school: string; rating: number; events: number; division: DivisionId | null }[];
-  /** The same ratings grouped by school size into Division I, II and III, each with its own top list. */
-  divisions: DivisionBoard[];
+  /** Recent form: the same rules rerun from scratch on only the current term and the two before it (oldest first in terms). */
+  recent: Board & { label: string; terms: string[]; start: number; competitions: number; latest: { name: string; season: string; term: string } | null };
   /** Where school sizes come from. */
   enrollmentSource: { source: string; url: string; year: number };
 }
@@ -96,10 +102,34 @@ export function allEvents(level: Level, bundled: PastEvent[], d: LiveData | null
 }
 
 export function leaderboard(level: Level, events: PastEvent[], limit: number, live: boolean, now = new Date()): Leaderboard {
-  const { ranked, provisional } = eloFor(events);
-  const byId = new Map(events.map((e) => [e.id, e]));
-  const counted = new Set([...ranked, ...provisional].flatMap((r) => r.history.map((h) => h.eventId)));
+  const all = eloFor(events);
+  const counted = new Set([...all.ranked, ...all.provisional].flatMap((r) => r.history.map((h) => h.eventId)));
   const latest = chronological(events).filter((e) => counted.has(e.id)).at(-1) ?? null;
+  const recent = recentElo(events, now.toISOString().slice(0, 10));
+  const rCounted = new Set([...recent.ranked, ...recent.provisional].flatMap((r) => r.history.map((h) => h.eventId)));
+  const rLatest = chronological(events).filter((e) => rCounted.has(e.id)).at(-1) ?? null;
+  return {
+    level,
+    updatedAt: now.toISOString(),
+    competitions: counted.size,
+    latest: latest ? { name: latest.name, season: latest.season, term: latest.term } : null,
+    live,
+    ...board(all, events, limit),
+    recent: {
+      label: 'Last 3 terms',
+      terms: [...recent.terms].reverse().map(termLabel),
+      start: START,
+      competitions: rCounted.size,
+      latest: rLatest ? { name: rLatest.name, season: rLatest.season, term: rLatest.term } : null,
+      ...board(recent, events, limit),
+    },
+    enrollmentSource: ENROLLMENT_SOURCE,
+  };
+}
+
+/** One list of ratings (all results, or the last few terms): overall top, provisional schools, and each division's top. */
+function board({ ranked, provisional }: { ranked: EloRow[]; provisional: EloRow[] }, events: PastEvent[], limit: number): Board {
+  const byId = new Map(events.map((e) => [e.id, e]));
   const place = new Map<DivisionId, number>();
   const next = (id: DivisionId | null) => {
     if (!id) return null;
@@ -135,17 +165,11 @@ export function leaderboard(level: Level, events: PastEvent[], limit: number, li
     }
   }
   return {
-    level,
-    updatedAt: now.toISOString(),
-    competitions: counted.size,
-    latest: latest ? { name: latest.name, season: latest.season, term: latest.term } : null,
-    live,
     ratings: rows.slice(0, limit),
     provisional: provisional.map((r) => ({ school: r.school, rating: Math.round(r.rating), events: r.events, division: divisionOf(r.school)?.id ?? null })),
     divisions: DIVISIONS.map((d) => {
       const mine = rows.filter((r) => r.division === d.id);
       return { id: d.id, label: d.label, short: d.short, min: d.min, max: d.max, schools: mine.length, ratings: mine.slice(0, limit) };
     }),
-    enrollmentSource: ENROLLMENT_SOURCE,
   };
 }
