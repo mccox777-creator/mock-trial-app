@@ -133,13 +133,16 @@ export function Field({ label, hint, error, ...props }: TextInputProps & { label
 
 export function Segmented<T extends string>({ value, options, onChange }: { value: T; options: { id: T; label: string }[]; onChange: (v: T) => void }) {
   const c = useTheme();
+  // Many or long choices (team names, competition names, five elimination formats) wrap onto more lines on a phone
+  // instead of squeezing into each other.
+  const wrap = options.length > 3 || options.some((o) => o.label.length > 16);
   return (
-    <View style={{ flexDirection: 'row', backgroundColor: c.surfaceAlt, borderRadius: radius.md, padding: 3, gap: 3 }}>
+    <View style={{ flexDirection: 'row', flexWrap: wrap ? 'wrap' : 'nowrap', backgroundColor: c.surfaceAlt, borderRadius: radius.md, padding: 3, gap: 3 }}>
       {options.map((o) => {
         const on = o.id === value;
         return (
-          <Pressable key={o.id} onPress={() => onChange(o.id)} accessibilityRole="button" accessibilityState={{ selected: on }} style={{ flex: 1, paddingVertical: 8, borderRadius: radius.sm, backgroundColor: on ? c.brand : 'transparent', alignItems: 'center' }}>
-            <Text style={{ fontFamily: display.bold, fontWeight: '700', color: on ? c.brandInk : c.muted, fontSize: 16, letterSpacing: 0.6, textTransform: 'uppercase' }}>{o.label}</Text>
+          <Pressable key={o.id} onPress={() => onChange(o.id)} accessibilityRole="button" accessibilityState={{ selected: on }} style={{ ...(wrap ? { flexGrow: 1, paddingHorizontal: 10 } : { flex: 1, minWidth: 0 }), paddingVertical: 8, borderRadius: radius.sm, backgroundColor: on ? c.brand : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontFamily: display.bold, fontWeight: '700', color: on ? c.brandInk : c.muted, fontSize: wrap ? 15 : 16, letterSpacing: 0.6, textTransform: 'uppercase', textAlign: 'center' }}>{o.label}</Text>
           </Pressable>
         );
       })}

@@ -1,4 +1,5 @@
 import { Stack } from 'expo-router';
+import { Text, useWindowDimensions } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { StoreProvider } from '../lib/store';
 import { useFonts } from 'expo-font';
@@ -13,6 +14,7 @@ import { BackButton, HomeButton, SiteHeader } from '../components/NavButtons';
 function Nav() {
   const c = useTheme();
   const wide = useWide();
+  const { width } = useWindowDimensions();
   return (
     <Stack
       screenOptions={{
@@ -25,6 +27,12 @@ function Nav() {
         // Every page gets Back (one step) and Home, including pages opened straight from a link.
         headerLeft: () => <BackButton />,
         headerRight: () => <HomeButton />,
+        // One line, cut off with an ellipsis: a long competition name otherwise ran under Home on small phones.
+        headerTitle: ({ children }: { children: string }) => (
+          <Text numberOfLines={1} style={{ color: c.brandInk, fontFamily: display.bold, fontWeight: '700', fontSize: 21, maxWidth: Math.max(120, width - 200) }}>
+            {children}
+          </Text>
+        ),
         // Desktop browsers: the full site bar instead of the phone-style header.
         ...(wide ? { header: ({ options }: { options: { title?: string } }) => <SiteHeader title={options.title} /> } : null),
       }}
