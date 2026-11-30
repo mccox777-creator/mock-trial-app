@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { View } from 'react-native';
-import { Body, Button, Card, DateBlock, Empty, H2, Label, LevelSwitcher, Loading, Pill, Row, Screen, effectiveStatus } from '../../components/ui';
+import { Body, Button, Card, DateBlock, Empty, H2, Hero, Label, LevelSwitcher, Loading, Pill, Row, Screen, effectiveStatus } from '../../components/ui';
+import { seasonOf } from '../../lib/judging';
 import { useLevelData, useStore } from '../../lib/store';
 import { fmtDate, fmtDateTime, fmtRange, nowLocal, todayLocal } from '../../lib/format';
 import { LEVELS } from '../../lib/types';
@@ -27,6 +28,17 @@ export default function ScheduleScreen() {
   return (
     <Screen>
       <LevelSwitcher />
+
+      <Hero
+        overline={`${seasonOf(today)} season`}
+        title={`${levelLabel} mock trial`}
+        subtitle="Schedules, registration, pairings, ballots and results for every competition on the circuit."
+        stats={[
+          { value: upcoming.length, label: 'Upcoming' },
+          { value: d.programs.length, label: 'Programs' },
+          { value: d.teams.length, label: 'Teams' },
+        ]}
+      />
 
       {(nextDeadline || nextRelease) && (
         <Card>

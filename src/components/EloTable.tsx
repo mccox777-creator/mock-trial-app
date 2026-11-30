@@ -83,10 +83,10 @@ export function PointsRow({ cells, head, onPress, widths, sub }: { cells: string
   const c = useTheme();
   const w = widths ?? [32, undefined, 44, 60, 56];
   return (
-    <Pressable onPress={onPress} disabled={!onPress} accessibilityRole={onPress ? 'button' : undefined} style={{ flexDirection: 'row', paddingHorizontal: space.md, paddingVertical: 9, borderBottomWidth: 1, borderColor: c.line, backgroundColor: head ? c.surfaceAlt : c.surface }}>
+    <Pressable onPress={onPress} disabled={!onPress} accessibilityRole={onPress ? 'button' : undefined} style={{ flexDirection: 'row', paddingHorizontal: space.md, paddingVertical: 9, borderBottomWidth: 1, borderColor: c.line, backgroundColor: head ? c.brand : c.surface }}>
       {cells.map((t, i) => {
         const text = (
-          <Text key={i} numberOfLines={1} style={{ width: sub && i === 1 ? undefined : w[i], flex: w[i] || (sub && i === 1) ? undefined : 1, textAlign: i >= 2 ? 'right' : 'left', color: head ? c.muted : c.ink, fontWeight: head || i === 2 ? '700' : '400', fontSize: head ? 12 : 15, fontVariant: ['tabular-nums'] }}>
+          <Text key={i} numberOfLines={1} style={{ width: sub && i === 1 ? undefined : w[i], flex: w[i] || (sub && i === 1) ? undefined : 1, textAlign: i >= 2 ? 'right' : 'left', color: head ? c.brandInk : c.ink, fontWeight: head ? '800' : i === 2 ? '700' : '400', fontSize: head ? 11 : 15, letterSpacing: head ? 1 : 0, textTransform: head ? 'uppercase' : 'none', fontVariant: ['tabular-nums'] }}>
             {t}
           </Text>
         );

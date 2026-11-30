@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
-import { Body, Button, Card, Empty, Field, H1, H2, Label, Loading, Mono, Pill, Row, Screen, SideTag, effectiveStatus } from '../../components/ui';
+import { Body, Button, Card, Empty, Field, H2, Hero, HeroPill, Label, Loading, Mono, Pill, Row, Screen, SideTag, effectiveStatus } from '../../components/ui';
 import { StandingsTable } from '../../components/StandingsTable';
 import { newId, useStore } from '../../lib/store';
 import { describePairing, resultFor, teamName } from '../../lib/scoring';
@@ -9,7 +9,7 @@ import { ballotsText, fmtDate, fmtDateTime, fmtRange, fmtTime, nowLocal, todayLo
 import { regLabel } from '../../lib/labels';
 import { AUTO_LOCK_DAYS, BACKGROUND_LABEL, autoAssign, autoLockDate, canChange, isLocked, isOrganizer, resultsVisible, describeScoring, scoringOf, SHEET_PARTS } from '../../lib/judging';
 import type { AppData, BallotRelease, Match, Registration, RegistrationStatus, Tournament } from '../../lib/types';
-import { radius, space, useTheme } from '../../lib/theme';
+import { display, radius, space, useTheme } from '../../lib/theme';
 import { LEVELS, isAdminFor, type ScoringSetup } from '../../lib/types';
 import { ChatPanel } from '../../components/ChatPanel';
 import { chatRole } from '../../lib/chat';
@@ -60,21 +60,15 @@ export default function TournamentScreen() {
   return (
     <Screen>
       <Stack.Screen options={{ title: t.name }} />
-      <View style={{ gap: 6 }}>
-        <H1>{t.name}</H1>
-        <Body muted>
-          {fmtRange(t.startDate, t.endDate)} · {[t.venue, t.city].filter(Boolean).join(', ')}
-        </Body>
-        <Row>
-          <Pill text={status.text} tone={status.tone} />
-          <Pill text={invitational ? 'Invitational' : 'Open'} />
-          {organizer && <Pill text="You organize this" tone="accent" />}
-          {organizer && t.status !== 'draft' && t.approved === false && !t.hidden && <Pill text="Unlisted until approved" tone="warn" />}
-          {t.hidden && <Pill text="Taken down" tone="bad" />}
-          {locked && <Pill text="Final and locked" />}
-          {myJudging?.status === 'approved' && <Pill text="You're judging" tone="accent" />}
-        </Row>
-      </View>
+      <Hero overline={t.hostName || 'Competition'} title={t.name} subtitle={`${fmtRange(t.startDate, t.endDate)} · ${[t.venue, t.city].filter(Boolean).join(', ')}`}>
+        <HeroPill text={status.text} tone={status.tone} />
+        <HeroPill text={invitational ? 'Invitational' : 'Open'} />
+        {organizer && <HeroPill text="You organize this" tone="accent" />}
+        {organizer && t.status !== 'draft' && t.approved === false && !t.hidden && <HeroPill text="Unlisted until approved" tone="warn" />}
+        {t.hidden && <HeroPill text="Taken down" tone="bad" />}
+        {locked && <HeroPill text="Final and locked" />}
+        {myJudging?.status === 'approved' && <HeroPill text="You're judging" tone="accent" />}
+      </Hero>
 
       <TabBar tabs={tabs} value={tab} onChange={setTab} />
 
@@ -219,12 +213,12 @@ export default function TournamentScreen() {
 function TabBar({ tabs, value, onChange }: { tabs: { id: Tab; label: string }[]; value: Tab; onChange: (t: Tab) => void }) {
   const c = useTheme();
   return (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm }}>
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, borderBottomWidth: 1, borderBottomColor: c.line }} contentContainerStyle={{ gap: space.xs }}>
       {tabs.map((x) => {
         const on = x.id === value;
         return (
-          <Pressable key={x.id} onPress={() => onChange(x.id)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={{ paddingHorizontal: 14, paddingVertical: 8, borderRadius: radius.md, backgroundColor: on ? c.accent : c.surfaceAlt }}>
-            <Text style={{ color: on ? c.accentInk : c.ink, fontWeight: '600' }}>{x.label}</Text>
+          <Pressable key={x.id} onPress={() => onChange(x.id)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={{ paddingHorizontal: 14, paddingVertical: 10, borderBottomWidth: 3, marginBottom: -1, borderBottomColor: on ? c.accent : 'transparent' }}>
+            <Text style={{ color: on ? c.ink : c.muted, fontFamily: display.bold, fontWeight: '700', fontSize: 17, letterSpacing: 0.8, textTransform: 'uppercase' }}>{x.label}</Text>
           </Pressable>
         );
       })}
