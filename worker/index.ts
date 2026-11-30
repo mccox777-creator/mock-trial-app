@@ -84,7 +84,7 @@ async function ratings(req: Request, env: Env, ctx: Ctx) {
   const limit = Math.min(Math.max(Number(url.searchParams.get('limit')) || 20, 1), 200);
 
   // One cached copy per level and limit, shared by every visitor.
-  const cacheKey = new Request(`${url.origin}/api/ratings?level=${level}&limit=${limit}`);
+  const cacheKey = new Request(`${url.origin}/api/ratings?level=${level}&limit=${limit}&v=2`);
   const cache = (caches as unknown as { default: Cache }).default;
   const hit = await cache.match(cacheKey);
   if (hit) return hit;
