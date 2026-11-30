@@ -28,7 +28,7 @@ export function publishedMatches(data: AppData): PlayedMatch[] {
     const t = published.get(m.tournamentId);
     if (!t) continue;
     const r = resultFor(m.id, data.ballots);
-    if (r.winner) out.push({ m, t, winner: r.winner });
+    if (r.trialWinner) out.push({ m, t, winner: r.trialWinner });
   }
   return out;
 }

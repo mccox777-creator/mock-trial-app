@@ -86,7 +86,7 @@ export default function MatchScreen() {
           </Body>
         ) : showResult && r.winner ? (
           <Body muted>
-            {r.winner === 'tie' ? 'Split decision' : `${teamName(data.teams, r.winner === 'p' ? m.pTeamId : m.dTeamId)} wins`} · point differential {signed(Math.abs(r.pointDiff))}
+            {r.trialWinner === 'tie' ? 'Tied: ballots and points even' : `${teamName(data.teams, r.trialWinner === 'p' ? m.pTeamId : m.dTeamId)} wins${r.winner === 'tie' ? ' on point differential (split ballots)' : ''}`} · point differential {signed(Math.abs(r.pointDiff))}
             {organizer && !t.resultsPublished ? ' · only you can see this' : ''}
           </Body>
         ) : !showResult ? (

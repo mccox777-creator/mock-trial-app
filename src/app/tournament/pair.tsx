@@ -60,7 +60,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const [seed, setSeed] = useState(round * 31);
   const draw = useMemo(() => {
     if (elim) {
-      const e = elimDraw(t, round, data.matches, data.ballots);
+      const e = elimDraw(t, round, data.matches, data.ballots, confirmed);
       return { pairs: e.pairs, bye: null as string | null, notes: e.blocked ? [e.blocked] : [], blocked: !!e.blocked, seedOf: e.seedOf };
     }
     const prior = prelimMatches(t, mine).filter((m) => m.round < round);
@@ -79,7 +79,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const [slots, setSlots] = useState<Slot[]>(() => (editing ? fromExisting() : fromDraw()));
   // Elimination rounds: only the first one can take in a team that didn't break (to settle a tie at the cutoff).
   const firstElim = round === t.prelimRounds + 1;
-  const tied = firstElim ? tiedAtCutoff(t, data.matches, data.ballots) : [];
+  const tied = firstElim ? tiedAtCutoff(t, data.matches, data.ballots, confirmed) : [];
   const out = (ss: Slot[]) => confirmed.filter((tid) => !ss.some((s) => s.pTeamId === tid || s.dTeamId === tid));
   // In the first elimination round, only teams tied for the last spot are offered (and anyone swapped out for one).
   const sittingOf = (ss: Slot[]) => (!elim ? out(ss) : firstElim ? out(ss).filter((tid) => tied.includes(tid) || existing.some((m) => m.pTeamId === tid || m.dTeamId === tid) || draw.pairs.some((p) => p.pTeamId === tid || p.dTeamId === tid)) : []);
