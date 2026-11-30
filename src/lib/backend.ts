@@ -6,6 +6,15 @@ import type { AdminMember, TeamMember, AppData, Level, Notice, NotificationPrefs
 import { Platform } from 'react-native';
 import { sampleData, DEMO_USERS } from './sampleData';
 
+// Supabase hands back plain error objects, not Error instances, so screens that show `e.message` for an Error fell
+// back to "check your connection" and hid the database's own reason (for example "Dates cannot change once the
+// competition is over"). Network failures still read as connection problems.
+function asError(e: { message?: string } | Error): Error {
+  if (e instanceof Error) return e;
+  const msg = e?.message ?? '';
+  return new Error(!msg || /fetch|network/i.test(msg) ? 'No connection. Check your connection and try again.' : msg);
+}
+
 /** The circuit record that ships with the app: read only when someone opens the history. */
 function bundledHistory(level: Level): PastEvent[] {
   return level === 'law_school' ? (require('../data/history-law-school.json') as PastEvent[]) : [];
@@ -332,7 +341,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         // Page through: Supabase returns at most 1,000 rows per request.
         for (let from = 0; ; from += 1000) {
           const { data, error } = await sb.from(name).select('*').range(from, from + 999);
-          if (error) throw error;
+          if (error) throw asError(error);
           rows.push(...(data ?? []));
           if (!data || data.length < 1000) return rows;
         }
@@ -368,7 +377,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       // Page through: a season list runs to several hundred rows.
       for (let from = 0; ; from += 1000) {
         const { data, error } = await sb.from('past_events').select('*').eq('level', level).order('ord', { ascending: true }).range(from, from + 999);
-        if (error) throw error;
+        if (error) throw asError(error);
         out.push(...(data ?? []).map((r) => mapKeys(r, toCamel) as unknown as PastEvent));
         if (!data || data.length < 1000) break;
       }
@@ -379,11 +388,11 @@ function supabaseBackend(url: string, anonKey: string): Backend {
     },
     async upsert(table, row) {
       const { error } = await sb.from(TABLES[table]).upsert(mapKeys(row as unknown as Record<string, unknown>, toSnake));
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async remove(table, id) {
       const { error } = await sb.from(TABLES[table]).delete().eq('id', id);
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     subscribe(fn) {
       const byName = new Map(Object.entries(TABLES).map(([k, v]) => [v, k as TableName]));
@@ -439,16 +448,16 @@ function supabaseBackend(url: string, anonKey: string): Backend {
     },
     async signIn(email) {
       const { error } = await sb.auth.signInWithOtp({ email });
-      if (error) throw error;
+      if (error) throw asError(error);
       return { needsCode: true };
     },
     async verifyCode(email, code) {
       const { error } = await sb.auth.verifyOtp({ email, token: code, type: 'email' });
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async signInWithPassword(email, password) {
       const { error } = await sb.auth.signInWithPassword({ email, password });
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async signOut() {
       await forget();
@@ -456,7 +465,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
     },
     async deleteAccount() {
       const { error } = await sb.rpc('delete_my_account');
-      if (error) throw error;
+      if (error) throw asError(error);
       await forget();
       await sb.auth.signOut({ scope: 'local' });
     },
@@ -468,7 +477,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       const { data: u } = await sb.auth.getUser();
       if (!u.user) throw new Error('Sign in first.');
       const { error } = await sb.from('notification_prefs').upsert({ ...mapKeys(p as unknown as Record<string, unknown>, toSnake), user_id: u.user.id, updated_at: new Date().toISOString() });
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async registerPushToken(token, platform) {
       const { data: u } = await sb.auth.getUser();
@@ -484,7 +493,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
     },
     async readBallot(matchId, imageBase64, mediaType, lines) {
       const { data, error } = await sb.functions.invoke('read-ballot', { body: { matchId, imageBase64, mediaType, lines } });
-      if (error) throw error;
+      if (error) throw asError(error);
       if (data?.error) throw new Error(data.error);
       return data as BallotReading;
     },
@@ -494,14 +503,14 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       // upload there, and lets nobody else download until the release time.
       const path = `${caseId}/${Date.now().toString(36)}${Math.random().toString(36).slice(2, 10)}-${name.replace(/[^A-Za-z0-9._-]/g, '_').slice(-80)}`;
       const { error } = await sb.storage.from('case-files').upload(path, body, { contentType: mimeType });
-      if (error) throw error;
+      if (error) throw asError(error);
       return `storage:case-files/${path}`;
     },
     async setMyLevel(level) {
       const { data } = await sb.auth.getUser();
       if (!data.user) throw new Error('Sign in first.');
       const { error } = await sb.from('profiles').update({ level }).eq('id', data.user.id);
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async requestOrganizer(r) {
       const { data: u } = await sb.auth.getUser();
@@ -509,7 +518,7 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       const row = { user_id: u.user.id, name: r.name.trim(), school: r.school.trim(), role: r.role.trim(), note: r.note.trim(), status: 'pending' };
       const { data: had } = await sb.from('organizer_requests').select('status').eq('user_id', u.user.id).maybeSingle();
       const { error } = had ? await sb.from('organizer_requests').update(row).eq('user_id', u.user.id) : await sb.from('organizer_requests').insert(row);
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     async teamRoster(teamId) {
       const { data, error } = await sb.rpc('team_roster', { p_team: teamId });
@@ -530,38 +539,38 @@ function supabaseBackend(url: string, anonKey: string): Backend {
     async report(kind, targetId, reason, details) {
       const { error } = await sb.from('reports').insert({ kind, target_id: targetId, reason, details: details.trim() });
       if (error && error.code === '23505') throw new Error('You have already reported this. The admins will look at it.');
-      if (error) throw error;
+      if (error) throw asError(error);
     },
     admin: {
       async organizerRequests() {
         const { data, error } = await sb.from('organizer_requests').select('*').order('requested_at', { ascending: false });
-        if (error) throw error;
+        if (error) throw asError(error);
         return (data ?? []).map((r) => mapKeys(r, toCamel) as unknown as OrganizerRequest);
       },
       async decideOrganizer(userId, status) {
         const { error } = await sb.from('organizer_requests').update({ status }).eq('user_id', userId);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async reports() {
         const { data, error } = await sb.from('reports').select('id, kind, target_id, reason, details, status, created_at').order('created_at', { ascending: false }).limit(200);
-        if (error) throw error;
+        if (error) throw asError(error);
         return (data ?? []).map((r) => mapKeys(r, toCamel) as unknown as Report);
       },
       async resolveReport(id, status) {
         const { error } = await sb.from('reports').update({ status }).eq('id', id);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async setListing(tournamentId, patch) {
         const { error } = await sb.from('tournaments').update(patch).eq('id', tournamentId);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async removePost(kind, id) {
         const { error } = await sb.from(kind === 'bulletin' ? 'bulletins' : 'messages').delete().eq('id', id);
-        if (error) throw error;
+        if (error) throw asError(error);
       },
       async admins() {
         const { data, error } = await sb.rpc('list_admins');
-        if (error) throw error;
+        if (error) throw asError(error);
         return ((data ?? []) as Record<string, unknown>[]).map((r) => mapKeys(r, toCamel) as unknown as AdminMember);
       },
       async addAdmin(email) {
