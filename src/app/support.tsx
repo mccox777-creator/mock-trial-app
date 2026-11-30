@@ -15,7 +15,7 @@ export default function Support() {
       </Card>
       <Card>
         <H2>Signing in</H2>
-        <Body>Enter your email on the Me tab and we send you a six-digit code. No password is needed. If the code does not arrive, check your spam folder, then ask for a new one.</Body>
+        <Body>Enter your email on the Me tab and we send you a sign-in code. No password is needed. If the code does not arrive, check your spam folder, then ask for a new one.</Body>
       </Card>
       <Card>
         <H2>Running a competition</H2>

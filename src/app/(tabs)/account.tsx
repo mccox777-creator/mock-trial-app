@@ -250,7 +250,7 @@ function SignIn() {
   return (
     <Card>
       <H2>Sign in</H2>
-      <Body muted>We email you a six-digit code. No password needed.</Body>
+      <Body muted>We email you a sign-in code. No password needed.</Body>
       <TermsLine />
       <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" autoComplete="email" />
       {sent && <Field label="Code from the email" value={code} onChangeText={setCode} keyboardType="number-pad" />}
