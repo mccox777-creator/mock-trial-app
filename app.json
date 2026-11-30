@@ -10,7 +10,8 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.mocktrialcentral.app",
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDisplayName": "Mock Trial"
       }
     },
     "android": {
