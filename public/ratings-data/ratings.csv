@@ -1,16 +1,16 @@
 rank,school,rating,competitions,provisional,peak
 1,UCLA,2533.13,83,no,2534.8
 2,Drexel,2373.61,54,no,2425.74
-3,Stetson,2302.53,87,no,2417.37
+3,Stetson,2287.22,87,no,2417.37
 4,Harvard,2285.93,43,no,2285.93
-5,Boston College,2275.33,12,no,2330.97
-6,American,2268.24,33,no,2276.01
+5,American,2268.24,33,no,2276.01
+6,Boston College,2267.49,12,no,2330.97
 7,Texas,2267.37,44,no,2363.49
 8,St. Thomas (FL),2261.09,35,no,2333.44
 9,Mercer,2259.14,67,no,2386.94
-10,Georgetown,2248.74,42,no,2294.65
-11,Florida International,2237.93,24,no,2301.95
-12,Ohio State,2234.61,20,no,2322.91
+10,Florida International,2237.93,24,no,2301.95
+11,Ohio State,2234.61,20,no,2322.91
+12,Georgetown,2233.93,42,no,2294.65
 13,San Diego,2228.92,30,no,2228.92
 14,Houston,2225.97,76,no,2304.96
 15,Baylor,2222.51,67,no,2319.98
@@ -20,14 +20,14 @@ rank,school,rating,competitions,provisional,peak
 19,Georgia,2194.35,40,no,2331.76
 20,Texas Southern,2193.34,32,no,2233.02
 21,Cumberland,2189.26,62,no,2319.3
-22,Campbell,2187.3,56,no,2281.72
+22,Campbell,2180.06,56,no,2281.72
 23,Chapman,2179.64,27,no,2238.21
 24,Chicago-Kent,2177.45,51,no,2249.36
 25,UC Law SF,2171.7,36,no,2342.37
-26,NYU,2170.8,31,no,2278.38
-27,Washington University,2168.3,19,no,2255.85
-28,Northwestern,2167.09,40,no,2236.68
-29,Santa Clara,2166.64,14,no,2166.64
+26,Washington University,2168.3,19,no,2255.85
+27,Northwestern,2167.09,40,no,2236.68
+28,Santa Clara,2166.64,14,no,2166.64
+29,NYU,2156.97,31,no,2278.38
 30,Michigan,2153.72,18,no,2234
 31,Minnesota,2141.53,5,no,2212.91
 32,UNLV,2137.05,27,no,2186.31
@@ -49,11 +49,11 @@ rank,school,rating,competitions,provisional,peak
 48,Cal Western,2095.09,24,no,2148.4
 49,Denver,2094.46,42,no,2257.78
 50,Belmont,2090.82,10,no,2181.64
-51,Pace,2090.38,54,no,2210.62
-52,Alabama,2088.31,27,no,2119.49
-53,Kentucky,2080.39,5,no,2080.39
-54,Pacific McGeorge,2079.02,55,no,2140.69
-55,Temple,2078.04,45,no,2250.82
+51,Alabama,2088.31,27,no,2119.49
+52,Kentucky,2080.39,5,no,2080.39
+53,Pacific McGeorge,2079.02,55,no,2140.69
+54,Temple,2078.04,45,no,2250.82
+55,Pace,2077.91,54,no,2210.62
 56,UMKC,2074.48,33,no,2190.68
 57,Duke,2074.47,6,no,2074.47
 58,Wilmington,2072.37,4,yes,2108.06
@@ -76,56 +76,56 @@ rank,school,rating,competitions,provisional,peak
 75,University of Chicago,2023.11,4,yes,2023.11
 76,New England,2022.97,4,yes,2115.66
 77,Illinois,2008.15,46,no,2229.78
-78,Case Western,2002.55,25,no,2260.18
-79,North Carolina,1998.01,14,no,2002.1
-80,Cleveland State,1997.08,10,no,2138.11
-81,Miami,1996.69,25,no,2073.47
-82,Appalachian,1993.12,1,yes,2000
+78,North Carolina,1998.01,14,no,2002.1
+79,Cleveland State,1997.08,10,no,2138.11
+80,Miami,1996.69,25,no,2073.47
+81,Appalachian,1993.12,1,yes,2000
+82,Case Western,1991.95,25,no,2260.18
 83,Drake,1991.63,13,no,2138.35
 84,Vanderbilt,1989.33,12,no,2185.93
-85,Texas Tech,1985.6,32,no,2236.5
-86,Southwestern,1984.86,8,no,2048.75
-87,Washington,1978.77,9,no,2079.22
-88,St. John's,1978.54,57,no,2308.43
-89,Loyola,1977.32,1,yes,2000
-90,West LA,1976.87,1,yes,2000
-91,New Hampshire,1971.18,6,no,2000
-92,Purdue Global,1969.94,1,yes,2000
-93,Gonzaga,1969.09,4,yes,2000
-94,Loyola Chicago,1965.24,31,no,2155.17
-95,Seattle,1960.79,8,no,2186.97
-96,Duquesne,1955.3,23,no,2061.58
-97,Florida State,1951.85,34,no,2151.95
-98,Penn State,1951.27,8,no,2024.62
-99,Arizona State,1948.72,10,no,2020.03
-100,Arizona,1946.93,12,no,2000
-101,San Francisco,1945.77,1,yes,2000
-102,Washington and Lee,1936.12,1,yes,2000
-103,UC Davis,1934.84,28,no,2024.4
-104,Baltimore,1934.03,16,no,2007.65
-105,Willamette,1930.97,4,yes,2000
-106,Nova Southeastern,1927.29,42,no,2044.43
-107,Quinnipiac,1926.93,31,no,2072.02
-108,Cincinnati,1926.9,9,no,2000
-109,Notre Dame,1924.89,10,no,2000
-110,Syracuse,1924.89,50,no,2188.9
-111,Arkansas,1921.5,7,no,2144.75
-112,SMU,1920.49,29,no,2000
-113,Emory,1918.47,38,no,2158.9
-114,Jacksonville,1916.3,3,yes,2000
-115,Yale,1914.12,5,no,2147.46
-116,Cornell,1913.18,8,no,2117.68
-117,Brooklyn,1911.78,44,no,2168.62
+85,Brooklyn,1988.65,44,no,2168.62
+86,Texas Tech,1985.6,32,no,2236.5
+87,Southwestern,1984.86,8,no,2048.75
+88,Washington,1978.77,9,no,2079.22
+89,St. John's,1978.54,57,no,2308.43
+90,Loyola,1977.32,1,yes,2000
+91,West LA,1976.87,1,yes,2000
+92,New Hampshire,1971.18,6,no,2000
+93,Purdue Global,1969.94,1,yes,2000
+94,Gonzaga,1969.09,4,yes,2000
+95,Loyola Chicago,1965.24,31,no,2155.17
+96,Seattle,1960.79,8,no,2186.97
+97,Duquesne,1955.3,23,no,2061.58
+98,Florida State,1951.85,34,no,2151.95
+99,Penn State,1951.27,8,no,2024.62
+100,Arizona State,1948.72,10,no,2020.03
+101,Arizona,1946.93,12,no,2000
+102,San Francisco,1945.77,1,yes,2000
+103,Washington and Lee,1936.12,1,yes,2000
+104,UC Davis,1934.84,28,no,2024.4
+105,Baltimore,1934.03,16,no,2007.65
+106,Willamette,1930.97,4,yes,2000
+107,Nova Southeastern,1927.29,42,no,2044.43
+108,Quinnipiac,1926.93,31,no,2072.02
+109,Cincinnati,1926.9,9,no,2000
+110,Notre Dame,1924.89,10,no,2000
+111,Syracuse,1924.89,50,no,2188.9
+112,Arkansas,1921.5,7,no,2144.75
+113,SMU,1920.49,29,no,2000
+114,Emory,1918.47,38,no,2158.9
+115,Jacksonville,1916.3,3,yes,2000
+116,Yale,1914.12,5,no,2147.46
+117,Cornell,1913.18,8,no,2117.68
 118,George Washington,1910.48,23,no,2036.59
 119,Columbia,1907.46,1,yes,2000
 120,Stanford,1904.55,1,yes,2000
 121,Capital,1902.48,3,yes,2000
 122,Northern Kentucky,1902.46,15,no,2000
 123,CUNY,1901.66,3,yes,2000
-124,Roger Williams,1897.89,9,no,2000
-125,USC,1896.03,14,no,2000
-126,Lewis & Clark,1894.78,25,no,2196.9
-127,Touro,1891.89,7,no,2085.78
+124,USC,1896.03,14,no,2000
+125,Lewis & Clark,1894.78,25,no,2196.9
+126,Touro,1891.89,7,no,2085.78
+127,Roger Williams,1889.81,9,no,2000
 128,Dayton,1888.15,6,no,2000
 129,Northeastern,1887.12,2,yes,2000
 130,Buffalo,1886.88,45,no,2000
@@ -135,14 +135,14 @@ rank,school,rating,competitions,provisional,peak
 134,Indiana,1878.96,3,yes,2000
 135,Tulane,1876.45,20,no,2140.7
 136,Arkansas Little Rock,1875.3,8,no,2000
-137,Connecticut,1874.81,16,no,2050.14
-138,North Carolina Central,1871.53,5,no,2000
-139,Boston University,1861.8,10,no,2000
-140,Richmond,1860.69,11,no,2080.84
-141,Mississippi College,1860.04,12,no,2000
-142,George Mason,1858.51,16,no,2032.62
-143,Virginia,1856.48,18,no,2000
-144,Thomas Jefferson,1856.44,2,yes,2000
+137,North Carolina Central,1871.53,5,no,2000
+138,Connecticut,1867.3,16,no,2050.14
+139,Richmond,1860.69,11,no,2080.84
+140,Mississippi College,1860.04,12,no,2000
+141,George Mason,1858.51,16,no,2032.62
+142,Virginia,1856.48,18,no,2000
+143,Thomas Jefferson,1856.44,2,yes,2000
+144,Boston University,1854.6,10,no,2000
 145,University of Puerto Rico,1854.13,11,no,2066.67
 146,Tulsa,1849.82,9,no,2000
 147,Kansas,1834.33,25,no,2000
@@ -154,20 +154,20 @@ rank,school,rating,competitions,provisional,peak
 153,Utah,1824.32,4,yes,2000
 154,St. Thomas (MN),1824.11,9,no,2000
 155,UC Irvine,1823.8,5,no,2080
-156,Penn,1817.72,16,no,2000
-157,Montana,1817.56,4,yes,2000
-158,Ave Maria,1816.87,4,yes,2000
+156,Montana,1817.56,4,yes,2000
+157,Ave Maria,1816.87,4,yes,2000
+158,Penn,1811.55,16,no,2000
 159,BYU,1811.31,10,no,2000
 160,Wayne State,1807.7,10,no,2026.67
 161,Birmingham,1807.33,6,no,2000
 162,South Dakota,1805.13,28,no,2000
 163,Texas A&M,1804.39,25,no,2000
-164,Albany,1804.13,9,no,2000
-165,Mississippi,1803.14,17,no,2000
-166,Penn State Dickinson,1802.43,3,yes,2000
-167,Maine,1800.43,4,yes,2000
-168,Vermont,1800.43,4,yes,2000
-169,Massachusetts,1798.04,5,no,2000
+164,Mississippi,1803.14,17,no,2000
+165,Penn State Dickinson,1802.43,3,yes,2000
+166,Maine,1800.43,4,yes,2000
+167,Vermont,1800.43,4,yes,2000
+168,Massachusetts,1798.04,5,no,2000
+169,Albany,1797.94,9,no,2000
 170,Widener,1795.55,7,no,2000
 171,LSU,1793.78,27,no,2000
 172,Loyola New Orleans,1793.19,18,no,2000
@@ -180,14 +180,14 @@ rank,school,rating,competitions,provisional,peak
 179,Creighton,1762.87,10,no,2000
 180,Tennessee,1762.1,7,no,2000
 181,Oregon,1754.51,4,yes,2000
-182,New York Law School,1752.53,13,no,2000
-183,West Virginia,1750.43,6,no,2000
+182,West Virginia,1750.43,6,no,2000
+183,New York Law School,1747.76,13,no,2000
 184,Mitchell Hamline,1747.61,9,no,2000
 185,Oklahoma City,1746.88,4,yes,2000
 186,UDC,1746.26,6,no,2000
 187,UNT Dallas,1744.34,15,no,2000
-188,Cardozo,1743.44,25,no,2000
-189,Elon,1742.53,6,no,2000
+188,Elon,1742.53,6,no,2000
+189,Cardozo,1738.84,25,no,2000
 190,Southern Illinois,1734.01,6,no,2000
 191,Michigan State,1730.15,13,no,2000
 192,Seton Hall,1724.48,26,no,2000

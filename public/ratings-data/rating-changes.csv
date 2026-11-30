@@ -4023,19 +4023,19 @@ step,event_id,event,term,season,dates,teams_in_field,school,teams,best_tier,befo
 4022,2026-27-fall-william-daniel-mock-trial-invitational,William Daniel Mock Trial Invitational,Fall,2026-27,November 20-22,5,Catholic,1,1,2066.0424,20,1,3,1,1.397337,32.0533,2098.0956
 4023,2026-27-fall-william-daniel-mock-trial-invitational,William Daniel Mock Trial Invitational,Fall,2026-27,November 20-22,5,Cumberland,1,2,2209.3081,20,1,1,2,2.002185,-20.0437,2189.2644
 4024,2026-27-fall-william-daniel-mock-trial-invitational,William Daniel Mock Trial Invitational,Fall,2026-27,November 20-22,5,Drexel,1,2,2404.6116,20,1,1,2,2.549856,-30.9971,2373.6145
-4025,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Stetson,1,5,2315.1855,20,0.421053,0,3,1.502707,-12.6544,2302.5311
-4026,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Brooklyn,2,5,1914.74,20,0.444444,0,6,0.666159,-2.9607,1911.7793
-4027,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Connecticut,1,5,1877.1383,20,0.421053,0,3,0.276218,-2.326,1874.8123
-4028,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Georgetown,1,5,2259.6777,20,0.421053,0,3,1.29933,-10.9417,2248.736
+4025,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Stetson,1,4.5,2315.1855,20,0.421053,0,5,3.321312,-27.9689,2287.2165
+4026,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Brooklyn,2,3,1914.74,20,0.444444,30,6,13.369508,73.9133,1988.6533
+4027,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Connecticut,1,4.5,1877.1383,20,0.421053,0,5,1.168412,-9.8393,1867.299
+4028,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Georgetown,1,4.5,2259.6777,20,0.421053,0,5,3.057888,-25.7506,2233.9271
 4029,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,UCLA,1,0,2520.635,20,0.421053,19,0,17.516115,12.4959,2533.1308
-4030,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Boston College,2,1,2264.2993,20,0.444444,17,3,14.518689,11.028,2275.3274
-4031,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Boston University,1,5,1863.9759,20,0.421053,0,3,0.258389,-2.1759,1861.8
-4032,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Roger Williams,1,5,1900.5046,20,0.421053,0,3,0.310486,-2.6146,1897.89
-4033,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,NYU,1,5,2179.3397,20,0.421053,0,3,1.013975,-8.5387,2170.801
-4034,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Pace,1,5,2096.6947,20,0.421053,0,3,0.749674,-6.313,2090.3817
-4035,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,New York Law School,1,5,1753.7537,20,0.421053,0,3,0.144913,-1.2203,1752.5334
-4036,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Cardozo,1,5,1744.6023,20,0.421053,0,3,0.137941,-1.1616,1743.4407
-4037,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Penn,1,5,1819.4479,20,0.421053,0,3,0.205344,-1.7292,1817.7186
-4038,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Case Western,1,5,2006.8761,20,0.421053,0,3,0.513584,-4.3249,2002.5512
-4039,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Campbell,2,2,2171.7665,20,0.444444,16,4,12.50408,15.5374,2187.3039
-4040,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Albany,2,5,1805.8338,20,0.444444,0,6,0.382397,-1.6995,1804.1343
+4030,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Boston College,2,1,2264.2993,20,0.444444,17,5,16.282838,3.1874,2267.4867
+4031,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Boston University,1,4.5,1863.9759,20,0.421053,0,5,1.113309,-9.3752,1854.6007
+4032,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Roger Williams,1,4.5,1900.5046,20,0.421053,0,5,1.269536,-10.6908,1889.8138
+4033,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,NYU,1,4.5,2179.3397,20,0.421053,0,5,2.655981,-22.3662,2156.9736
+4034,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Pace,1,4.5,2096.6947,20,0.421053,0,5,2.23023,-18.7809,2077.9138
+4035,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,New York Law School,1,4.5,1753.7537,20,0.421053,0,5,0.712098,-5.9966,1747.7571
+4036,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Cardozo,1,4.5,1744.6023,20,0.421053,0,5,0.683967,-5.7597,1738.8426
+4037,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Penn,1,4.5,1819.4479,20,0.421053,0,5,0.937748,-7.8968,1811.551
+4038,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Case Western,1,4.5,2006.8761,20,0.421053,0,5,1.772726,-14.9282,1991.9479
+4039,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Campbell,2,2,2171.7665,20,0.444444,16,6,14.133093,8.2974,2180.0638
+4040,2026-27-fall-cambridge-clash-invitational,Cambridge Clash Invitational,Fall,2026-27,November 20-22,20,Albany,2,4.5,1805.8338,20,0.444444,0,10,1.775239,-7.89,1797.9439

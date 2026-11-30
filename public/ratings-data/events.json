@@ -2065,7 +2065,7 @@
    },
    {
     "school": "Boston College",
-    "team": "Boston College 1",
+    "team": "Boston College 2",
     "finish": "finalist",
     "place": 2
    },
@@ -2074,6 +2074,108 @@
     "team": "Campbell 2",
     "finish": "place",
     "place": 3
+   },
+   {
+    "school": "Brooklyn",
+    "team": "Brooklyn 1",
+    "finish": "place",
+    "place": 4
+   },
+   {
+    "school": "Brooklyn",
+    "team": "Brooklyn 2",
+    "finish": "place",
+    "place": 5
+   },
+   {
+    "school": "Boston University",
+    "team": "Boston University",
+    "finish": "place",
+    "place": 6
+   },
+   {
+    "school": "Case Western",
+    "team": "Case Western",
+    "finish": "place",
+    "place": 7
+   },
+   {
+    "school": "Albany",
+    "team": "Albany 1",
+    "finish": "place",
+    "place": 8
+   },
+   {
+    "school": "Pace",
+    "team": "Pace",
+    "finish": "place",
+    "place": 9
+   },
+   {
+    "school": "Penn",
+    "team": "Penn",
+    "finish": "place",
+    "place": 10
+   },
+   {
+    "school": "Campbell",
+    "team": "Campbell 1",
+    "finish": "place",
+    "place": 11
+   },
+   {
+    "school": "Albany",
+    "team": "Albany 2",
+    "finish": "place",
+    "place": 12
+   },
+   {
+    "school": "Georgetown",
+    "team": "Georgetown",
+    "finish": "place",
+    "place": 13
+   },
+   {
+    "school": "NYU",
+    "team": "NYU",
+    "finish": "place",
+    "place": 14
+   },
+   {
+    "school": "Cardozo",
+    "team": "Cardozo",
+    "finish": "place",
+    "place": 15
+   },
+   {
+    "school": "Roger Williams",
+    "team": "Roger Williams",
+    "finish": "place",
+    "place": 16
+   },
+   {
+    "school": "New York Law School",
+    "team": "New York Law School",
+    "finish": "place",
+    "place": 17
+   },
+   {
+    "school": "Boston College",
+    "team": "Boston College 1",
+    "finish": "place",
+    "place": 18
+   },
+   {
+    "school": "Stetson",
+    "team": "Stetson",
+    "finish": "place",
+    "place": 19
+   },
+   {
+    "school": "Connecticut",
+    "team": "Connecticut",
+    "finish": "place",
+    "place": 20
    }
   ],
   "participants": [
