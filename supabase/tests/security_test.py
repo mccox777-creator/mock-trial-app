@@ -1,6 +1,6 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0012_emailed_results.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql -f supabase/migrations/0016_dry_run_fixes.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0012_emailed_results.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql -f supabase/migrations/0016_dry_run_fixes.sql -f supabase/migrations/0017_owner_users.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
 U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh','coachC','coachD','judge3','stud','later']}
@@ -470,6 +470,15 @@ ok('a competitor does not see the entry contact', "select count(*) from registra
 ok('a second coach can withdraw the team', "update registrations set status='withdrawn' where id='h2c' returning id", 'later', 'h2c')
 blocked('a second coach cannot re-approve it', "update registrations set status='approved' where id='h2c' returning id", 'later', '')
 blocked("a coach can't see another team's entry", "select count(*) from registrations where id='h2d'", 'later', 0)
+
+print('\n-- 0017 owner-only account list')
+ok('the owner sees every account', "select count(*) > 10 and bool_or(email = 'evil@x.test') and bool_or('owner' = any(roles)) from owner_list_users()", 'admin', 't')
+ok('the owner sees roles and school', "select array_to_string(roles, ',') || '|' || school from owner_list_users() where email = 'org@x.test'", 'admin', 'organizer|Harbor')
+ok('coaches show their program', "select array_to_string(roles, ',') || '|' || school from owner_list_users() where email = 'coachB@x.test'", 'admin', 'coach|Harbor')
+blocked('an admin cannot see the account list', "select count(*) from owner_list_users()", 'newbie')
+blocked('an organizer cannot see the account list', "select count(*) from owner_list_users()", 'org')
+blocked('a stranger cannot see the account list', "select count(*) from owner_list_users()", 'evil')
+blocked('a signed-out visitor cannot see the account list', "select count(*) from owner_list_users()", None)
 
 print(f'\n{fails} failing')
 sys.exit(1 if fails else 0)

@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import 'react-native-url-polyfill/auto';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { sessionStorage } from './secureStorage';
-import type { AdminMember, TeamMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
+import type { AccountRow, AdminMember, TeamMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
 import { Platform } from 'react-native';
 import { sampleData, DEMO_USERS } from './sampleData';
 
@@ -137,6 +137,8 @@ export interface Backend {
     addAdmin(email: string): Promise<void>;
     /** Owner only. The owner can't be removed. */
     removeAdmin(userId: string): Promise<void>;
+    /** Owner only (admins are refused by the database): every account, newest first. */
+    accounts(): Promise<AccountRow[]>;
     /** Results emailed to results@mocktrialcentral.com, newest first. */
     emailedResults(): Promise<EmailedResult[]>;
     /** Adds the (corrected) draft to the record, so the ratings count it. Returns the record entry's id. */
@@ -177,6 +179,11 @@ const DEMO_ADMIN: Backend['admin'] = {
     throw new Error('In the demo, admins can\'t be added. This works once you sign in on the live app.');
   },
   removeAdmin: async () => {},
+  accounts: async () => [
+    { userId: 'demo-director', name: 'Demo Director', email: 'director@example.edu', level: 'law_school', school: 'Ridgeview Law', roles: ['owner', 'organizer'], signedUpAt: '2026-11-01T09:00:00', lastSignInAt: '2026-11-29T18:00:00', emailConfirmed: true },
+    { userId: 'demo-coach', name: 'Demo Coach', email: 'coach@example.edu', level: 'law_school', school: 'Harbor Law', roles: ['coach'], signedUpAt: '2026-11-20T14:10:00', lastSignInAt: '2026-11-28T08:30:00', emailConfirmed: true },
+    { userId: 'demo-judge', name: 'Demo Judge', email: 'judge@example.com', level: 'law_school', school: '', roles: ['judge'], signedUpAt: '2026-11-27T19:45:00', lastSignInAt: null, emailConfirmed: false },
+  ],
   // One sample, so the review screen can be tried in the demo.
   emailedResults: async () => [
     {
@@ -645,6 +652,12 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       async removeAdmin(userId) {
         const { error } = await sb.rpc('remove_admin', { p_user: userId });
         if (error) throw new Error(error.message);
+      },
+      async accounts() {
+        const { data, error } = await sb.rpc('owner_list_users');
+        if (error && error.code === 'PGRST202') throw new Error('Run migration 0017_owner_users.sql in Supabase first.');
+        if (error) throw new Error(error.message);
+        return ((data ?? []) as Record<string, unknown>[]).map((r) => mapKeys(r, toCamel) as unknown as AccountRow);
       },
       async emailedResults() {
         const { data, error } = await sb.from('emailed_results').select('*').order('received_at', { ascending: false }).limit(200);
