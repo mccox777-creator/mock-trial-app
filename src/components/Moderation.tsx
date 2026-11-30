@@ -27,7 +27,7 @@ export function ReportButton({ kind, targetId, what, compact }: { kind: ReportKi
   if (done) return <Body muted>{done}</Body>;
   if (!open)
     return compact ? (
-      <Text accessibilityRole="button" onPress={() => setOpen(true)} style={{ color: '#8A94A6', fontSize: 12, textDecorationLine: 'underline' }}>
+      <Text accessibilityRole="button" onPress={() => setOpen(true)} style={{ color: '#C9D3E3', fontSize: 13, fontWeight: '600', textDecorationLine: 'underline' }}>
         Report
       </Text>
     ) : (
