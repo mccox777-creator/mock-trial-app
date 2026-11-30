@@ -109,6 +109,8 @@ export interface Team {
 
 export type TournamentStatus = 'draft' | 'registration_open' | 'registration_closed' | 'in_progress' | 'final';
 
+export type BallotRelease = 'end' | 'round' | 'auto';
+
 export interface Tournament {
   id: string;
   level: Level;
@@ -160,6 +162,14 @@ export interface Tournament {
   resultsPublished: boolean;
   /** After publishing, the organizer may also return each team's own ballots to it. */
   ballotsReturned: boolean;
+  /**
+   * When teams get their own ballots back before results are published: 'end' (only with ballotsReturned, the
+   * default), 'round' (each round once the organizer returns it, see ballotsReturnedThrough), or 'auto' (each trial
+   * as soon as all its ballots are in). Set by the server's default when missing.
+   */
+  ballotRelease?: BallotRelease;
+  /** In 'round' mode, the last round whose ballots the organizer returned (0 for none). */
+  ballotsReturnedThrough?: number;
   /** When the organizer finalized results. After that (or AUTO_LOCK_DAYS after the last day) nothing can change. */
   finalizedAt: string | null;
   createdAt: string;

@@ -8,13 +8,14 @@ import { describePairing, resultFor, teamName } from '../../lib/scoring';
 import { ballotsText, fmtDate, fmtDateTime, fmtRange, fmtTime, nowLocal, todayLocal } from '../../lib/format';
 import { regLabel } from '../../lib/labels';
 import { AUTO_LOCK_DAYS, BACKGROUND_LABEL, autoAssign, autoLockDate, canChange, isLocked, isOrganizer, resultsVisible, describeScoring, scoringOf, SHEET_PARTS } from '../../lib/judging';
-import type { AppData, Match, Registration, RegistrationStatus, Tournament } from '../../lib/types';
+import type { AppData, BallotRelease, Match, Registration, RegistrationStatus, Tournament } from '../../lib/types';
 import { radius, space, useTheme } from '../../lib/theme';
 import { LEVELS, isAdminFor, type ScoringSetup } from '../../lib/types';
 import { ChatPanel } from '../../components/ChatPanel';
 import { chatRole } from '../../lib/chat';
 import { describeRules, type RuleSet } from '../../lib/rules';
 import { ReportButton } from '../../components/Moderation';
+import { Chips } from '../../components/Chips';
 import { RosterList } from '../../components/Roster';
 import { awardTitle } from '../../lib/stats';
 import { ELIM_OPTIONS, elimOutcome, elimTeamsOf, finalPlaces, isElimRound, lastRound as lastRoundOf, prelimStandings, roundName } from '../../lib/elims';
@@ -232,7 +233,7 @@ function TabBar({ tabs, value, onChange }: { tabs: { id: Tab; label: string }[];
 }
 
 function ResultsControls({ t }: { t: Tournament }) {
-  const { save, me } = useStore();
+  const { save, me, data } = useStore();
   const [confirm, setConfirm] = useState(false);
   if (isLocked(t, todayLocal()))
     return (
@@ -245,6 +246,8 @@ function ResultsControls({ t }: { t: Tournament }) {
       </Card>
     );
   return (
+    <>
+    <BallotReturnControls t={t} data={data} />
     <Card>
       <Label>Results</Label>
       {t.resultsPublished ? (
@@ -284,6 +287,40 @@ function ResultsControls({ t }: { t: Tournament }) {
               });
             }}
           />
+        </>
+      )}
+    </Card>
+    </>
+  );
+}
+
+const RELEASE_OPTIONS: { id: BallotRelease; label: string; body: string }[] = [
+  { id: 'end', label: 'After the competition', body: 'Teams get their ballots when you publish results and return them.' },
+  { id: 'round', label: 'After each round', body: 'You return each round when it is done. Results and standings stay private until you publish.' },
+  { id: 'auto', label: 'Automatically', body: 'Each trial goes back to both teams as soon as all its ballots are in.' },
+];
+
+/** When teams get their own score sheets back: after the competition, round by round, or as each trial finishes. */
+function BallotReturnControls({ t, data }: { t: Tournament; data: AppData | null }) {
+  const { save } = useStore();
+  const mode = t.ballotRelease ?? 'end';
+  const through = t.ballotsReturnedThrough ?? 0;
+  const rounds = [...new Set((data?.matches ?? []).filter((m) => m.tournamentId === t.id).map((m) => m.round))].sort((a, b) => a - b);
+  const next = rounds.find((r) => r > through);
+  const option = RELEASE_OPTIONS.find((o) => o.id === mode)!;
+  return (
+    <Card>
+      <Label>Return ballots to teams</Label>
+      <Chips value={mode} options={RELEASE_OPTIONS} onChange={(v) => save('tournaments', { ...t, ballotRelease: v })} />
+      <Body muted>{option.body} Once a team can see a ballot, its judge can no longer change it. You still can.</Body>
+      {mode === 'round' && (
+        <>
+          {through > 0 && <Body>{through === 1 ? `${roundName(t, 1)} ballots are back with the teams.` : `Ballots through ${roundName(t, through)} are back with the teams.`}</Body>}
+          {next !== undefined ? (
+            <Button small title={`Return ${roundName(t, next)} ballots`} onPress={() => save('tournaments', { ...t, ballotsReturnedThrough: next })} />
+          ) : (
+            <Body muted>{rounds.length ? 'Every round so far is returned.' : 'Pair a round first.'}</Body>
+          )}
         </>
       )}
     </Card>

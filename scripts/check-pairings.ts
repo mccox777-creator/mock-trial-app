@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { computeStandings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
 import { bracketOrder, elimDraw, elimOutcome, finalPlaces, roundName } from '../src/lib/elims.ts';
+import { ballotsBack, released } from '../src/lib/judging.ts';
 import type { Ballot, Match, Tournament } from '../src/lib/types.ts';
 
 let passed = 0;
@@ -228,6 +229,21 @@ check('split elimination ballots go to the point differential', () => {
   const waiting = elimOutcome(fm, split, 3);
   assert.equal(waiting.winner, null);
   assert.equal(waiting.needsDecision, false);
+});
+
+check('ballots go back to teams after the competition, each round, or each trial', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const m = r1.m[0];
+  const one = r1.b.filter((b) => b.matchId === m.id).slice(0, 1);
+  const base = tour({ ballotsPerRound: 2 });
+  assert.equal(ballotsBack(base, m, r1.b), false);
+  assert.equal(ballotsBack({ ...base, resultsPublished: true, ballotsReturned: true }, m, r1.b), true);
+  const byRound = { ...base, ballotRelease: 'round' as const };
+  assert.equal(ballotsBack(byRound, m, r1.b), false);
+  assert.equal(ballotsBack({ ...byRound, ballotsReturnedThrough: 1 }, m, r1.b), true);
+  const auto = { ...base, ballotRelease: 'auto' as const };
+  assert.equal(released(auto, m, one), false);
+  assert.equal(released(auto, m, [...one, { ...one[0], id: 'x2' }]), true);
 });
 
 console.log(`\n${passed} pairing checks passed`);
