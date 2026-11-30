@@ -7,6 +7,7 @@ import { seasonOf } from '../../lib/judging';
 import { useHistory, useLevelData, useStore } from '../../lib/store';
 import { nowLocal, todayLocal } from '../../lib/format';
 import { teamName } from '../../lib/scoring';
+import { useBlocked } from '../../lib/blocked';
 import { LEVELS } from '../../lib/types';
 import { space, useTheme, useWide } from '../../lib/theme';
 
@@ -17,6 +18,7 @@ export default function HomeScreen() {
   const { events } = useHistory();
   const c = useTheme();
   const wide = useWide();
+  const { blocked } = useBlocked();
   if (!d) return error ? <Screen><Body>{error}</Body></Screen> : <Loading />;
 
   const today = todayLocal();
@@ -25,7 +27,8 @@ export default function HomeScreen() {
   const upcoming = visible.filter((t) => t.endDate >= today).sort((a, b) => a.startDate.localeCompare(b.startDate));
   const nextUp = upcoming.find((t) => t.status === 'registration_open' && t.registrationDeadline >= today && t.startDate > today) ?? upcoming.find((t) => t.startDate > today);
   const nextRelease = d.cases.filter((cs) => cs.releaseAt > nowLocal()).sort((a, b) => a.releaseAt.localeCompare(b.releaseAt))[0];
-  const news = [...d.bulletins].sort((a, b) => b.postedAt.localeCompare(a.postedAt)).slice(0, 4);
+  // Posts from people this user blocked stay hidden here too, not only on the News page.
+  const news = d.bulletins.filter((b) => !(b.postedBy && blocked.includes(b.postedBy) && b.postedBy !== me?.id)).sort((a, b) => b.postedAt.localeCompare(a.postedAt)).slice(0, 4);
   const levelLabel = LEVELS.find((l) => l.id === level)!.label;
   const judgeCalls = upcoming.filter(
     (t) => d.bulletins.some((b) => b.tournamentId === t.id && b.kind === 'judges_needed') && !(me && d.judgeSignups.some((j) => j.tournamentId === t.id && j.userId === me.id)) && !(me && t.directorIds.includes(me.id)),

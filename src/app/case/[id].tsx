@@ -6,10 +6,12 @@ import { Body, Button, Card, Empty, Field, H1, H2, Label, Loading, Mono, Pill, R
 import { newId, useStore } from '../../lib/store';
 import { fmtDateTime, nowLocal } from '../../lib/format';
 import { space } from '../../lib/theme';
+import { useBlocked } from '../../lib/blocked';
 
 export default function CaseScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { data, me, backend } = useStore();
+  const { blocked } = useBlocked();
   if (!data) return <Loading />;
   const cs = data.cases.find((c) => c.id === id);
   if (!cs) return <Screen><Empty title="Case not found" body="It may have been withdrawn by its author." /></Screen>;
@@ -17,7 +19,7 @@ export default function CaseScreen() {
   const embargoed = cs.releaseAt > nowLocal();
   const owner = !!me && (cs.createdBy === me.id || data.tournaments.some((t) => t.caseId === cs.id && t.directorIds.includes(me.id)));
   const files = data.caseFiles.filter((f) => f.caseId === cs.id).sort((a, b) => b.addedAt.localeCompare(a.addedAt));
-  const bulletins = data.bulletins.filter((b) => b.caseId === cs.id).sort((a, b) => b.postedAt.localeCompare(a.postedAt));
+  const bulletins = data.bulletins.filter((b) => b.caseId === cs.id && !(b.postedBy && blocked.includes(b.postedBy) && b.postedBy !== me?.id)).sort((a, b) => b.postedAt.localeCompare(a.postedAt));
   const used = data.tournaments.filter((t) => t.caseId === cs.id);
 
   return (
