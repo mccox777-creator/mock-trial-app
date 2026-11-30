@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
-import { Body, Button, Card, Empty, Field, H2, Hero, HeroPill, Label, Loading, Mono, Pill, Row, Screen, SideTag, effectiveStatus } from '../../components/ui';
+import { Body, Button, Card, Empty, Field, H2, HeroPill, Label, Loading, Mono, Pill, Row, Screen, SideTag, effectiveStatus } from '../../components/ui';
 import { StandingsTable } from '../../components/StandingsTable';
 import { newId, useStore } from '../../lib/store';
 import { describePairing, resultFor, teamName } from '../../lib/scoring';
@@ -15,12 +15,14 @@ import { ChatPanel } from '../../components/ChatPanel';
 import { chatRole } from '../../lib/chat';
 import { describeRules, type RuleSet } from '../../lib/rules';
 import { ReportButton } from '../../components/Moderation';
+import { CTA, CoverHero } from '../../components/site';
+import { coverFile } from '../../lib/media';
 import { Chips } from '../../components/Chips';
 import { RosterList } from '../../components/Roster';
 import { awardTitle } from '../../lib/stats';
 import { ELIM_OPTIONS, elimOutcome, elimTeamsOf, finalPlaces, isElimRound, lastRound as lastRoundOf, prelimStandings, roundName } from '../../lib/elims';
 
-type Tab = 'overview' | 'teams' | 'pairings' | 'grid' | 'standings' | 'chat' | 'judges';
+type Tab = 'overview' | 'teams' | 'pairings' | 'grid' | 'standings' | 'chat' | 'judges' | 'manage';
 
 export default function TournamentScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -55,20 +57,49 @@ export default function TournamentScreen() {
     ...(resultsVisible(t, me) ? [{ id: 'standings' as Tab, label: 'Standings' }] : []),
     ...(chatRole(t, me, data) ? [{ id: 'chat' as Tab, label: 'Chat' }] : []),
     ...(organizer ? [{ id: 'judges' as Tab, label: `Judges${pendingJudges ? ` · ${pendingJudges} new` : ''}` }] : []),
+    // Organizer tools live on their own tab, so the overview reads the same as what teams see.
+    ...(organizer ? [{ id: 'manage' as Tab, label: 'Manage' }] : []),
+  ];
+  const canRegister = !organizer && regOpen && !myReg;
+  const canVolunteer = !organizer && t.status !== 'draft' && status.text !== 'Final' && !myJudging;
+  const facts = [
+    { label: 'Dates', value: fmtRange(t.startDate, t.endDate) },
+    { label: 'Format', value: `${t.prelimRounds} rounds${elimTeamsOf(t) > 0 ? ` + top ${elimTeamsOf(t)}` : ''}` },
+    { label: 'Field', value: t.teamCap ? `${approved.length} of ${t.teamCap} teams` : `${approved.length} teams` },
+    { label: 'Entry', value: t.entryFee ? `$${t.entryFee} per team` : 'Free' },
+    { label: invitational ? 'Requests' : 'Registration', value: regOpen ? `Closes ${fmtDate(t.registrationDeadline).replace(/, \d{4}$/, '')}` : status.text === 'Final' ? 'Final' : 'Closed' },
   ];
 
   return (
     <Screen>
       <Stack.Screen options={{ title: t.name }} />
-      <Hero overline={t.hostName || 'Competition'} title={t.name} subtitle={`${fmtRange(t.startDate, t.endDate)} · ${[t.venue, t.city].filter(Boolean).join(', ')}`}>
-        <HeroPill text={status.text} tone={status.tone} />
-        <HeroPill text={invitational ? 'Invitational' : 'Open'} />
-        {organizer && <HeroPill text="You organize this" tone="accent" />}
-        {organizer && t.status !== 'draft' && t.approved === false && !t.hidden && <HeroPill text="Unlisted until approved" tone="warn" />}
-        {t.hidden && <HeroPill text="Taken down" tone="bad" />}
-        {locked && <HeroPill text="Final and locked" />}
-        {myJudging?.status === 'approved' && <HeroPill text="You're judging" tone="accent" />}
-      </Hero>
+      <CoverHero
+        file={coverFile(t.id)}
+        kicker={t.hostName ? `Hosted by ${t.hostName}` : 'Competition'}
+        title={t.name}
+        subtitle={[t.venue, t.city].filter(Boolean).join(', ')}
+        facts={facts}
+        tags={
+          <>
+            <HeroPill text={status.text} tone={status.tone} />
+            <HeroPill text={invitational ? 'Invitational' : 'Open'} />
+            {organizer && <HeroPill text="You organize this" tone="accent" />}
+            {organizer && t.status !== 'draft' && t.approved === false && !t.hidden && <HeroPill text="Unlisted until approved" tone="warn" />}
+            {t.hidden && <HeroPill text="Taken down" tone="bad" />}
+            {locked && <HeroPill text="Final and locked" />}
+            {myJudging?.status === 'approved' && <HeroPill text="You're judging" tone="accent" />}
+          </>
+        }
+        actions={
+          canRegister || canVolunteer || organizer ? (
+            <>
+              {canRegister && <CTA title={!me ? 'Sign in to register' : invitational ? 'Request an invitation' : 'Register a team'} onPress={() => router.push(me ? `/tournament/register?id=${t.id}` : '/account')} />}
+              {canVolunteer && <CTA kind="outline" title={me ? 'Volunteer to judge' : 'Sign in to judge'} onPress={() => router.push(me ? `/tournament/judge?id=${t.id}` : '/account')} />}
+              {organizer && <CTA kind="outline" title="Manage" onPress={() => setTab('manage')} />}
+            </>
+          ) : undefined
+        }
+      />
 
       <TabBar tabs={tabs} value={tab} onChange={setTab} />
 
@@ -98,23 +129,6 @@ export default function TournamentScreen() {
               <Body muted>A site admin has taken this competition down, so only its organizers and the admins can see it. Contact the site if this is a mistake.</Body>
             </Card>
           )}
-          {organizer && !locked && (t.status === 'registration_open' || t.status === 'registration_closed') && t.registrationDeadline >= todayLocal() && (
-            <Card>
-              <Label>Registration</Label>
-              <Body muted>
-                {t.status === 'registration_open'
-                  ? `Open until ${fmtDate(t.registrationDeadline)}. Close it early if you are full or need to stop new entries.`
-                  : `Closed early. You can reopen it until ${fmtDate(t.registrationDeadline)}.`}
-              </Body>
-              <Button
-                small
-                kind={t.status === 'registration_open' ? 'secondary' : 'primary'}
-                title={t.status === 'registration_open' ? 'Close registration now' : 'Reopen registration'}
-                onPress={() => save('tournaments', { ...t, status: t.status === 'registration_open' ? 'registration_closed' : 'registration_open' })}
-              />
-            </Card>
-          )}
-          {organizer && <ResultsControls t={t} />}
           <AwardsCard t={t} organizer={organizer} locked={locked} />
           {!organizer && (regOpen || (myReg && !locked)) && (
             <Card>
@@ -184,12 +198,6 @@ export default function TournamentScreen() {
               <H2>{cs.title}</H2>
             </Card>
           )}
-          {organizer && !locked && (
-            <View style={{ gap: space.sm }}>
-              <Button title="Edit competition" kind="secondary" onPress={() => router.push(`/tournament/new?id=${t.id}`)} />
-              <Button title="Post a bulletin to teams" kind="secondary" onPress={() => router.push(`/bulletin/new?tournamentId=${t.id}`)} />
-            </View>
-          )}
           {!organizer && <ReportButton kind="tournament" targetId={t.id} what="competition" />}
           {isAdminFor(me, t.level) && t.status !== 'draft' && (
             <Card>
@@ -201,6 +209,33 @@ export default function TournamentScreen() {
         </>
       )}
 
+      {tab === 'manage' && organizer && (
+        <>
+          {organizer && !locked && (t.status === 'registration_open' || t.status === 'registration_closed') && t.registrationDeadline >= todayLocal() && (
+            <Card>
+              <Label>Registration</Label>
+              <Body muted>
+                {t.status === 'registration_open'
+                  ? `Open until ${fmtDate(t.registrationDeadline)}. Close it early if you are full or need to stop new entries.`
+                  : `Closed early. You can reopen it until ${fmtDate(t.registrationDeadline)}.`}
+              </Body>
+              <Button
+                small
+                kind={t.status === 'registration_open' ? 'secondary' : 'primary'}
+                title={t.status === 'registration_open' ? 'Close registration now' : 'Reopen registration'}
+                onPress={() => save('tournaments', { ...t, status: t.status === 'registration_open' ? 'registration_closed' : 'registration_open' })}
+              />
+            </Card>
+          )}
+          {organizer && <ResultsControls t={t} />}
+          {organizer && !locked && (
+            <View style={{ gap: space.sm }}>
+              <Button title="Edit competition" kind="secondary" onPress={() => router.push(`/tournament/new?id=${t.id}`)} />
+              <Button title="Post a bulletin to teams" kind="secondary" onPress={() => router.push(`/bulletin/new?tournamentId=${t.id}`)} />
+            </View>
+          )}
+        </>
+      )}
       {tab === 'teams' && <TeamsTab t={t} regs={regs} organizer={organizer} />}
       {tab === 'pairings' && <PairingsTab t={t} matches={matches} />}
       {tab === 'grid' && <GridTab t={t} matches={matches} />}

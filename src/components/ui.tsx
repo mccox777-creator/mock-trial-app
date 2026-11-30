@@ -7,9 +7,17 @@ import { useStore } from '../lib/store';
 
 const MONO = Platform.select({ ios: 'Menlo', android: 'monospace', default: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' });
 
-export function Screen({ children, scroll = true }: { children: React.ReactNode; scroll?: boolean }) {
+export function Screen({ children, scroll = true, bleed }: { children: React.ReactNode; scroll?: boolean; bleed?: boolean }) {
   const c = useTheme();
   const wide = useWide();
+  // Full-width pages (the home page) lay out their own bands; each band centers its own column.
+  if (bleed)
+    return (
+      <ScrollView style={{ flex: 1, backgroundColor: c.bg }} keyboardShouldPersistTaps="handled">
+        <ConnectionNotice />
+        {children}
+      </ScrollView>
+    );
   // On a desktop browser the page is a centered column, like a league site, instead of stretching edge to edge.
   const column: ViewStyle = { width: '100%', maxWidth: CONTENT_MAX, alignSelf: 'center', padding: wide ? space.xl : space.lg };
   if (!scroll) return <View style={{ flex: 1, backgroundColor: c.bg }}><View style={[column, { flex: 1 }]}>{children}</View></View>;

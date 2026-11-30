@@ -41,7 +41,7 @@ export default function NewBulletinScreen() {
       )}
       <Field label="Headline" value={title} onChangeText={setTitle} placeholder="Round 3 moved to 2:30 PM" />
       <Field label="Details" value={body} onChangeText={setBody} multiline />
-      <Body muted>Everyone following this circuit sees it in Bulletins. Push notifications arrive once accounts are live.</Body>
+      <Body muted>Everyone following this circuit sees it in News. Push notifications arrive once accounts are live.</Body>
       {err && <Body style={{ color: '#B3261E' }}>{err}</Body>}
       <Button
         title="Post bulletin"
