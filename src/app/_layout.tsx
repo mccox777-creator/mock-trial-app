@@ -42,6 +42,7 @@ function Nav() {
       <Stack.Screen name="tournament/register" options={{ title: 'Sign up', presentation: 'modal' }} />
       <Stack.Screen name="notifications" options={{ title: 'Notifications' }} />
       <Stack.Screen name="admin" options={{ title: 'Admin' }} />
+      <Stack.Screen name="emailed-results" options={{ title: 'Emailed results' }} />
       <Stack.Screen name="tournament/judge" options={{ title: 'Volunteer to judge', presentation: 'modal' }} />
       <Stack.Screen name="tournament/pair" options={{ title: 'Pair a round' }} />
       <Stack.Screen name="tournament/roster" options={{ title: 'Team roster', presentation: 'modal' }} />

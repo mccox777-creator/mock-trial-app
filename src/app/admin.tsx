@@ -15,6 +15,7 @@ export default function AdminScreen() {
   const [reports, setReports] = useState<Report[] | null>(null);
   const [admins, setAdmins] = useState<AdminMember[] | null>(null);
   const [email, setEmail] = useState('');
+  const [emailed, setEmailed] = useState(0);
   const [err, setErr] = useState<string | null>(null);
 
   const load = useCallback(async () => {
@@ -23,6 +24,8 @@ export default function AdminScreen() {
       setRequests(rq);
       setReports(rp);
       setAdmins(ad);
+      // A count for the link below; an older database without the table just shows none.
+      backend.admin.emailedResults().then((rows) => setEmailed(rows.filter((r) => r.status === 'pending' || r.status === 'unreadable').length)).catch(() => setEmailed(0));
     } catch (e) {
       setErr(e instanceof Error ? e.message : 'Could not load.');
     }
@@ -62,6 +65,11 @@ export default function AdminScreen() {
         ]}
       />
       {err && <Body style={{ color: '#B42318' }}>{err}</Body>}
+
+      <Card onPress={() => router.push('/emailed-results')}>
+        <H2>{`Emailed results${emailed ? ` (${emailed} to review)` : ''}`}</H2>
+        <Body muted>Results organizers send to results@mocktrialcentral.com. Check each one and approve it before it counts toward the ratings.</Body>
+      </Card>
 
       <Card onPress={() => router.push('/ratings')}>
         <H2>Rating math</H2>
