@@ -54,6 +54,7 @@ export default function AccountScreen() {
           <H1>{me.name}</H1>
           <Body muted>{me.email}</Body>
           {me.level && <Body muted>{`${LEVELS.find((l) => l.id === me.level)?.label} circuit. Ask a site admin if this needs to change.`}</Body>}
+          {backend.kind === 'supabase' && <PasswordCard />}
           <Card onPress={() => router.push('/notifications')}>
             <H2>Notifications</H2>
             <Body muted>Your inbox, which circuits you follow, phone alerts and email, and whether you're willing to judge.</Body>
@@ -137,7 +138,6 @@ export default function AccountScreen() {
           })}
 
           <BlockedPeople />
-          {backend.kind === 'supabase' && <PasswordCard />}
           {backend.kind === 'supabase' && <Button title="Sign out" kind="ghost" onPress={async () => { await backend.signOut(); await refreshUser(); }} />}
           {backend.kind === 'supabase' && <DeleteAccount />}
         </>
@@ -195,7 +195,7 @@ function PasswordCard() {
       </Card>
     );
   }
-  if (!open) return <Button title="Set or change my password" kind="ghost" onPress={() => setOpen(true)} />;
+  if (!open) return <Button title="Set or change my password" kind="secondary" small onPress={() => setOpen(true)} />;
   const problem = pw.length > 0 && pw.length < 8 ? 'Use at least 8 characters.' : again.length > 0 && again !== pw ? "The two passwords don't match." : null;
   return (
     <Card>
