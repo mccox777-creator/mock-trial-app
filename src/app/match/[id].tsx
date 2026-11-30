@@ -81,7 +81,7 @@ export default function MatchScreen() {
         })}
         {showResult && eo?.winner ? (
           <Body muted>
-            {`${teamName(data.teams, eo.winner)} ${m.winnerTeamId ? 'advances (organizer\'s decision on a split ballot)' : 'advances'}`}
+            {`${teamName(data.teams, eo.winner)} advances${eo.by === 'points' ? ` (split ballots, won on point differential ${signed(Math.abs(r.pointDiff))})` : eo.by === 'organizer' ? " (organizer's decision: ballots and points even)" : ''}`}
             {organizer && !t.resultsPublished ? ' · only you can see this' : ''}
           </Body>
         ) : showResult && r.winner ? (
@@ -94,15 +94,14 @@ export default function MatchScreen() {
         ) : null}
       </Card>
 
-      {organizer && elim && !locked && r.winner === 'tie' && (eo?.needsDecision || m.winnerTeamId) && (
+      {organizer && elim && !locked && (eo?.needsDecision || eo?.by === 'organizer') && (
         <Card>
-          <H2>{m.winnerTeamId ? 'Who advances' : 'The ballots are split'}</H2>
+          <H2>{m.winnerTeamId ? 'Who advances' : 'Ballots and points are even'}</H2>
           <Body muted>
             {m.winnerTeamId
-              ? 'You chose who advances on this split decision. Change it here if you need to.'
-              : 'An elimination trial needs a winner. Apply your tiebreak rule (often point differential, or a deciding ballot from the presiding judge), then choose who advances.'}
+              ? 'Ballots and points were even, so you chose who advances. Change it here if you need to.'
+              : 'The ballots are split and the point differential is even, so you decide who advances (for example by a deciding ballot from the presiding judge).'}
           </Body>
-          {!m.winnerTeamId && <Body>{`Point differential: ${r.pointDiff === 0 ? 'even' : `${teamName(data.teams, r.pointDiff > 0 ? m.pTeamId : m.dTeamId)} +${Math.abs(r.pointDiff)}`}`}</Body>}
           <Row>
             {[m.pTeamId, m.dTeamId].map((tid) => (
               <Button key={tid} small kind={m.winnerTeamId === tid ? 'primary' : 'secondary'} title={`${teamName(data.teams, tid)} advances`} onPress={() => save('matches', { ...m, winnerTeamId: tid })} />

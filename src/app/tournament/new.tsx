@@ -220,7 +220,7 @@ export default function TournamentWizard() {
             <Segmented value={String(d.elimTeams ?? 0)} onChange={(v) => set('elimTeams', Number(v))} options={ELIM_OPTIONS.map((o) => ({ id: String(o.teams), label: o.label }))} />
             <Body muted>
               {ELIM_OPTIONS.find((o) => o.teams === (d.elimTeams ?? 0))!.body}
-              {(d.elimTeams ?? 0) > 0 ? ' Seeded from the prelim standings (1 v 8, 4 v 5, 2 v 7, 3 v 6), and a split ballot is decided by you.' : ''}
+              {(d.elimTeams ?? 0) > 0 ? ' Seeded from the prelim standings (1 v 8, 4 v 5, 2 v 7, 3 v 6), and split ballots go to the point differential (you decide only if that is even too).' : ''}
             </Body>
             {errors.elimTeams && <Body style={{ color: '#B3261E' }}>{errors.elimTeams}</Body>}
           </View>

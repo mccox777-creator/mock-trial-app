@@ -1,7 +1,7 @@
 // Checks for the pairing engine. Run with: npm run check:pairings
 import assert from 'node:assert/strict';
 import { computeStandings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
-import { bracketOrder, elimDraw, finalPlaces, roundName } from '../src/lib/elims.ts';
+import { bracketOrder, elimDraw, elimOutcome, finalPlaces, roundName } from '../src/lib/elims.ts';
 import type { Ballot, Match, Tournament } from '../src/lib/types.ts';
 
 let passed = 0;
@@ -195,7 +195,7 @@ check('elimination rounds: seeds from prelims, winners advance, places come from
   assert.deepEqual(places.filter((p) => p.place > 4).map((p) => p.place), [5, 6]);
 });
 
-check('a split elimination ballot waits for the organizer', () => {
+check('elimination ballots split and points even: the organizer decides', () => {
   const r1 = played(1, [['t1', 't2']]);
   const t = tour({ prelimRounds: 1, elimTeams: 2, ballotsPerRound: 2 });
   const fm: Match = { id: 'f', tournamentId: 'x', round: 2, startsAt: '', courtroom: '', judgeIds: [], pTeamId: 't1', dTeamId: 't2' };
@@ -207,6 +207,27 @@ check('a split elimination ballot waits for the organizer', () => {
   assert.deepEqual(before.map((p) => p.place), [1, 1]); // undecided: both still in
   const after = finalPlaces(t, [...r1.m, { ...fm, winnerTeamId: 't2' }], [...r1.b, ...split]);
   assert.equal(after.find((p) => p.place === 1)!.teamId, 't2');
+});
+
+check('split elimination ballots go to the point differential', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const t = tour({ prelimRounds: 1, elimTeams: 2, ballotsPerRound: 2 });
+  const fm: Match = { id: 'f', tournamentId: 'x', round: 2, startsAt: '', courtroom: '', judgeIds: [], pTeamId: 't1', dTeamId: 't2' };
+  const split: Ballot[] = [
+    { ...r1.b[0], id: 'f1', matchId: 'f', pScore: 80, dScore: 90 },
+    { ...r1.b[0], id: 'f2', matchId: 'f', pScore: 95, dScore: 82 },
+  ];
+  // Ballots 1-1, points t1 +3: t1 wins, and an organizer pick doesn't override the points.
+  const eo = elimOutcome({ ...fm, winnerTeamId: 't2' }, split, 2);
+  assert.equal(eo.winner, 't1');
+  assert.equal(eo.by, 'points');
+  assert.equal(eo.needsDecision, false);
+  const places = finalPlaces(t, [...r1.m, fm], [...r1.b, ...split]);
+  assert.equal(places.find((p) => p.place === 1)!.teamId, 't1');
+  // Split 1-1 with a third ballot still out: nothing is decided yet.
+  const waiting = elimOutcome(fm, split, 3);
+  assert.equal(waiting.winner, null);
+  assert.equal(waiting.needsDecision, false);
 });
 
 console.log(`\n${passed} pairing checks passed`);
