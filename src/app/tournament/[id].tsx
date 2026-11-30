@@ -128,7 +128,7 @@ export default function TournamentScreen() {
                 <>
                   <H2>{teamName(data.teams, myReg.teamId)}</H2>
                   <Pill text={regLabel(myReg.status, invitational)} tone={myReg.status === 'approved' ? 'good' : myReg.status === 'declined' || myReg.status === 'withdrawn' ? 'bad' : 'warn'} />
-                  {me?.coachOf?.includes(myReg.teamId) && myReg.status !== 'declined' && myReg.status !== 'withdrawn' && (
+                  {me?.coachOf?.includes(myReg.teamId) && !myReg.id.startsWith('confirmed-') && myReg.status !== 'declined' && myReg.status !== 'withdrawn' && (
                     <Button small kind="ghost" title="Withdraw this team" onPress={() => save('registrations', { ...myReg, status: 'withdrawn' })} />
                   )}
                   {(me?.coachOf?.includes(myReg.teamId) || myReg.submittedBy === me?.id) && myReg.status !== 'declined' && myReg.status !== 'withdrawn' && (
