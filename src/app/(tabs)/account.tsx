@@ -137,6 +137,7 @@ export default function AccountScreen() {
           })}
 
           <BlockedPeople />
+          {backend.kind === 'supabase' && <PasswordCard />}
           {backend.kind === 'supabase' && <Button title="Sign out" kind="ghost" onPress={async () => { await backend.signOut(); await refreshUser(); }} />}
           {backend.kind === 'supabase' && <DeleteAccount />}
         </>
@@ -168,6 +169,62 @@ function BlockedPeople() {
           <Button small kind="ghost" title="Unblock" onPress={() => unblock(id)} />
         </Row>
       ))}
+    </Card>
+  );
+}
+
+// Set when someone signs in with an emailed code, so the password card opens and offers to skip the code next time.
+let justUsedCode = false;
+
+/** Set or change a password, so later sign-ins don't need an emailed code. Codes keep working either way. */
+function PasswordCard() {
+  const { backend } = useStore();
+  const [open, setOpen] = useState(justUsedCode);
+  const [pw, setPw] = useState('');
+  const [again, setAgain] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [done, setDone] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  if (!backend.setPassword) return null;
+  const close = () => { justUsedCode = false; setOpen(false); setPw(''); setAgain(''); setErr(null); };
+  if (done) {
+    return (
+      <Card>
+        <H2>Password saved</H2>
+        <Body muted>Next time, tap "Sign in with a password" on this tab. Emailed codes still work if you forget it.</Body>
+      </Card>
+    );
+  }
+  if (!open) return <Button title="Set or change my password" kind="ghost" onPress={() => setOpen(true)} />;
+  const problem = pw.length > 0 && pw.length < 8 ? 'Use at least 8 characters.' : again.length > 0 && again !== pw ? "The two passwords don't match." : null;
+  return (
+    <Card>
+      <H2>{justUsedCode ? 'Skip the code next time?' : 'Set a password'}</H2>
+      <Body muted>Set a password to sign in without waiting for an email. You can still use an emailed code whenever you like.</Body>
+      <Field label="New password" value={pw} onChangeText={setPw} secureTextEntry autoCapitalize="none" autoComplete="new-password" textContentType="newPassword" />
+      <Field label="Type it again" value={again} onChangeText={setAgain} secureTextEntry autoCapitalize="none" autoComplete="new-password" textContentType="newPassword" error={problem ?? undefined} />
+      {err && <Body style={{ color: '#B3261E' }}>{err}</Body>}
+      <Row>
+        <Button
+          small
+          title={busy ? 'Saving…' : 'Save password'}
+          disabled={busy || pw.length < 8 || again !== pw}
+          onPress={async () => {
+            setBusy(true);
+            setErr(null);
+            try {
+              await backend.setPassword!(pw);
+              justUsedCode = false;
+              setDone(true);
+            } catch (e) {
+              setErr(e instanceof Error ? e.message : 'Could not save the password. Try again.');
+            } finally {
+              setBusy(false);
+            }
+          }}
+        />
+        <Button small kind="ghost" title={justUsedCode ? 'Not now' : 'Cancel'} onPress={close} />
+      </Row>
     </Card>
   );
 }
@@ -225,7 +282,7 @@ function SignIn() {
     return (
       <Card>
         <H2>Sign in with a password</H2>
-        <Body muted>Only for accounts that were given a password. Everyone else signs in with an emailed code.</Body>
+        <Body muted>For accounts with a password. You can set one on this tab after signing in with an emailed code.</Body>
         <TermsLine />
         <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" autoComplete="email" />
         <Field label="Password" value={password} onChangeText={setPassword} secureTextEntry autoCapitalize="none" autoComplete="password" />
@@ -243,14 +300,14 @@ function SignIn() {
             }
           }}
         />
-        <Button title="Email me a code instead" kind="ghost" small onPress={() => { setUsePassword(false); setErr(null); }} />
+        <Button title="Forgot it? Email me a code instead" kind="ghost" small onPress={() => { setUsePassword(false); setErr(null); }} />
       </Card>
     );
   }
   return (
     <Card>
       <H2>Sign in</H2>
-      <Body muted>We email you a sign-in code. No password needed.</Body>
+      <Body muted>We email you a sign-in code. Once you're in, you can set a password for next time.</Body>
       <TermsLine />
       <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" autoComplete="email" />
       {sent && <Field label="Code from the email" value={code} onChangeText={setCode} keyboardType="number-pad" />}
@@ -265,6 +322,7 @@ function SignIn() {
               setSent(true);
             } else {
               await backend.verifyCode?.(email.trim(), code.trim());
+              justUsedCode = true;
               await refreshUser();
             }
           } catch (e) {
@@ -272,7 +330,7 @@ function SignIn() {
           }
         }}
       />
-      {backend.signInWithPassword && <Button title="I have a password" kind="ghost" small onPress={() => { setUsePassword(true); setErr(null); }} />}
+      {backend.signInWithPassword && <Button title="Sign in with a password" kind="ghost" small onPress={() => { setUsePassword(true); setErr(null); }} />}
     </Card>
   );
 }

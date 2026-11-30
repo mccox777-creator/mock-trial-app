@@ -88,6 +88,8 @@ export interface Backend {
   verifyCode?(email: string, code: string): Promise<void>;
   /** Password sign-in, for accounts given a password in the Supabase dashboard (such as Apple's review account). */
   signInWithPassword?(email: string, password: string): Promise<void>;
+  /** Signed in: set or change this account's password, so later sign-ins can skip the emailed code. */
+  setPassword?(password: string): Promise<void>;
   signOut(): Promise<void>;
   /** Permanently delete the signed-in account. Shared records (results, ballots) stay without the person's name. */
   deleteAccount?(): Promise<void>;
@@ -524,6 +526,14 @@ function supabaseBackend(url: string, anonKey: string): Backend {
     async signInWithPassword(email, password) {
       const { error } = await sb.auth.signInWithPassword({ email, password });
       if (error) throw asError(error);
+    },
+    async setPassword(password) {
+      const { error } = await sb.auth.updateUser({ password });
+      if (!error) return;
+      // With "Secure password change" on in Supabase, a change needs a recent sign-in.
+      if (/reauthenticat/i.test(error.message)) throw new Error('For safety, sign out, sign back in with an emailed code, then set the password right away.');
+      if (/different from the old/i.test(error.message)) throw new Error('That is already your password.');
+      throw asError(error);
     },
     async signOut() {
       await forget();
