@@ -66,6 +66,13 @@ export default function AdminScreen() {
       />
       {err && <Body style={{ color: '#B42318' }}>{err}</Body>}
 
+      {me.isOwner && (
+        <Card onPress={() => router.push('/owner')}>
+          <H2>Sign-ups (owner only)</H2>
+          <Body muted>Everyone who has made an account: name, email, school, role, circuit and when they joined. Admins can't open this.</Body>
+        </Card>
+      )}
+
       <Card onPress={() => router.push('/emailed-results')}>
         <H2>{`Emailed results${emailed ? ` (${emailed} to review)` : ''}`}</H2>
         <Body muted>Results organizers send to results@mocktrialcentral.com. Check each one and approve it before it counts toward the ratings.</Body>

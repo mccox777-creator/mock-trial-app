@@ -54,6 +54,20 @@ export interface AdminMember {
   addedAt: string;
 }
 
+/** One account, for the owner's sign-up list (owner_list_users in 0017). */
+export interface AccountRow {
+  userId: string;
+  name: string;
+  email: string;
+  /** null until they pick a circuit. */
+  level: Level | null;
+  school: string;
+  roles: ('owner' | 'admin' | 'organizer' | 'coach' | 'competitor' | 'judge')[];
+  signedUpAt: string;
+  lastSignInAt: string | null;
+  emailConfirmed: boolean;
+}
+
 export interface OrganizerRequest {
   userId: string;
   name: string;
