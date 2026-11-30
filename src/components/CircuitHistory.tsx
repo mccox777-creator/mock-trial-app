@@ -63,7 +63,7 @@ export function CircuitHistory() {
         style={{ backgroundColor: c.surface, borderWidth: 1, borderColor: c.line, borderRadius: radius.md, paddingHorizontal: space.md, paddingVertical: 10, color: c.ink, fontSize: 16 }}
       />
 
-      {view === 'elo' && elo && <EloTable ranked={elo.ranked} filter={needle} />}
+      {view === 'elo' && elo && <EloTable ranked={elo.ranked} events={events} filter={needle} />}
 
       {view === 'points' && (
         <>

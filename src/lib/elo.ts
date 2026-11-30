@@ -146,7 +146,13 @@ export interface EloRow {
   history: EloChange[];
 }
 
-export function computeElo(events: PastEvent[]): Map<string, EloRow> {
+export interface EloOptions {
+  /** Which pairs of schools count against each other. Default: every pair (the overall rating). */
+  counts?: (a: string, b: string) => boolean;
+}
+
+export function computeElo(events: PastEvent[], opts: EloOptions = {}): Map<string, EloRow> {
+  const counts = opts.counts;
   const rows = new Map<string, EloRow>();
   const row = (s: string) => {
     let r = rows.get(s);
@@ -161,7 +167,8 @@ export function computeElo(events: PastEvent[]): Map<string, EloRow> {
     const pre = new Map(schools.map((s) => [s, row(s).rating]));
     for (const s of schools) {
       const mine = teams.filter((t) => t.school === s);
-      const others = teams.filter((t) => t.school !== s);
+      const others = teams.filter((t) => t.school !== s && (!counts || counts(s, t.school)));
+      if (!others.length) continue;
       // Each team plays every team from another school; at most 8 games' worth per team.
       const weight = others.length ? Math.min(GAMES_PER_EVENT, others.length) / others.length : 0;
       let exp = 0;
@@ -188,6 +195,29 @@ export function computeElo(events: PastEvent[]): Map<string, EloRow> {
   }
   for (const r of rows.values()) r.provisional = r.events < PROVISIONAL_UNDER;
   return rows;
+}
+
+/** A division rating is shown once a school has this many competitions that counted inside its division. */
+export const DIVISION_MIN_EVENTS = 5;
+
+/**
+ * Division Elo (Chris, 2026-11-29): a second rating next to the overall one, counting only games against schools in the
+ * same size division. Same rules, K values and 2000 start as the overall rating; teams from other divisions are left out
+ * of the field entirely (they don't count as games and don't count toward the 8-game weight). A competition counts for a
+ * school only if it finished in a different round from an in-division team. Schools with no division get no division
+ * rating. Ratings in different divisions aren't comparable with each other: each division is its own pool.
+ * divisionId: a school's division id, or null (passed in so this file stays free of the enrollment data).
+ */
+export function computeDivisionElo(events: PastEvent[], divisionId: (school: string) => string | null): Map<string, EloRow> {
+  const all = computeElo(events, {
+    counts: (a, b) => {
+      const d = divisionId(a);
+      return d != null && d === divisionId(b);
+    },
+  });
+  const out = new Map<string, EloRow>();
+  for (const r of all.values()) if (r.events > 0) out.set(r.school, { ...r, provisional: r.events < DIVISION_MIN_EVENTS });
+  return out;
 }
 
 /** Chance that school A finishes ahead of school B, from their ratings. */

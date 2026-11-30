@@ -1,7 +1,7 @@
 // Sanity checks for school Elo ratings. Run with: npm run check:elo
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { computeElo, expectedScore, tierInGroup, chronological, startDay, START, SCALE_SHIFT } from '../src/lib/elo.ts';
+import { computeDivisionElo, computeElo, expectedScore, tierInGroup, chronological, startDay, START, SCALE_SHIFT } from '../src/lib/elo.ts';
 import type { PastEvent } from '../src/lib/types.ts';
 
 const ev = (id: string, ord: number, results: PastEvent['results'], participants: string[]): PastEvent => ({
@@ -33,6 +33,19 @@ assert.ok(r3.get('A')!.rating > r3.get('B')!.rating && r3.get('B')!.rating > r3.
 // ...and counts after the imported events of the same term, so it moves the ratings they built.
 const r4 = computeElo([app, ev('imp', 0, [W('D'), F('C')], ['A', 'B', 'C', 'D'])]);
 assert.deepEqual(r4.get('D')!.history.map((h) => h.eventId), ['imp', 'app-t1']);
+
+// Division ELO: only games against schools in the same division count; other divisions are left out of the field.
+const divOf = (s: string) => ({ A: 'I', B: 'I', C: 'II', D: 'II' } as Record<string, string>)[s] ?? null;
+const mixed = ev('mix', 0, [W('C'), F('A')], ['A', 'B', 'C', 'D', 'E']);
+const dv = computeDivisionElo([mixed], divOf);
+assert.ok(dv.get('A')!.rating > START && dv.get('B')!.rating < START, 'A beat B in Division I');
+assert.ok(dv.get('C')!.rating > START && dv.get('D')!.rating < START, 'C beat D in Division II');
+assert.equal(dv.get('A')!.rating - START, START - dv.get('B')!.rating, 'zero-sum inside the division');
+assert.equal(dv.get('A')!.history[0].ahead, 1, 'A counted only B, not C, D or E');
+assert.ok(!dv.has('E'), 'no division, no division rating');
+assert.ok(dv.get('A')!.provisional, 'under 5 in-division competitions: not shown yet');
+// The overall rating is unchanged by the option: no filter counts every pair.
+assert.deepEqual([...computeElo([mixed]).values()].map((r) => r.rating), [...computeElo([mixed], {}).values()].map((r) => r.rating));
 
 // Competitions run in date order, whatever order the record lists them in.
 const dated = (id: string, ord: number, dates: string | null) => ({ ...ev(id, ord, [W('A'), F('B')], ['A', 'B']), dates });

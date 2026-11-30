@@ -2,14 +2,21 @@ import { useMemo, useState } from 'react';
 import { router } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Body, Button, Card, Label } from './ui';
-import { tierInGroup, type EloRow } from '../lib/elo';
-import { DIVISIONS, DIVISIONS_TEXT, ENROLLMENT_SOURCE, divisionTiers, inDivision, type DivisionId } from '../lib/divisions';
+import { DIVISION_MIN_EVENTS, tierInGroup, type EloRow } from '../lib/elo';
+import type { PastEvent } from '../lib/types';
+import { DIVISIONS, DIVISIONS_TEXT, ENROLLMENT_SOURCE, divisionEloFor, divisionTiers, inDivision, type DivisionId } from '../lib/divisions';
 import { radius, space, useTheme } from '../lib/theme';
 
 const W = [32, undefined, 60, 64];
+/** Division tab: #, school, division ELO, overall ELO. */
+const WD = [32, undefined, 60, 64];
 
-/** School Elo ratings: overall top 25 with a button for the rest, plus a top 20 for each size division, and a link to how they're calculated. */
-export function EloTable({ ranked, filter = '', title = 'Mock Trial ELO Ratings, as of the latest results' }: { ranked: EloRow[]; filter?: string; title?: string }) {
+/**
+ * School Elo ratings: overall top 25 with a button for the rest, plus a top 20 for each size division, and a link to how
+ * they're calculated. A division tab ranks schools by their division ELO (games inside the division only), with the
+ * overall ELO beside it; schools with fewer than DIVISION_MIN_EVENTS in-division competitions are listed last, unranked.
+ */
+export function EloTable({ ranked, events, filter = '', title = 'Mock Trial ELO Ratings, as of the latest results' }: { ranked: EloRow[]; events: PastEvent[]; filter?: string; title?: string }) {
   const c = useTheme();
   const [showAll, setShowAll] = useState(false);
   const [tier, setTier] = useState<DivisionId | 'all'>('all');
@@ -18,8 +25,17 @@ export function EloTable({ ranked, filter = '', title = 'Mock Trial ELO Ratings,
     const p = peers.get(school);
     return p ? `${p.division.short} · Tier ${p.tier}` : undefined;
   };
+  const divElo = useMemo(() => divisionEloFor(events), [events]);
   const div = DIVISIONS.find((d) => d.id === tier) ?? null;
-  const list = div ? inDivision(ranked, div.id) : ranked;
+  const overallOf = useMemo(() => new Map(ranked.map((r, i) => [r.school, { row: r, rank: i + 1 }])), [ranked]);
+  // Division tab: established division ratings, then thin ones, then schools that never met a division rival.
+  const list = useMemo(() => {
+    if (!div) return ranked;
+    const rated = divElo.ranked.get(div.id) ?? [];
+    const have = new Set(rated.map((r) => r.school));
+    return [...rated.map((r) => overallOf.get(r.school)?.row ?? r), ...inDivision(ranked, div.id).filter((r) => !have.has(r.school))];
+  }, [div, divElo, ranked, overallOf]);
+  const established = div ? (divElo.ranked.get(div.id) ?? []).filter((r) => !r.provisional).length : 0;
   const top = div ? 20 : 25;
   const shown = filter ? list.filter((r) => r.school.toLowerCase().includes(filter)) : showAll ? list : list.slice(0, top);
   const chip = (id: DivisionId | 'all', label: string) => {
@@ -47,26 +63,31 @@ export function EloTable({ ranked, filter = '', title = 'Mock Trial ELO Ratings,
         {DIVISIONS.map((d) => chip(d.id, d.short))}
       </ScrollView>
       <Card style={{ padding: 0, overflow: 'hidden' }}>
-        <PointsRow head cells={['#', 'School', 'ELO', div ? 'Overall' : 'Comps']} widths={W} />
-        {shown.map((r) => (
-          <PointsRow
-            key={r.school}
-            widths={W}
-            cells={[
-              String(list.indexOf(r) + 1),
-              r.school,
-              `${Math.round(r.rating)}${r.provisional ? '*' : ''}`,
-              div ? `#${ranked.indexOf(r) + 1}` : String(r.events),
-            ]}
-            sub={sub(r.school)}
-            onPress={() => router.push({ pathname: '/history/school', params: { name: r.school } })}
-          />
-        ))}
+        <PointsRow head cells={div ? ['#', 'School', 'Div ELO', 'Overall'] : ['#', 'School', 'ELO', 'Comps']} widths={div ? WD : W} />
+        {shown.map((r) => {
+          const go = () => router.push({ pathname: '/history/school', params: { name: r.school } });
+          if (!div)
+            return <PointsRow key={r.school} widths={W} cells={[String(list.indexOf(r) + 1), r.school, `${Math.round(r.rating)}${r.provisional ? '*' : ''}`, String(r.events)]} sub={sub(r.school)} onPress={go} />;
+          const d = divElo.rows.get(r.school);
+          const place = list.indexOf(r) + 1;
+          const shownRating = d && !d.provisional;
+          const o = overallOf.get(r.school);
+          const n = d?.events ?? 0;
+          return (
+            <PointsRow
+              key={r.school}
+              widths={WD}
+              cells={[shownRating ? String(place) : '–', r.school, shownRating ? String(Math.round(d.rating)) : '–', `${Math.round(r.rating)}${r.provisional ? '*' : ''}`]}
+              sub={`${n} div comp${n === 1 ? '' : 's'} · overall #${o?.rank ?? '–'}${peers.get(r.school) ? ` · Tier ${peers.get(r.school)!.tier}` : ''}`}
+              onPress={go}
+            />
+          );
+        })}
       </Card>
       {!filter && list.length > top && <Button small kind="ghost" title={showAll ? `Show top ${top}` : `Show all ${list.length} schools`} onPress={() => setShowAll(!showAll)} />}
       {div ? (
         <Body muted>
-          {`Divisions group schools by size, the way college sports do (total JD enrollment: ${DIVISIONS_TEXT}; ABA ${ENROLLMENT_SOURCE.year} Standard 509 reports). Every school keeps one rating from all its competitions, so wins over bigger or smaller schools still count. Overall is its place among all schools. Under each school: its division and its tier in that division (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5).`}
+          {`Divisions group schools by size, the way college sports do (total JD enrollment: ${DIVISIONS_TEXT}; ABA ${ENROLLMENT_SOURCE.year} Standard 509 reports). Div ELO counts only finishes against other ${div.short} schools, so it shows who is best among schools this size; it starts at 2000 like the overall rating, and only compares schools within this division. Overall is the rating from every competition, including wins over bigger or smaller schools. A division rating appears after ${DIVISION_MIN_EVENTS} competitions against division rivals (${established} of ${list.length} schools so far); the rest are listed last. Under each school: its competitions that counted in the division, its overall place, and its tier in the division (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5, by overall rating).`}
         </Body>
       ) : (
         <Body muted>
