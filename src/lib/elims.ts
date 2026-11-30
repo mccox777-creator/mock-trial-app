@@ -46,9 +46,20 @@ export function prelimStandings(t: Tournament, matches: Match[], ballots: Ballot
   return s.sort((a, b) => a.rank - b.rank || (a.teamId < b.teamId ? -1 : a.teamId > b.teamId ? 1 : 0));
 }
 
-/** Teams level with the last team in, on every tiebreak, but left out of the break. */
-export function tiedAtCutoff(t: Tournament, matches: Match[], ballots: Ballot[]): string[] {
+/**
+ * Prelim standings of the teams that can still break. A team that withdrew keeps its prelim record but gives up its
+ * place in the bracket, so the next team moves up. `eligible` lists the confirmed teams; left out, every team counts.
+ */
+function breakable(t: Tournament, matches: Match[], ballots: Ballot[], eligible?: string[]): Standing[] {
   const s = prelimStandings(t, matches, ballots);
+  if (!eligible) return s;
+  const ok = new Set(eligible);
+  return s.filter((x) => ok.has(x.teamId));
+}
+
+/** Teams level with the last team in, on every tiebreak, but left out of the break. */
+export function tiedAtCutoff(t: Tournament, matches: Match[], ballots: Ballot[], eligible?: string[]): string[] {
+  const s = breakable(t, matches, ballots, eligible);
   const n = elimTeamsOf(t);
   if (!n || s.length <= n) return [];
   const cut = s[n - 1].rank;
@@ -87,9 +98,9 @@ export function elimOutcome(m: Match, ballots: Ballot[], ballotsPerRound: number
   return { winner: null, loser: null, needsDecision: r.winner === 'tie' && allIn, by: null };
 }
 
-/** Seed of each team that broke, from the prelim standings (1 = top). */
-export function seeds(t: Tournament, matches: Match[], ballots: Ballot[]): Map<string, number> {
-  const s = prelimStandings(t, matches, ballots);
+/** Seed of each team that broke, from the prelim standings (1 = top), skipping teams that withdrew. */
+export function seeds(t: Tournament, matches: Match[], ballots: Ballot[], eligible?: string[]): Map<string, number> {
+  const s = breakable(t, matches, ballots, eligible);
   return new Map(s.slice(0, elimTeamsOf(t)).map((x, i) => [x.teamId, i + 1]));
 }
 
@@ -104,9 +115,9 @@ export interface ElimDraw {
  * Pairings for an elimination round. The first one comes from the prelim seeds; later ones from the winners of the
  * round before, kept in bracket order. The higher seed is listed as plaintiff/prosecution; the organizer can swap.
  */
-export function elimDraw(t: Tournament, round: number, matches: Match[], ballots: Ballot[]): ElimDraw {
+export function elimDraw(t: Tournament, round: number, matches: Match[], ballots: Ballot[], eligible?: string[]): ElimDraw {
   const mine = matches.filter((m) => m.tournamentId === t.id);
-  const seedOf = seeds(t, mine, ballots);
+  const seedOf = seeds(t, mine, ballots, eligible);
   const n = elimTeamsOf(t);
   const order = bracketOrder(n);
   const pos = (team: string) => order.indexOf(seedOf.get(team) ?? 0);

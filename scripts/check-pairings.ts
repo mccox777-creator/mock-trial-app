@@ -247,6 +247,21 @@ check('ballots go back to teams after the competition, each round, or each trial
   assert.equal(released(auto, m, [...one, { ...one[0], id: 'x2' }]), true);
 });
 
+check('split prelim ballots go to the point differential in the standings', () => {
+  const r1 = played(1, [['t1', 't2']]);
+  const split: Ballot[] = [
+    { ...r1.b[0], id: 's1', pScore: 80, dScore: 90 },
+    { ...r1.b[0], id: 's2', pScore: 95, dScore: 82 },
+  ];
+  const st = computeStandings(r1.m, split, 'ballots');
+  const t1 = st.find((x) => x.teamId === 't1')!;
+  assert.equal(t1.wins, 1);
+  assert.equal(t1.ties, 0);
+  assert.equal(t1.ballots, 1);
+  const even = computeStandings(r1.m, [{ ...split[0], pScore: 80, dScore: 90 }, { ...split[1], pScore: 90, dScore: 80 }], 'ballots');
+  assert.equal(even.find((x) => x.teamId === 't1')!.ties, 1);
+});
+
 check('a new round starts three hours after the last, or the next morning', () => {
   const days = ['2027-01-22', '2027-01-23'];
   assert.equal(nextRoundTime([], 1, days), '');

@@ -5,7 +5,9 @@ export interface MatchResult {
   dBallots: number;
   pointDiff: number; // P total minus D total
   ballotCount: number;
-  winner: 'p' | 'd' | 'tie' | null; // null = no ballots yet
+  winner: 'p' | 'd' | 'tie' | null; // on ballots alone; null = no ballots yet
+  /** Who won the trial: ballots, then the point differential when the ballots split (Chris, 2026-11-30). 'tie' only when both are even. */
+  trialWinner: 'p' | 'd' | 'tie' | null;
 }
 
 /** Ballots are won by the side with the higher score; a tied ballot splits 0.5 / 0.5. */
@@ -24,7 +26,8 @@ export function resultFor(matchId: string, ballots: Ballot[]): MatchResult {
     diff += b.pScore - b.dScore;
   }
   const winner = mine.length === 0 ? null : p > d ? 'p' : d > p ? 'd' : 'tie';
-  return { pBallots: p, dBallots: d, pointDiff: diff, ballotCount: mine.length, winner };
+  const trialWinner = winner === 'tie' && diff !== 0 ? (diff > 0 ? 'p' : 'd') : winner;
+  return { pBallots: p, dBallots: d, pointDiff: diff, ballotCount: mine.length, winner, trialWinner };
 }
 
 export interface Standing {
@@ -84,10 +87,10 @@ export function computeStandings(matches: Match[], ballots: Ballot[], rankBy: 'b
     D.dRounds += 1;
     P.opps.push(m.dTeamId);
     D.opps.push(m.pTeamId);
-    if (res.winner === 'p') {
+    if (res.trialWinner === 'p') {
       P.wins += 1;
       D.losses += 1;
-    } else if (res.winner === 'd') {
+    } else if (res.trialWinner === 'd') {
       D.wins += 1;
       P.losses += 1;
     } else {

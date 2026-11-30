@@ -116,7 +116,7 @@ export default function TournamentScreen() {
           )}
           {organizer && <ResultsControls t={t} />}
           <AwardsCard t={t} organizer={organizer} locked={locked} />
-          {regOpen && !organizer && (
+          {!organizer && (regOpen || (myReg && !locked)) && (
             <Card>
               {myReg ? (
                 <>
@@ -376,7 +376,7 @@ function PairingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
                   const ballotsIn = data.ballots.filter((b) => b.matchId === m.id).length;
                   const mine = !!me && m.judgeIds.includes(me.id);
                   const eo = elim ? elimOutcome(m, data.ballots, t.ballotsPerRound) : null;
-                  const won = (side: 'p' | 'd') => showResult && (eo ? eo.winner === (side === 'p' ? m.pTeamId : m.dTeamId) : r.winner === side);
+                  const won = (side: 'p' | 'd') => showResult && (eo ? eo.winner === (side === 'p' ? m.pTeamId : m.dTeamId) : r.trialWinner === side);
                   return (
                     <Card key={m.id} onPress={() => router.push(`/match/${m.id}`)}>
                       <Row style={{ justifyContent: 'space-between' }}>
@@ -443,7 +443,7 @@ function GridTab({ t, matches }: { t: Tournament; matches: Match[] }) {
               const opp = side === 'p' ? m.dTeamId : m.pTeamId;
               const r = resultFor(m.id, data.ballots);
               const eo = isElimRound(t, round) ? elimOutcome(m, data.ballots, t.ballotsPerRound) : null;
-              const outcome = !showResult ? null : eo ? (eo.winner ? (eo.winner === tid ? 'W' : 'L') : null) : r.winner ? (r.winner === 'tie' ? 'T' : r.winner === side ? 'W' : 'L') : null;
+              const outcome = !showResult ? null : eo ? (eo.winner ? (eo.winner === tid ? 'W' : 'L') : null) : r.trialWinner ? (r.trialWinner === 'tie' ? 'T' : r.trialWinner === side ? 'W' : 'L') : null;
               return (
                 <Pressable key={round} onPress={() => router.push(`/match/${m.id}`)} style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm, borderTopWidth: 1, borderTopColor: c.line, paddingTop: 6 }}>
                   <Mono muted style={{ width: 28 }}>{isElimRound(t, round) ? roundName(t, round).slice(0, 1) : `R${round}`}</Mono>
