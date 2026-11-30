@@ -25,7 +25,7 @@ export function StandingsTable({ standings, teams, onTeam }: { standings: Standi
             <View style={{ width: 28 }}>
               <Text style={[num, { width: 24, textAlign: 'center', fontFamily: display.heavy, fontWeight: '800', fontSize: 16, borderRadius: radius.sm, overflow: 'hidden', color: s.rank <= 3 ? c.goldInk : c.muted, backgroundColor: s.rank <= 3 ? c.gold : 'transparent' }]}>{s.rank}</Text>
             </View>
-            <Text style={{ flex: 1, color: c.ink, fontWeight: '700', fontSize: 15, paddingLeft: 4 }} numberOfLines={1}>
+            <Text style={{ flex: 1, color: c.ink, fontWeight: '700', fontSize: 15, paddingLeft: 4 }} numberOfLines={2}>
               {team?.name ?? 'Unknown team'}
             </Text>
             <Text style={num}>{`${s.wins}-${s.losses}${s.ties ? `-${s.ties}` : ''}`}</Text>

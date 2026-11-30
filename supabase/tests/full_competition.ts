@@ -357,6 +357,30 @@ for (let round = t.prelimRounds + 1; round <= lastRound(t); round++) {
   save(director, 'tournaments', { ...reload(), ballotsReturnedThrough: round });
 }
 
+// ---------- 6b. Things that go wrong on the day ----------
+{
+  data = load(director);
+  const r1 = data.matches.find((m) => m.tournamentId === T_ID && m.round === 1)!;
+  const someCoach = coach[teamSchool[r1.pTeamId]];
+  expect('a coach cannot enter a ballot for their own trial', tryIt(() => save(someCoach, 'ballots', { id: `fake-${r1.id}`, matchId: r1.id, judge: 'Me', judgeId: someCoach, source: 'app', sheet: { p: Array(11).fill(10), d: Array(11).fill(1) }, comments: null, pScore: 0, dScore: 0, enteredBy: someCoach, enteredAt: '2027-01-22T12:00' })) !== null);
+  const stranger = judges.find((j) => !r1.judgeIds.includes(j))!;
+  expect('a judge not on the trial cannot score it', tryIt(() => save(stranger, 'ballots', { id: `${r1.id}-${stranger}`, matchId: r1.id, judge: 'X', judgeId: stranger, source: 'app', sheet: { p: Array(11).fill(9), d: Array(11).fill(9) }, comments: null, pScore: 0, dScore: 0, enteredBy: stranger, enteredAt: '2027-01-22T12:00' })) !== null);
+  const del = tryIt(() => as(director, `delete from matches where id = '${r1.id}'`));
+  expect('a scored trial cannot be deleted', del !== null || select(director, 'matches', `id = '${r1.id}'`).length === 1, del ?? 'deleted');
+  const outB = Object.keys(teamSchool).find((x) => teamSchool[x] === 'Pinecrest')!;
+  const swap = tryIt(() => save(director, 'matches', { ...r1, pTeamId: outB }));
+  expect('a scored trial keeps its teams', swap !== null || (select(director, 'matches', `id = '${r1.id}'`)[0].pTeamId as string) === r1.pTeamId, swap ?? 'changed');
+  const late = { id: `reg-late-${T_ID}`, tournamentId: T_ID, teamId: `team-Harbor-2-${T_ID}`, status: 'pending', contactName: 'x', contactEmail: 'x@sim.test', submittedBy: coach.Harbor, createdAt: '2027-01-22T10:00' };
+  expect('no new entries once the competition has started', tryIt(() => save(coach.Harbor, 'registrations', late)) !== null);
+  const anyJudge = judges[3];
+  expect('a judge cannot change pairings', tryIt(() => save(anyJudge, 'matches', { ...r1, courtroom: 'Judge moved it' })) !== null || select(director, 'matches', `id = '${r1.id}'`)[0].courtroom !== 'Judge moved it');
+  expect('a student cannot post a bulletin', tryIt(() => save(students[r1.pTeamId][0], 'bulletins', { id: `b-stu-${T_ID}`, level: 'law_school', tournamentId: T_ID, caseId: null, kind: 'schedule', title: 'Fake', body: 'Round moved', postedAt: '2027-01-22T10:00', postedBy: students[r1.pTeamId][0] })) !== null);
+  expect('a coach cannot publish results', tryIt(() => save(coach.Cedar, 'tournaments', { ...reload(), resultsPublished: true })) !== null || !(select(director, 'tournaments', `id = '${T_ID}'`)[0].resultsPublished));
+  expect('a coach cannot add themselves as a director', tryIt(() => save(coach.Cedar, 'tournaments', { ...reload(), directorIds: [...t.directorIds, coach.Cedar] })) !== null || !(select(director, 'tournaments', `id = '${T_ID}'`)[0].directorIds as string[]).includes(coach.Cedar));
+  const corrected = select(director, 'ballots', `match_id = '${r1.id}'`)[0];
+  expect('the director can still correct a ballot mid-competition', tryIt(() => save(director, 'ballots', { ...corrected, comments: { overall: 'Corrected by the tab room' } })) === null);
+}
+
 // ---------- 7. Publish and check every seat agrees ----------
 data = load(director);
 const dirPlaces = finalPlaces(t, data.matches, data.ballots);
@@ -366,6 +390,11 @@ const leaked = load(outsider).ballots.filter((b) => data.matches.some((m) => m.i
 expect('an outsider sees no ballots before publishing', leaked.length === 0, JSON.stringify(leaked.slice(0, 2)));
 t = { ...reload(), resultsPublished: true, status: 'final' } as Tournament;
 expect('director publishes results', tryIt(() => save(director, 'tournaments', t)) === null);
+// Unpublish and publish again: the public view follows.
+save(director, 'tournaments', { ...reload(), resultsPublished: false });
+expect('unpublishing hides results again', load(outsider).ballots.filter((b) => b.matchId.endsWith(T_ID)).length === 0);
+save(director, 'tournaments', { ...reload(), resultsPublished: true });
+expect('republishing shows them again', load(outsider).ballots.filter((b) => b.matchId.endsWith(T_ID)).length > 0);
 expect('a bulletin can be posted', tryIt(() => save(director, 'bulletins', { id: `b-${T_ID}`, level: 'law_school', tournamentId: T_ID, caseId: null, kind: 'results', title: 'Results posted', body: 'Final standings are in the app.', postedAt: '2027-01-23T18:00', postedBy: director })) === null);
 for (const [label, who] of [['outsider', outsider], ['student', students[`team-Cedar-0-${T_ID}`][0]], ['judge', judges[5]], ['signed out', null]] as const) {
   const d = load(who);

@@ -179,7 +179,8 @@ function simulate(seed: number) {
   if (isElimRound(t, 0)) problem('round 0 counted as elimination', ctx);
 }
 
-for (let seed = 1; seed <= RUNS; seed++) {
+const FROM = Number(process.argv[3]) || 1;
+for (let seed = FROM; seed < FROM + RUNS; seed++) {
   try {
     simulate(seed);
   } catch (e) {
