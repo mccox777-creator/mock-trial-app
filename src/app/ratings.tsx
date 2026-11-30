@@ -6,6 +6,8 @@ import { chronological, eloFor, GAMES_PER_EVENT, PROVISIONAL_UNDER, SCALE_SHIFT,
 import { DIVISIONS_TEXT } from '../lib/divisions';
 import { useHistory, useStore } from '../lib/store';
 import { isAdminFor } from '../lib/types';
+import { RATINGS_FAQ } from '../lib/ratingsFaq';
+import { PRIVACY_CONTACT } from './privacy';
 
 /** Where the site publishes the rating data (public/ratings-data in the repository). */
 const DATA = 'https://app.mocktrialcentral.com/ratings-data';
@@ -63,17 +65,7 @@ const DATA_NOTES = [
   'The results come from the circuit record of law school competitions, Spring 2023 through the current term, read line by line by a script that is published with the app.',
   'Names are matched to one school: nicknames and typos (for example "Johns", "Ole Miss", "Nova SE") become the school’s full name, and St. Thomas is assigned to Florida or Minnesota wherever the record or the other schools there make it clear.',
   'Where the record is missing a result, it is filled in from the Trial Competition Performance Rankings (TCPR), used as a backstop: only empty places are filled, nothing in the record is changed, and nothing before Spring 2023 is added. Each one is marked "from TCPR" on its competition page and in the data.',
-  'Known gaps: a few results name "St. Thomas" or "Loyola" without saying which school, so they are rated separately until confirmed. Online competitions split into divisions are rated as one competition. Some participant lists in the record are shorter than the team count, so a few schools that took part may be missing from those events.',
-];
-
-/** What everyone sees. The formulas, K values, worked example and data downloads are for admins only (read only). */
-const SUMMARY = [
-  `Every school starts at ${START} at its first competition in the record (Spring 2023 onward).`,
-  'At each competition, every team is compared with every team from another school. Finishing ahead raises a school’s rating and finishing behind lowers it. Beating a higher-rated school counts for more, and losing to a lower-rated one costs more.',
-  'Teams from the same school never count against each other. A school with several teams moves by the average of their results.',
-  'Big competitions can’t count for much more than small ones, and a school’s rating moves less once it has a long record.',
-  'The same rules apply to every school. Competitions are applied in date order, and competitions run in this app count as soon as they close with published results.',
-  `Under ${PROVISIONAL_UNDER} competitions a rating is provisional, marked *. Each school is also in a size division (total JD enrollment from the ABA Standard 509 reports: ${DIVISIONS_TEXT}) and has a tier within its division: top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5.`,
+  'Known gaps: one result names "Loyola" without saying which Loyola, so it is rated separately until confirmed. Online competitions split into divisions are rated as one competition. Some participant lists in the record are shorter than the team count, so a few schools that took part may be missing from those events.',
 ];
 
 export default function RatingsMethod() {
@@ -82,20 +74,23 @@ export default function RatingsMethod() {
   return <RatingsMath />;
 }
 
+/** What everyone sees: the FAQ (Chris, 2026-11-30). The formulas, K values, worked example and data downloads are for admins only. */
 function RatingsSummary() {
+  const ask = () => Linking.openURL(`mailto:${PRIVACY_CONTACT}?subject=${encodeURIComponent('Mock Trial ELO Ratings: full method')}`);
   return (
     <Screen>
-      <H1>Mock Trial ELO Ratings: how they work</H1>
-      {SUMMARY.map((t) => (
-        <Body key={t}>{t}</Body>
+      <H1>Mock Trial ELO Ratings: FAQ</H1>
+      {RATINGS_FAQ.map((f) => (
+        <Card key={f.q}>
+          <H2>{f.q}</H2>
+          <Body>{f.a}</Body>
+        </Card>
       ))}
-      <Label>The data</Label>
-      {DATA_NOTES.map((t) => (
-        <Body key={t} muted>
-          {t}
-        </Body>
-      ))}
-      <Body muted>Spot an error in a result? Tell the competition&apos;s organizer; once the record is corrected, every rating after it is recomputed.</Body>
+      <Card>
+        <H2>Can I see the math?</H2>
+        <Body>Yes. Ask us and we&apos;ll send you the full method: every formula, the data and a script that recomputes every rating. Email {PRIVACY_CONTACT}.</Body>
+        <Button small kind="secondary" title="Ask for the full method" onPress={ask} />
+      </Card>
     </Screen>
   );
 }
@@ -120,7 +115,7 @@ function RatingsMath() {
       <H1>Mock Trial ELO Ratings: how they are calculated</H1>
       <Card>
         <H2>Admins only</H2>
-        <Body muted>Only admins see this page. Everyone else sees a short plain-language summary. Nobody can change these rules in the app.</Body>
+        <Body muted>Only admins see this page. Everyone else sees the ratings FAQ and can ask for the full method. Nobody can change these rules in the app.</Body>
       </Card>
       <Body muted>
         The Mock Trial ELO Ratings use the Elo system from chess. Every rule is below, with the full data and a script that recomputes every rating from scratch.

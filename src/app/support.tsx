@@ -23,8 +23,8 @@ export default function Support() {
       </Card>
       <Card>
         <H2>Results and ratings</H2>
-        <Body>Past results come from the circuit's published results record. If a result is missing or wrong, email us with the competition and the correct finish. The Mock Trial ELO Ratings page explains every rule and links to the full data.</Body>
-        <Button title="How the ratings work" kind="ghost" onPress={() => router.push('/ratings')} />
+        <Body>Past results come from the circuit's published results record. If a result is missing or wrong, email us with the competition and the correct finish. The Mock Trial ELO Ratings FAQ answers the common questions, and we'll send the full method to anyone who asks.</Body>
+        <Button title="Ratings FAQ" kind="ghost" onPress={() => router.push('/ratings')} />
       </Card>
       <Card>
         <H2>Community rules</H2>
