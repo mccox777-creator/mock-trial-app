@@ -5,6 +5,7 @@ import { useLevelData, useStore } from '../../lib/store';
 import { fmtDate, fmtDateTime, fmtRange, nowLocal, todayLocal } from '../../lib/format';
 import { LEVELS } from '../../lib/types';
 import { space } from '../../lib/theme';
+import { MyTrials } from '../../components/MyTrials';
 
 export default function ScheduleScreen() {
   const d = useLevelData();
@@ -27,6 +28,7 @@ export default function ScheduleScreen() {
   return (
     <Screen>
       <LevelSwitcher />
+      <MyTrials d={d} />
 
       {(nextDeadline || nextRelease) && (
         <Card>

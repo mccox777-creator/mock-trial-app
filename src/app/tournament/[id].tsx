@@ -122,7 +122,7 @@ export default function TournamentScreen() {
           )}
           {organizer && <ResultsControls t={t} />}
           <AwardsCard t={t} organizer={organizer} locked={locked} />
-          {regOpen && !organizer && (
+          {!organizer && (regOpen || (myReg && !locked)) && (
             <Card>
               {myReg ? (
                 <>
