@@ -69,18 +69,22 @@ export interface ElimOutcome {
   /** The team that advances, or null while ballots are missing or split without a decision. */
   winner: string | null;
   loser: string | null;
-  /** Ballots are in, split evenly, and the organizer hasn't chosen who advances. */
+  /** Ballots are in, split evenly with an even point differential, and the organizer hasn't chosen who advances. */
   needsDecision: boolean;
+  /** How the winner was decided: most ballots, point differential on split ballots, or the organizer on a dead even trial. */
+  by: 'ballots' | 'points' | 'organizer' | null;
 }
 
 export function elimOutcome(m: Match, ballots: Ballot[], ballotsPerRound: number): ElimOutcome {
   const r = resultFor(m.id, ballots);
-  // The ballots decide. The organizer's choice only settles an even split.
-  if (r.winner === 'p' || r.winner === 'd') return { winner: r.winner === 'p' ? m.pTeamId : m.dTeamId, loser: r.winner === 'p' ? m.dTeamId : m.pTeamId, needsDecision: false };
-  if (r.winner === 'tie' && (m.winnerTeamId === m.pTeamId || m.winnerTeamId === m.dTeamId)) {
-    return { winner: m.winnerTeamId, loser: m.winnerTeamId === m.pTeamId ? m.dTeamId : m.pTeamId, needsDecision: false };
-  }
-  return { winner: null, loser: null, needsDecision: r.winner === 'tie' && r.ballotCount >= ballotsPerRound };
+  const win = (team: string, by: ElimOutcome['by']): ElimOutcome => ({ winner: team, loser: team === m.pTeamId ? m.dTeamId : m.pTeamId, needsDecision: false, by });
+  // Ballots decide. Split ballots go to the total point differential once every ballot is in.
+  // Only a trial even on both is left to the organizer.
+  if (r.winner === 'p' || r.winner === 'd') return win(r.winner === 'p' ? m.pTeamId : m.dTeamId, 'ballots');
+  const allIn = r.ballotCount >= ballotsPerRound;
+  if (r.winner === 'tie' && allIn && r.pointDiff !== 0) return win(r.pointDiff > 0 ? m.pTeamId : m.dTeamId, 'points');
+  if (r.winner === 'tie' && allIn && (m.winnerTeamId === m.pTeamId || m.winnerTeamId === m.dTeamId)) return win(m.winnerTeamId, 'organizer');
+  return { winner: null, loser: null, needsDecision: r.winner === 'tie' && allIn, by: null };
 }
 
 /** Seed of each team that broke, from the prelim standings (1 = top). */
