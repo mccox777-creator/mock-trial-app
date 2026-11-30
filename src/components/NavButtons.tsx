@@ -3,7 +3,7 @@ import { router } from 'expo-router';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { CONTENT_MAX, display, useTheme } from '../lib/theme';
 
-/** Go home: close every open page and show the Schedule tab. Works even when the page was opened from a link. */
+/** Go home: close every open page and show the home page. Works even when the page was opened from a link. */
 export function goHome() {
   if (router.canDismiss()) router.dismissAll();
   router.navigate('/');

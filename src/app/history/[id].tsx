@@ -16,7 +16,7 @@ export default function PastEventScreen() {
   const c = useTheme();
   if (!events) return <Loading />;
   const e = events.find((x) => x.id === id);
-  if (!e) return <Screen><Empty title="Competition not found" body="It may belong to another circuit. Switch circuits on the Results tab." /></Screen>;
+  if (!e) return <Screen><Empty title="Competition not found" body="It may belong to another circuit. Switch circuits on the Rankings tab." /></Screen>;
   // Per-competition rating changes are part of the rating math: admins only.
   const changes = isAdminFor(me, level) ? eloFor(events).byEvent.get(e.id) : undefined;
   const results = [...e.results].sort((a, b) => ORDER.indexOf(a.finish) - ORDER.indexOf(b.finish) || (a.place ?? 9) - (b.place ?? 9));
