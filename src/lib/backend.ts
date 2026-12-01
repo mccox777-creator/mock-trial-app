@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import 'react-native-url-polyfill/auto';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { sessionStorage } from './secureStorage';
-import type { AccountRow, AdminMember, TeamMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason } from './types';
+import type { AccountRow, AdminMember, TeamMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason, SimResult } from './types';
 import { Platform } from 'react-native';
 import { sampleData, DEMO_USERS } from './sampleData';
 
@@ -123,6 +123,10 @@ export interface Backend {
   addTeamMember(teamId: string, email: string, role: TeamMember['role']): Promise<'added' | 'invited'>;
   /** Coach removes a member, or a member leaves. A team always keeps one coach. */
   removeTeamMember(teamId: string, who: { userId: string | null; email: string | null }): Promise<void>;
+  /** A one-use link that opens this competition's simulator round, already signed in. Confirmed teams' members and organizers only. */
+  simLaunch(tournamentId: string): Promise<string>;
+  /** Organizers: the simulator rounds' scores for this competition, newest first. */
+  simResults(tournamentId: string): Promise<SimResult[]>;
   /** Flag something to the platform admins. */
   report(kind: ReportKind, targetId: string, reason: ReportReason, details: string): Promise<void>;
   /** Platform admins only; the database refuses everyone else. */
@@ -337,6 +341,12 @@ function demoBackend(): Backend {
     async setMyLevel() {},
     async setMyName() {},
     async report() {},
+    async simLaunch() {
+      throw new Error('The simulator is not available in demo mode.');
+    },
+    async simResults() {
+      return [];
+    },
     admin: DEMO_ADMIN,
   };
 }
@@ -617,6 +627,28 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         ? await sb.from('team_members').delete().eq('team_id', teamId).eq('user_id', who.userId)
         : await sb.from('team_invites').delete().eq('team_id', teamId).eq('email', who.email ?? '');
       if (error) throw new Error(error.message);
+    },
+    async simLaunch(tournamentId) {
+      const { data: s } = await sb.auth.getSession();
+      if (!s.session) throw new Error('Sign in first.');
+      // The web app and the worker share an address; the phone apps call it by its full address.
+      const base = Platform.OS === 'web' ? '' : 'https://app.mocktrialcentral.com';
+      const res = await fetch(`${base}/api/sim/launch`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${s.session.access_token}` },
+        body: JSON.stringify({ tournamentId }),
+      });
+      const out = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+      if (!res.ok || !out.url) throw new Error(out.error || 'Could not open the simulator. Try again.');
+      return out.url;
+    },
+    async simResults(tournamentId) {
+      const { data, error } = await sb.rpc('sim_results_for', { t_id: tournamentId });
+      if (error) throw asError(error);
+      return ((data ?? []) as Record<string, unknown>[]).map((r) => {
+        const m = mapKeys(r, toCamel) as unknown as SimResult & { team?: string | null };
+        return { ...m, who: m.team ? `${m.who} (${m.team})` : m.who, score: m.score == null ? null : Number(m.score) };
+      });
     },
     async report(kind, targetId, reason, details) {
       const { error } = await sb.from('reports').insert({ kind, target_id: targetId, reason, details: details.trim() });

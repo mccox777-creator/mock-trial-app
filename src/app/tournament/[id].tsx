@@ -19,6 +19,7 @@ import { CTA, CoverHero } from '../../components/site';
 import { coverFile } from '../../lib/media';
 import { Chips } from '../../components/Chips';
 import { RosterList } from '../../components/Roster';
+import { SimulatorCard } from '../../components/Simulator';
 import { awardTitle } from '../../lib/stats';
 import { ELIM_OPTIONS, elimOutcome, elimTeamsOf, finalPlaces, isElimRound, lastRound as lastRoundOf, prelimStandings, roundName } from '../../lib/elims';
 
@@ -130,6 +131,7 @@ export default function TournamentScreen() {
             </Card>
           )}
           <AwardsCard t={t} organizer={organizer} locked={locked} />
+          <SimulatorCard t={t} organizer={organizer} eligible={!!me && !!myReg && myReg.status === 'approved' && me.teamIds.includes(myReg.teamId)} />
           {!organizer && (regOpen || (myReg && !locked)) && (
             <Card>
               {myReg ? (

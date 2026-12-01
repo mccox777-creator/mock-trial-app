@@ -223,6 +223,27 @@ export interface Tournament {
   elimTeams?: number;
   /** Which team sat out each preliminary round with a bye, by round number: { "3": "team-id" }. */
   byes?: Record<string, string>;
+  /** The simulator (Trial Reps) competition code this competition's simulator round uses. Only the site owner sets it. */
+  simCode?: string | null;
+}
+
+/** One simulator round's scores, sent back by the simulator. Organizers only; competitors never see them. */
+export interface SimResult {
+  session: string;
+  tournamentId: string;
+  userId: string | null;
+  /** Shown to organizers: the competitor's name, or their email when they set no name. */
+  who?: string;
+  competitionCode: string;
+  status: string | null;
+  /** 1 to 7, 1 best; null until a part is graded. */
+  score: number | null;
+  graded: number;
+  parts: { segment?: string; title?: string; score?: number | null }[];
+  plan: string | null;
+  startedAt: string | null;
+  endedAt: string | null;
+  receivedAt: string;
 }
 
 export type RegistrationStatus = 'pending' | 'approved' | 'waitlisted' | 'declined' | 'withdrawn';
