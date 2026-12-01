@@ -1,16 +1,17 @@
 // Cloudflare Worker for app.mocktrialcentral.com.
-// Everything is the static web app (./dist), except /api/ratings (below) and emailed results (email.ts). /api/ratings is the public school Elo leaderboard
+// Everything is the static web app (./dist), except /api/ratings (below), /api/sim/* (sim.ts) and emailed results (email.ts). /api/ratings is the public school Elo leaderboard
 // that other sites (courtroomdrills.com) show. It reads only what the app shows a signed-out visitor,
 // using the public key, so it can never reveal anything the app doesn't.
 import bundledHistory from '../src/data/history-law-school.json';
 import type { Level, PastEvent } from '../src/lib/types';
 import { allEvents, leaderboard, type LiveData } from './ratings';
 import { handleEmail, type EmailEnv, type IncomingEmail } from './email';
+import { handleSim, type SimEnv } from './sim';
 
 interface Ctx {
   waitUntil(p: Promise<unknown>): void;
 }
-interface Env extends EmailEnv {
+interface Env extends EmailEnv, SimEnv {
   ASSETS: { fetch(req: Request): Promise<Response> };
   SUPABASE_URL?: string;
   SUPABASE_ANON_KEY?: string;
@@ -117,6 +118,9 @@ export default {
         return json({ error: 'Ratings are unavailable right now.' }, 503, 0);
       }
     }
+    // Simulator rounds inside a competition's page (sim.ts).
+    const sim = await handleSim(req, env, pathname);
+    if (sim) return sim;
     return env.ASSETS.fetch(req);
   },
   // Results emailed to results@mocktrialcentral.com (Cloudflare Email Routing sends them here). See docs/EMAIL-RESULTS.md.
