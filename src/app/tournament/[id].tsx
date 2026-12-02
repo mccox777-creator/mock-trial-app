@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { Platform, Pressable, ScrollView, Text, View } from 'react-native';
+import * as Clipboard from 'expo-clipboard';
+import { tabSummary, tabSummaryCsv } from '../../lib/tabSummary';
 import { Body, Button, Card, Empty, Field, H2, HeroPill, Label, Loading, Mono, Pill, Row, Screen, SideTag, effectiveStatus } from '../../components/ui';
 import { StandingsTable } from '../../components/StandingsTable';
 import { newId, useStore } from '../../lib/store';
-import { describePairing, resultFor, teamName } from '../../lib/scoring';
+import { describePairing, pairingSettings, resultFor, teamName } from '../../lib/scoring';
 import { ballotsText, fmtDate, fmtDateTime, fmtRange, fmtTime, nowLocal, todayLocal } from '../../lib/format';
 import { regLabel } from '../../lib/labels';
 import { AUTO_LOCK_DAYS, BACKGROUND_LABEL, autoAssign, autoLockDate, canChange, isLocked, isOrganizer, resultsVisible, describeScoring, scoringOf, SHEET_PARTS } from '../../lib/judging';
@@ -504,7 +506,24 @@ function GridTab({ t, matches }: { t: Tournament; matches: Match[] }) {
 
 function StandingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
   const { data, me } = useStore();
+  const [tabNote, setTabNote] = useState<string | null>(null);
   if (!data) return null;
+  const exportTab = async () => {
+    const csv = tabSummaryCsv(t, tabSummary(t, matches, data.ballots, data.teams));
+    const file = `${t.name.replace(/[^\w-]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase() || 'competition'}-tab-summary.csv`;
+    if (Platform.OS === 'web' && typeof document !== 'undefined') {
+      const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = file;
+      a.click();
+      URL.revokeObjectURL(url);
+      setTabNote('Downloaded the tab summary.');
+    } else {
+      await Clipboard.setStringAsync(csv);
+      setTabNote('Copied the tab summary as CSV. Paste it into a spreadsheet or an email.');
+    }
+  };
   const s = prelimStandings(t, matches, data.ballots);
   const scored = matches.filter((m) => m.round <= t.prelimRounds && data.ballots.some((b) => b.matchId === m.id));
   const places = elimTeamsOf(t) > 0 && matches.some((m) => isElimRound(t, m.round)) ? finalPlaces(t, matches, data.ballots) : null;
@@ -518,7 +537,7 @@ function StandingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
         <Row>
           {!t.resultsPublished && <Pill text="Live" tone="good" />}
           <Body muted style={{ flex: 1 }}>
-            {`Ranked by ${(t.rankBy ?? 'ballots') === 'ballots' ? 'ballots won' : 'trials won'} · Round ${lastRound}: ${inRound} of ${dueRound} ballots in`}
+            {`Ranked by ${pairingSettings(t).rankBy === 'amta' ? 'ballots, CS (opponents\' ballots), point differential (AMTA)' : (t.rankBy ?? 'ballots') === 'ballots' ? 'ballots won' : 'trials won'} · Round ${lastRound}: ${inRound} of ${dueRound} ballots in`}
           </Body>
         </Row>
       )}
@@ -541,6 +560,14 @@ function StandingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
       ) : (
         <Card style={{ padding: 0, overflow: 'hidden' }}>
           <StandingsTable standings={s} teams={data.teams} onTeam={(tid) => router.push(`/team/${tid}`)} />
+        </Card>
+      )}
+      {s.length > 0 && (
+        <Card>
+          <H2>Tab summary</H2>
+          <Body muted>Every team's side, opponent and ballots for each round (W or L with the point differential on each ballot), then ballots won, CS, OCS and PD, in the layout AMTA hosts post after a tournament.</Body>
+          <Button small kind="secondary" title={Platform.OS === 'web' ? 'Download tab summary (CSV)' : 'Copy tab summary (CSV)'} onPress={exportTab} />
+          {tabNote && <Body muted>{tabNote}</Body>}
         </Card>
       )}
     </>

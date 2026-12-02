@@ -6,7 +6,7 @@
 // A trial is won on ballots. When the ballots split evenly, the organizer decides who advances (winnerTeamId); the
 // app never guesses.
 import type { Ballot, Match, PastFinish, Tournament } from './types';
-import { computeStandings, resultFor, type Standing } from './scoring';
+import { computeStandings, pairingSettings, resultFor, type Standing } from './scoring';
 
 export const ELIM_OPTIONS = [
   { teams: 0, label: 'None', body: 'Final places come straight from the preliminary standings.' },
@@ -38,7 +38,7 @@ export const prelimMatches = (t: Pick<Tournament, 'prelimRounds'>, matches: Matc
 
 /** Preliminary standings for one competition, with byes credited. */
 export function prelimStandings(t: Tournament, matches: Match[], ballots: Ballot[]): Standing[] {
-  const s = computeStandings(prelimMatches(t, matches.filter((m) => m.tournamentId === t.id)), ballots, t.rankBy ?? 'ballots', {
+  const s = computeStandings(prelimMatches(t, matches.filter((m) => m.tournamentId === t.id)), ballots, pairingSettings(t).rankBy ?? 'ballots', {
     byes: t.byes,
     ballotsPerRound: t.ballotsPerRound,
   });

@@ -270,4 +270,119 @@ check('a new round starts three hours after the last, or the next morning', () =
   assert.equal(nextRoundTime([{ round: 3, startsAt: '2027-01-23T16:00' }], 4, days), '');
 });
 
+// ---- AMTA Tab Manual ----
+const amta: PairingSettings = { method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta', coinKey: 'comp' };
+/** A played round with ballot margins: [p, d, pMinusD per ballot]. */
+function scored(round: number, rows: [string, string, number[]][]): { m: Match[]; b: Ballot[] } {
+  const m: Match[] = [];
+  const b: Ballot[] = [];
+  for (const [p, d, diffs] of rows) {
+    const id = `m${++mid}`;
+    m.push({ id, tournamentId: 'x', round, startsAt: '', courtroom: '', judgeIds: [], pTeamId: p, dTeamId: d });
+    diffs.forEach((x, i) => b.push({ id: `${id}b${i}`, matchId: id, judge: 'J', judgeId: null, source: 'paper', sheet: null, pScore: 100 + x, dScore: 100, enteredBy: '', enteredAt: '' } as Ballot));
+  }
+  return { m, b };
+}
+
+check('AMTA: CS is opponents\' ballots, and skipped after Round 1', () => {
+  const r1 = scored(1, [['t1', 't2', [5, 3]], ['t3', 't4', [-1, 2]]]);
+  const one = computeStandings(r1.m, r1.b, 'amta');
+  // t1 2 ballots +8; t3 1 ballot +1 ; t4 1 ballot -1; t2 0.
+  assert.deepEqual(one.map((s) => s.teamId), ['t1', 't3', 't4', 't2']);
+  const r2 = scored(2, [['t2', 't3', [4, 4]], ['t4', 't1', [-2, -2]]]);
+  const two = computeStandings([...r1.m, ...r2.m], [...r1.b, ...r2.b], 'amta');
+  const row = (id: string) => two.find((s) => s.teamId === id)!;
+  // ballots: t1 4, t2 2, t3 1, t4 1. t1 met t2 (2) and t4 (1): CS 3.
+  assert.equal(row('t1').cs, 3);
+  assert.equal(row('t1').ocs, row('t2').cs + row('t4').cs);
+  // t3 (1 ballot, opps t4=1, t2=2 -> CS 3) ranks over t4 (1 ballot, opps t3=1, t1=4 -> CS 5)? No: t4 has the higher CS.
+  assert.ok(two.findIndex((s) => s.teamId === 't4') < two.findIndex((s) => s.teamId === 't3'));
+});
+
+check('AMTA Round 2: needs-plaintiff stack v needs-defense stack, P1 v D1', () => {
+  // Round 1: t1..t4 were P and won by margins 8,6,4,2; t5..t8 were D.
+  const r1 = scored(1, [['t1', 't5', [4, 4]], ['t2', 't6', [3, 3]], ['t3', 't7', [2, 2]], ['t4', 't8', [-1, -1]]]);
+  const r = suggestPairings({ ...amta, teamIds: T(8), round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1 });
+  // Needs P (were D): t8 (2 ballots), t7, t6, t5 by PD. Needs D (were P): t1, t2, t3, t4.
+  assert.deepEqual(r.pairs.map((p) => [p.pTeamId, p.dTeamId]), [['t8', 't1'], ['t7', 't2'], ['t6', 't3'], ['t5', 't4']]);
+});
+
+check('AMTA Round 2: an impermissible trial takes the closest swap in its column', () => {
+  const r1 = scored(1, [['t1', 't5', [4, 4]], ['t2', 't6', [3, 3]], ['t3', 't7', [2, 2]], ['t4', 't8', [1, 1]]]);
+  // t8 (best needs-P) and t1 (best needs-D) are the same school.
+  const school = (id: string) => (id === 't8' || id === 't1' ? 'S1' : id);
+  const r = suggestPairings({ ...amta, teamIds: T(8), round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1, schoolOf: school });
+  for (const p of r.pairs) assert.notEqual(school(p.pTeamId), school(p.dTeamId));
+  for (const p of r.pairs) assert.ok(['t5', 't6', 't7', 't8'].includes(p.pTeamId));
+  assert.ok(r.notes.some((n) => n.includes('Swapped')), r.notes.join('\n'));
+  // Only two trials change.
+  const straight = [['t8', 't1'], ['t7', 't2'], ['t6', 't3'], ['t5', 't4']];
+  const same = r.pairs.filter((p, i) => p.pTeamId === straight[i][0] && p.dTeamId === straight[i][1]).length;
+  assert.equal(same, 2);
+});
+
+check('AMTA Round 3: snake R1 v R2, R4 v R3, coin flip for sides', () => {
+  const r1 = scored(1, [['t1', 't5', [4, 4]], ['t2', 't6', [3, 3]], ['t3', 't7', [2, 2]], ['t4', 't8', [1, 1]]]);
+  const r2 = scored(2, [['t5', 't2', [-1, -1]], ['t6', 't1', [-1, -1]], ['t7', 't4', [-1, -1]], ['t8', 't3', [-1, -1]]]);
+  const r = suggestPairings({ ...amta, teamIds: T(8), round: 3, priorMatches: [...r1.m, ...r2.m], ballots: [...r1.b, ...r2.b], seed: 3 });
+  const o = r.order;
+  const met = (a: string, b: string) => r.pairs.some((p) => (p.pTeamId === a && p.dTeamId === b) || (p.pTeamId === b && p.dTeamId === a));
+  assert.ok(met(o[0], o[1]) && met(o[3], o[2]) && met(o[4], o[5]) && met(o[7], o[6]), `${o} ${JSON.stringify(r.pairs)}`);
+  const leftIsP = r.pairs[0].pTeamId === o[0];
+  assert.equal(r.pairs[1].pTeamId === o[3], leftIsP);
+  assert.ok(r.notes.some((n) => n.startsWith('Coin flip')));
+});
+
+check('AMTA: four rounds over many fields never break a rule and balance sides 2-2', () => {
+  let fallbacks = 0;
+  let runs = 0;
+  for (const n of [8, 10, 12, 16, 24])
+    for (let seed = 1; seed <= 40; seed++) {
+      const ids = T(n);
+      const school = (id: string) => (Number(id.slice(1)) <= 6 ? `S${Math.floor((Number(id.slice(1)) - 1) / 2)}` : id); // three schools bring two teams
+      const rnd = mulberry(seed);
+      const matches: Match[] = [];
+      const ballots: Ballot[] = [];
+      let sidesGaveWay = false;
+      for (let round = 1; round <= 4; round++) {
+        const r = suggestPairings({ ...amta, teamIds: ids, round, priorMatches: matches, ballots, seed: seed * 10 + round, schoolOf: school });
+        assert.equal(r.pairs.length, n / 2);
+        const met = new Set(matches.map((m) => [m.pTeamId, m.dTeamId].sort().join('|')));
+        for (const p of r.pairs) {
+          assert.ok(!met.has([p.pTeamId, p.dTeamId].sort().join('|')), `rematch n${n} seed ${seed} r${round}\n${r.notes.join('\n')}`);
+          assert.notEqual(school(p.pTeamId), school(p.dTeamId), `same school n${n} seed ${seed} r${round}`);
+        }
+        if (r.notes.some((x) => x.includes('could not pair'))) {
+          sidesGaveWay = true;
+          fallbacks++;
+        }
+        runs++;
+        const pr = scored(round, r.pairs.map((p) => [p.pTeamId, p.dTeamId, [Math.round(rnd() * 20 - 10), Math.round(rnd() * 20 - 10)]]));
+        matches.push(...pr.m);
+        ballots.push(...pr.b);
+      }
+      if (!sidesGaveWay)
+      for (const id of ids) {
+        assert.equal(matches.filter((m) => m.pTeamId === id).length, 2, `${id} plays P twice, n${n} seed ${seed}`);
+        for (const pair of [[1, 2], [3, 4]]) {
+          const sides = pair.map((rd) => (matches.find((m) => m.round === rd && m.pTeamId === id) ? 'p' : 'd'));
+          assert.notEqual(sides[0], sides[1], `${id} switches sides in rounds ${pair}`);
+        }
+      }
+    }
+  // Sides give way only when no side-held pairing avoids every same-school trial and rematch.
+  assert.ok(fallbacks / runs < 0.02, `${fallbacks} of ${runs} rounds fell back`);
+  console.log(`    (${fallbacks} of ${runs} rounds had to let sides give way)`);
+});
+function mulberry(seed: number) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
 console.log(`\n${passed} pairing checks passed`);

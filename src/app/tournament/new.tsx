@@ -41,6 +41,7 @@ type Draft = { extraLines: string; perSchool: string } & Omit<Tournament, 'id' |
 /** Ready-made formats. Picking one fills in the rounds and pairing settings; any change after that makes it Custom. */
 const PRESETS = {
   standard: { label: 'Standard', body: '4 rounds, 3 judges per trial, power-matched after Round 1', values: { prelimRounds: '4', ballotsPerRound: '3', randomRounds: '1', pairingMethod: 'power', powerStyle: 'high_high', sideConstraint: 'alternate', bracketed: false, avoidSameSchool: true } },
+  amta: { label: 'AMTA', body: '4 rounds, 2 judges per trial, paired and ranked by the AMTA Tab Manual', values: { prelimRounds: '4', ballotsPerRound: '2', randomRounds: '1', pairingMethod: 'power', powerStyle: 'amta', sideConstraint: 'flip_even', bracketed: false, avoidSameSchool: true } },
   oneday: { label: 'One day', body: '3 rounds, 2 judges per trial, power-matched after Round 1', values: { prelimRounds: '3', ballotsPerRound: '2', randomRounds: '1', pairingMethod: 'power', powerStyle: 'high_high', sideConstraint: 'alternate', bracketed: false, avoidSameSchool: true } },
 } as const;
 type PresetId = keyof typeof PRESETS | 'custom';
@@ -322,7 +323,7 @@ export default function TournamentWizard() {
           {step === 2 && (
             <>
               <View style={{ flexDirection: wide ? 'row' : 'column', gap: space.md }}>
-                {(['standard', 'oneday', 'custom'] as PresetId[]).map((p) => {
+                {(['standard', 'amta', 'oneday', 'custom'] as PresetId[]).map((p) => {
                   const on = preset === p;
                   return (
                     <Pressable key={p} onPress={() => pickPreset(p)} accessibilityRole="radio" accessibilityState={{ checked: on }} style={{ flex: wide ? 1 : undefined, borderWidth: 2, borderColor: on ? c.brand : c.line, backgroundColor: on ? tint(c.gold, 0.12) : c.surface, borderRadius: radius.lg, padding: space.lg, gap: 4 }}>
@@ -350,11 +351,18 @@ export default function TournamentWizard() {
                   </Body>
                   {errors.elimTeams && <Body style={{ color: c.bad }}>{errors.elimTeams}</Body>}
                 </View>
-                <View style={{ gap: 6 }}>
-                  <Label>Rank teams by</Label>
-                  <Segmented value={d.rankBy} onChange={(v) => set('rankBy', v)} options={[{ id: 'ballots', label: 'Ballots won' }, { id: 'wins', label: 'Trials won' }]} />
-                  <Body muted>Ties go to the other measure, then combined strength, then point differential.</Body>
-                </View>
+                {d.powerStyle === 'amta' && d.pairingMethod === 'power' ? (
+                  <View style={{ gap: 6 }}>
+                    <Label>Rank teams by</Label>
+                    <Body muted>AMTA rules: ballots won, then combined strength (the ballots won by every opponent), then point differential. After Round 1, ballots then point differential.</Body>
+                  </View>
+                ) : (
+                  <View style={{ gap: 6 }}>
+                    <Label>Rank teams by</Label>
+                    <Segmented value={d.rankBy} onChange={(v) => set('rankBy', v)} options={[{ id: 'ballots', label: 'Ballots won' }, { id: 'wins', label: 'Trials won' }]} />
+                    <Body muted>Ties go to the other measure, then combined strength, then point differential.</Body>
+                  </View>
+                )}
               </Panel>
 
               <View style={{ backgroundColor: c.surface, borderRadius: radius.lg, borderWidth: 1, borderColor: c.line, overflow: 'hidden' }}>
@@ -383,14 +391,16 @@ export default function TournamentWizard() {
                           <Segmented value={d.powerStyle} onChange={(v) => set('powerStyle', v)} options={POWER_STYLES.map((x) => ({ id: x.id, label: x.label }))} />
                           <Body muted>{POWER_STYLES.find((x) => x.id === d.powerStyle)!.body}</Body>
                         </View>
-                        <CheckRow label="Pair within records first" help="Teams with the same record play each other first. When a record group is odd, one team moves down to the next group." on={d.bracketed} onToggle={() => set('bracketed', !d.bracketed)} />
+                        {d.powerStyle !== 'amta' && <CheckRow label="Pair within records first" help="Teams with the same record play each other first. When a record group is odd, one team moves down to the next group." on={d.bracketed} onToggle={() => set('bracketed', !d.bracketed)} />}
                       </>
                     )}
+                    {!(d.powerStyle === 'amta' && d.pairingMethod === 'power') && (
                     <View style={{ gap: 6 }}>
                       <Label>When teams switch sides</Label>
                       <Segmented value={d.sideConstraint} onChange={(v) => set('sideConstraint', v)} options={SIDE_RULES.map((x) => ({ id: x.id, label: x.label }))} />
                       <Body muted>{SIDE_RULES.find((x) => x.id === d.sideConstraint)!.body}</Body>
                     </View>
+                    )}
                     <CheckRow label="Keep teams from the same school apart" help="Two teams from one school never meet. Rematches are always avoided." on={d.avoidSameSchool} onToggle={() => set('avoidSameSchool', !d.avoidSameSchool)} />
                   </View>
                 )}

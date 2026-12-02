@@ -32,7 +32,7 @@ function simulate(seed: number) {
     sideConstraint: pick(r, ['alternate', 'flip_even', 'balanced', 'none'] as const),
     pairingMethod: pick(r, ['power', 'power', 'random'] as const),
     randomRounds: pick(r, [1, 1, 2]),
-    powerStyle: pick(r, ['high_high', 'high_low', 'slide'] as const),
+    powerStyle: pick(r, ['high_high', 'high_low', 'slide', 'amta'] as const),
     bracketed: r() < 0.3,
     avoidSameSchool: r() < 0.85,
     rankBy: pick(r, ['ballots', 'ballots', 'wins'] as const),
@@ -93,11 +93,12 @@ function simulate(seed: number) {
       if (rematch && !unexplained.some((n) => n.includes('already met'))) problem('rematch without a note', `${ctx}, round ${round}`);
       if (t.avoidSameSchool && school.get(p.pTeamId) === school.get(p.dTeamId) && !unexplained.some((n) => n.includes('same school')))
         problem('same-school trial without a note', `${ctx}, round ${round}`);
-      if (t.sideConstraint === 'alternate' && round > 1) {
+      const amtaFlip = t.powerStyle === 'amta' && t.pairingMethod === 'power' && round % 2 === 0;
+      if ((amtaFlip || (t.powerStyle !== 'amta' && t.sideConstraint === 'alternate')) && round > 1) {
         for (const [team, side] of [[p.pTeamId, 'p'], [p.dTeamId, 'd']] as const) {
           const last = [...prior].filter((m) => m.pTeamId === team || m.dTeamId === team).sort((a, b) => b.round - a.round)[0];
-          if (last && (last.pTeamId === team ? 'p' : 'd') === side && !unexplained.some((n) => n.includes('due to play')))
-            problem('alternate sides broken without a note', `${ctx}, round ${round}`);
+          if (last && (last.pTeamId === team ? 'p' : 'd') === side && !unexplained.some((n) => n.includes('due to play')) && !(amtaFlip && (res.bye || Object.keys(t.byes ?? {}).length || res.notes.some((n) => n.includes('could not pair')))))
+            problem(amtaFlip ? 'AMTA side switch broken without a note' : 'alternate sides broken without a note', `${ctx}, round ${round}`);
         }
       }
     }
