@@ -41,14 +41,16 @@ its `source` URL and, where something was inferred or partial, a `note` (those e
   (Georgia A, Texas B) because each was its school's only team in its division.
 - From before AMTA's tables start: St. Paul ORCS 2023 (top 6).
 
-**High school (77 events, 2022-23 to 2025-26, 34 states and territories):**
+**High school (97 events, 2022-23 to 2025-26, 34 states and territories):**
 - National High School Mock Trial Championship 2023-2026: champion and runner-up (Wikipedia), plus places published by
   teams' own state bars (2025: CPSA 13th of 48; 2026: Duchesne 7th, Normal Community West 16th).
 - State championships: Idaho 2023-2025, Iowa 2025-2026 (champion), Tennessee 2025 (top 8), Nevada 2025, Ohio 2026,
   Oklahoma 2026, Virginia/DC 2023-2026 (top 10), Nebraska 2025, California 2023-2025 (top 2), Northern Mariana Islands 2026.
 - ISBA High School Mock Trial Invitational (Illinois state championship) 2023-2026 (top 3).
-- Added 2026-12-02 from state bars, courts and school news: North Carolina 2023-2024 state finals and two High Point
-  regionals, Pennsylvania 2023-2026, New York 2023-2026, Texas 2025-2026, Massachusetts 2023-2025, Maryland 2025-2026,
+- North Carolina 2024 and 2025: every regional site (winner and runner-up, all NC publishes) and the 12-team State
+  Finals (champion and runner-up), read from Wayback Machine copies of ncmocktrial.org (the live site blocks automated
+  and remote browsers). Team colors and nicknames are dropped; two teams from one school are A and B in that event.
+- Added 2026-12-02 from state bars, courts and school news: North Carolina 2023 state finals, Pennsylvania 2023-2026, New York 2023-2026, Texas 2025-2026, Massachusetts 2023-2025, Maryland 2025-2026,
   Delaware 2024-2026 (2026 top 10), New Jersey 2026, Connecticut 2026, Florida 2023/2025/2026, Georgia 2026, Alabama
   2024-2025 (YMCA, held in the fall), South Carolina 2024-2026, Michigan 2024/2026, Indiana 2024-2025, Wisconsin 2026,
   Minnesota 2023-2024, Colorado 2024-2026, New Mexico 2026, Oregon 2023-2026, Washington 2026, North Dakota 2025,
@@ -71,8 +73,8 @@ its `source` URL and, where something was inferred or partial, a `note` (those e
   events are marked `needsReview`).
 - High school: most states don't publish full standings online, and many publish nothing. Searched with nothing found:
   Arizona, Utah, Kentucky, Missouri. Not yet searched: Arkansas, Louisiana, Mississippi, Hawaii, Alaska, Montana, Wyoming, South Dakota, West
-  Virginia, Maine, New Hampshire, Vermont or Rhode Island; North Carolina 2025-2026 are on ncmocktrial.org, which
-  refuses automated fetches. The NHSMTC's full final rankings (posted as images) are missing.
+  Virginia, Maine, New Hampshire, Vermont or Rhode Island; North Carolina 2026 (ncmocktrial.org blocks
+  fetches and the archive has no 2026 copy). The NHSMTC's full final rankings (posted as images) are missing.
 - The NHSMTC record before 2023 (champions and runners-up back to 2015) was found but not imported, to match the law
   school record starting in 2023.
 
