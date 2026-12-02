@@ -69,9 +69,8 @@ its `source` URL and, where something was inferred or partial, a `note` (those e
   each NCT field are unplaced. 2023 NCT host city wasn't found.
 - Some tab summaries' team lists were scrambled in PDF text; only teams whose names were confirmed are listed (these
   events are marked `needsReview`).
-- High school: most states don't publish full standings online, and many publish nothing. Not found (Arizona, Utah,
-  Kentucky, Missouri) or not yet searched (the rest): Arizona,
-  Utah, Kentucky, Missouri, Arkansas, Louisiana, Mississippi, Hawaii, Alaska, Montana, Wyoming, South Dakota, West
+- High school: most states don't publish full standings online, and many publish nothing. Searched with nothing found:
+  Arizona, Utah, Kentucky, Missouri. Not yet searched: Arkansas, Louisiana, Mississippi, Hawaii, Alaska, Montana, Wyoming, South Dakota, West
   Virginia, Maine, New Hampshire, Vermont or Rhode Island; North Carolina 2025-2026 are on ncmocktrial.org, which
   refuses automated fetches. The NHSMTC's full final rankings (posted as images) are missing.
 - The NHSMTC record before 2023 (champions and runners-up back to 2015) was found but not imported, to match the law
