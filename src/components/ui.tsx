@@ -1,7 +1,7 @@
 import React from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View, type TextInputProps, type ViewStyle } from 'react-native';
 import { CONTENT_MAX, display, radius, shadow, space, tint, useTheme, useWide } from '../lib/theme';
-import { LEVELS, type Level, type Tournament } from '../lib/types';
+import { LEVELS, canSwitchCircuit, type Level, type Tournament } from '../lib/types';
 import { fmtTime, todayLocal } from '../lib/format';
 import { useStore } from '../lib/store';
 
@@ -160,7 +160,7 @@ export function Segmented<T extends string>({ value, options, onChange }: { valu
 
 export function LevelSwitcher() {
   const { level, setLevel, me } = useStore();
-  if (me?.level) return null; // accounts are locked to the circuit they chose
+  if (!canSwitchCircuit(me)) return null; // accounts are locked to the circuit they chose (the owner isn't)
   return <Segmented<Level> value={level} options={LEVELS.map((l) => ({ id: l.id, label: l.label }))} onChange={setLevel} />;
 }
 

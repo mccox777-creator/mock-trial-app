@@ -6,7 +6,7 @@ import { router } from 'expo-router';
 import { HomeButton, Wordmark } from '../../components/NavButtons';
 import { CTA } from '../../components/site';
 import { useStore } from '../../lib/store';
-import { LEVELS } from '../../lib/types';
+import { LEVELS, canSwitchCircuit } from '../../lib/types';
 
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
 
@@ -29,7 +29,7 @@ function TopNav({ state, descriptors, emitter, navigateToTab }: BottomTabBarProp
     <View>
       <View style={{ backgroundColor: '#05070B' }}>
         <View style={{ width: '100%', maxWidth: CONTENT_MAX, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14 }}>
-          {me?.level
+          {!canSwitchCircuit(me) && me?.level
             ? util(LEVELS.find((l) => l.id === me.level)!.label, () => {}, true)
             : LEVELS.map((l) => util(l.label, () => setLevel(l.id), l.id === level))}
           <View style={{ flex: 1 }} />

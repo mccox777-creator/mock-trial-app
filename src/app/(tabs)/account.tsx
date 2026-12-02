@@ -53,7 +53,7 @@ export default function AccountScreen() {
         <>
           <H1>{me.name}</H1>
           <Body muted>{me.email}</Body>
-          {me.level && <Body muted>{`${LEVELS.find((l) => l.id === me.level)?.label} circuit. Ask a site admin if this needs to change.`}</Body>}
+          {me.level && <Body muted>{me.isOwner ? `${LEVELS.find((l) => l.id === me.level)?.label} circuit. As the owner you can switch to any circuit from the circuit tabs.` : `${LEVELS.find((l) => l.id === me.level)?.label} circuit. Ask a site admin if this needs to change.`}</Body>}
           {backend.kind === 'supabase' && <PasswordCard />}
           <Card onPress={() => router.push('/notifications')}>
             <H2>Notifications</H2>

@@ -9,7 +9,7 @@ import { Photo } from '../../components/site';
 import { newId, useStore } from '../../lib/store';
 import { fmtDate, fmtRange, isValidDate, todayLocal } from '../../lib/format';
 import { isLocked } from '../../lib/judging';
-import { LEVELS, type Level, type Tournament } from '../../lib/types';
+import { LEVELS, canSwitchCircuit, type Level, type Tournament } from '../../lib/types';
 import { CONTENT_MAX, display, radius, shadow, space, tint, useTheme, useWide } from '../../lib/theme';
 import { CheckRow, RulesChecklist } from '../../components/RulesChecklist';
 import { DateField } from '../../components/DateField';
@@ -275,7 +275,7 @@ export default function TournamentWizard() {
           {step === 0 && (
             <Panel>
               {/* An account belongs to one circuit, so only an account that hasn't chosen yet picks here. */}
-              {!me.level && (
+              {canSwitchCircuit(me) && !existing && (
                 <View style={{ gap: 6 }}>
                   <Label>Circuit</Label>
                   <Segmented<Level> value={d.level} onChange={(v) => set('level', v)} options={LEVELS.map((l) => ({ id: l.id, label: l.label }))} />

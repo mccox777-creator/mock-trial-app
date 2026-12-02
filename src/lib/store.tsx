@@ -3,7 +3,7 @@ import { AppState } from 'react-native';
 import { createBackend, type Backend, type TableName } from './backend';
 import { openAlertsOnTap, registerForPush } from './push';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { LEVELS, type AppData, type Level, type PastEvent, type Profile, type Tournament } from './types';
+import { LEVELS, canSwitchCircuit, type AppData, type Level, type PastEvent, type Profile, type Tournament } from './types';
 
 const LEVEL_KEY = 'mocktrial.circuit';
 import { DEMO_USERS } from './sampleData';
@@ -52,7 +52,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     AsyncStorage.setItem(LEVEL_KEY, l).catch(() => {});
   }, []);
   // A signed-in account sees only its own circuit; visitors who aren't signed in can look around.
-  const level = me?.level ?? picked;
+  // The owner can switch circuits too (the database lets only the owner act across circuits, migration 0011).
+  const level = me?.level && !me.isOwner ? me.level : picked;
 
   const [loadedAt, setLoadedAt] = useState<string | null>(null);
   const fullyLoaded = useRef(false);
