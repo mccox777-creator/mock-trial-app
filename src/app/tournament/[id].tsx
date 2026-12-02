@@ -235,6 +235,7 @@ export default function TournamentScreen() {
           {organizer && !locked && (
             <View style={{ gap: space.sm }}>
               <Button title="Edit competition" kind="secondary" onPress={() => router.push(`/tournament/new?id=${t.id}`)} />
+              {t.powerStyle === 'amta' && t.pairingMethod === 'power' && <Button title="Tab room: team numbers and coin flips" kind="secondary" onPress={() => router.push(`/tournament/tabroom?id=${t.id}`)} />}
               <Button title="Post a bulletin to teams" kind="secondary" onPress={() => router.push(`/bulletin/new?tournamentId=${t.id}`)} />
             </View>
           )}

@@ -5,6 +5,7 @@ import { Body, Button, Card, Field, H2, Label, Loading, Pill, Row, Screen, SideT
 import { DateTimeField, daysBetween } from '../../components/DateField';
 import { newId, useStore } from '../../lib/store';
 import { describePairing, pairingSettings, suggestPairings, teamName } from '../../lib/scoring';
+import { coinOf, numbered, sideCoinOf, teamNumbers } from '../../lib/amta';
 import { autoAssign, hasConflict, isLocked } from '../../lib/judging';
 import { elimDraw, isElimRound, lastRound, prelimMatches, roundName, tiedAtCutoff } from '../../lib/elims';
 import type { AppData, Match, Tournament } from '../../lib/types';
@@ -41,7 +42,8 @@ export default function PairRoundScreen() {
   if (!data) return <Loading />;
   if (!t || !me || !canManage(t) || isLocked(t, todayLocal())) return <Screen><Body>Only the organizer can pair rounds, and only before the competition locks.</Body></Screen>;
   if (round > lastRound(t)) return <Screen><Body>{`This competition has ${lastRound(t)} rounds in all.`}</Body></Screen>;
-  return <PairRound key={`${t.id}-${round}`} t={t} round={round} data={data} />;
+  // Entering team numbers or a coin flip in the tab room re-draws the round.
+  return <PairRound key={`${t.id}-${round}-${coinOf(t) ?? ''}-${sideCoinOf(t, round) ?? ''}-${[...teamNumbers(t)].join()}`} t={t} round={round} data={data} />;
 }
 
 function PairRound({ t, round, data }: { t: Tournament; round: number; data: AppData }) {
@@ -58,6 +60,16 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const roomName = (i: number) => prevRooms[i] ?? letter(i);
 
   const [seed, setSeed] = useState(round * 31);
+  const amta = pairingSettings(t).powerStyle === 'amta' && !elim;
+  // What the AMTA tab room still owes the draw: the coin flip (from Round 2), the side flip (Round 3), team numbers.
+  const unnumbered = amta ? confirmed.filter((tid) => !teamNumbers(t).has(tid)).length : 0;
+  const owed = !amta
+    ? []
+    : [
+        ...(round >= 2 && !coinOf(t) ? ['the coin flip before Round 1 (it breaks pairing ties)'] : []),
+        ...(round % 2 === 1 && round >= 3 && !sideCoinOf(t, round) ? [`the Round ${round} side flip`] : []),
+        ...(round >= 2 && unnumbered ? [`team numbers for ${unnumbered} team${unnumbered === 1 ? '' : 's'}`] : []),
+      ];
   const draw = useMemo(() => {
     if (elim) {
       const e = elimDraw(t, round, data.matches, data.ballots, confirmed);
@@ -65,7 +77,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
     }
     const prior = prelimMatches(t, mine).filter((m) => m.round < round);
     const r = suggestPairings({
-      ...pairingSettings(t), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed,
+      ...pairingSettings(t), sideCoin: sideCoinOf(t, round), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed,
       schoolOf: (tid) => data.teams.find((x) => x.id === tid)?.programId,
       nameOf: (tid) => teamName(data.teams, tid),
       credit: { byes: t.byes, ballotsPerRound: t.ballotsPerRound },
@@ -104,7 +116,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const missing = prev.reduce((n, m) => n + Math.max(0, t.ballotsPerRound - data.ballots.filter((b) => b.matchId === m.id).length), 0);
   const needsResults = !editing && round > 1 && missing > 0 && (elim || (t.pairingMethod === 'power' && round > t.randomRounds));
 
-  const nameOf = (tid: string) => teamName(data.teams, tid);
+  const nameOf = (tid: string) => (amta ? numbered(t, tid, teamName(data.teams, tid)) : teamName(data.teams, tid));
   const notConfirmed = (tid: string) => !confirmed.includes(tid);
 
   function tapTeam(target: Pick) {
@@ -244,6 +256,17 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
         <Card style={{ borderColor: c.warn, borderWidth: 1 }}>
           <Label>Ballots still out</Label>
           <Body>{`${missing} ballot${missing === 1 ? ' is' : 's are'} still missing from ${roundName(t, round - 1)}. ${elim ? 'The bracket' : 'Power matching'} uses the results so far, so these pairings may change once they're in. You can still post now.`}</Body>
+        </Card>
+      )}
+      {amta && !editing && (owed.length > 0 || round === 1) && (
+        <Card style={owed.length ? { borderColor: c.warn, borderWidth: 1 } : undefined}>
+          <Label>Tab room</Label>
+          <Body>
+            {owed.length
+              ? `Not entered yet: ${owed.join('; ')}. Until they are, the app stands in for them, so a tie or the sides may come out differently from a real tab room.`
+              : 'Enter each team\'s AMTA number and, before Round 1 ballots come back, the coin flip.'}
+          </Body>
+          <Button small kind="secondary" title="Team numbers and coin flips" onPress={() => router.push(`/tournament/tabroom?id=${t.id}`)} />
         </Card>
       )}
       {draw.notes.length > 0 && !editing && (

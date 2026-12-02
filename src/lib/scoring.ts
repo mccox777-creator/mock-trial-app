@@ -1,4 +1,5 @@
 import type { Ballot, Match, Team, Tournament } from './types';
+import { BYE_BUSTER_NUMBER, coinOf, teamNumbers } from './amta';
 
 export interface MatchResult {
   pBallots: number;
@@ -174,6 +175,13 @@ export interface PairingSettings {
   isByeBuster?: (teamId: string) => boolean;
   /** AMTA team numbers (1001–1999), when teams have them. Otherwise a stable stand-in from coinKey. */
   numberOf?: (teamId: string) => number | undefined;
+  /** AMTA Round 3 side flip, done after impermissibles are fixed: heads, the left column takes plaintiff/prosecution. Unset: the app flips. */
+  sideCoin?: 'heads' | 'tails';
+  /**
+   * The AMTA season the rules come from, by the year it ends (the 2025–26 season is 2026). The Tab Manual changes
+   * between seasons; replays of past tournaments set it. Unset: the current rules.
+   */
+  amtaSeason?: number;
 }
 
 export interface PairingResult {
@@ -386,8 +394,8 @@ export function suggestPairings(
 
 /**
  * The competition's coin flip, done once (AMTA Tab Manual): heads, the team with the larger team number wins a tie
- * that ballots, CS and point differential leave; tails, the smaller. The app has no team numbers, so each team's
- * number is a stable hash of its id within the competition.
+ * that ballots, CS and point differential leave; tails, the smaller. The tab room enters the real flip and the AMTA team
+ * numbers (lib/amta.ts); until it does, this stand-in flip and a stable hash of each team's id fill in.
  */
 export function amtaCoin(coinKey: string): 'heads' | 'tails' {
   return hash(`coin|${coinKey}`) % 2 === 0 ? 'heads' : 'tails';
@@ -446,7 +454,7 @@ export function amtaPlacement(rows: Standing[], matches: Match[], ballots: Ballo
   return ids.map((id, i) => ({ ...byId.get(id)!, rank: i + 1 }));
 }
 
-/** AMTA's Bye-Buster team fills an odd field. The app spots it by name. */
+/** AMTA's Bye-Buster team fills an odd field. The app spots it by its team number, 1985, or by name. */
 export function isByeBusterName(name: string) {
   return /\bbye[\s-]*(buster|team)\b/i.test(name);
 }
@@ -488,7 +496,7 @@ function amtaPairings(opts: Parameters<typeof suggestPairings>[0]): PairingResul
   const extra = teamIds.filter((id) => !known.has(id)).sort((a, b) => teamNumber(opts, b) - teamNumber(opts, a));
   // The Bye-Buster team (AMTA's stand-in for an odd field) always counts as a ballot record of -1 for pairing and swaps,
   // so it ranks last. Its real record still counts toward its opponents' CS.
-  const isBB = opts.isByeBuster ?? ((id: string) => isByeBusterName(name(id)));
+  const isBB = (id: string) => (opts.isByeBuster?.(id) ?? false) || isByeBusterName(name(id));
   const ranked = [...standings.map((s) => s.teamId).filter((id) => teamIds.includes(id)), ...extra].sort((a, b) => Number(isBB(a)) - Number(isBB(b)));
   const stat = new Map(standings.map((s) => [s.teamId, isBB(s.teamId) ? { ...s, ballots: -1 } : s]));
   const rank = (id: string) => ranked.indexOf(id) + 1;
@@ -602,8 +610,10 @@ function amtaPairings(opts: Parameters<typeof suggestPairings>[0]): PairingResul
     const sP = P.filter((id) => secP.has(id));
     const sD = D.filter((id) => secD.has(id));
     notes.push(`Bid line: ${x} bids, so "First Out" is ${firstOut} ballots and "Last In" is ${lastIn}. Primary Bracket ${primP.length * 2} teams (high-low), Secondary ${sP.length * 2} (high-high).`);
-    // Cards that could sit in the Secondary Bracket may be used to fix it, even from the Primary (2025 rule).
-    const eligible = (id: string) => secP.has(id) || secD.has(id) || low(id) || !caveat(id);
+    // Cards that could sit in the Secondary Bracket may be used to fix it, even from the Primary. AMTA added this in
+    // 2025, first used at the 2026 Regionals; before that, only Secondary Bracket cards could be used.
+    const fromPrimary = (opts.amtaSeason ?? Infinity) >= 2026;
+    const eligible = (id: string) => secP.has(id) || secD.has(id) || (fromPrimary && (low(id) || !caveat(id)));
     return {
       trials: [...highHigh(sP, sD), ...highLow(primP, primD)],
       groups: [
@@ -732,8 +742,13 @@ function amtaPairings(opts: Parameters<typeof suggestPairings>[0]): PairingResul
   if (sideConstrained) {
     pairs = left.map((p, i) => ({ pTeamId: p, dTeamId: right[i] }));
   } else {
-    const heads = rand() < 0.5;
-    notes.push(`Coin flip: ${heads ? 'heads' : 'tails'}. The left-column teams (#1, #4, #5, #8…) take ${heads ? 'plaintiff/prosecution' : 'defense'}.`);
+    // The Tab Manual flips this coin only now, after impermissibles are fixed. The tab room enters the real flip.
+    const heads = opts.sideCoin ? opts.sideCoin === 'heads' : rand() < 0.5;
+    notes.push(
+      opts.sideCoin
+        ? `Coin flip (entered by the tab room): ${opts.sideCoin}. The left-column teams (#1, #4, #5, #8…) take ${heads ? 'plaintiff/prosecution' : 'defense'}.`
+        : `Coin flip (by the app, until the tab room enters its own): ${heads ? 'heads' : 'tails'}. The left-column teams (#1, #4, #5, #8…) take ${heads ? 'plaintiff/prosecution' : 'defense'}.`,
+    );
     pairs = left.map((a, i) => (heads ? { pTeamId: a, dTeamId: right[i] } : { pTeamId: right[i], dTeamId: a }));
   }
   return { pairs, bye, order: ranked, notes };
@@ -749,8 +764,15 @@ function shuffle<T>(xs: T[], rand: () => number): T[] {
 
 /** A competition's pairing settings, with defaults for older rows. */
 export function pairingSettings(t: Tournament): PairingSettings {
-  if (t.powerStyle === 'amta' && t.pairingMethod === 'power')
-    return { method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta', coinKey: t.id, amtaBids: Number(t.rules?.amtaBids) || 0 };
+  if (t.powerStyle === 'amta' && t.pairingMethod === 'power') {
+    // Real team numbers and the real coin flip when the tab room has entered them (lib/amta.ts).
+    const numbers = teamNumbers(t);
+    return {
+      method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta',
+      coinKey: t.id, coin: coinOf(t), amtaBids: Number(t.rules?.amtaBids) || 0,
+      ...(numbers.size ? { numberOf: (id: string) => numbers.get(id), isByeBuster: (id: string) => numbers.get(id) === BYE_BUSTER_NUMBER } : {}),
+    };
+  }
   return {
     method: t.pairingMethod,
     randomRounds: t.randomRounds,
