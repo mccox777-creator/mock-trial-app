@@ -31,6 +31,14 @@ const SECTIONS: { title: string; body: string[] }[] = [
     ],
   },
   {
+    title: 'Website visits',
+    body: [
+      'On this website and courtroomdrills.com we count page visits so we know which pages people use: the page, the time, the website that linked to it, the country, and whether it was a phone, tablet or computer. If you are signed in, the visit is linked to your account.',
+      'We use no cookies and no advertising or tracking companies for this, and we do not store IP addresses. Only the site owner can see these counts. They are deleted after 13 months.',
+      'If your browser sends “Do Not Track” or “Global Privacy Control”, we do not count your visits. The iPhone and Android apps do not send visits.',
+    ],
+  },
+  {
     title: 'Keeping it safe',
     body: [
       'Information is encrypted in transit and every change is logged.',

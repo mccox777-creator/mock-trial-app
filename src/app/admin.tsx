@@ -72,6 +72,12 @@ export default function AdminScreen() {
           <Body muted>Everyone who has made an account: name, email, school, role, circuit and when they joined. Admins can't open this.</Body>
         </Card>
       )}
+      {me.isOwner && (
+        <Card onPress={() => router.push('/visitors')}>
+          <H2>Visitors (owner only)</H2>
+          <Body muted>Who visits this site and courtroomdrills.com: visits per day, top pages, where people came from, and which signed-in people dropped by.</Body>
+        </Card>
+      )}
 
       <Card onPress={() => router.push('/emailed-results')}>
         <H2>{`Emailed results${emailed ? ` (${emailed} to review)` : ''}`}</H2>

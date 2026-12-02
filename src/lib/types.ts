@@ -68,6 +68,21 @@ export interface AccountRow {
   emailConfirmed: boolean;
 }
 
+/** The owner's Visitors page (owner_visit_stats in 0019). "visits" = different people per day, added up. */
+export interface VisitStats {
+  since: string;
+  sites: string[];
+  totals: { views: number; visits: number; signedIn: number; todayViews: number; todayVisits: number };
+  byDay: { day: string; views: number; visits: number }[];
+  bySite: { site: string; views: number; visits: number }[];
+  pages: { site: string; path: string; label: string | null; views: number; visits: number }[];
+  referrers: { referrer: string; visits: number }[];
+  countries: { country: string; visits: number }[];
+  devices: { device: string; visits: number }[];
+  people: { userId: string; name: string; email: string; views: number; days: number; lastSeen: string }[];
+  recent: { at: string; site: string; path: string; label: string | null; referrer: string | null; country: string | null; device: string | null; name: string | null }[];
+}
+
 export interface OrganizerRequest {
   userId: string;
   name: string;
