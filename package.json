@@ -46,6 +46,7 @@
     "backup": "node scripts/backup.mjs",
     "restore": "node scripts/restore.mjs",
     "import-history": "node scripts/import-history.mjs",
+    "history:build": "node scripts/build-circuit-history.mjs",
     "check:elo": "node --experimental-strip-types --no-warnings scripts/check-elo.ts",
     "simulate": "node --experimental-strip-types --no-warnings --import ./scripts/resolve-ts.mjs scripts/simulate.ts",
     "check:email": "node --experimental-strip-types --no-warnings scripts/check-email.ts",

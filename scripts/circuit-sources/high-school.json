@@ -1,0 +1,666 @@
+{
+ "states": [
+  {
+   "state": "ID",
+   "name": "Idaho High School Mock Trial State Competition",
+   "year": 2023,
+   "dates": "March 2023",
+   "city": "Boise, ID",
+   "standings": [
+    "Ambrose A",
+    "Logos A",
+    "Mountain Home",
+    "Victory Charter A",
+    "Ambrose B",
+    "Boise High B",
+    "Victory Charter B",
+    "Logos B",
+    "Timberline",
+    "Boise High A",
+    "Lewiston",
+    "Thunder Ridge"
+   ],
+   "participants": [
+    "Ambrose A",
+    "Logos A",
+    "Mountain Home",
+    "Victory Charter A",
+    "Ambrose B",
+    "Boise High B",
+    "Victory Charter B",
+    "Logos B",
+    "Timberline",
+    "Boise High A",
+    "Lewiston",
+    "Thunder Ridge"
+   ],
+   "source": "https://ilf.idaho.gov/wp-content/uploads/2023-ID-State-Mock-Trial-Competition-Scoring-Summary.pdf",
+   "note": "Order is the scoring summary's row order (record-sorted); Ambrose named champion on the results page."
+  },
+  {
+   "state": "ID",
+   "name": "Idaho High School Mock Trial State Competition",
+   "year": 2024,
+   "dates": "March 2024",
+   "city": "Boise, ID",
+   "standings": [
+    "The Ambrose School A"
+   ],
+   "participants": [
+    "The Ambrose School A",
+    "Logos School A",
+    "Boise High School A",
+    "Capital High School",
+    "Troy High School",
+    "Logos School B",
+    "Mountain Home High School A",
+    "Centennial High School",
+    "Timberline High School",
+    "Liberty Charter School A",
+    "Liberty Charter School B",
+    "The Ambrose School B",
+    "Lewiston High School",
+    "Mountain Home High School B",
+    "Renaissance High School B",
+    "Pocatello High School"
+   ],
+   "source": "https://ilf.idaho.gov/wp-content/uploads/2024-IHSMT-State-Scoring-Summary.pdf"
+  },
+  {
+   "state": "ID",
+   "name": "Idaho High School Mock Trial State Competition",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Boise, ID",
+   "standings": [
+    "The Ambrose School A",
+    "Logos School B",
+    "Mountain Home High School A",
+    "Logos School A",
+    "The Ambrose School B"
+   ],
+   "participants": [
+    "The Ambrose School A",
+    "Logos School B",
+    "Mountain Home High School A",
+    "Logos School A",
+    "The Ambrose School B",
+    "Liberty Charter School B",
+    "Greenleaf A",
+    "Centennial High School",
+    "Boise High School B",
+    "Timberline High School",
+    "Troy High School",
+    "Renaissance High School A",
+    "McKenna Charter School",
+    "Renaissance High School B",
+    "Lewiston High School",
+    "Boise High School A"
+   ],
+   "source": "https://ilf.idaho.gov/wp-content/uploads/2025-State-Competition-Results-002.pdf ; https://isb.idaho.gov/blog/law-related-education-wraps-up-2025-idaho-high-school-mock-trial-competition-by-carey-a-shoufler/"
+  },
+  {
+   "state": "TN",
+   "name": "Tennessee State High School Mock Trial Competition",
+   "year": 2025,
+   "dates": "March 21-22",
+   "city": "Nashville, TN",
+   "standings": [
+    "Montgomery Bell Academy",
+    "Agathos Classical School",
+    "Harpeth Hall School",
+    "Jefferson County High School",
+    "University School of Nashville",
+    "Lausanne Collegiate School",
+    "CSTHEA Blue",
+    "Clarksville High School"
+   ],
+   "participants": [
+    "Elizabethton High School",
+    "Jefferson County High School",
+    "Maryville High School",
+    "Sevier County High School",
+    "CSTHEA Blue",
+    "CSTHEA Green",
+    "Cookeville High School",
+    "Central Magnet High School",
+    "Clarksville High School",
+    "Harpeth Hall School",
+    "Montgomery Bell Academy",
+    "University School of Nashville",
+    "Agathos Classical School",
+    "Lausanne Collegiate School",
+    "Memphis University School",
+    "St. Mary's Episcopal School"
+   ],
+   "source": "https://www.tba.org/?pg=2025_State_Competition"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada State Mock Trial Competition",
+   "year": 2025,
+   "dates": null,
+   "city": "NV",
+   "standings": [
+    "West Tech Sharks",
+    "A Tech Mock-O-Bell",
+    "Bishop Gorman Legal Eagles",
+    "Bishop Gorman X",
+    "Reno High",
+    "Canyon Springs Mockasaurus",
+    "Galena Silver",
+    "Galena Gold"
+   ],
+   "participants": [
+    "West Tech Sharks",
+    "A Tech Mock-O-Bell",
+    "Bishop Gorman Legal Eagles",
+    "Bishop Gorman X",
+    "Reno High",
+    "Canyon Springs Mockasaurus",
+    "Galena Silver",
+    "Galena Gold"
+   ],
+   "source": "https://nvbar.org/wp-content/uploads/2025-Mock-Trial-Competition-Standings-Final-Version.pdf",
+   "note": "No printed ranks; row order matches wins."
+  },
+  {
+   "state": "OH",
+   "name": "Ohio Mock Trial State Championship",
+   "year": 2026,
+   "dates": "March 2026",
+   "city": "Columbus, OH",
+   "standings": [
+    "Archbishop Hoban High School",
+    "St. Xavier High School"
+   ],
+   "participants": [
+    "Archbishop Alter High School",
+    "Archbishop Hoban High School",
+    "Batavia High School",
+    "Columbus School for Girls",
+    "Cuyahoga Heights High School",
+    "Danville High School",
+    "Fayetteville Perry High School",
+    "Granville High School",
+    "Indian Hill High School",
+    "Kenston High School",
+    "Marysville Early College High School",
+    "Mason High School",
+    "North Royalton High School",
+    "Orange High School",
+    "Perkins High School",
+    "Perrysburg High School",
+    "Reading Community High School",
+    "Solon High School",
+    "Springfield High School",
+    "St. Xavier High School",
+    "Turpin High School",
+    "Valley Local Schools",
+    "Warren High School",
+    "West Jefferson High School",
+    "Worthington Kilbourne High School"
+   ],
+   "source": "https://courtnewsohio.gov/happening/2026/MockTrial_032426.asp"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia and DC High School Mock Trial Competition",
+   "year": 2023,
+   "dates": null,
+   "city": "VA",
+   "standings": [
+    "Henrico High School #5",
+    "Northview Mock Trial Academy #1",
+    "Jackson-Reed High School #1",
+    "Henrico High School #4",
+    "McLean High School",
+    "Northview Mock Trial Academy #2",
+    "Jackson-Reed High School",
+    "Compass Homeschool Classes",
+    "Dominion Christian School",
+    "Henrico High School #6"
+   ],
+   "participants": [],
+   "source": "https://www.govlre.org/results",
+   "note": "Top 10 only published."
+  },
+  {
+   "state": "VA",
+   "name": "Virginia and DC High School Mock Trial Competition",
+   "year": 2024,
+   "dates": null,
+   "city": "VA",
+   "standings": [
+    "Henrico High School #5",
+    "McLean High School",
+    "Henrico High School #4",
+    "Compass Homeschool Classes",
+    "Northview Mock Trial Academy #1",
+    "Northview Mock Trial Academy #2",
+    "Henrico High School #2",
+    "Henrico High School #6",
+    "Henrico High School #1",
+    "W.T. Woodson High School"
+   ],
+   "participants": [],
+   "source": "https://www.govlre.org/results",
+   "note": "Top 10 only published."
+  },
+  {
+   "state": "VA",
+   "name": "Virginia and DC High School Mock Trial Competition",
+   "year": 2025,
+   "dates": null,
+   "city": "VA",
+   "standings": [
+    "Henrico High School #5",
+    "Northview Mock Trial Academy #2",
+    "Henrico High School #4",
+    "Compass Homeschool Classes",
+    "McLean High School",
+    "Northview Mock Trial Academy #3",
+    "Henrico High School #7",
+    "Washington International School #3",
+    "Northview Mock Trial Academy #1",
+    "Jackson-Reed High School #2"
+   ],
+   "participants": [],
+   "source": "https://www.govlre.org/results",
+   "note": "Top 10 only published."
+  },
+  {
+   "state": "VA",
+   "name": "Virginia and DC High School Mock Trial Competition",
+   "year": 2026,
+   "dates": null,
+   "city": "VA",
+   "standings": [
+    "Henrico High School #5",
+    "Henrico High School #4",
+    "Northview Mock Trial Academy #2",
+    "Northview Mock Trial Academy #3",
+    "McLean High School #1",
+    "School Without Walls",
+    "Compass Homeschool Classes",
+    "Northview Mock Trial Academy #1",
+    "Washington International School #2",
+    "Oakton High School #1"
+   ],
+   "participants": [],
+   "source": "https://www.govlre.org/results",
+   "note": "Top 10 only published."
+  },
+  {
+   "state": "NE",
+   "name": "Nebraska High School Mock Trial State Championship",
+   "year": 2025,
+   "term": "Fall",
+   "dates": "December 3-4",
+   "city": "Papillion, NE",
+   "standings": [
+    "Duchesne Academy",
+    "Wayne High School"
+   ],
+   "participants": [
+    "Duchesne Academy",
+    "Wayne High School"
+   ],
+   "source": "https://www.nebarfnd.org/civics-education/mock-trial-program/mock-trial-2022"
+  },
+  {
+   "state": "CA",
+   "name": "California Mock Trial State Finals",
+   "year": 2023,
+   "dates": null,
+   "city": "Los Angeles, CA",
+   "standings": [
+    "Menlo School",
+    "Dos Pueblos High School"
+   ],
+   "participants": [],
+   "source": "https://teachdemocracy.org/wp-content/uploads/2025/09/State_Finals_1st__2nd.pdf"
+  },
+  {
+   "state": "CA",
+   "name": "California Mock Trial State Finals",
+   "year": 2024,
+   "dates": null,
+   "city": "Los Angeles, CA",
+   "standings": [
+    "Trinity Pacific Christian School",
+    "Torrey Pines High School"
+   ],
+   "participants": [],
+   "source": "https://teachdemocracy.org/wp-content/uploads/2025/09/State_Finals_1st__2nd.pdf"
+  },
+  {
+   "state": "CA",
+   "name": "California Mock Trial State Finals",
+   "year": 2025,
+   "dates": null,
+   "city": "Los Angeles, CA",
+   "standings": [
+    "Trinity Pacific Christian School",
+    "Hillsdale High School"
+   ],
+   "participants": [],
+   "source": "https://teachdemocracy.org/wp-content/uploads/2025/09/State_Finals_1st__2nd.pdf"
+  },
+  {
+   "state": "IA",
+   "name": "Iowa High School Mock Trial State Tournament",
+   "year": 2026,
+   "dates": "March 30-April 1",
+   "city": "Des Moines, IA",
+   "teamCount": 32,
+   "standings": [
+    "Iowa City High School"
+   ],
+   "participants": [
+    "Iowa City High School",
+    "Ankeny Centennial High School 1",
+    "Ankeny Centennial High School 2",
+    "Robins Mock Trial 1",
+    "Robins Mock Trial 2",
+    "Johnston High School 1",
+    "Johnston High School 2",
+    "Davenport Central High School",
+    "Marion Independent Schools 1",
+    "Marion Independent Schools 2",
+    "Roosevelt High School (Des Moines)",
+    "Waukee High School"
+   ],
+   "source": "https://www.iowabar.org/?pg=IowaLawyerMagazine&pubAction=viewIssue&pubIssueID=68302&pubIssueItemID=450628",
+   "note": "Champion plus the other quarterfinal-or-better teams named; their order isn't a ranking."
+  },
+  {
+   "state": "IA",
+   "name": "Iowa High School Mock Trial State Tournament",
+   "year": 2025,
+   "dates": "March 27-29",
+   "city": "Des Moines, IA",
+   "teamCount": 32,
+   "standings": [
+    "Marion Independent Schools 1"
+   ],
+   "participants": [
+    "Marion Independent Schools 1",
+    "Iowa City High School 1",
+    "Ankeny High School",
+    "Roosevelt High School (Des Moines)",
+    "Iowa City High School 2",
+    "Marion Independent Schools 2",
+    "Johnston High School",
+    "Ankeny Centennial High School",
+    "Knoxville High School",
+    "Robins Mock Trial 1",
+    "Waukee Northwest High School",
+    "Robins Mock Trial 2"
+   ],
+   "source": "https://www.iowabar.org/?pg=IowaLawyerMagazine&pubAction=viewIssue&pubIssueID=54294&pubIssueItemID=348782",
+   "note": "Champion plus the other top-12 teams named; their order isn't a ranking."
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma High School Mock Trial State Championship",
+   "year": 2026,
+   "dates": "March 3",
+   "city": "Tulsa, OK",
+   "teamCount": 38,
+   "standings": [
+    "Academy of Classical Christian Studies 1",
+    "Academy of Classical Christian Studies 2"
+   ],
+   "participants": [
+    "Academy of Classical Christian Studies 1",
+    "Academy of Classical Christian Studies 2"
+   ],
+   "source": "https://www.okbar.org/the-academy-of-classical-christian-studies-wins-state-mock-trial-championship/"
+  },
+  {
+   "state": "MP",
+   "name": "Northern Mariana Islands High School Mock Trial Championship",
+   "year": 2026,
+   "dates": "March 5-6",
+   "city": "Saipan, MP",
+   "teamCount": 7,
+   "standings": [
+    "Marianas High School",
+    "Dr. Rita Hocog Inos Jr. & Senior High School"
+   ],
+   "participants": [
+    "Marianas High School",
+    "Dr. Rita Hocog Inos Jr. & Senior High School",
+    "Kagman High School",
+    "Mount Carmel School",
+    "Saipan International School",
+    "Saipan Southern High School",
+    "Tinian High School"
+   ],
+   "source": "https://www.islapublic.org/news/2026-03-10/mhs-advances-to-national-mock-trial-championship-in-iowa"
+  },
+  {
+   "state": "IL",
+   "name": "ISBA High School Mock Trial Invitational",
+   "year": 2026,
+   "city": "Springfield, IL",
+   "standings": [
+    "Normal Community West High School",
+    "Timothy Christian High School",
+    "Niles West High School"
+   ],
+   "participants": [
+    "Normal Community West High School",
+    "Timothy Christian High School",
+    "Niles West High School",
+    "Muslim Community Center Academy",
+    "Bartlett High School",
+    "Wheeling High School",
+    "Hinsdale Central High School",
+    "St. Charles East High School",
+    "Adlai Stevenson High School",
+    "College Preparatory School of America"
+   ],
+   "source": "https://en.wikipedia.org/wiki/ISBA_High_School_Mock_Trial_Invitational"
+  },
+  {
+   "state": "IL",
+   "name": "ISBA High School Mock Trial Invitational",
+   "year": 2025,
+   "city": "Springfield, IL",
+   "standings": [
+    "College Preparatory School of America",
+    "Timothy Christian High School",
+    "Normal Community West High School"
+   ],
+   "participants": [],
+   "source": "https://en.wikipedia.org/wiki/ISBA_High_School_Mock_Trial_Invitational"
+  },
+  {
+   "state": "IL",
+   "name": "ISBA High School Mock Trial Invitational",
+   "year": 2024,
+   "city": "Springfield, IL",
+   "standings": [
+    "College Preparatory School of America",
+    "Adlai Stevenson High School",
+    "Maine South High School"
+   ],
+   "participants": [
+    "College Preparatory School of America",
+    "Adlai Stevenson High School",
+    "Maine South High School",
+    "De La Salle Institute",
+    "Niles North High School",
+    "Wheeling High School",
+    "Whitney M. Young Magnet High School"
+   ],
+   "source": "https://en.wikipedia.org/wiki/ISBA_High_School_Mock_Trial_Invitational"
+  },
+  {
+   "state": "IL",
+   "name": "ISBA High School Mock Trial Invitational",
+   "year": 2023,
+   "city": "Springfield, IL",
+   "standings": [
+    "Maine South High School",
+    "Normal Community West High School",
+    "College Preparatory School of America"
+   ],
+   "participants": [
+    "Maine South High School",
+    "Normal Community West High School",
+    "College Preparatory School of America",
+    "De La Salle Institute",
+    "Hinsdale Central High School",
+    "St. Charles North High School",
+    "Whitney M. Young Magnet High School",
+    "York High School"
+   ],
+   "source": "https://en.wikipedia.org/wiki/ISBA_High_School_Mock_Trial_Invitational"
+  }
+ ],
+ "nationals": {
+  "years": [
+   {
+    "year": 2023,
+    "dates": null,
+    "city": "Little Rock, AR",
+    "teamCount": null,
+    "standings": [
+     {
+      "rank": 1,
+      "school": "Ankeny High School",
+      "state": "IA"
+     },
+     {
+      "rank": 2,
+      "school": "Albuquerque Academy",
+      "state": "NM"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "dates": null,
+    "city": "Wilmington, DE",
+    "teamCount": null,
+    "standings": [
+     {
+      "rank": 1,
+      "school": "Abington Heights High School",
+      "state": "PA"
+     },
+     {
+      "rank": 2,
+      "school": "Booker T. Washington High School",
+      "state": "TX"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "dates": "May 7-10",
+    "city": "Phoenix, AZ",
+    "teamCount": 48,
+    "standings": [
+     {
+      "rank": 1,
+      "school": "Montgomery Bell Academy",
+      "state": "TN"
+     },
+     {
+      "rank": 2,
+      "school": "Seattle Preparatory School",
+      "state": "WA"
+     },
+     {
+      "rank": 13,
+      "school": "College Preparatory School of America",
+      "state": "IL"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "dates": "May 6-9",
+    "city": "Des Moines, IA",
+    "teamCount": null,
+    "standings": [
+     {
+      "rank": 1,
+      "school": "Lakeland Christian School",
+      "state": "FL"
+     },
+     {
+      "rank": 2,
+      "school": "Northview High School",
+      "state": "GA"
+     },
+     {
+      "rank": 7,
+      "school": "Duchesne Academy",
+      "state": "NE"
+     },
+     {
+      "rank": 16,
+      "school": "Normal Community West High School",
+      "state": "IL"
+     }
+    ]
+   }
+  ],
+  "champions": [
+   [
+    2015,
+    "Duchesne Academy",
+    "NE",
+    "Northview High School",
+    "GA"
+   ],
+   [
+    2016,
+    "Marion Home School Assistance Program",
+    "IA",
+    "Duchesne Academy",
+    "NE"
+   ],
+   [
+    2017,
+    "Central Carolina Homeschoolers",
+    "NC",
+    "Kalamazoo Central High School",
+    "MI"
+   ],
+   [
+    2018,
+    "Franklin High School",
+    "WA",
+    "Nova Classical Academy",
+    "MN"
+   ],
+   [
+    2019,
+    "Agathos Classical School",
+    "TN",
+    "Creighton Preparatory School",
+    "NE"
+   ],
+   [
+    2021,
+    "The Park School of Baltimore",
+    "MD",
+    "Iowa City High School",
+    "IA"
+   ],
+   [
+    2022,
+    "Montgomery County High School",
+    "KY",
+    "Northview High School",
+    "GA"
+   ]
+  ]
+ }
+}

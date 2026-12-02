@@ -17,7 +17,10 @@ function asError(e: { message?: string } | Error): Error {
 
 /** The circuit record that ships with the app: read only when someone opens the history. */
 function bundledHistory(level: Level): PastEvent[] {
-  return level === 'law_school' ? (require('../data/history-law-school.json') as PastEvent[]) : [];
+  // require() inside each branch so a phone only loads the record someone opens.
+  if (level === 'collegiate') return require('../data/history-collegiate.json') as PastEvent[];
+  if (level === 'high_school') return require('../data/history-high-school.json') as PastEvent[];
+  return require('../data/history-law-school.json') as PastEvent[];
 }
 
 /** The latest circuit record, published with the website on every merge (public/ratings-data/events.json). */
