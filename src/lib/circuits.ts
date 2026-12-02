@@ -104,9 +104,15 @@ export const stateName = (code: string) => BY_CODE.get(code)?.name ?? code;
 
 /**
  * Each school's state, by its name in the record. The school's own listing (programs.region, set when it registers)
- * wins; otherwise the state where it competed most often in the record.
+ * wins; then its home state from the shipped record (src/data/school-states.json); otherwise the state where it
+ * competed most often. Where it competed is a last resort: colleges travel to invitationals in other states, and the
+ * high school national championship is held in a different state each year.
  */
-export function schoolStates(programs: Pick<Program, 'name' | 'region'>[], events: PastEvent[]): Map<string, string> {
+export function schoolStates(
+  programs: Pick<Program, 'name' | 'region'>[],
+  events: PastEvent[],
+  known: Record<string, string> = {},
+): Map<string, string> {
   const out = new Map<string, string>();
   const tally = new Map<string, Map<string, number>>();
   for (const e of events) {
@@ -120,6 +126,7 @@ export function schoolStates(programs: Pick<Program, 'name' | 'region'>[], event
     }
   }
   for (const [school, m] of tally) out.set(school, [...m.entries()].sort((a, b) => b[1] - a[1])[0][0]);
+  for (const [school, st] of Object.entries(known)) out.set(school, st);
   for (const p of programs) {
     const st = stateCode(p.region);
     if (st) out.set(p.name, st);
