@@ -67,8 +67,13 @@ export function makeGrouper(level: Level, ranked: { school: string }[], programs
     seen.set(st, n);
     place.set(r.school, { n, of: count.get(st)! });
   }
-  // States with a rated school, most schools first.
-  const order = [...count.entries()].sort((a, b) => b[1] - a[1] || stateName(a[0]).localeCompare(stateName(b[0]))).map(([st]) => st);
+  // Every state with a school in the record, so a state whose schools are all still provisional gets a chip too: most
+  // ranked schools first, then most schools.
+  const total = new Map<string, number>();
+  for (const st of states.values()) total.set(st, (total.get(st) ?? 0) + 1);
+  const order = [...total.keys()].sort(
+    (a, b) => (count.get(b) ?? 0) - (count.get(a) ?? 0) || total.get(b)! - total.get(a)! || stateName(a).localeCompare(stateName(b)),
+  );
   const group = (st: string): RatingGroup => ({ id: st, short: stateName(st), label: stateName(st) });
   return {
     kind: 'state',

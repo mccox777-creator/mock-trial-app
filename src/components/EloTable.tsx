@@ -36,7 +36,9 @@ export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings,
   const top = div ? 20 : 25;
   const shown = filter ? list.filter((r) => r.school.toLowerCase().includes(filter)) : showAll ? list : list.slice(0, top);
   const provList = inGroup(provisional);
-  const provShown = filter ? provList.filter((r) => r.school.toLowerCase().includes(filter)) : showProv ? provList : [];
+  // A group with no ranked school yet opens its provisional list, so picking it never shows an empty table.
+  const provOpen = showProv || (!!div && list.length === 0);
+  const provShown = filter ? provList.filter((r) => r.school.toLowerCase().includes(filter)) : provOpen ? provList : [];
   const chip = (id: string, label: string) => {
     const on = id === tier;
     return (
@@ -114,7 +116,7 @@ export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings,
               ))}
             </Card>
           )}
-          {!filter && <Button small kind="ghost" title={showProv ? 'Hide provisional schools' : `Show ${provList.length} provisional schools`} onPress={() => setShowProv(!showProv)} />}
+          {!filter && list.length > 0 && <Button small kind="ghost" title={showProv ? 'Hide provisional schools' : `Show ${provList.length} provisional schools`} onPress={() => setShowProv(!showProv)} />}
         </>
       )}
       {div ? (
