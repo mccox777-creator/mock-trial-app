@@ -1,0 +1,245 @@
+                Waco, TX Regional Tournament
+                Hosted by Baylor Undergraduate Mock Trial in Waco, Texas
+                February 24-25, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4            Summary
+1013                                  Δ    v.   1280   Π     v.  1289   Δ     v.  1279   Π     v.  1205       4 -    2   - 2
+Texas A&M University                  W          W     L           T    L           T    W           W     CS     OCS      PD
+                                     +29        +13     -6       0       -2       0       +8       +2       15     69.5    +44
+1014                                  Π    v.   1587   Δ     v.  1206   Π     v.  1365    Δ    v.  1528       4 -    4   - 0
+Texas A&M University                  W          W     L          W     W           L     L          L     CS     OCS      PD
+                                     +39        +5      -3       +4      +4       -5     -10       -6      18.5    58.5    +28
+1066                                  Δ    v.   1366   Π     v.  1365   Δ     v.  1586   Π     v.  1206       6 -    1   - 1
+University of Texas, Austin           T          W     W           L    W          W     W           W     CS     OCS      PD
+                                        0       +8      +1       -7     +10       +2      +8       +7      20.5     63     +29
+1205                                  Π    v.   1279   Δ     v.  1639   Π     v.  1289    Δ    v.  1013       5 -    3   - 0
+University of Houston                 W          W     W          W     W           L     L          L     CS     OCS      PD
+                                      +2        +3    +12        +23     +9       -7      -8       -2      14.5     73     +32
+1206                                  Δ    v.   1528   Π     v.  1014   Π     v.  1608    Δ    v.  1066       3 -    5   - 0
+University of Houston                 L          L     W           L    W          W      L          L     CS     OCS      PD
+                                       -4       -5      +3       -4     +12       +9      -8       -7      18.5     65     -4
+1279                                  Δ    v.   1205   Π     v.  1528   Π     v.  1013    Δ    v.  1365       3 -    4   - 1
+Trinity University                    L          L     W          W     W           T     L          L     CS     OCS      PD
+                                       -2       -3      +6       +2      +2       0       -3       -14      22     57.5    -12
+1280                                  Π    v.   1013   Δ     v.  1327   Δ     v.  1366   Π     v.  1586       2 -    6   - 0
+Trinity University                    L          L     W          W     L           L     L          L     CS     OCS      PD
+                                      -29       -13   +21        +25     -3       -13    -11       -8      16.5    55.5    -31
+1289                                  Π    v.   1327   Δ     v.  1013   Δ     v.  1205   Π     v.  1366       4 -    3   - 1
+Houston Christian University          W          W     W           T    L          W      L          L     CS     OCS      PD
+                                     +38        +41     +6       0       -9       +7      -2       -2      16.5     58     +79
+1327                                  Δ    v.   1289   Π     v.  1280   Π     v.  1587    Δ    v.  1608       0 -    8   - 0
+Louisiana Tech University             L          L     L           L    L           L     L          L     CS     OCS      PD
+                                      -38       -41    -21       -25    -17       -16    -20       -10      12      59     -188
+1365                                  Π    v.   1608   Δ     v.  1066   Δ     v.  1014   Π     v.  1279       6 -    2   - 0
+Baylor University                     W          W     L          W     L          W     W           W     CS     OCS      PD
+                                     +36        +36     -1       +7      -4       +5      +3       +14      16      75     +96
+1366                                  Π    v.   1066   Δ     v.  1587   Π     v.  1280    Δ    v.  1289       6 -    1   - 1
+Baylor University                     T          L     W          W     W          W     W           W     CS     OCS      PD
+                                        0       -8    +15        +14     +3       +13     +2       +2      16.5    65.5    +41
+1528                                  Π    v.   1206   Δ     v.  1279   Δ     v.  1639   Π     v.  1014       6 -    2   - 0
+Tulane University                     W          W     L           L    W          W     W           W     CS     OCS      PD
+                                      +4        +5      -6       -2     +15       +10    +10       +6       12     78.5    +42
+1586                                  Π    v.   1639   Δ     v.  1608   Π     v.  1066    Δ    v.  1280       5 -    3   - 0
+Rice University                       W          L     W          W     L           L    W           W     CS     OCS      PD
+                                     +18        -2    +13        +4     -10       -2     +11       +8       12     70.5    +40
+1587                                  Δ    v.   1014   Π     v.  1366   Δ     v.  1327   Π     v.  1639       3 -    4   - 1
+Rice University                       L          L     L           L    W          W     W           T     CS     OCS      PD
+                                      -39       -5     -15       -14    +17       +16     +7       0        12     66.5    -33
+1608                                  Δ    v.   1365   Π     v.  1586   Δ     v.  1206   Π     v.  1327       2 -    6   - 0
+University of Texas, San Antonio      L          L     L           L    L           L    W           W     CS     OCS      PD
+                                      -36       -36    -13       -4     -12       -9     +20       +10      14     58.5    -80
+
+Waco, TX Regional Tournament Tab Summary
+ Team                                Round 1        Round 2        Round 3        Round 4           Summary
+ 1639                               Δ   v.  1586  Π    v.  1205  Π    v.  1528   Δ   v.  1587     1  -   6  - 1
+ University of St. Thomas           L        W     L        L     L         L    L         T    CS     OCS    PD
+ (Houston)                         -18      +2    -12      -23   -15      -10    -7      0      19.5   50.5   -83
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                             Page 2 of 4
+
+Waco, TX Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+5th place after round 3: 4 Wins
+AMTA Representatives
+          Barry  Langford
+          Buchanan J.  Vines
+
+
+                                                        Outstanding Trial Teams
+                                     Earning bids to the Opening Round Championship Series
+                                                      March 8-10, 2024, Memphis, TN
+
+Team         School                                                     Record
+1066         University of Texas, Austin                                6.5 Wins (CS: 20.5, OCS: 63, PD: 29)       0
+1366         Bay lor Univ ersity                                        6.5 Wins (CS: 16.5, OCS: 65.5, PD: 41)0
+1365         Bay lor Univ ersity                                        6 Wins (CS: 16, OCS: 75, PD: 96)           0
+1528         Tulane University                                          6 Wins (CS: 12, OCS: 78.5, PD: 42)         0
+
+Honorable Mention
+1013         Texas A&M University                                       5 Wins (CS: 15, OCS: 69.5, PD: 44)
+1205         University of Houston                                      5 Wins (CS: 14.5, OCS: 73, PD: 32)
+1586         Rice University                                            5 Wins (CS: 12, OCS: 70.5, PD: 40)
+1289         Houston Christian University                               4.5 Wins (CS: 16.5, OCS: 58, PD: 79)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1327          Louisiana Tech University
+
+
+
+Outstanding Witnesses
+Points                Name                                                Team #      School
+  ∆19                 Evelyn Chew                                          1013       Texas A&M University
+  ∆18                 Eleni San                                            1528       Tulane University
+  ∏17                 Nazlee Hasan                                         1289       Houston Christian University
+  ∆17                 Justice  Ray                                         1366       Bay lor Univ ersity
+  ∏17                 Robbie Johnson                                       1528       Tulane University
+  ∏17                 Phillip Ackermann                                    1365       Bay lor Univ ersity
+  ∏16                 Will Cover                                           1586       Rice University
+  ∏16                 Cierra Jackson                                       1205       University of Houston
+  ∏16                 Jonathan Fredricks                                   1066       University of Texas, Austin
+
+
+
+
+
+
+
+                                                                                                                                                 Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                                Team #      School
+  ∏20                 Kristen Stanciu                                      1365       Bay lor Univ ersity
+  ∏19                 Anthony Hailey                                       1366       Bay lor Univ ersity
+  ∏19                 Eshal Warsi                                          1205       University of Houston
+  ∏18                 Jene Samuels                                         1289       Houston Christian University
+  ∆17                 Shreeya Madhavanur                                   1587       Rice University
+  ∆17                 Lily Vo                                              1639       University of St. Thomas (Houston)
+∏16.5                 David  Cortez                                        1206       University of Houston
+  ∆16                 Caroline Washington                                  1528       Tulane University
+  ∆16                 William Johnston                                     1013       Texas A&M University
+  ∆16                 Priyanka Behera                                      1280       Trinity University
+  ∏16                 Raj  Mehta                                           1066       University of Texas, Austin
+  ∏16                 Jakob Zertuche                                       1013       Texas A&M University
+  ∆16                 Cierra Jackson                                       1205       University of Houston
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                 Page 4 of 4

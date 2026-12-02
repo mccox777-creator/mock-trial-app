@@ -1,0 +1,242 @@
+                   AMTA Regional Tournament
+                   Hosted by Drake University in Des Moines, IA
+                   February 16-18, 2024
+                   Official Tabulation Summary
+
+Team                                       Round 1          Round 2          Round 3          Round 4             Summary
+1003                                     Δ    v.  1468    Π    v.  1355    Δ    v.   1469   Π    v.   1151      2  -   6    - 0
+Luther College                           L          L     L          L     W          W     L           L     CS     OCS      PD
+                                        -21       -6       -6      -22    +11        +2      -4       -9       13     56.5    -55
+1020                                     Π    v.  1265    Δ    v.  1510    Π    v.   1468   Δ    v.   1353      2  -   5    - 1
+Macalester College                       T          W     L          W     L          L     L           L     CS     OCS      PD
+                                          0       +15    -10       +1       -9       -6     -16       -16      21      62     -41
+1033                                     Δ    v.  1469    Π    v.  1353    Π    v.   1401   Δ    v.   1264      5  -   3    - 0
+University of Minnesota, Twin           W           W     L          L     W          W     W           L     CS     OCS      PD
+Cities                                  +14       +17      -6      -4     +12        +20    +3        -2     13.5      62     +54
+1034                                     Δ    v.  1355    Π    v.  1468    Π    v.   1510   Δ    v.   1590      5  -   2    - 1
+University of Minnesota, Twin           W           W     T          W     L          W     L          W      CS     OCS      PD
+Cities                                   +1       +8       0       +4       -1       +6      -1       +7     17.5      67     +24
+1151                                     Π    v.  1510    Δ    v.  1265    Π    v.   1590   Δ    v.   1003      3  -   4    - 1
+University of South Dakota               L          L    W           L     T          L     W          W      CS     OCS      PD
+                                          -6      -1      +4       -1        0       -7     +4        +9     13.5      64     +2
+1241                                     Π    v.  1590    Δ    v.  1408    Δ    v.   1302   Π    v.   1265      6  -   2    - 0
+Drake University                        W           W     L          L     W          W     W          W      CS     OCS      PD
+                                        +27       +31      -7      -6     +15        +5     +7        +40    18.5     69.5    +112
+1264                                     Δ    v.  1302    Π    v.  1511    Δ    v.   1409   Π    v.   1033      5  -   3    - 0
+Cornell College                          L          W    W           W     W          L     L          W      CS     OCS      PD
+                                          -6      +16     +3       +18     +2        -6      -3       +2     17.5      58     +26
+1265                                     Δ    v.  1020    Π    v.  1151    Π    v.   1511   Δ    v.   1241      3  -   4    - 1
+Cornell College                          T          L     L          W     W          W     L           L     CS     OCS      PD
+                                          0       -15      -4      +1     +14        +12     -7       -40      15      67     -39
+1302                                     Π    v.  1264    Δ    v.  1377    Π    v.   1241   Δ    v.   1623      4  -   4    - 0
+Concordia College                       W           L     L          W     L          L     W          W      CS     OCS      PD
+                                         +6       -16      -4      +7      -15       -5     +4        +3       16      68     -20
+1353                                     Π    v.  1401    Δ    v.  1033    Δ    v.   1408   Π    v.   1020      6  -   1    - 1
+University of Iowa                      W           W    W           W     T          L     W          W      CS     OCS      PD
+                                        +19       +8      +6       +4        0       -3    +16        +16      17     69.5    +66
+1355                                     Π    v.  1034    Δ    v.  1003    Δ    v.   1377   Π    v.   1408      3  -   5    - 0
+University of Iowa                       L          L    W           W     L          W     L           L     CS     OCS      PD
+                                          -1      -8      +6       +22      -3       +9      -7       -16      18     65.5    +2
+1377                                     Δ    v.  1623    Π    v.  1302    Π    v.   1355   Δ    v.   1468      3  -   5    - 0
+Grinnell College                         L          W    W           L     W          L     L           L     CS     OCS      PD
+                                          -2      +5      +4       -7      +3        -9      -5       -14    15.5     63.5    -25
+1401                                     Δ    v.  1353    Π    v.  1469    Δ    v.   1033   Π    v.   1735      2  -   6    - 0
+University of Minnesota, Duluth          L          L    W           W     L          L     L           L     CS     OCS      PD
+                                        -19       -8      +4       +11     -12       -20     -3       -9     15.5     57.5    -56
+1408                                     Δ    v.  1735    Π    v.  1241    Π    v.   1353   Δ    v.   1355      7  -   0    - 1
+Northwestern University                 W           W    W           W     T          W     W          W      CS     OCS      PD
+                                        +28       +22     +7       +6        0       +3     +7        +16    19.5     68.5    +89
+1409                                     Δ    v.  1511    Π    v.  1623    Π    v.   1264   Δ    v.   1510      5  -   2    - 1
+Northwestern University                  L          W    W           W     L          W     T          W      CS     OCS      PD
+                                        -14       +4     +17       +18      -2       +6       0       +8     14.5      65     +37
+
+AMTA Regional Tournament Tab Summary
+  Team                                     Round 1         Round 2          Round 3         Round 4             Summary
+  1468                                   Π    v.  1003    Δ    v.  1034   Δ    v.  1020   Π     v.  1377      6  -   1   - 1
+  Bethany Lutheran College               W          W     T         L     W          W    W          W     CS     OCS      PD
+                                        +21       +6       0       -4     +9       +6      +5       +14      13     67     +57
+  1469                                   Π    v.  1033    Δ    v.  1401   Π    v.  1003    Δ    v.  1511      0  -   8   - 0
+  Bethany Lutheran College               L          L     L         L     L          L     L          L    CS     OCS      PD
+                                         -14      -17     -4       -11    -11      -2     -24       -10      12     56     -93
+  1510                                   Δ    v.  1151   Π     v.  1020   Δ    v.  1034   Π     v.  1409      4  -   3   - 1
+  Creighton University                   W          W    W          L     W          L     T          L    CS     OCS      PD
+                                         +6       +1     +10       -1     +1       -6       0       -8       17    66.5    +3
+  1511                                   Π    v.  1409    Δ    v.  1264   Δ    v.  1265   Π     v.  1469      3  -   5   - 0
+  Creighton University                   W          L     L         L     L          L    W          W     CS     OCS      PD
+                                        +14       -4      -3       -18    -14      -12    +24       +10      14     59     -3
+  1590                                   Δ    v.  1241   Π     v.  1735   Δ    v.  1151   Π     v.  1034      3  -   4   - 1
+  Central College                        L          L    W          L     T          W    W           L    CS     OCS      PD
+                                         -27      -31    +13       -2       0      +7      +1       -7       19    64.5    -46
+  1623                                   Π    v.  1377    Δ    v.  1409   Δ    v.  1735   Π     v.  1302      2  -   6   - 0
+  Quincy University                      W          L     L         L     W          L     L          L    CS     OCS      PD
+                                         +2       -5     -17       -18    +1       -5      -4       -3     16.5     61     -49
+  1735                                   Π    v.  1408    Δ    v.  1590   Π    v.  1623    Δ    v.  1401      4  -   4   - 0
+  Winona State University                L          L     L         W     L          W    W          W     CS     OCS      PD
+                                         -28      -22    -13       +2      -1      +5      +3       +9       15    70.5    -45
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+             Diane Michalak
+             Clio Sophia Koller
+
+                                                          Outstanding Trial Teams
+                                                          Earning bids to St. Paul ORCS
+                                            March 8-10, 2024, Macalester College, St. Paul, MN
+
+Team            School                                                      Record
+1408            Northwestern Univ ersity                                    7.5 Wins (CS: 19.5, OCS: 68.5, PD: 89)0
+1353            University of Iowa                                          6.5 Wins (CS: 17, OCS: 69.5, PD: 66)        0
+1468            Bethany  Lutheran College                                   6.5 Wins (CS: 13, OCS: 67, PD: 57)          0
+1241            Drake University                                            6 Wins (CS: 18.5, OCS: 69.5, PD: 112)0
+1034            University of Minnesota, Twin Cities                        5.5 Wins (CS: 17.5, OCS: 67, PD: 24)        0
+1409            Northwestern Univ ersity                                    5.5 Wins (CS: 14.5, OCS: 65, PD: 37)        0
+
+Honorable Mention
+1264            Cornell College                                             5 Wins (CS: 17.5, OCS: 58, PD: 26)
+1033            University of Minnesota, Twin Cities                        5 Wins (CS: 13.5, OCS: 62, PD: 54)
+1510            Creighton University                                        4.5 Wins (CS: 17, OCS: 66.5, PD: 3)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    27       1151           University of South Dakota
+
+
+
+Outstanding Witnesses
+Points                   Name                                                 Team #      School
+   ∏20                   Anna  Tauscher                                         1003      Luther College
+   ∏19                   Rand Meyer                                             1408      Northwestern Univ ersity
+   ∏19                   Brianna Haith                                          1623      Quincy University
+   ∆18                   Noah Christensen                                       1510      Creighton University
+   ∆18                   James Gambon                                           1511      Creighton University
+   ∆17                   Celina Schertz                                         1264      Cornell College
+   ∆17                   Emma Nelson                                            1034      University of Minnesota, Twin Cities
+   ∆17                   Ana Munn Carstensen                                    1265      Cornell College
+   ∏17                   Grace Brinker                                          1241      Drake University
+   ∆17                   Claire Humphrey                                        1408      Northwestern Univ ersity
+Π17/Δ17                  Allyssa Jubeck                                         1590      Central College
+
+
+
+
+
+
+
+                                                                                                                                                      Page 3 of 4
+
+Outstanding Attorneys
+Points                  Name                                               Team #      School
+   ∏19                  Jordyn Howard                                       1409       Northwestern Univ ersity
+   ∏19                  Wyatt Hellman                                       1355       University of Iowa
+   ∏19                  Julio Ortiz                                         1401       University of Minnesota, Duluth
+   ∆19                  Lauren Melton                                       1302       Concordia College
+   ∏19                  Dante Trinidad-Gomez                                1590       Central College
+   ∏19                  Rachel Winkler                                      1353       University of Iowa
+   ∏19                  Ashley Casper                                       1468       Bethany  Lutheran College
+   ∏18                  Ana Munn Carstensen                                 1265       Cornell College
+   ∆18                  Spencer Cooper-Ohm                                  1353       University of Iowa
+   ∏18                  Liam Klatsky                                        1020       Macalester College
+   ∆18                  Lindsey Grabowska                                   1151       University of South Dakota
+   ∏18                  James Gambon                                        1511       Creighton University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

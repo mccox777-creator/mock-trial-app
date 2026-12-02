@@ -1,0 +1,302 @@
+                 UCLASSIC
+                 Hosted by UCLA in Los Angeles, California
+                 Janaury 17, 2026 -January 18, 2026
+                 Official Tabulation Summary
+
+Team                                     Round 1           Round 2          Round 3           Round 4             Summary
+1013                                   Δ     v.  1052    Π    v.  1303    Δ     v.  1570    Π    v.   1053       5 -    2   -  1
+University of Texas, Austin            L           T    W           W     W           W    W            L     CS     OCS       PD
+                                        -2       0      +17       +15    +24        +12     +5        -3     18.5     70.5     +68
+1052                                   Π     v.  1013    Δ    v.  1314    Δ     v.  1061    Π    v.   1301       4 -    2   -  2
+University of California, Berkeley W               T    W           T     L           L    W           W      CS     OCS       PD
+A                                      +2        0      +10       0       -11       -1      +3        +18    19.5     70.5     +21
+1053                                   Δ     v.  1341    Π    v.  1275    Π     v.  1274    Δ    v.   1013       5 -    2   -  1
+University of California, Berkeley W              W      T          W     W           L     L          W      CS     OCS       PD
+B                                      +4        +23      0       +26    +11        -14      -5       +3     19.5      65      +48
+1059                                   Π     v.  1664    Δ    v.  1061    Δ     v.  1496    Π    v.   1750       3 -    4   -  1
+University of California,              W           L     L          L     W           W     L           T     CS     OCS       PD
+Riverside A                           +22        -18      -9      -1       +5       +12    -14        0        16      63      -3
+1060                                   Δ     v.  1111    Π    v.  1274    Π     v.  1302    Δ    v.   1641       2 -    6   -  0
+University of California,              W          W      L          L     L           L     L           L     CS     OCS       PD
+Riverside B                            +7        +9     -10       -12     -16       -2       -4       -9       18      54      -37
+1061                                   Δ     v.  1301    Π    v.  1059    Π     v.  1052    Δ    v.   1274       6 -    2   -  0
+University of California, Davis        L          W     W           W     W           W     L          W      CS     OCS       PD
+                                        -1       +7      +9       +1     +11        +1     -12        +1     17.5      71      +17
+1111                                   Π     v.  1060    Δ    v.  1574    Π     v.  1303    Δ    v.   1716       1 -    7   -  0
+California State University,           L           L     L          W     L           L     L           L     CS     OCS       PD
+Northridge                              -7       -9     -18       +20     -20       -7       -8       -10      12      57      -59
+1273                                   Δ     v.  1496    Π    v.  1302    Π     v.  1683    Δ    v.   1715       7 -    1   -  0
+University of California, Irvine A     W          W     W           W     W           W     L          W      CS     OCS       PD
+                                      +24        +16     +6       +9       +1       +6       -4       +1     18.5      68      +59
+1274                                   Π     v.  1574    Δ    v.  1060    Δ     v.  1053    Π    v.   1061       6 -    2   -  0
+University of California, Irvine B     W          W     W           W     L           W    W            L     CS     OCS       PD
+                                       +9        +2     +10       +12     -11       +14    +12        -1     16.5      69      +47
+1275                                   Π     v.  1751    Δ    v.  1053    Δ     v.  1717    Π    v.   1663       5 -    1   -  2
+University of California, Irvine C     W          W      T          L     W           W    W            T     CS     OCS       PD
+                                      +17        +20      0       -26    +22        +17     +7        0      16.5      75      +57
+1276                                   Δ     v.  1665    Π    v.  1716    Δ     v.  1574    Π    v.   1431       3 -    5   -  0
+University of California, Irvine D     L           L    W           W     W           L     L           L     CS     OCS       PD
+                                       -12       -2      +1       +1     +11        -1       -1       -10    13.5     52.5     -13
+1301                                   Π     v.  1061    Δ    v.  1566    Π     v.  1665    Δ    v.   1052       3 -    5   -  0
+University of California, Santa        W           L     L          W     W           L     L           L     CS     OCS       PD
+Barbara A                              +1        -7       -2      +1       +6       -1       -3       -18      19     66.5     -23
+1302                                   Π     v.  1450    Δ    v.  1273    Δ     v.  1060    Π    v.   1717       6 -    2   -  0
+University of California, Santa        W          W      L          L     W           W    W           W      CS     OCS       PD
+Barbara B                              +6        +16      -6      -9     +16        +2      +9        +2       12      72      +36
+1303                                   Π     v.  1314    Δ    v.  1013    Δ     v.  1111    Π    v.   1496       3 -    4   -  1
+University of California, Santa        L           T     L          L     W           W    W            L     CS     OCS       PD
+Barbara C                               -4       0      -17       -15    +20        +7      +1        -6     13.5      63      -14
+1314                                   Δ     v.  1303    Π    v.  1052    Π     v.  1341    Δ    v.   1683       4 -    2   -  2
+Loyola Marymount University            W           T     L          T     W           W     L          W      CS     OCS       PD
+                                       +4        0      -10       0        +2       +1       -1       +1     15.5      65      -3
+
+UCLASSIC Tab Summary
+  Team                                     Round 1          Round 2          Round 3           Round 4             Summary
+  1341                                   Π    v.  1053    Δ    v.   1450   Δ     v.  1314   Π     v.  1751       2  -   6   -  0
+  Pomona College                         L          L     W          W     L           L     L          L     CS      OCS      PD
+                                          -4      -23     +1        +5      -2       -1      -5       -3      13.5    63.5     -32
+  1431                                   Δ    v.  1570    Π    v.   1699   Π     v.  1450    Δ    v.  1276       4  -   4   -  0
+  Santa Clara University                 L          L     L          L     W          W     W           W     CS      OCS      PD
+                                          -2      -9       -2       -9      +8       +2      +1       +10     11.5    65.5     -1
+  1450                                   Δ    v.  1302    Π    v.   1341   Δ     v.  1431   Π     v.  1474       0  -   8   -  0
+  Cal Poly San Luis Obispo               L          L     L          L     L           L     L          L     CS      OCS      PD
+                                          -6      -16      -1       -5      -8       -2      -6       -3      14.5    49.5     -47
+  1474                                   Π    v.  1750    Δ    v.   1641   Π     v.  1716    Δ    v.  1450       2  -   5   -  1
+  University of California, San          L          L     L          L     T           L    W           W     CS      OCS      PD
+  Diego                                   -1      -1       -9       -7       0       -1      +6       +3      12.5    55.5     -10
+  1496                                   Π    v.  1273    Δ    v.   1751   Π     v.  1059    Δ    v.  1303       2  -   6   -  0
+  University of Portland                 L          L     L          W     L           L     L          W     CS      OCS      PD
+                                        -24       -16      -2       +8      -5       -12     -1       +6        17     62      -46
+  1566                                   Δ    v.  1717    Π    v.   1301   Δ     v.  1750   Π     v.  1699       5  -   3   -  0
+  University of Arizona                 W           L     W          L     W          W     W           L     CS      OCS      PD
+                                         +9       -3      +2        -1      +4       +13     +1       -3        14    75.5     +22
+  1570                                   Π    v.  1431    Δ    v.   1715   Π     v.  1013    Δ    v.  1665       4  -   3   -  1
+  University of Southern California     W           W     L          T     L           L    W           W     CS      OCS      PD
+                                         +2       +9       -1       0      -24       -12     +9       +17       18     66      0
+  1574                                   Δ    v.  1274    Π    v.   1111   Π     v.  1276    Δ    v.  1664       3  -   5   -  0
+  University of California, Santa        L          L     W          L     L          W      L          W     CS      OCS      PD
+  Cruz                                    -9      -2     +18        -20    -11       +1      -8       +3        14    54.5     -28
+  1641                                   Δ    v.  1663    Π    v.   1474   Δ     v.  1699   Π     v.  1060       5  -   3   -  0
+  Stanford University                    L          L     W          W     L          W     W           W     CS      OCS      PD
+                                          -7      -2      +9        +7      -8       +13     +4       +9      13.5    70.5     +25
+  1663                                   Π    v.  1641    Δ    v.   1750   Π     v.  1715    Δ    v.  1275       4  -   2   -  2
+  Arizona State University A            W           W     W          T     W           L     L          T     CS      OCS      PD
+                                         +7       +2      +4        0     +10        -13     -7       0       20.5    66.5     +3
+  1664                                   Δ    v.  1059    Π    v.   1717   Δ     v.  1751   Π     v.  1574       4  -   4   -  0
+  Arizona State University B             L          W     L          L     W          W     W           L     CS      OCS      PD
+                                        -22       +18      -7       -3      +6       +4      +8       -3      12.5     65      +1
+  1665                                   Π    v.  1276    Δ    v.   1683   Δ     v.  1301   Π     v.  1570       3  -   5   -  0
+  Arizona State University C            W           W     L          L     L          W      L          L     CS      OCS      PD
+                                        +12       +2       -5       -2      -6       +1      -9       -17     15.5     69      -24
+  1683                                   Δ    v.  1716    Π    v.   1665   Δ     v.  1273   Π     v.  1314       5  -   3   -  0
+  University of Oregon                  W           W     W          W     L           L    W           L     CS      OCS      PD
+                                         +9       +17     +5        +2      -1       -6      +1       -1      18.5     61      +26
+  1699                                   Π    v.  1715    Δ    v.   1431   Π     v.  1641    Δ    v.  1566       4  -   4   -  0
+  University of Chicago                  L          L     W          W     W           L     L          W     CS      OCS      PD
+                                          -2      -2      +2        +9      +8       -13     -1       +3      19.5    59.5     +4
+  1715                                   Δ    v.  1699    Π    v.   1570   Δ     v.  1663   Π     v.  1273       5  -   2   -  1
+  University of California, Los         W           W     W          T     L          W     W           L     CS      OCS      PD
+  Angeles A                              +2       +2      +1        0      -10       +13     +4       -1      20.5    76.5     +11
+  1716                                   Π    v.  1683    Δ    v.   1276   Δ     v.  1474   Π     v.  1111       3  -   4   -  1
+  University of California, Los          L          L     L          L     T          W     W           W     CS      OCS      PD
+  Angeles B                               -9      -17      -1       -1       0       +1      +8       +10     11.5    56.5     -9
+  1717                                   Π    v.  1566    Δ    v.   1664   Π     v.  1275    Δ    v.  1302       3  -   5   -  0
+  University of California, Los          L          W     W          W     L           L     L          L     CS      OCS      PD
+  Angeles C                               -9      +3      +7        +3     -22       -17     -9       -2        21     55      -46
+
+                                                                                                                             Page 2 of 5
+
+UCLASSIC Tab Summary
+  Team                                  Round 1         Round 2         Round 3         Round 4            Summary
+  1750                                Δ    v.  1474   Π    v.  1663   Π    v.  1566   Δ    v.  1059      3  -   3   - 2
+  University of Washington A         W          W     L         T     L          L    W          T    CS     OCS      PD
+                                      +1       +1      -4      0       -4      -13   +14       0        16     63     -5
+  1751                                Δ    v.  1275   Π    v.  1496   Π    v.  1664   Δ    v.  1341      3  -   5   - 0
+  University of Washington B          L         L     W         L     L          L    W          W    CS     OCS      PD
+                                     -17       -20    +2       -8      -6      -4     +5       +3       14    59.5    -45
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                    Page 3 of 5
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                           Outstanding Trial Teams
+Team          School                                                        Record
+1273          University of California, Irvine A                            7 Wins (CS: 18.5, OCS: 68, PD: 59)                         0
+1061          University of California, Davis                               6 Wins (CS: 17.5, OCS: 71, PD: 17)                         0
+1275          University of California, Irvine C                            6 Wins (CS: 16.5, OCS: 75, PD: 57)                         0
+1274          University of California, Irvine B                            6 Wins (CS: 16.5, OCS: 69, PD: 47)                         0
+1302          University of California, Santa Barbara B                     6 Wins (CS: 12, OCS: 72, PD: 36)                           0
+
+Honorable Mention
+1715          University of California, Los Angeles A                       5.5 Wins (CS: 20.5, OCS: 76.5, PD: 11)
+1053          University of California, Berkeley B                          5.5 Wins (CS: 19.5, OCS: 65, PD: 48)
+1013          University of Texas, Austin                                   5.5 Wins (CS: 18.5, OCS: 70.5, PD: 68)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    30     1302           University of California, Santa Barbara B
+    29     1061           University of California, Davis                   Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                  Name                                                  Team #      School
+   ∏20                  Cora Reyes-Castelloe                                   1274       University of California, Irvine B
+   ∏20                  Jaidan Bhakta                                          1665       Arizona State University C
+   ∆19                  Ruthvi Malpani                                         1060       University of California, Riverside B
+   ∆19                  Korey Wells                                            1341       Pomona College
+   ∏18                  Jason Ojoye                                            1566       University of Arizona
+   ∆18                  Amy Park                                               1750       University of Washington A
+   ∏18                  Isha Kurlekar                                          1013       University of Texas, Austin
+   ∆18                  Ashley Jahed                                           1717       University of California, Los Angeles C
+   ∏17                  Julia Donaghue                                         1302       University of California, Santa Barbara B
+   ∆17                  Ryan King                                              1314       Loyola Marymount University
+   ∏17                  Siyona Roychoudhury                                    1061       University of California, Davis
+   ∆17                  Catherine Leach                                        1496       University of Portland
+   ∆17                  Tashvi Ratnani                                         1302       University of California, Santa Barbara B
+   ∆17                  Kasper Dunham                                          1683       University of Oregon
+   ∏17                  Jeannine Briggs                                        1715       University of California, Los Angeles A
+   ∏17                  Emma Kay                                               1052       University of California, Berkeley A
+
+Outstanding Attorneys
+Points                  Name                                                  Team #      School
+   ∏20                  Stephanie Liu                                          1641       Stanford University
+   ∏19                  Gordon Tri Can                                         1276       University of California, Irvine D
+   ∏19                  Yasamin Navvab                                         1302       University of California, Santa Barbara B
+∆19/∏17                 Jonni Winn                                             1683       University of Oregon
+   ∏18                  Amelia Tripp                                           1750       University of Washington A
+                                                                                                                                                        Page 4 of 5
+
+∏18                  Kaia Savage                                            1052       University of California, Berkeley A
+∏18                  Jonathan Fredricks                                     1013       University of Texas, Austin
+∆18                  Albert Marghitoiu                                      1570       University of Southern California
+∆18                  Bridget Brodie                                         1341       Pomona College
+∆17                  Elliott Albright                                       1699       University of Chicago
+∏17                  Khushi Patel                                           1273       University of California, Irvine A
+∏17                  Malcolm Lange                                          1061       University of California, Davis
+∏17                  Aya Elkady                                             1751       University of Washington B
+∆17                  Marina Juan                                            1060       University of California, Riverside B
+∏17                  Hannah Le                                              1715       University of California, Los Angeles A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                     Page 5 of 5

@@ -1,0 +1,136 @@
+                               Seventh Annual Soda City Trials
+                               Hosted by University of South Carolina in Columbia, SC
+                               November 15th - 16th, 2025
+                               Official Tabulation Summary
+
+
+       Team                                                                           Round 1                                  Round 2                                  Round 3                                   Round 4                     Summary
+    1049                                                                     π           v.        2001               Δ          v.        1377                π           v.        1243                Δ           v.        1149             6 - 2 - 0
+    Hillsdale College                                                        W                       W                W                      L                 W                       L                 W                       W           CS  OCS    PD
+                                                                             +5                      +1              +12                     -6               +5                       -5               +7                      +4           14   69    +23
+    1077                                                                     π           v.        1428               Δ          v.        1516                Δ           v.        1634                π           v.        1434             4 - 4 - 0
+    Furman University                                                        L                       L                W                      L                 W                       L                 W                       W           CS  OCS    PD
+                                                                             -6                      -1               +2                     -5               +12                      -1               +6                      +8           18   67    +15
+    1149                                                                     Δ           v.        1178               π          v.        1305                Δ           v.        1384                π           v.        1049             4 - 4 - 0
+    Georgia Tech A                                                           W                       W                L                      L                 T                       W                 L                       L           CS  OCS    PD
+                                                                             +6                      +2              -14                     -2               +0                      +1                 -7                      -4          18   55     -8
+    1150                                                                     Δ           v.        1429               π          v.        2002                π           v.        1217                Δ           v.        1154             3 - 3 - 2
+    Georgia Tech B                                                           L                       L                W                      W                 T                       W                 L                       T           CS  OCS    PD
+                                                                             -9                     -12               +7                    +6                +0                      +1                 -2                     +0          16.5 55.5    -9
+    1154                                                                     π           v.        1377               Δ          v.        1634                Δ           v.        1428                π           v.        1150             5 - 2 - 1
+    University of Tennessee Knoxville                                        W                       W                W                      W                 L                       L                 W                       T           CS  OCS    PD
+                                                                             +2                      +4              +14                    +16                -5                      -6               +2                      +0           13   70    +27
+    1178                                                                     π           v.        1149               Δ          v.        1282                π           v.        2002                Δ           v.        1377             2 - 6 - 0
+    Miami University                                                         L                       L                L                      L                 W                       L                 L                       W           CS  OCS    PD
+                                                                             -6                      -2               -9                     -1               +9                       -4                -8                     +1           11   66    -20
+    1216                                                                     π           v.        1516               Δ          v.        1428                Δ           v.        1429                π           v.        1305             6 - 2 - 0
+    University of Florida A                                                  W                       W                W                      L                 W                       W                 L                       W           CS  OCS    PD
+                                                                             +3                      +7               +1                     -6               +7                      +1                 -3                     +6           22  68.5   +16
+    1217                                                                     π           v.        1434               Δ          v.        1304                Δ           v.        1150                π           v.        2001             2 - 4 - 2
+    University of Florida B                                                  W                       L                L                      T                 T                       L                 W                       L           CS  OCS    PD
+                                                                             +7                      -1               -1                    +0                +0                       -1               +6                       -3         15.5 60.5   +7
+    1243                                                                     Δ           v.        2002               π          v.        1429                Δ           v.        1049                π           v.        1304             4 - 4 - 0
+    University of Tennessee Chattanooga                                      W                       W                W                      L                 L                       W                 L                       L           CS  OCS    PD
+                                                                            +30                     +16               +2                     -9                -5                     +5                -16                      -5         19.5  55    +18
+    1282                                                                     Δ           v.        1305               π          v.        1178                Δ           v.        1304                π           v.        1429             2 - 6 - 0
+    Kennesaw State University                                                L                       L                W                      W                 L                       L                 L                       L           CS  OCS    PD
+                                                                             -8                     -13               +9                    +1                 -1                      -5                -7                     -10         19.5  58    -34
+    1304                                                                     Δ           v.        1376               π          v.        1247                π           v.        1282                Δ           v.        1243             5 - 2 - 1
+    University of Virgina A                                                  L                       L                W                      T                 W                       W                 W                       W           CS  OCS    PD
+                                                                             -3                      -6               +1                    +0                +1                      +5                +16                     +5           14   75    +19
+    1305                                                                     π           v.        1282               Δ          v.        1149                π           v.        1376                Δ           v.        1216             7 - 1 - 0
+    University of Virgina B                                                  W                       W                W                      W                 W                       W                 W                       L           CS  OCS    PD
+                                                                            +13                      +8              +14                    +2                +6                      +9                +3                       -6          17   80    +49
+    1376                                                                     π           v.        1304               Δ          v.        1434                Δ           v.        1305                π           v.        1428             5 - 3 - 0
+    Emory University A                                                       W                       W                W                      W                 L                       L                 W                       L           CS  OCS    PD
+                                                                             +3                      +6              +15                    +13                -6                      -9               +8                       -1         20.5 67.5   +28
+    1377                                                                     Δ           v.        1154               π          v.        1049                Δ           v.        2001                π           v.        1178             2 - 6 - 0
+    Emory University B                                                       L                       L                L                      W                 L                       L                 W                       L           CS  OCS    PD
+                                                                             -4                      -2              -12                    +6                 -3                      -4               +8                       -1         17.5  52    -12
+    1384                                                                     π           v.        1634               Δ          v.        2001                π           v.        1149                Δ           v.        1516             3 - 5 - 0
+    Georgetown University                                                    W                       W                W                      L                 L                       L                 L                       L           CS  OCS    PD
+                                                                             +5                      +3              +12                    -16                -7                      -4                -7                     -12          13  62.5   -26
+    1428                                                                     Δ           v.        1077               π          v.        1216                π           v.        1154                Δ           v.        1376             6 - 2 - 0
+    Duke University A                                                        W                       W                L                      W                 W                       W                 L                       W           CS  OCS    PD
+                                                                             +6                      +1               -1                    +6                +5                      +6                 -8                     +2          20.5 68.5   +17
+    1429                                                                     π           v.        1150               Δ          v.        1243                π           v.        1216                Δ           v.        1282             5 - 3 - 0
+    Duke B                                                                   W                       W                L                      W                 L                       L                 W                       W           CS  OCS    PD
+                                                                             +9                     +12               -2                    +9                 -7                      -1               +7                      +10          16  77.5   +37
+    1434                                                                     Δ           v.        1217               π          v.        1376                π           v.        1516                Δ           v.        1077             1 - 5 - 2
+    Florida State University                                                 L                       W                L                      L                 T                       T                 L                       L           CS  OCS    PD
+                                                                             -7                      +1              -15                    -13               +0                      +0                 -6                      -8          16   64    -48
+    1516                                                                     Δ           v.        1216               π          v.        1077                Δ           v.        1434                π           v.        1384             3 - 3 - 2
+    College of William and Mary                                              L                       L                L                      W                 T                       T                 W                       W           CS  OCS    PD
+                                                                             -3                      -7               -2                    +5                +0                      +0                +7                      +12          15   64    +12
+    1634                                                                     Δ           v.        1384               π          v.        1154                π           v.        1077                Δ           v.        2002             1 - 7 - 0
+    Georgia State University                                                 L                       L                L                      L                 L                       W                 L                       L           CS  OCS    PD
+                                                                             -5                      -3              -14                    -16               -12                     +1                 -2                      -4         15.5  50    -55
+    2001                                                                     Δ           v.        1049               π          v.        1384                π           v.        1377                Δ           v.        1217             4 - 4 - 0
+    University of South Carolina                                             L                       L                L                      W                 W                       W                 L                       W           CS  OCS    PD
+                                                                             -5                      -1              -12                    +16               +3                      +4                 -6                     +3           14   60    +2
+    2002                                                                     π           v.        1234               Δ          v.        1150                Δ           v.        1178                π           v.        1634             3 - 5 - 0
+    Bye-bust Team                                                            L                       L                L                      L                 L                       W                 W                       W           CS  OCS    PD
+                                                                            -30                     -16               -7                     -6                -9                     +4                +2                      +4           11  62.5   -58
+
+
+
+
+Tabulation Room Notes
+R2: Swapped 1154 for 1049      R2: Swapped 1154 for 1050
+R3: Swapped 1429 for 1428 and 1150 for 1304
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+
+Tab Representatives
+Tournament Director: Margaret Buckler
+Tournament Chair: Xan Rogers
+Tab Director: Erika Hyde
+
+ Tab Director: Emma Carter
+
+                                                                                          Outstanding Trial Teams
+
+ Team                               School                                                                                                      Record
+ 1305                               University of Virginia B                                                                                    7 Wins (CS: 17, OCS: 80, PD: 49)
+ 1216                               University of Florida A                                                                                     6 Wins (CS: 22, OCS: 68.5, PD: 16)
+ 1428                               Duke University A                                                                                           6 Wins (CS: 20.5, OCS: 68.5, PD: 17)
+ 1049                               Hillsdale College                                                                                           6 Wins (CS: 14, OCS: 69, PD: 23)
+ 1304                               University of Virgina A                                                                                     5.5 Wins (CS: 14, OCS: 75, PD: 19)
+
+ Honorable Mentions
+ 1154                               University of Tennessee Knoxville                                                                           5.5 Wins (CS: 13, OCS: 70, PD: 27)
+
+
+
+ Spirit of Soda City Award
+ Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+ 1st Place                                                Emory A
+ Honorable Mention                                        William & Mary
+
+ Outstanding Attorney
+
+   Points                           Name
+∆20           Hannah Byrd                                                                       1243      University of Tennesse - Chattanooga
+∏20           Aidan Stearns                                                                     1516      William & Mary
+∆19           Kaiya Ciho                                                                        1149      Georgia Tech A
+∏19           Eshaan Dhaliwal                                                                   1428      Duke A
+∏19           Pranay Mamileti                                                                   1376      Emory A
+∆19           Timothy Reinberg                                                                  1428      Duke A
+∆18           Rori Becker                                                                       1217      University of Florida B
+∆18           Landon Watson                                                                     2001      University of South Carolina
+∆18           Gabriel Zylstra                                                                   1049      Hillsdale College
+∏18           Branston Kulp                                                                     1077      Furman University
+∏18           Presley Richards                                                                  1154      University of Tennesse Knoxville
+
+  Outstanding Witness
+
+   Points                           Name
+∏20           Taylor Santucci                                                                   1154      University of Tennesse Knoxville
+∆19           Christopher Seeling                                                               1217      University of Florida B
+∆18           Chloe Noller                                                                      1049      Hillsdale College
+∆17           Gauri Vellanoore                                                                  1178      Miami University
+∆16           Daniel Wolcott                                                                    1216      University of Florida A
+∏16           Gabe Higbie                                                                       1049      Hillsdale College
+∏16           Ariel Mattis                                                                      1282      Kennesaw State University

@@ -1,0 +1,237 @@
+                AMTA ORCS Tournament
+                Hosted by Iona University in New Rochelle, NY
+                March 15-16, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4            Summary
+1035                                  Π     v.  1224   Δ     v.  1485    Δ    v.  1638    Π    v.  1299       3  -   5   -  0
+Northeastern University               W          L     L           L     L          W    W           L     CS      OCS      PD
+                                       +4       -9     -12       -15     -5       +1      +9       -3      17.5    57.5     -30
+1036                                  Π     v.  1140   Δ     v.  1298   Π     v.  1467    Δ    v.  1130       3  -   5   -  0
+Northeastern University               W          L     L           L     L          L    W           W     CS      OCS      PD
+                                       +4       -5     -16       -4      -2       -9      +3       +2        15    71.5     -27
+1117                                  Δ     v.  1605   Π     v.  1130   Π     v.  1485    Δ    v.  1559       5  -   3   -  0
+Boston University                     W          W     W           L    W           L     L          W     CS      OCS      PD
+                                       +4       +8      +5       -4      +1       -10    -15       +4        16    66.5     -7
+1129                                  Δ     v.  1169   Π     v.  1299   Π     v.  1559    Δ    v.  1281       3  -   5   -  0
+Dartmouth College                     L          W     W           L    W           L     L          L     CS      OCS      PD
+                                      -10       +21   +23        -5      +3       -3       -5      -5      19.5     58      +19
+1130                                  Π     v.  1294   Δ     v.  1117    Δ    v.  1455    Π    v.  1036       2  -   6   -  0
+Dartmouth College                     L          L     L          W      L          W     L          L     CS      OCS      PD
+                                      -11       -11     -5       +4      -4       +11      -3      -2        16     56      -21
+1139                                  Δ     v.  1456   Π     v.  1638    Δ    v.  1285    Π    v.  1294       5  -   3   -  0
+Tufts University                      L          L     W          W     W           W    W           L     CS      OCS      PD
+                                      -25       -8      +3       +14     +6       +6      +7       -2        16    54.5     +1
+1140                                  Δ     v.  1036   Π     v.  1455   Π     v.  1281    Δ    v.  1224       2  -   6   -  0
+Tufts University                      L          W     L           L     L          L     L          W     CS      OCS      PD
+                                       -4       +5      -8       -3     -10       -7       -3      +4      18.5     53      -26
+1169                                  Π     v.  1129   Δ     v.  1281    Δ    v.  1486    Π    v.  1456       4  -   3   -  1
+Massachusetts Institute of            W          L     T          W      L          W    W           L     CS      OCS      PD
+Technology                           +10        -21      0       +4     -18       +6      +1       -16     19.5    66.5     -34
+1224                                  Δ     v.  1035   Π     v.  1467    Δ    v.  1294    Π    v.  1140       4  -   4   -  0
+Seton Hall University                 L          W     L           L    W           W    W           L     CS      OCS      PD
+                                       -4       +9     -13       -4      +5       +8      +3       -4        13     67      0
+1281                                  Δ     v.  1299   Π     v.  1169    Δ    v.  1140    Π    v.  1129       6  -   1   -  1
+Harvard College                       W          W     T           L    W           W    W           W     CS      OCS      PD
+                                     +11        +5       0       -4     +10       +7      +5       +5        13    70.5     +39
+1285                                  Δ     v.  1389   Π     v.  1486   Π     v.  1139    Δ    v.  1551       4  -   4   -  0
+Brown University                      W          W     W           L     L          L     L          W     CS      OCS      PD
+                                       +4       +17     +1       -4      -6       -6       -2      +12     13.5     69      +16
+1294                                  Δ     v.  1130   Π     v.  1605   Π     v.  1224    Δ    v.  1139       3  -   5   -  0
+Wellesley College                     W          W     L           L     L          L     L          W     CS      OCS      PD
+                                     +11        +11     -1       -5      -5       -8       -7      +2        13     64      -2
+1298                                  Δ     v.  1455   Π     v.  1036   Π     v.  1551    Δ    v.  1485       6  -   2   -  0
+Cornell University                    W          W     W          W     W           W     L          L     CS      OCS      PD
+                                     +18        +9    +16        +4     +14       +3     -14       -4        19     65      +46
+1299                                  Π     v.  1281   Δ     v.  1129   Π     v.  1389    Δ    v.  1035       3  -   4   -  1
+Cornell University                    L          L     L          W     W           T     L          W     CS      OCS      PD
+                                      -11       -5     -23       +5     +10       0        -9      +3        13    65.5     -30
+1389                                  Π     v.  1285   Δ     v.  1559    Δ    v.  1299    Π    v.  1638       0  -   7   -  1
+Hamilton College                      L          L     L           L     L          T     L          L     CS      OCS      PD
+                                       -4       -17     -4       -7     -10       0        -9      -11     15.5    51.5     -62
+
+AMTA ORCS Tournament Tab Summary
+  Team                                   Round 1         Round 2          Round 3          Round 4            Summary
+  1455                                 Π    v.  1298    Δ    v.  1140   Π    v.  1130    Δ    v.  1605      5  -   3   -  0
+  Boston College                       L          L    W          W     W          L    W           W     CS     OCS      PD
+                                       -18      -9      +8       +3      +4      -11     +9       +11      12    72.5     -3
+  1456                                 Π    v.  1139    Δ    v.  1551   Π    v.  1605    Δ    v.  1169      6  -   2   -  0
+  Boston College                       W          W     L         W     W          W     L          W     CS     OCS      PD
+                                      +25       +8     -18       +5      +2      +4       -1      +16    15.5    73.5     +41
+  1467                                 Π    v.  1485    Δ    v.  1224   Δ    v.  1036    Π    v.  1486      5  -   3   -  0
+  University of Massachusetts,         L          L    W          W     W          W    W           L     CS     OCS      PD
+  Lowell                               -15      -9     +13       +4      +2      +9      +5       -13      18    65.5     -4
+  1485                                 Δ    v.  1467    Π    v.  1035   Δ    v.  1117    Π    v.  1298      7  -   1   -  0
+  Yale University                      W          W    W          W     L          W    W           W     CS     OCS      PD
+                                      +15       +9     +12       +15     -1      +10    +14       +4       19    70.5     +78
+  1486                                 Π    v.  1559    Δ    v.  1285   Π    v.  1169    Δ    v.  1467      4  -   4   -  0
+  Yale University                      W          L     L         W     W          L     L          W     CS     OCS      PD
+                                       +1       -6      -1       +4    +18       -6       -5      +13    18.5    63.5     +18
+  1551                                 Δ    v.  1638    Π    v.  1456   Δ    v.  1298    Π    v.  1285      4  -   4   -  0
+  Fordham University, Rose Hill        W          W    W           L    L          L    W           L     CS     OCS      PD
+                                      +13       +41    +18       -5     -14      -3      +2       -12      19    60.5     +40
+  1559                                 Δ    v.  1486    Π    v.  1389   Δ    v.  1129    Π    v.  1117      5  -   3   -  0
+  Columbia University                  L          W    W          W     L          W    W           L     CS     OCS      PD
+                                        -1      +6      +4       +7      -3      +3     +15       -4     12.5    69.5     +27
+  1605                                 Π    v.  1117    Δ    v.  1294   Δ    v.  1456    Π    v.  1455      2  -   6   -  0
+  Williams College                     L          L    W          W     L          L     L          L     CS     OCS      PD
+                                        -4      -8      +1       +5      -2      -4       -9      -11      19    56.5     -32
+  1638                                 Π    v.  1551    Δ    v.  1139   Π    v.  1035    Δ    v.  1389      3  -   5   -  0
+  Wesleyan University                  L          L     L          L    W          L    W           W     CS     OCS      PD
+                                       -13      -41     -3       -14     +5      -1      +9       +11    12.5     68      -47
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Brandon Harper
+          Amelia Yeomelakis
+
+                                                        Outstanding Trial Teams
+                                  Earning bids to the 40th National Championship Tournament
+                                                       April 4-6, 2025, Cleveland, OH
+
+Team         School                                                      Record
+1485         Yale University                                             7 Wins (CS: 19, OCS: 70.5, PD: 78)                       0
+1281         Harvard College                                             6.5 Wins (CS: 13, OCS: 70.5, PD: 39)                     0
+1298         Cornell University                                          6 Wins (CS: 19, OCS: 65, PD: 46)                         0
+1456         Boston College                                              6 Wins (CS: 15.5, OCS: 73.5, PD: 41)                     0
+1467         University of Massachusetts, Lowell                         5 Wins (CS: 18, OCS: 65.5, PD: -4)                       0
+1117         Boston Univ ersity                                          5 Wins (CS: 16, OCS: 66.5, PD: -7)                       0
+
+Honorable Mention
+1139         Tufts University                                            5 Wins (CS: 16, OCS: 54.5, PD: 1)
+1559         Columbia University                                         5 Wins (CS: 12.5, OCS: 69.5, PD: 27)
+1455         Boston College                                              5 Wins (CS: 12, OCS: 72.5, PD: -3)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27     1281           Harvard College
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∏19                 Foday Nabbie                                          1456       Boston College
+  ∏17                 Jenesis Nwainokpor                                    1486       Yale University
+  ∆17                 Christopher Mesfin                                    1281       Harvard College
+  ∆17                 Rena McFall                                           1467       University of Massachusetts, Lowell
+  ∆16                 Grace Monteith                                        1551       Fordham University, Rose Hill
+  ∏16                 Paige Peters                                          1299       Cornell University
+  ∆16                 Abigail Hu                                            1485       Yale University
+  ∆16                 Dubem Echezona                                        1169       Massachusetts Institute of Technology
+  ∏16                 Gabrielle Tanen                                       1035       Northeastern Univ ersity
+  ∏16                 Ivana Ron                                             1281       Harvard College
+  ∆16                 Michaela Somers                                       1638       Wesleyan University
+
+
+
+
+
+
+                                                                                                                                                   Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                                Team #      School
+∏20/∆19                Everett Parker-Noblitt                               1485       Yale University
+   ∆19                 Declan Reidy                                         1467       University of Massachusetts, Lowell
+   ∆19                 Jenesis Nwainokpor                                   1486       Yale University
+   ∆18                 Evan Kilcoyne                                        1299       Cornell University
+  ∏18                  Aidan Connors                                        1139       Tufts University
+  ∏17                  Sydney Fish                                          1298       Cornell University
+  ∏17                  Naudia Terry                                         1117       Boston Univ ersity
+   ∆17                 Ian Carson                                           1139       Tufts University
+   ∆17                 Krish Chaudhary                                      1224       Seton Hall University
+  ∏17                  Grace Monteith                                       1551       Fordham University, Rose Hill
+   ∆17                 Aniyah Nelson                                        1285       Brown Univ ersity
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

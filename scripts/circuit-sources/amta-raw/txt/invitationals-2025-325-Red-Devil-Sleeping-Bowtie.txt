@@ -1,0 +1,250 @@
+                  Red Devil Sleeping Bowtie
+                  Hosted by Dickinson College in Dickinson College
+                  10/12-10/13
+                  Official Tabulation Summary
+
+Team                                       Round 1            Round 2           Round 3            Round 4               Summary
+1054                                     Π     v.  1485     Δ     v.  1716    Δ     v.  1224     Π    v.   1535        5  -   3   -  0
+Juniata College A                        L            L    W            L     W           W     W            W     CS      OCS       PD
+                                          -2       -2       +3        -10     +12       +7       +5        +12       15      68      +25
+1055                                     Δ     v.  1195     Π     v.  1224    Π     v.  1595     Δ    v.   1609        5  -   3   -  0
+Juniata College B                        W            L    W            W     L           L     W            W     CS      OCS       PD
+                                          +3       -4      +16        +4       -9       -3       +8        +14       17      71      +29
+1145                                     Δ     v.  1147     Δ     v.  1594    Π     v.  1609     Δ    v.   1595        6  -   2   -  0
+Binghamton University A                  W           W      L           W     W           W     W            L     CS      OCS       PD
+                                          +6       +11       -7       +2      +18       +11      +2        -2        18      72      +41
+1146                                     Δ     v.  1363     Π     v.  1301    Δ     v.  1225     Π    v.   1716        7  -   1   -  0
+Binghamton University B                  W           W     W            W     W           W      L           W     CS      OCS       PD
+                                         +17       +11      +4        +22     +25       +12       -2       +7        17      65      +96
+1147                                     Π     v.  1145     Δ     v.  1535    Π     v.  1195     Δ    v.   1196        3  -   5   -  0
+Pace University                          L            L    W            W     L           L     W            L     CS      OCS       PD
+                                          -6       -11      +2        +3      -11       -6      +10        -11       17      68      -30
+1195                                     Π     v.  1055     Δ     v.  1485    Δ     v.  1147     Π    v.   1301        6  -   2   -  0
+Washington and Lee University A          L           W      L           W     W           W     W            W     CS      OCS       PD
+                                          -3       +4        -4       +11     +11       +6      +14        +4        18      71      +43
+1196                                     Δ     v.  1595     Π     v.  1363    Δ     v.  1301     Π    v.   1147        3  -   5   -  0
+Washington and Lee University B          L            L    W            W     L           L      L           W     CS      OCS       PD
+                                         -34       -13     +27        +15     -18       -3       -10       +11       17      63      -25
+1210                                     Π     v.  1300     Δ     v.  1614    Δ     v.  1535     Π    v.   1363        1  -   7   -  0
+Alvernia University                      L            L     L           W     L           L      L           L     CS      OCS       PD
+                                         -13       -13      -19       +1       -9       -24      -15       -15       12      51      -107
+1224                                     Π     v.  1716     Δ     v.  1055    Π     v.  1054     Δ    v.   1800        2  -   6   -  0
+Seton Hall University A                  W            L     L           L     L           L     W            L     CS      OCS       PD
+                                          +2       -11      -16       -4      -12       -7      +13        -1        16      62      -36
+1225                                     Π     v.  1614     Δ     v.  1300    Π     v.  1146     Δ    v.   1594        4  -   4   -  0
+Seton Hall University B                  W           W     W            W     L           L      L           L     CS      OCS       PD
+                                          +3       +3       +3        +1      -25       -12      -10       -13       19      59      -50
+1300                                     Δ     v.  1210     Π     v.  1225    Δ     v.  1716     Π    v.   1614        3  -   5   -  0
+Dickinson College A                      W           W      L           L     L           L      L           W     CS      OCS       PD
+                                         +13       +13       -3       -1      -19       -13       -4       +17       13      59      +3
+1301                                     Π     v.  1800     Δ     v.  1146    Π     v.  1196     Δ    v.   1195        4  -   4   -  0
+Dickinson College B                      W           W      L           L     W           W      L           L     CS      OCS       PD
+                                          +4       +5        -4       -22     +18       +3       -14       -4        17      65      -14
+1363                                     Π     v.  1146     Δ     v.  1196    Π     v.  1800     Δ    v.   1210        4  -   4   -  0
+Virginia Tech University                 L            L     L           L     W           W     W            W     CS      OCS       PD
+                                         -17       -11      -27       -15      +6       +6      +15        +15       12      59      -28
+1485                                     Δ     v.  1054     Π     v.  1195    Π     v.  1594     Δ    v.   4361        6  -   2   -  0
+Yale University                          W           W     W            L     W           L     W            W     CS      OCS       PD
+                                          +2       +2       +4        -11      +5       -1      +24        +19       20      64      +44
+1535                                     Δ     v.  1594     Π     v.  1147    Π     v.  1210     Δ    v.   1054        2  -   6   -  0
+Radford University                       L            L     L           L     W           W      L           L     CS      OCS       PD
+                                          -2       -3        -2       -3       +9       +24       -5       -12       15      62      +6
+
+Red Devil Sleeping Bowtie  Tab Summary
+  Team                                      Round 1           Round 2           Round 3            Round 4              Summary
+  1594                                    Π     v.  1535    Π     v.  1145    Δ     v.  1485    Π     v.  1225        6  -   2   -  0
+  University of Richmond A                W           W     W           L     L           W     W           W      CS     OCS       PD
+                                           +2       +3       +7       -2       -5       +1      +10       +13        18     72      +29
+  1595                                    Π     v.  1196    Δ     v.  1609    Δ     v.  1055    Π     v.  1145        6  -   2   -  0
+  University of Richmond B                W           W     L           W     W           W     L           W      CS     OCS       PD
+                                          +34       +13      -3       +2       +9       +3       -2       +2         17     72      +58
+  1609                                    Δ     v.  4361    Π     v.  1595    Δ     v.  1145    Π     v.  1055        3  -   5   -  0
+  University at Buffalo                   W           W     W           L     L           L     L            L     CS     OCS       PD
+                                          +13       +19      +3       -2      -18       -11      -8       -14        20     65      -18
+  1614                                    Δ     v.  1225    Π     v.  1210    Π     v.  4361    Δ     v.  1300        3  -   5   -  0
+  Franklin and Marshall College           L           L     W           L     L           W     W            L     CS     OCS       PD
+                                           -3       -3      +19       -1       -2       +2       +4       -17        11     57      -1
+  1716                                    Δ     v.  1224    Π     v.  1054    Π     v.  1300    Δ     v.  1146        5  -   3   -  0
+  New York University                     L           W     L           W     W           W     W            L     CS     OCS       PD
+                                           -2       +11      -3       +10     +19       +13      +2       -7         17     61      +43
+  1800                                    Δ     v.  1301    Π     v.  4361    Δ     v.  1363    Π     v.  1224        1  -   7   -  0
+  Midlands State University               L           L     L           L     L           L     L           W      CS     OCS       PD
+                                           -4       -5       -7       -7       -6       -6      -13       +1         13     58      -47
+  4361                                    Π     v.  1609    Δ     v.  1800    Δ     v.  1614    Π     v.  1485        3  -   5   -  0
+  Bryn Mawr College                       L           L     W           W     W           L     L            L     CS     OCS       PD
+                                          -13       -19      +7       +7       +2       -2      -24       -19        13     64      -61
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                              Page 2 of 4
+
+                                                            Outstanding Trial Teams
+                                 Earning bids to the Opening Round Championship Series Tournament
+                                                                               ,
+
+Team         School                                                        Record
+1146         Binghamton University B                                       7 Wins (CS: 17, OCS: 65, PD: 96)             0
+1485         Yale University                                               6 Wins (CS: 20, OCS: 64, PD: 44)             0
+1145         Binghamton University A                                       6 Wins (CS: 18, OCS: 72, PD: 41)             0
+1594         University of Richmond A                                      6 Wins (CS: 18, OCS: 72, PD: 29)             0
+1195         Washington and Lee University A                               6 Wins (CS: 18, OCS: 71, PD: 43)             0
+
+
+Honorable Mention
+1595         University of Richmond B                                      6 Wins (CS: 17, OCS: 72, PD: 58)
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+   26     1145           Binghamton University A
+   25     1147           Pace University                                   Honorable Mention
+
+Outstanding Witnesses
+Points                 Name                                                   Team #     School
+  ∏19                  Rich Wei                                                1055      Juniata College B
+  ∆19                  Sam Stiller                                             1800      Midlands State University
+  ∆18                  Alex Ulses                                              1210      Alvernia University
+  ∆18                  Bryce Garland                                           1054      Juniata College A
+  ∏18                  Joshua Weisman                                          1146      Binghamton University B
+  ∏17                  Elise Glahe                                             1145      Binghamton University A
+  ∏17                  Jacob Port                                              1614      Franklin and Marshall College
+  ∆17                  Everett Parker-Noblitt                                  1485      Yale University
+  ∏16                  Dillon Kantor                                           1225      Seton Hall University B
+  ∆16                  Corinne Crowley                                         1300      Dickinson College A
+  ∏16                  Kriya Shah                                              1195      Washington and Lee University A
+  ∏16                  Will Hisle                                              1594      University of Richmond A
+  ∏16                  Olga Rokhlenko                                          1595      University of Richmond B
+
+Outstanding Attorneys
+Points                 Name                                                   Team #     School
+  ∏19                  Emily Brossman                                          1614      Franklin and Marshall College
+  ∆19                  Kriya Shah                                              1195      Washington and Lee University A
+  ∏19                  Cora Burt                                               1535      Radford University
+  ∆19                  Colin Crowley                                           1145      Binghamton University A
+  ∏18                  Emma Lowman                                             1145      Binghamton University A
+  ∆18                  Shealynn Langille                                       1054      Juniata College A
+  ∏18                  Caleb Chastain                                          1301      Dickinson College B
+  ∏17                  Samyuktha Venkatraman                                   1363      Virginia Tech University
+  ∆17                  Kyra Spahn                                              1485      Yale University
+  ∏17                  Simon Brzezinski                                        1146      Binghamton University B
+  ∏17                  Erika Kengni                                            1196      Washington and Lee University B
+  ∆17                  AJ Manansala                                            1224      Seton Hall University A
+  ∆17                  Richie Dockery                                          1614      Franklin and Marshall College
+  ∏16                  Alyssa Clark                                            1055      Juniata College B
+  ∆16                  Ryan Rosenthal                                          1146      Binghamton University B
+  ∏16                  Nazhlah Thompson                                        1609      University at Buffalo
+  ∏16                  Riley Petroski                                          1535      Radford University
+
+                                                                                                                                                   Page 3 of 4
+
+∏16                Neha Das                                               1716      New York University
+∏16                Claire Manning                                         1195      Washington and Lee University A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                            Page 4 of 4

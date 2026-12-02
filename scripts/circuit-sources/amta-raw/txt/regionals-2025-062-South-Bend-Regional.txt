@@ -1,0 +1,233 @@
+                AMTA Regional Tournament
+                Hosted by the University of Notre Dame in South Bend, IN
+                February 1-2, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1024                                  Δ     v.  1166   Π     v.  1662    Δ    v.  1414    Π    v.  1365       3  -   3   -  2
+University of Wisconsin               L           T    W          W      T          W     L          L     CS      OCS      PD
+                                      -26       0       +7       +36      0       +6     -11       -4        18    70.5     +8
+1099                                  Δ     v.  1167   Π     v.  1311    Δ    v.  1215    Π    v.  1143       4  -   4   -  0
+Northern Illinois University          L           L    W          W      L          L    W           W     CS      OCS      PD
+                                      -10       -15   +19        +23     -1       -13     +8       +11     15.5    63.5     +22
+1100                                  Δ     v.  1569   Π     v.  1428    Δ    v.  1507    Π    v.  1662       3  -   5   -  0
+Northern Illinois University          L          W     L           L     L          W    W           L     CS      OCS      PD
+                                       -8       +18     -1       -1      -2       +10     +2       -5        12     55      +13
+1143                                  Π     v.  1392   Δ     v.  1661   Π     v.  1399    Δ    v.  1099       2  -   6   -  0
+Ball State University                 W           L    L          W      L          L     L          L     CS      OCS      PD
+                                       +2       -7     -20       +2     -12       -13      -8      -11       16     65      -67
+1166                                  Π     v.  1024   Δ     v.  1365   Π     v.  1398    Δ    v.  1399       5  -   2   -  1
+Hillsdale College                     W           T    L          W     W           L    W           W     CS      OCS      PD
+                                     +26        0       -7       +10     +6       -11    +12       +13       19    72.5     +49
+1167                                  Π     v.  1099   Δ     v.  1399   Π     v.  1372    Δ    v.  1392       7  -   0   -  1
+Hillsdale College                     W          W     W          W     W           T    W           W     CS      OCS      PD
+                                     +10        +15   +23        +30     +9       0      +14       +39     17.5     68      +140
+1215                                  Π     v.  1661   Δ     v.  1392   Π     v.  1099    Δ    v.  1428       6  -   2   -  0
+University of Illinois, Chicago       L           L    W          W     W           W    W           W     CS      OCS      PD
+                                       -1       -1    +10        +16     +1       +13     +3       +14       15    67.5     +55
+1311                                  Π     v.  1399   Δ     v.  1099    Δ    v.  1427    Π    v.  1569       0  -   8   -  0
+Elmhurst University                   L           L    L           L     L          L     L          L     CS      OCS      PD
+                                      -14       -27    -19       -23     -3       -9       -5      -6        15    48.5     -106
+1365                                  Δ     v.  1662   Π     v.  1166   Π     v.  1575    Δ    v.  1024       6  -   2   -  0
+University of Notre Dame              W          W     W           L    W           L    W           W     CS      OCS      PD
+                                       +4       +34     +7       -10     +3       -4     +11       +4      18.5     65      +49
+1367                                  Δ     v.  1428   Π     v.  1569   Π     v.  1374    Δ    v.  1575       3  -   4   -  1
+University of Notre Dame              L          W     W          W      T          L     L          L     CS      OCS      PD
+                                       -2       +26   +15        +34      0       -2       -3      -6      17.5     58      +62
+1372                                  Π     v.  1414   Δ     v.  1398    Δ    v.  1167    Π    v.  1507       6  -   1   -  1
+Northwestern University               W          W     W          W      L          T    W           W     CS      OCS      PD
+                                     +15        +17     +6       +6      -9       0      +34       +54       19    73.5     +123
+1374                                  Δ     v.  1507   Π     v.  1575    Δ    v.  1367    Π    v.  1414       5  -   2   -  1
+Northwestern University               W          W     W           L     T          W    W           L     CS      OCS      PD
+                                     +19        +37   +10        -5       0       +2      +9       -1        16    67.5     +71
+1392                                  Δ     v.  1143   Π     v.  1215    Δ    v.  1569    Π    v.  1167       3  -   5   -  0
+Western Michigan University           L          W     L           L    W           W     L          L     CS      OCS      PD
+                                       -2       +7     -10       -16     +2       +13    -14       -39     18.5     58      -59
+1398                                  Δ     v.  1427   Π     v.  1372    Δ    v.  1166    Π    v.  1661       5  -   3   -  0
+Wheaton College                       W          W     L           L     L          W    W           W     CS      OCS      PD
+                                     +23        +29     -6       -6      -6       +11    +18       +6        21    62.5     +69
+1399                                  Δ     v.  1311   Π     v.  1167    Δ    v.  1143    Π    v.  1166       4  -   4   -  0
+Wheaton College                       W          W     L           L    W           W     L          L     CS      OCS      PD
+                                     +14        +27    -23       -30    +12       +13    -12       -13       15    67.5     -12
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4             Summary
+  1414                                  Δ    v.  1372   Π     v.  1427   Π    v.   1024   Δ    v.  1374       3  -   4   - 1
+  University of Illinois, Urbana-       L          L    W          W     T          L     L          W     CS      OCS     PD
+  Champaign                            -15       -17    +32       +36      0       -6      -9      +1        20    61.5    +22
+  1427                                 Π     v.  1398    Δ    v.  1414   Π    v.   1311   Δ    v.  1658       4  -   4   - 0
+  Lake Forest College                   L          L     L          L    W          W     W          W     CS      OCS     PD
+                                       -23       -29    -32       -36     +3       +9    +22       +37      8.5     72     -49
+  1428                                 Π     v.  1367    Δ    v.  1100   Δ    v.   1661   Π    v.  1215       3  -   5   - 0
+  Lake Forest College                  W           L    W          W     L          L     L          L     CS      OCS     PD
+                                        +2       -26     +1       +1      -6       -10     -3      -14     17.5    60.5    -55
+  1507                                 Π     v.  1374    Δ    v.  1658   Π    v.   1100   Δ    v.  1372       3  -   5   - 0
+  University of Wisconsin,              L          L    W          W     W          L     L          L     CS      OCS     PD
+  Milwaukee                            -19       -37    +13       +21     +2       -10    -34      -54       15     63     -118
+  1569                                 Π     v.  1100    Δ    v.  1367   Π    v.   1392   Δ    v.  1311       3  -   5   - 0
+  University of Toledo                 W           L     L          L    L          L     W          W     CS      OCS     PD
+                                        +8       -18    -15       -34     -2       -13    +5       +6       9.5     63     -63
+  1575                                 Π     v.  1658    Δ    v.  1374   Δ    v.   1365   Π    v.  1367       6  -   2   - 0
+  The Ohio State University            W          W      L         W     L          W     W          W     CS      OCS     PD
+                                       +46       +49    -10       +5      -3       +4     +3       +6        15     68     +100
+  1658                                  Δ    v.  1575   Π     v.  1507   Δ    v.   1662   Π    v.  1427       0  -   8   - 0
+  Aurora University                     L          L     L          L    L          L     L          L     CS      OCS     PD
+                                       -46       -49    -13       -21    -21       -25    -22      -37       16    51.5    -234
+  1661                                  Δ    v.  1215   Π     v.  1143   Π    v.   1428   Δ    v.  1398       5  -   3   - 0
+  Purdue University                    W          W     W           L    W          W     L          L     CS      OCS     PD
+                                        +1       +1     +20       -2      +6       +10    -18      -6        16    69.5    +12
+  1662                                 Π     v.  1365    Δ    v.  1024   Π    v.   1658   Δ    v.  1100       3  -   5   - 0
+  Purdue University                     L          L     L          L    W          W     L          W     CS      OCS     PD
+                                        -4       -34     -7       -36   +21        +25     -2      +5        13    64.5    -32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Alexandra Foley
+          Johnathan Woodward
+
+                                                        Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                          March 7-9, 2025, Geneva, IL
+
+Team         School                                                      Record
+1167         Hillsdale College                                           7.5 Wins (CS: 17.5, OCS: 68, PD: 140)0
+1372         Northwestern Univ ersity                                    6.5 Wins (CS: 19, OCS: 73.5, PD: 123)0
+1365         University of Notre Dame                                    6 Wins (CS: 18.5, OCS: 65, PD: 49)         0
+1575         The Ohio State University                                   6 Wins (CS: 15, OCS: 68, PD: 100)          0
+1215         University of Illinois, Chicago                             6 Wins (CS: 15, OCS: 67.5, PD: 55)         0
+1166         Hillsdale College                                           5.5 Wins (CS: 19, OCS: 72.5, PD: 49)       0
+
+Honorable Mention
+1374         Northwestern Univ ersity                                    5.5 Wins (CS: 16, OCS: 67.5, PD: 71)
+1398         Wheaton College                                             5 Wins (CS: 21, OCS: 62.5, PD: 69)
+1661         Purdue University                                           5 Wins (CS: 16, OCS: 69.5, PD: 12)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   30     1372           Northwestern Univ ersity
+   29     1658           Aurora University                               Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∏19                 Leya Jones                                            1575       The Ohio State University
+  ∆19                 Chloe Noller                                          1167       Hillsdale College
+  ∆18                 Bella  Cline                                          1399       Wheaton College
+  ∏18                 Isabella Leak                                         1365       University of Notre Dame
+  ∏18                 Rand Meyer                                            1372       Northwestern Univ ersity
+  ∏17                 Sonny Steinhauer                                      1414       University of Illinois, Urbana-Champaign
+  ∏17                 Blake Brown                                           1143       Ball State Univ ersity
+  ∆17                 Nargi Golashi                                         1662       Purdue University
+  ∆16                 Faith Hollister                                       1398       Wheaton College
+  ∆16                 Rachel Schmidt                                        1399       Wheaton College
+  ∏16                 Lucy Chapman                                          1398       Wheaton College
+  ∏16                 Lily Gerami                                           1374       Northwestern Univ ersity
+  ∏16                 Saamiyah Khan                                         1372       Northwestern Univ ersity
+  ∆16                 Abigail Wagner                                        1166       Hillsdale College
+                                                                                                                                                   Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                                  Team #      School
+∏20/∆20                Arnav Shandilya                                        1215       University of Illinois, Chicago
+∏20/∆17                Bella Rosav elasquez                                   1100       Northern I llinois Univ ersity
+  ∏19                  Valerie Check                                          1167       Hillsdale College
+  ∏19                  Cody Millhouse                                         1099       Northern I llinois Univ ersity
+  ∏19                  Caleb Scherzer                                         1374       Northwestern Univ ersity
+  ∏17                  Abigail Davis                                          1166       Hillsdale College
+   ∆17                 Zoe Littlejohn                                         1100       Northern I llinois Univ ersity
+   ∆17                 Jordan Nuthalapaty                                     1399       Wheaton College
+  ∏17                  Leonidas Pacheco                                       1662       Purdue University
+   ∆17                 Luke Yonker                                            1392       Western Michigan University
+  ∏17                  Kira Hughes                                            1372       Northwestern Univ ersity
+  ∏17                  Claire Humphrey                                        1372       Northwestern Univ ersity
+  ∏17                  Hannah Lexington                                       1099       Northern I llinois Univ ersity
+  ∏17                  Sanjana Srinivas                                       1024       University of Wisconsin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                      Page 4 of 4

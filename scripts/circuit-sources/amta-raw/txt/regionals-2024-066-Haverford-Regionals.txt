@@ -1,0 +1,235 @@
+                AMTA Regional Tournament
+                Hosted by Haverford College in Haverford, PA
+                February 24-25, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+1005                                  Δ    v.   1229   Π    v.   1379   Δ    v.   1621   Π     v.  1700      7  -   1    - 0
+American University                   W          W     W          W     W          L     W          W      CS     OCS      PD
+                                      +4        +7    +13        +1    +12        -3    +34        +25      18      78     +93
+1023                                  Π    v.   1700   Δ    v.   1380   Π    v.   1074   Δ     v.  1134      7  -   0    - 1
+Stevenson University                  W          W     W          W     W          T     W          W      CS     OCS      PD
+                                     +60        +18    +6        +9    +17        0     +11        +16    16.5     69.5    +137
+1024                                  Δ    v.   1358   Π    v.   1174   Δ    v.   1344   Π     v.  1075      3  -   5    - 0
+Stevenson University                  W          W     L          L     L          L     L          W      CS     OCS      PD
+                                     +16        +8     -13       -7      -8       -15     -6       +1       18      60     -24
+1074                                  Π    v.   1404   Δ    v.   1134   Δ    v.   1023   Π     v.  1699      6  -   1    - 1
+Drexel University                     W          W     W          W     L          T     W          W      CS     OCS      PD
+                                     +40        +35   +18        +6     -17       0     +27        +22    15.5      67     +131
+1075                                  Δ    v.   1379   Π    v.   1229   Π    v.   1627   Δ     v.  1024      4  -   4    - 0
+Drexel University                     L          W     L          L     W          W     W           L     CS     OCS      PD
+                                       -1       +17    -10       -11     +2       +16     +6       -1     14.5     71.5    +18
+1134                                  Δ    v.   1463   Π    v.   1074   Δ    v.   1699   Π     v.  1023      3  -   5    - 0
+Haverford College                     W          W     L          L     L          W     L           L     CS     OCS      PD
+                                     +11        +18    -18       -6      -5       +7     -11       -16      17     58.5    -20
+1174                                  Π    v.   1627   Δ    v.   1024   Δ    v.   1599   Π     v.  1621      4  -   3    - 1
+Rutgers University                    W          T     W          W     L          L     W           L     CS     OCS      PD
+                                      +7        0     +13        +7     -10       -1    +13        -4     17.5     70.5    +25
+1229                                  Π    v.   1005   Δ    v.   1075   Δ    v.   1380   Π     v.  1379      5  -   3    - 0
+Patrick Henry College                 L          L     W          W     W          W     W           L     CS     OCS      PD
+                                       -4       -7    +10        +11   +19        +3    +14        -8       19      69     +38
+1295                                  Δ    v.   1359   Π    v.   1699   Π    v.   1520   Δ     v.  1627      2  -   6    - 0
+Stockton University                   L          L     L          L     W          W     L           L     CS     OCS      PD
+                                       -9       -14    -21       -14     +9       +4      -5       -4     11.5      58     -54
+1344                                  Δ    v.   1599   Π    v.   1628   Π    v.   1024   Δ     v.  1362      5  -   2    - 1
+George Washington University          L          W     W          W     W          W     L           T     CS     OCS      PD
+                                       -5       +7     +9        +11     +8       +15     -8       0      16.5      68     +37
+1358                                  Π    v.   1024   Δ    v.   1627   Δ    v.   1379   Π     v.  1404      4  -   4    - 0
+La Salle University                   L          L     W          W     L          L     W          W      CS     OCS      PD
+                                      -16       -8     +4        +3     -22       -22     +6       +8     11.5     68.5    -47
+1359                                  Π    v.   1295   Δ    v.   1621   Δ    v.   1700   Π     v.  1599      4  -   4    - 0
+La Salle University                   W          W     L          L     W          L     W           L     CS     OCS      PD
+                                      +9        +14    -17       -7      +1       -3      +3       -21      17      70     -21
+1362                                  Δ    v.   1628   Π    v.   1599   Δ    v.   1404   Π     v.  1344      5  -   2    - 1
+Georgetown University                 W          W     L          L     W          W     W           T     CS     OCS      PD
+                                     +19        +4      -9       -5      +3       +32     +8       0      15.5      67     +52
+1379                                  Π    v.   1075   Δ    v.   1005   Π    v.   1358   Δ     v.  1229      4  -   4    - 0
+Johns Hopkins University              W          L     L          L     W          W     L          W      CS     OCS      PD
+                                      +1        -17    -13       -1    +22        +22    -14       +8       20      63     +8
+1380                                  Δ    v.   1520   Π    v.   1023   Π    v.   1229   Δ     v.  1628      4  -   4    - 0
+Johns Hopkins University              W          W     L          L     L          L     W          W      CS     OCS      PD
+                                     +28        +20     -6       -9     -19       -3      +9       +14    16.5     59.5    +34
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4             Summary
+  1404                                  Δ    v.  1074   Π     v.  1463   Π    v.   1362   Δ    v.  1358       2  -   6   - 0
+  Bryn Mawr College                     L          L    W          W     L          L     L          L     CS      OCS     PD
+                                       -40       -35    +16       +13     -3       -32     -6      -8        16    51.5    -95
+  1463                                 Π     v.  1134    Δ    v.  1404   Π    v.   1628   Δ    v.  1520       0  -   8   - 0
+  Muhlenberg College                    L          L     L         L     L          L     L          L     CS      OCS     PD
+                                       -11       -18    -16       -13    -25       -24    -10      -4         9     57     -121
+  1520                                 Π     v.  1380    Δ    v.  1700   Δ    v.   1295   Π    v.  1463       2  -   6   - 0
+  West Chester University of            L          L     L         L     L          L     W          W     CS      OCS     PD
+  Pennsylvania                         -28       -20    -17       -26     -9       -4    +10       +4         9    57.5    -90
+  1599                                 Π     v.  1344    Δ    v.  1362   Π    v.   1174   Δ    v.  1359       6  -   2   - 0
+  Seton Hall University                W           L    W          W     W          W     L          W     CS      OCS     PD
+                                        +5       -7      +9       +5    +10        +1      -3      +21     19.5    66.5    +41
+  1621                                  Δ    v.  1699   Π     v.  1359   Π    v.   1005   Δ    v.  1174       6  -   2   - 0
+  Boston College                       W          W     W          W     L          W     L          W     CS      OCS     PD
+                                       +12       +16    +17       +7     -12       +3     -13      +4      18.5     70     +34
+  1627                                  Δ    v.  1174   Π     v.  1358   Δ    v.   1075   Π    v.  1295       2  -   5   - 1
+  Siena College                         L          T     L         L     L          L     W          W     CS      OCS     PD
+                                        -7       0       -4       -3      -2       -16    +5       +4      14.5     55     -23
+  1628                                 Π     v.  1362    Δ    v.  1344   Δ    v.   1463   Π    v.  1380       2  -   6   - 0
+  Siena College                         L          L     L         L     W          W     L          L     CS      OCS     PD
+                                       -19       -4      -9       -11   +25        +24     -9      -14       15    57.5    -17
+  1699                                 Π     v.  1621    Δ    v.  1295   Π    v.   1134   Δ    v.  1074       3  -   5   - 0
+  Franklin & Marshall College           L          L    W          W     W          L     L          L     CS      OCS     PD
+                                       -12       -16    +21       +14     +5       -7     -27      -22     17.5    62.5    -44
+  1700                                  Δ    v.  1023   Π     v.  1520   Π    v.   1359   Δ    v.  1005       3  -   5   - 0
+  Franklin & Marshall College           L          L    W          W     L          W     L          L     CS      OCS     PD
+                                       -60       -18    +17       +26     -1       +3     -34      -25     20.5    60.5    -92
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Brandon Harper
+          Kevin Solove
+
+                                                        Outstanding Trial Teams
+                                         Earning bids to Opening Round Championship Series
+                                                     March 9-10, 2024, Washington, DC
+
+Team         School                                                      Record
+1023         Stevenson University                                        7.5 Wins (CS: 16.5, OCS: 69.5, PD: 137)0
+1005         American University                                         7 Wins (CS: 18, OCS: 78, PD: 93)           0
+1074         Drexel University                                           6.5 Wins (CS: 15.5, OCS: 67, PD: 131)0
+1599         Seton Hall University                                       6 Wins (CS: 19.5, OCS: 66.5, PD: 41)       0
+1621         Boston College                                              6 Wins (CS: 18.5, OCS: 70, PD: 34)         0
+1362         Georgetown University                                       5.5 Wins (CS: 15.5, OCS: 67, PD: 52)       0
+
+Honorable Mention
+1344         George Washington University                                5.5 Wins (CS: 16.5, OCS: 68, PD: 37)
+1229         Patrick Henry College                                       5 Wins (CS: 19, OCS: 69, PD: 38)
+1174         Rutgers University                                          4.5 Wins (CS: 17.5, OCS: 70.5, PD: 25)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1023           Stevenson University
+
+
+
+Outstanding Witnesses
+Points                Name                                                Team #      School
+  ∆20                 James Elliott                                         1229      Patrick Henry College
+  ∆19                 Kandi Mkpasi                                          1024      Stevenson University
+  ∏19                 Neola  Trainor                                        1700      Franklin & Marshall College
+  ∏19                 Sarah Crosby                                          1229      Patrick Henry College
+  ∏18                 Parker Taft                                           1627      Siena College
+  ∏18                 Allison Lord                                          1074      Drexel University
+  ∆18                 Andrew Cox                                            1023      Stevenson University
+  ∏17                 Jenna Toulan                                          1344      George Washington University
+  ∏17                 Melanie  Lopez                                        1023      Stevenson University
+  ∏17                 Samirah Hussain                                       1362      Georgetown University
+
+
+
+
+
+
+
+                                                                                                                                                   Page 3 of 4
+
+Outstanding Attorneys
+Points               Name                                               Team #      School
+ ∏20                 Timothy Nigro                                        1627      Siena College
+ ∏19                 Isabella Calise                                      1621      Boston College
+  ∆19                Audrey An                                            1380      Johns Hopkins University
+  ∆18                Ainsley Stellman                                     1229      Patrick Henry College
+ ∏18                 Jacob Port                                           1700      Franklin & Marshall College
+ ∏18                 Jenna O'Neill                                        1074      Drexel University
+  ∆18                Ahad Khan                                            1023      Stevenson University
+ ∏18                 Kandi Mkpasi                                         1024      Stevenson University
+  ∆18                Melania Gluch                                        1599      Seton Hall University
+  ∆17                Kori Thompson                                        1024      Stevenson University
+  ∆17                Michael King                                         1362      Georgetown University
+  ∆17                Maggie Woods                                         1075      Drexel University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                               Page 4 of 4

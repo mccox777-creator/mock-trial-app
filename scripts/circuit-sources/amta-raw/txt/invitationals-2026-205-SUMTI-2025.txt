@@ -1,0 +1,117 @@
+                     SUMTI 2025
+                     Hosted by Stanford University in Stanford, CA
+                     10/25/2025 - 10/26/2025
+                     Official Tabulation Summary
+
+Team                                            Round 1             Round 2            Round 3             Round 4                Summary
+1016                                          Δ     v.   1641    Π      v.  1321     Δ     v.   1575    Π      v.  1288         2  -   6    -  0
+Moorpark A                                    L            L     W            L      L            L     W             L     CS       OCS       PD
+                                               -7        -18      +3        -2        -2        -7       +5        -2         16       59      -30
+1017                                          Δ     v.   1450    Π      v.  1431     Π     v.   1321    Δ      v.  1052         0  -   8    -  0
+Moorpark B                                    L            L     L            L      L            L      L            L     CS       OCS       PD
+                                               -3        -16     -17        -15      -14        -20      -15       -33        20       53      -133
+1052                                          Π     v.   1320    Δ      v.  1451     Δ     v.   1574    Π      v.  1017         8  -   0    -  0
+UC Berkeley A                                 W           W      W            W      W           W      W            W      CS       OCS       PD
+                                             +13         +8       +9        +13     +16         +16     +15        +33          8      87      +123
+1053                                          Δ     v.   1321    Π      v.  1641     Π     v.   1431    Δ      v.  1320         8  -   0    -  0
+UC Berkeley B                                 W           W      W            W      W           W      W            W      CS       OCS       PD
+                                             +18         +2       +2        +2       +8         +9       +3        +9         13       73      +53
+1288                                          Δ     v.   1431    Π      v.  1575     Π     v.   1320    Δ      v.  1016         3  -   5    -  0
+San Jose State A                              L            L     L            L      W           W       L           W      CS       OCS       PD
+                                              -11        -3        -7       -7       +4         +4        -5       +2         12       68      -23
+1320                                          Δ     v.   1052    Π      v.  1341     Δ     v.   1288    Π      v.  1053         0  -   8    -  0
+Pepperdine A                                  L            L     L            L      L            L      L            L     CS       OCS       PD
+                                              -13        -8        -5       -8        -4        -4        -3       -9         24       44      -54
+1321                                          Π     v.   1053    Δ      v.  1016     Δ     v.   1017    Π      v.  1341         3  -   5    -  0
+Pepperdine B                                  L            L     L            W      W           W       L            L     CS       OCS       PD
+                                              -18        -2        -3       +2      +14         +20      -12       -17        15       60      -16
+1341                                          Π     v.   1574    Δ      v.  1320     Π     v.   1451    Δ      v.  1321         5  -   3    -  0
+Pomona A                                      L            L     W            W      W            L     W            W      CS       OCS       PD
+                                               -6        -5       +5        +8       +4         -2      +12        +17        11       82      +33
+1431                                          Π     v.   1288    Δ      v.  1017     Δ     v.   1053    Π      v.  1450         5  -   3    -  0
+Santa Clara Uni A                             W           W      W            W      L            L     W             L     CS       OCS       PD
+                                             +11         +3      +17        +15       -8        -9       +1        -6         15       60      +24
+1450                                          Π     v.   1017    Δ      v.  1574     Π     v.   1641    Δ      v.  1431         4  -   4    -  0
+Cal Poly SLO A                                W           W      L            W      L            L      L           W      CS       OCS       PD
+                                              +3         +16       -5       +5       -24        -40       -1       +6         15       74      -40
+1451                                          Δ     v.   1575    Π      v.  1052     Δ     v.   1341    Π      v.  1574         3  -   5    -  0
+Cal Poly SLO B                                W           W      L            L      L           W       L            L     CS       OCS       PD
+                                              +2         +8        -9       -13       -4        +2        -3       -6         23       52      -23
+1574                                          Δ     v.   1341    Π      v.  1450     Π     v.   1052    Δ      v.  1451         5  -   3    -  0
+UC Santa Cruz A                               W           W      W            L      L            L     W            W      CS       OCS       PD
+                                              +6         +5       +5        -5       -16        -16      +3        +6         20       57      -12
+1575                                          Π     v.   1451    Δ      v.  1288     Π     v.   1016    Δ      v.  1641         5  -   3    -  0
+UC Santa Cruz B                               L            L     W            W      W           W      W             L     CS       OCS       PD
+                                               -2        -8       +7        +7       +2         +7       +4        -17        13       70      0
+1641                                          Π     v.   1016    Δ      v.  1053     Δ     v.   1450    Π      v.  1575         5  -   3    -  0
+Stanford A                                    W           W      L            L      W           W       L           W      CS       OCS       PD
+                                              +7         +18       -2       -2      +24         +40       -4       +17        19       57      +98
+
+
+
+
+
+
+
+
+
+                                                                                                                                          Page 1 of
+
+SUMTI 2025 Tab Summary
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                           Outstanding Trial Teams
+Team      School                                                         Record
+1053      UC Berkeley B                                                  8 Wins (CS: 13, OCS: 73, PD: 53)                       0
+1052      UC Berkeley A                                                  8 Wins (CS: 8, OCS: 87, PD: 123)                       0
+1574      UC Santa Cruz A                                                5 Wins (CS: 20, OCS: 57, PD: -12)                      0
+1641      Stanford A                                                     5 Wins (CS: 19, OCS: 57, PD: 98)                       0
+1431      Santa Clara Uni A                                              5 Wins (CS: 15, OCS: 60, PD: 24)                       0
+
+Honorable Mention
+1575      UC Santa Cruz B                                                5 Wins (CS: 13, OCS: 70, PD: 0)
+1341      Pomona A                                                       5 Wins (CS: 11, OCS: 82, PD: 33)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1017        Moorpark B
+   26     1431        Santa Clara Uni A                                  Honorable Mention
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∆20                 Abigail Norman                                        1321       Pepperdine B
+  ∆18                 Kaia Savage                                           1052       UC Berkeley A
+  ∆18                 Roberto de León                                       1451       Cal Poly SLO B
+ ∏18                  Honor Wolf                                            1288       San Jose State A
+  ∆18                 Georgia King                                          1341       Pomona A
+ ∏17                  Nico Patel                                            1053       UC Berkeley B
+ ∏17                  Josh Hizon                                            1052       UC Berkeley A
+  ∆17                 Mulan Pan                                             1341       Pomona A
+  ∆16                 Sonika Harish                                         1641       Stanford A
+  ∆16                 Max Blackwell                                         1641       Stanford A
+  ∆16                 Solomon O’Brien                                       1288       San Jose State A
+  ∆16                 Crawford Patten                                       1574       UC Santa Cruz A
+ ∏16                  Erica Finn                                            1575       UC Santa Cruz B
+
+Outstanding Attorneys
+Points                Name                                                 Team #      School
+  ∆20                 Max Newsom                                            1641       Stanford A
+ ∏20                  Kaia Savage                                           1052       UC Berkeley A
+  ∆20                 Richa Prabhakar                                       1574       UC Santa Cruz A
+  ∆19                 Alexis Gopez                                          1321       Pepperdine B
+  ∆19                 Amanda Shea                                           1450       Cal Poly SLO A
+  ∆18                 Josh Hizon                                            1052       UC Berkeley A
+ ∏18                  Anisha Kumar                                          1053       UC Berkeley B
+  ∆18                 Siddarth Kota                                         1288       San Jose State A
+  ∆18                 Olivier Rizvi                                         1341       Pomona A
+  ∆18                 Tania Padilla                                         1451       Cal Poly SLO B
+
+
+                                                                                                                                               Page 2 of

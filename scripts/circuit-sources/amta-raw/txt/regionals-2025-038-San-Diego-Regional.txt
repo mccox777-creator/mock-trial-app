@@ -1,0 +1,241 @@
+                 AMTA Regional Tournament
+                 Hosted by The University of California San Diego in San Diego, CA
+                 February 22-23, 2025
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3          Round 4             Summary
+1243                                  Π     v.  1570    Δ    v.  1578    Π    v.   1650   Δ     v.  1305       3 -    3   - 2
+Pomona College                        W           W     L          T     T          L     L           W     CS     OCS      PD
+                                       +8       +5       -6      0         0       -8      -6       +1       19     71.5    -6
+1244                                   Δ    v.  1650    Π    v.  1283    Π    v.   1721   Δ     v.  1651       5 -    2   - 1
+Pomona College                        W           T    W           W     W          L     L           W     CS     OCS      PD
+                                       +9       0       +1       +13     +7        -5      -2       +8     14.5      66     +31
+1283                                  Π     v.  1646    Δ    v.  1244    Π    v.   1580   Δ     v.  1471       1 -    7   - 0
+Scripps College                       W           L     L          L     L          L     L           L     CS     OCS      PD
+                                       +1       -9       -1      -13      -9       -27     -8       -1       16     56.5    -67
+1305                                  Π     v.  1472    Δ    v.  1524    Δ    v.   1706   Π     v.  1243       5 -    3   - 0
+University of California, San         W           W    W           W     L          L     W           L     CS     OCS      PD
+Diego                                 +11       +1     +13       +5       -1       -5      +6       -1       21     62.5    +29
+1307                                   Δ    v.  1580    Π    v.  1650    Π    v.   1646   Δ     v.  1709       2 -    5   - 1
+University of California, San         W           W     L          L     T          L     L           L     CS     OCS      PD
+Diego                                  +1       +1     -12       -10       0       -8      -1       -15      17     61.5    -44
+1355                                  Π     v.  1786    Δ    v.  1706    Δ    v.   1524   Π     v.  1472       2 -    5   - 1
+Moorpark College                      W           W     L          L     T          L     L           L     CS     OCS      PD
+                                      +34       +48      -4      -16       0       -7     -13       -17      17     55.5    +25
+1471                                  Π     v.  1709    Δ    v.  1721    Δ    v.   1570   Π     v.  1283       4 -    4   - 0
+Loyola Marymount University            L          L     L          L     W          W     W           W     CS     OCS      PD
+                                       -2       -15      -5      -6     +31        +17     +8       +1       13     62.5    +29
+1472                                   Δ    v.  1305    Π    v.  1651    Π    v.   1786   Δ     v.  1355       4 -    4   - 0
+Loyola Marymount University            L          L     L          L     W          W     W           W     CS     OCS      PD
+                                      -11       -1       -3      -10    +10        +14   +13        +17    12.5      66     +29
+1499                                  Π     v.  1578    Δ    v.  1570    Π    v.   1525   Δ     v.  1721       6 -    2   - 0
+Northern Arizona University            L          L    W           W     W          W     W           W     CS     OCS      PD
+                                      -12       -8     +18       +10     +2        +10     +3       +5       17      66     +28
+1524                                   Δ    v.  1651    Π    v.  1305    Π    v.   1355   Δ     v.  1650       4 -    2   - 2
+San Diego State University            W           W     L          L     T          W     T           W     CS     OCS      PD
+                                      +13       +6     -13       -5        0       +7       0       +2       17      71     +10
+1525                                  Π     v.  1706    Δ    v.  1786    Δ    v.   1499   Π     v.  1529       3 -    4   - 1
+San Diego State University             L          L    W           W     L          L     T           W     CS     OCS      PD
+                                      -25       -8     +21       +36      -2       -10      0       +7     15.5     61.5    +19
+1529                                  Π     v.  1721    Δ    v.  1709    Π    v.   1651   Δ     v.  1525       1 -    6   - 1
+Northern Arizona University           W           L     L          L     L          L     T           L     CS     OCS      PD
+                                       +1       -7       -8      -4       -7       -9       0       -7     18.5      64     -41
+1570                                   Δ    v.  1243    Π    v.  1499    Π    v.   1471   Δ     v.  1786       2 -    6   - 0
+Moorpark College                       L          L     L          L     L          L     W           W     CS     OCS      PD
+                                       -8       -5     -18       -10     -31       -17     +9       +29      14      61     -51
+1578                                   Δ    v.  1499    Π    v.  1243    Π    v.   1709   Δ     v.  1646       7 -    0   - 1
+Arizona State University              W           W    W           T     W          W     W           W     CS     OCS      PD
+                                      +12       +8      +6       0       +2        +14   +15        +18    19.5     65.5    +75
+1580                                  Π     v.  1307    Δ    v.  1646    Δ    v.   1283   Π     v.  1706       3 -    5   - 0
+Arizona State University               L          L     L          W     W          W     L           L     CS     OCS      PD
+                                       -1       -1       -6      +13     +9        +27     -2       -5       15      61     +34
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1         Round 2          Round 3         Round 4            Summary
+  1646                                 Δ    v.  1283   Π    v.  1580    Δ    v.  1307   Π    v.  1578       3 -   4    - 1
+  Claremont McKenna College            L         W     W          L     T         W     L          L     CS     OCS      PD
+                                        -1      +9      +6      -13      0       +8     -15      -18      14     67.5    -24
+  1650                                 Π    v.  1244   Δ    v.  1307    Δ    v.  1243   Π    v.  1524       3 -   2    - 3
+  University of Arizona                L          T    W          W     T         W     T          L     CS     OCS      PD
+                                        -9      0     +12       +10      0       +8       0      -2       17     67.5    +19
+  1651                                 Π    v.  1524   Δ    v.  1472    Δ    v.  1529   Π    v.  1244       5 -   3    - 0
+  University of Arizona                L          L    W          W    W          W     W          L     CS     OCS      PD
+                                      -13       -6      +3      +10     +7       +9      +2      -8       16     62.5    +4
+  1706                                 Δ    v.  1525   Π    v.  1355    Π    v.  1305   Δ    v.  1580       8 -   0    - 0
+  University of California, Los       W          W     W          W    W          W     W          W     CS     OCS      PD
+  Angeles                             +25       +8      +4      +16     +1       +5      +2      +5       14     68.5    +66
+  1709                                 Δ    v.  1471   Π    v.  1529    Δ    v.  1578   Π    v.  1307       6 -   2    - 0
+  University of California, Los       W          W     W          W     L          L    W          W     CS     OCS      PD
+  Angeles                              +2       +15     +8      +4       -2      -14     +1      +15     15.5     68     +29
+  1721                                 Δ    v.  1529   Π    v.  1471    Δ    v.  1244   Π    v.  1499       4 -   4    - 0
+  Cal Poly Pomona                      L         W     W          W     L         W     L          L     CS     OCS      PD
+                                        -1      +7      +5      +6       -7      +5      -3      -5       17      63     +7
+  1786                                 Δ    v.  1355   Π    v.  1525    Δ    v.  1472   Π    v.  1570       0 -   8    - 0
+  San Diego City College               L          L    L          L     L          L    L          L     CS     OCS      PD
+                                      -34       -48    -21      -36    -10       -14     -9      -29      12      59     -201
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Robson Hauser
+           Jacinth Sohi
+
+                                                         Outstanding Trial Teams
+                              Earning bids to the Opening Round Championship Series Tournament
+                                                       March 8-9, 2025, Los Angeles, CA
+
+Team          School                                                      Record
+1706          University of California, Los Angeles                       8 Wins (CS: 14, OCS: 68.5, PD: 66)         0
+1578          Arizona State University                                    7.5 Wins (CS: 19.5, OCS: 65.5, PD: 75)0
+1499          Northern Arizona Univ ersity                                6 Wins (CS: 17, OCS: 66, PD: 28)           0
+1709          University of California, Los Angeles                       6 Wins (CS: 15.5, OCS: 68, PD: 29)         0
+1244          Pomona College                                              5.5 Wins (CS: 14.5, OCS: 66, PD: 31)       0
+1305          University of California, San Diego                         5 Wins (CS: 21, OCS: 62.5, PD: 29)         0
+
+Honorable Mention
+1524          San Diego State University                                  5 Wins (CS: 17, OCS: 71, PD: 10)
+1651          University of Arizona                                       5 Wins (CS: 16, OCS: 62.5, PD: 4)
+1650          University of Arizona                                       4.5 Wins (CS: 17, OCS: 67.5, PD: 19)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    29     1786           San Diego City College
+
+
+
+Outstanding Witnesses
+Points                 Name                                                 Team #      School
+∆19/∏18                Emma Rose Maloney                                     1706       University of California, Los Angeles
+  ∏18                  Jake Dueck                                            1578       Arizona State University
+  ∏18                  Georgia King                                          1244       Pomona College
+  ∏18                  Cole Kido                                             1472       Loyola Marymount University
+∏17/∆17                Colin McAfee                                          1244       Pomona College
+   ∆17                 Meeah Rhodes                                          1499       Northern Arizona Univ ersity
+   ∆16                 Tatum Ross                                            1529       Northern Arizona Univ ersity
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                    Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                                Team #      School
+  ∏19                  Isabelle Cypers                                       1650      University of Arizona
+   ∆18                 Marina Hagedorn                                       1646      Claremont McKenna College
+∆18/∏17                Charlotte Hill                                        1721      Cal Poly Pomona
+   ∆18                 Will Barrett                                          1580      Arizona State University
+   ∆18                 Ryan Roberts                                          1499      Northern Arizona Univ ersity
+   ∆18                 Lydia Faris                                           1706      University of California, Los Angeles
+  ∏18                  Christian Maulhardt                                   1355      Moorpark College
+   ∆17                 Tala Shammas                                          1651      University of Arizona
+   ∆17                 Kole Alfonso                                          1706      University of California, Los Angeles
+  ∏17                  Taylor Ireland                                        1305      University of California, San Diego
+   ∆17                 Meghna  Mohan                                         1524      San Diego State University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                   Page 4 of 4

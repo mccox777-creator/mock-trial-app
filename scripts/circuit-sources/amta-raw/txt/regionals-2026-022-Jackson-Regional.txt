@@ -1,0 +1,241 @@
+                AMTA Regional Tournament
+                Hosted by Mississippi College in Jackson, MS
+                February 20 - 22, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+1047                                  Π    v.   1089   Δ    v.   1596   Π     v.  1357    Δ    v.  1473       6 -    2   - 0
+University of Mississippi             W          W     W          W     L           L    W           W     CS     OCS      PD
+                                      +9        +4      +6       +5      -4       -8     +12       +1       19     72.5    +25
+1048                                  Π    v.   1519   Δ    v.   1358   Δ     v.  1166   Π     v.  1258       4 -    4   - 0
+University of Mississippi             W          W     L          L     W          W      L          L     CS     OCS      PD
+                                     +17        +9     -28       -22   +23        +9      -1       -24      14      61     -17
+1056                                  Δ    v.   1258   Π    v.   1752   Π     v.  1205    Δ    v.  1124       7 -    1   - 0
+Auburn University                     W          L     W          W     W          W     W           W     CS     OCS      PD
+                                      +4        -4    +16        +9      +6       +1     +14       +7       14      70     +53
+1057                                  Δ    v.   1206   Π    v.   1257   Π     v.  1535    Δ    v.  1595       2 -    4   - 2
+Auburn University                     W          T     L          L     W           L     L          T     CS     OCS      PD
+                                      +3        0       -4       -2      +4       -16     -4       0        23      58     -19
+1089                                  Δ    v.   1047   Π    v.   1246   Δ     v.  1596   Π     v.  1534       4 -    4   - 0
+Rhodes College                        L          L     W          W     L           L    W           W     CS     OCS      PD
+                                       -9       -4    +13        +11    -11       -6      +7       +3       16      67     +4
+1124                                  Π    v.   1520   Δ    v.   1595   Δ     v.  1485   Π     v.  1056       3 -    5   - 0
+Mississippi University for Women      W          W     L          L     L          W      L          L     CS     OCS      PD
+                                     +16        +24    -56       -40     -9       +14    -14       -7     17.5     58.5    -72
+1166                                  Π    v.   1358   Δ    v.   1519   Π     v.  1048    Δ    v.  1520       4 -    4   - 0
+University of North Alabama           L          L     W          W     L           L    W           W     CS     OCS      PD
+                                      -31       -20     +7       +4     -23       -9     +19       +4         9    60.5    -49
+1205                                  Δ    v.   1752   Π    v.   1258   Δ     v.  1056   Π     v.  1257       3 -    5   - 0
+University of Alabama                 W          W     W          L     L           L     L          L     CS     OCS      PD
+                                      +7        +2    +10        -7      -6       -1     -11       -3       22     55.5    -9
+1206                                  Π    v.   1057   Δ    v.   1534   Δ     v.  1258   Π     v.  1596       4 -    3   - 1
+University of Alabama                 L          T     W          W     L          W     W           L     CS     OCS      PD
+                                       -3       0       +4       +6      -1       +1     +11       -2       15     77.5    +16
+1246                                  Π    v.   1596   Δ    v.   1089   Π     v.  1520    Δ    v.  1777       3 -    5   - 0
+Millsaps College                      L          L     L          L     W          W      L          W     CS     OCS      PD
+                                      -24       -2     -13       -11   +25        +25     -1       +15      12     56.5    +14
+1257                                  Π    v.   1534   Δ    v.   1057   Π     v.  1473    Δ    v.  1205       7 -    1   - 0
+Vanderbilt University                 W          L     W          W     W          W     W           W     CS     OCS      PD
+                                      +3        -18     +4       +2    +13        +8     +11       +3       11     86.5    +26
+1258                                  Π    v.   1056   Δ    v.   1205   Π     v.  1206    Δ    v.  1048       5 -    3   - 0
+Vanderbilt University                 L          W     L          W     W           L    W           W     CS     OCS      PD
+                                       -4       +4     -10       +7      +1       -1      +1       +24    18.5      65     +22
+1357                                  Δ    v.   1535   Π    v.   1473   Δ     v.  1047   Π     v.  1485       7 -    1   - 0
+University of Georgia                 W          W     W          L     W          W     W           W     CS     OCS      PD
+                                     +21        +12   +25        -4      +4       +8     +22       +23      16     77.5     ###
+1358                                  Δ    v.   1166   Π    v.   1048   Π     v.  1595    Δ    v.  1535       5 -    3   - 0
+University of Georgia                 W          W     W          W     L           L     L          W     CS     OCS      PD
+                                     +31        +20   +28        +22     -2       -4      -3       +12    19.5      55      ###
+1473                                  Π    v.   1777   Δ    v.   1357   Δ     v.  1257   Π     v.  1047       3 -    5   - 0
+Samford University                    W          W     L          W     L           L     L          L     CS     OCS      PD
+                                     +14        +5     -25       +4     -13       -8     -12       -1       23      56     -36
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4             Summary
+  1485                                 Π     v.  1595    Δ    v.  1520   Π     v.  1124   Δ    v.  1357       3  -   5   - 0
+  Mississippi Valley State              L          L    W          W     W          L     L          L     CS      OCS     PD
+  University                           -39       -33     +4       +15     +9       -14    -22      -23     17.5    60.5    -103
+  1519                                  Δ    v.  1048   Π     v.  1166   Π     v.  1777   Δ    v.  1752       0  -   8   - 0
+  University of Memphis                 L          L     L          L    L          L     L          L     CS      OCS     PD
+                                       -17       -9      -7       -4      -9       -12     -1      -29       14     45     -88
+  1520                                  Δ    v.  1124   Π     v.  1485   Δ     v.  1246   Π    v.  1166       0  -   8   - 0
+  University of Memphis                 L          L     L          L    L          L     L          L     CS      OCS     PD
+                                       -16       -24     -4       -15    -25       -25    -19      -4        13     56     -132
+  1534                                  Δ    v.  1257   Π     v.  1206   Π     v.  1752   Δ    v.  1089       2  -   6   - 0
+  University of Arkansas                L         W      L          L    W          L     L          L     CS      OCS     PD
+                                        -3       +18     -4       -6    +16        -8      -7      -3      18.5     54     +3
+  1535                                 Π     v.  1357    Δ    v.  1777   Δ     v.  1057   Π    v.  1358       4  -   4   - 0
+  University of Arkansas                L          L    W          W     L          W     W          L     CS      OCS     PD
+                                       -21       -12    +27       +11     -4       +16    +3       -12       18    68.5    +8
+  1595                                  Δ    v.  1485   Π     v.  1124   Δ     v.  1358   Π    v.  1057       7  -   0   - 1
+  Tulane University                    W          W     W          W     W          W     W          T     CS      OCS     PD
+                                       +39       +33    +56       +40     +2       +4     +4       0         14    77.5     ###
+  1596                                  Δ    v.  1246   Π     v.  1047   Π     v.  1089   Δ    v.  1206       5  -   3   - 0
+  Tulane University                    W          W      L          L    W          W     L          W     CS      OCS     PD
+                                       +24       +2      -6       -5    +11        +6     -11      +2      17.5     62     +23
+  1752                                 Π     v.  1205    Δ    v.  1056   Δ     v.  1534   Π    v.  1519       3  -   5   - 0
+  Mississippi College                   L          L     L          L    L          W     W          W     CS      OCS     PD
+                                        -7       -2     -16       -9     -16       +8     +1       +29       12    68.5    -12
+  1777                                  Δ    v.  1473   Π     v.  1535   Δ     v.  1519   Π    v.  1246       3  -   5   - 0
+  University of Alabama,                L          L     L          L    W          W     W          L     CS      OCS     PD
+  Birmingham                           -14       -5     -27       -11     +9       +12    +1       -15       10     67     -50
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+1th place after round 3: 6 Wins
+AMTA Representatives
+          Jen LaPrade
+          Tanner Pruitt
+
+                                                        Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                    March 20 - 22, 2026, Memphis, TN
+
+Team         School                                                     Record
+1595         Tulane University                                          7.5 Wins (CS: 14, OCS: 77.5, PD: 178)                     0
+1357         University of Georgia                                      7 Wins (CS: 16, OCS: 77.5, PD: 111)                       0
+1056         Auburn University                                          7 Wins (CS: 14, OCS: 70, PD: 53)                          0
+1257         Vanderbilt University                                      7 Wins (CS: 11, OCS: 86.5, PD: 26)                        0
+1047         University of Mississippi                                  6 Wins (CS: 19, OCS: 72.5, PD: 25)                        0
+1358         University of Georgia                                      5 Wins (CS: 19.5, OCS: 55, PD: 104)                       0
+
+Honorable Mention
+1258         Vanderbilt University                                      5 Wins (CS: 18.5, OCS: 65, PD: 22)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   30     1258           Vanderbilt University
+   30     1520           University of Memphis                          Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                Team #      School
+  ∆20                 Miles Holmes                                          1595      Tulane University
+  ∆19                 Soloman Arnold                                        1205      University of Alabama
+  ∏19                 Alex Dean                                             1357      University of Georgia
+  ∏19                 Grace Lyons                                           1473      Samford University
+  ∏18                 Brenden  Goodson                                      1519      University of Memphis
+  ∆18                 Ryan Varma                                            1357      University of Georgia
+  ∏17                 Anesu Chipendo                                        1246      Millsaps College
+  ∆17                 Nolan Adam                                            1206      University of Alabama
+  ∆17                 Abigail Kizziah                                       1473      Samford University
+  ∆17                 William Basile                                        1596      Tulane University
+  ∆17                 Victoria  Senderzon                                   1257      Vanderbilt University
+  ∆17                 Hannah Finch                                          1057      Auburn University
+
+Outstanding Attorneys
+Points                Name                                                Team #      School
+  ∏20                 Ruby Kelly                                            1357      University of Georgia
+  ∆20                 Parker Lachowicz                                      1166      University of North Alabama
+                                                                                                                                                  Page 3 of 4
+
+∆19                Andrea Grant                                         1777      University of Alabama, Birmingham
+∏19                Nate Gromek                                          1596      Tulane University
+∏19                Jordan Katz                                          1257      Vanderbilt University
+∏19                Hannah Taylor                                        1056      Auburn University
+∏19                Amarie Moffett                                       1048      University of Mississippi
+∏18                Aiza Kidwai                                          1358      University of Georgia
+∆18                Etinosa Ogbomo                                       1357      University of Georgia
+∏18                Tommy Nichol                                         1246      Millsaps College
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                            Page 4 of 4

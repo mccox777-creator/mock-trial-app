@@ -1,0 +1,174 @@
+                The Hokie Pokie Classic
+                Hosted by Competitive Mock Trial at Virginia Tech in Blacksburg, VA
+                Nov ember 8-9, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4            Summary
+1136                                  Δ    v.  1457    Π    v.  1606    Δ    v.  1480    Π    v.  1346       5 -    2   - 1
+Richmond A                            L          L    W           W    W           W    W           T     CS     OCS      PD
+                                       -1      -1     +13       +21     +6       +11     +1       0        17     69.5    +50
+1137                                  Δ    v.  1283    Π    v.  1284    Π    v.  1373    Δ    v.  1607       3 -    3   - 2
+Richmond B                           W           L     T          W     L          L    W           T     CS     OCS      PD
+                                      +6       -4       0       +8       -7      -7      +8       0        14      63     +4
+1283                                  Π    v.  1137    Δ    v.  1479    Π    v.  1822    Δ    v.  1764       5 -    3   - 0
+UNC Charlotte A                       L          W     L          L    W           W    W           W     CS     OCS      PD
+                                       -6      +4       -2      -5     +32       +44     +8       +14      13      64     +89
+1284                                  Π    v.  1346    Δ    v.  1137    Π    v.  1606    Δ    v.  1297       2 -    5   - 1
+UNC Charlotte B                       L          L     T          L    W           W     L          L     CS     OCS      PD
+                                       -5      -1       0       -8      +4       +23      -4      -7      14.5     60     +2
+1285                                  Δ    v.  1822    Π    v.  1607    Π    v.  1764    Δ    v.  1606       1 -    7   - 0
+UNC Charlotte C                      W           L     L          L     L          L     L          L     CS     OCS      PD
+                                      +5       -2     -18       -9     -23       -13      -9      -1       8.5    61.5    -70
+1295                                  Δ    v.  1764    Π    v.  1457    Π    v.  1607    Δ    v.  1479       5 -    3   - 0
+Regent                               W           W     L          L    W           W    W           L     CS     OCS      PD
+                                      +9       +14      -4      -10     +7       +3     +25       -4       17     69.5    +40
+1297                                  Δ    v.  1480    Π    v.  1764    Δ    v.  1346    Π    v.  1284       4 -    4   - 0
+Roanoke A                            W           L    W           L     L          L    W           W     CS     OCS      PD
+                                      +8       -7      +7       -10    -15       -16     +4       +7       14      63     -22
+1346                                  Δ    v.  1284    Π    v.  1373    Π    v.  1297    Δ    v.  1136       4 -    3   - 1
+Xavier                               W           W     L          L    W           W     L          T     CS     OCS      PD
+                                      +5       +1       -7      -15    +15       +16      -1      0        16      66     +14
+1373                                  Π    v.  1634    Δ    v.  1346    Δ    v.  1137    Π    v.  1457       4 -    4   - 0
+Howard A                              L          L    W           W    W           W     L          L     CS     OCS      PD
+                                       -5      -7      +7       +15     +7       +7     -21       -19     20.5    68.5    -16
+1457                                  Π    v.  1136    Δ    v.  1295    Π    v.  1634    Δ    v.  1373       6 -    1   - 1
+UNC Chapel Hill A                    W           W    W           W     L          T    W           W     CS     OCS      PD
+                                      +1       +1      +4       +10      -7      0      +21       +19      20      73     +49
+1458                                  Δ    v.  1606    Π    v.  1480    Π    v.  1479    Δ    v.  1634       7 -    1   - 0
+UNC Chapel Hill B                    W           W    W           L    W           W    W           W     CS     OCS      PD
+                                     +23       +24     +3       -3      +6       +1      +7       +12     16.5    71.5    +73
+1479                                  Δ    v.  1607    Π    v.  1283    Δ    v.  1458    Π    v.  1295       5 -    3   - 0
+Virginia Tech A                      W           W    W           W     L          L     L          W     CS     OCS      PD
+                                      +5       +7      +2       +5       -6      -1     -25       +4      19.5    61.5    -9
+1480                                  Π    v.  1297    Δ    v.  1458    Π    v.  1136    Δ    v.  1822       4 -    4   - 0
+Virginia Tech B                       L          W     L          W     L          L    W           W     CS     OCS      PD
+                                       -8      +7       -3      +3       -6      -11    +18       +7      17.5     63     +7
+1606                                  Π    v.  1458    Δ    v.  1136    Δ    v.  1284    Π    v.  1285       2 -    6   - 0
+Radford A                             L          L     L          L     L          L    W           W     CS     OCS      PD
+                                     -23       -24    -13       -21      -4      -23     +9       +1       16     56.5    -98
+1607                                  Π    v.  1479    Δ    v.  1285    Δ    v.  1295    Π    v.  1137       2 -    5   - 1
+Radford B                             L          L    W           W     L          L     L          T     CS     OCS      PD
+                                       -5      -7     +18       +9       -7      -3       -8      0        15      59     -3
+
+The Hokie Pokie Classic Tab Summary
+  Team                                 Round 1         Round 2        Round 3          Round 4           Summary
+  1634                               Δ    v.  1373   Π    v.  1822   Δ    v.  1457  Π    v.  1458      5  -   2   - 1
+  Georgia State                      W         W     W         W    W          T     L         L     CS     OCS     PD
+                                      +5      +7    +44       +28    +7       0      -7      -12    18.5    72.5    +72
+  1764                               Π    v.  1295   Δ    v.  1297   Δ    v.  1285  Π    v.  1283      3  -   5   - 0
+  Howard D                           L          L    L         W    W          W     L         L     CS     OCS     PD
+                                      -9      -14     -7      +10   +23       +13    -8      -14      15    52.5    -6
+  1822                               Π    v.  1285   Δ    v.  1634   Δ    v.  1283  Π    v.  1480      1  -   7   - 0
+  Roanoke B                          L         W     L         L     L         L     L         L     CS     OCS     PD
+                                      -5      +2     -44      -28   -32       -44   -18      -7     15.5    57.5    -176
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                  Page 2 of 3
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+AMTA Representatives
+          Samyuktha Venkatraman
+          Natalie M urray
+                                                       Outstanding Trial Teams
+Team        School                                                     Record
+1458        UNC Chapel Hill B                                          7 Wins (CS: 16.5, OCS: 71.5, PD: 73)                    0
+1457        UNC Chapel Hill A                                          6.5 Wins (CS: 20, OCS: 73, PD: 49)                      0
+1634        Georgia State                                              5.5 Wins (CS: 18.5, OCS: 72.5, PD: 72)                  0
+1136        Richmond A                                                 5.5 Wins (CS: 17, OCS: 69.5, PD: 50)                    0
+
+Honorable Mention
+1479        Virginia Tech A                                            5 Wins (CS: 19.5, OCS: 61.5, PD: -9)
+1295        Regent                                                     5 Wins (CS: 17, OCS: 69.5, PD: 40)
+1283        UNC Charlotte A                                            5 Wins (CS: 13, OCS: 64, PD: 89)
+
+
+
+
+Outstanding Witnesses
+Points                Name                                               Team #      School
+  ∆20                 Zoya Bandukwala                                     1634       Georgia State
+  ∆20                 Zuri Smith                                          1764       Howard D
+  ∆20                 Luca Filigenzi                                      1346       Xavier
+  ∆19                 Ethan Harris                                        1284       UNC Charlotte B
+  ∆18                 Mariam Kolley                                       1373       Howard A
+  ∏18                 Grace Fox                                           1346       Xavier
+  ∆18                 Nora Cahill                                         1137       Richmond B
+  ∆17                 Robert Fan                                          1457       UNC Chapel Hill A
+  ∏16                 Nathaniel Olson                                     1295       Regent
+  ∏16                 Cole Snyder                                         1284       UNC Charlotte B
+  ∆16                 Ben Hastie                                          1634       Georgia State
+  ∆16                 Jordan Taglialatela                                 1634       Georgia State
+
+Outstanding Attorneys
+Points                Name                                               Team #      School
+  ∆20                 Alexis Weeks                                        1634       Georgia State
+  ∆20                 Coral Newsome                                       1373       Howard A
+  ∏20                 Ethan Harris                                        1284       UNC Charlotte B
+  ∆20                 Aryan Chugh                                         1457       UNC Chapel Hill A
+  ∏18                 Karen Czapkowski                                    1283       UNC Charlotte A
+  ∏18                 Mina Ghani                                          1136       Richmond A
+  ∆18                 Olivia Piacenti                                     1480       Virginia Tech B
+  ∏18                 Patrick Brennan                                     1822       Roanoke B
+  ∆18                 Alora Soltren                                       1458       UNC Chapel Hill B
+  ∆18                 Ashini Pachauri                                     1458       UNC Chapel Hill B
+  ∆18                 Ke'alohi Diehl                                      1607       Radford B
+
+
+                                                                                                                                                Page 3 of 3

@@ -1,0 +1,239 @@
+                AMTA Regional Tournament
+                Hosted by University at Buffalo in Buffalo, NY
+                February 17-18, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1028                                  Δ     v.  1336   Π     v.  1710    Δ    v.  1632    Π    v.   1083      1  -   7    - 0
+SUNY Fredonia                         L          W      L          L     L          L     L           L     CS     OCS      PD
+                                      -18       +5     -10       -10    -21       -12      -8       -4     20.5    45.5     -78
+1054                                  Δ     v.  1153   Π     v.  1738    Π    v.  1395    Δ    v.   1631      4  -   3    - 1
+St. Bonaventure University            L           L    W           L    W           W     W           T     CS     OCS      PD
+                                      -17       -4      +4       -1      +9       +3      +9        0      17.5    69.5     +3
+1083                                  Π     v.  1399    Δ    v.  1631    Π    v.  1738    Δ    v.   1028      4  -   4    - 0
+Niagara University                    W          W      L          L     L          L     W          W      CS     OCS      PD
+                                     +17        +4      -2       -1     -32       -4      +8        +4     15.5     72      -6
+1152                                  Δ     v.  1738   Π     v.  1239    Δ    v.  1710    Π    v.   1336      4  -   3    - 1
+Binghamton University                 L          W     W           W     L          W     L           T     CS     OCS      PD
+                                       -5       +5     +12       +2     -10       +5       -5       0      19.5    58.5     +4
+1153                                  Π     v.  1054    Δ    v.  1164    Π    v.  1335    Δ    v.   1738      4  -   4    - 0
+Binghamton University                 W          W      L          L    W           L     L          W      CS     OCS      PD
+                                     +17        +4     -12       -3      +5       -1       -8       +2     19.5    68.5     +4
+1164                                  Δ     v.  1238   Π     v.  1153    Π    v.  1631    Δ    v.   1572      6  -   2    - 0
+University of Toronto                 W          W     W           W     L          L     W          W      CS     OCS      PD
+                                       +4       +3     +12       +3       -3      -2     +32        +21    17.5    72.5     +70
+1165                                  Π     v.  1709    Δ    v.  1340    Π    v.  1737    Δ    v.   1686      6  -   1    - 1
+University of Toronto                 W          W     W           W     L          T     W          W      CS     OCS      PD
+                                       +2       +1     +14       +14    -14       0      +34        +8       16    63.5     +59
+1238                                  Π     v.  1164    Δ    v.  1399    Π    v.  1572    Δ    v.   1335      5  -   3    - 0
+Cornell University                    L           L    W           W    W           W     L          W      CS     OCS      PD
+                                       -4       -3     +30       +11     +8       +7       -1       +10      15    69.5     +58
+1239                                  Π     v.  1632    Δ    v.  1152    Π    v.  1709    Δ    v.   1737      3  -   5    - 0
+Cornell University                    W          W      L          L    W           L     L           L     CS     OCS      PD
+                                     +14        +7     -12       -2      +1       -5      -17       -2       21    58.5     -16
+1335                                  Π     v.  1631    Δ    v.  1985    Δ    v.  1153    Π    v.   1238      4  -   4    - 0
+Syracuse University                   L           L    W           W     L          W     W           L     CS     OCS      PD
+                                       -5       -3     +57       +56      -5      +1      +1        -10    16.5    63.5     +92
+1336                                  Π     v.  1028    Δ    v.  1395    Π    v.  1686    Δ    v.   1152      5  -   2    - 1
+Syracuse University                   W           L     L          W    W           W     W           T     CS     OCS      PD
+                                     +18        -5      -6       +6     +11       +7      +5        0       9.5    72.5     +36
+1340                                  Δ     v.  1710   Π     v.  1165    Π    v.  1630    Δ    v.   1395      2  -   5    - 1
+Rochester Institute of Technology     L           L     L          L    W           T     L          W      CS     OCS      PD
+                                       -8       -4     -14       -14     +6       0        -7       +1       16    57.5     -40
+1395                                  Δ     v.  1686   Π     v.  1336    Δ    v.  1054    Π    v.   1340      2  -   6    - 0
+University of Rochester               L           L    W           L     L          L     W           L     CS     OCS      PD
+                                       -6       -6      +6       -6       -9      -3      +7        -1     14.5     61      -18
+1399                                  Δ     v.  1083   Π     v.  1238    Δ    v.  1985    Π    v.   1710      3  -   5    - 0
+Canisius University                   L           L     L          L    W           W     W           L     CS     OCS      PD
+                                      -17       -4     -30       -11    +20       +2      +7        -22      16     52      -55
+1572                                  Π     v.  1985    Δ    v.  1737    Δ    v.  1238    Π    v.   1164      2  -   6    - 0
+St. John Fisher University            W          W      L          L     L          L     L           L     CS     OCS      PD
+                                     +40        +24     -5       -3       -8      -7      -32       -21    19.5     56      -12
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1         Round 2         Round 3          Round 4            Summary
+  1630                                 Π    v.  1737   Δ    v.  1632    Δ    v.  1340   Π    v.  1985       1 -   6    - 1
+  SUNY Geneseo                         L          L    L          L     L          T    W          L     CS     OCS      PD
+                                      -28       -20    -38      -23      -6      0      +3       -1       16      49     -113
+  1631                                 Δ    v.  1335   Π    v.  1083    Δ    v.  1164   Π    v.  1054       6 -   1    - 1
+  SUNY, University at Buffalo         W          W     W          W    W          W     L          T     CS     OCS      PD
+                                       +5       +3      +2      +1      +3       +2      -9      0      18.5      67     +7
+  1632                                 Δ    v.  1239   Π    v.  1630    Π    v.  1028   Δ    v.  1709       5 -   3    - 0
+  SUNY, University at Buffalo          L          L    W          W    W          W     L          W     CS     OCS      PD
+                                      -14       -7    +38       +23    +21       +12    -11      +5       9.5     74     +67
+  1686                                 Π    v.  1395   Δ    v.  1709    Δ    v.  1336   Π    v.  1165       2 -   6    - 0
+  Ithaca College                      W          W     L          L     L          L    L          L     CS     OCS      PD
+                                       +6       +6     -20      -17    -11       -7     -34      -8       18     56.5    -85
+  1709                                 Δ    v.  1165   Π    v.  1686    Δ    v.  1239   Π    v.  1632       4 -   4    - 0
+  Wesleyan University                  L          L    W          W     L         W     W          L     CS     OCS      PD
+                                        -2      -1    +20       +17      -1      +5    +11       -5     16.5     64.5    +44
+  1710                                 Π    v.  1340   Δ    v.  1028    Π    v.  1152   Δ    v.  1399       6 -   2    - 0
+  Wesleyan University                 W          W     W          W    W           L    L          W     CS     OCS      PD
+                                       +8       +4    +10       +10    +10       -5      -7      +22      11      72     +52
+  1737                                 Δ    v.  1630   Π    v.  1572    Δ    v.  1165   Π    v.  1239       7 -   0    - 1
+  New York University                 W          W     W          W    W           T    W          W     CS     OCS      PD
+                                      +28       +20     +5      +3     +14       0     +17       +2       13     72.5    +89
+  1738                                 Π    v.  1152   Δ    v.  1054    Δ    v.  1083   Π    v.  1153       5 -   3    - 0
+  New York University                 W           L    L          W    W          W     W          L     CS     OCS      PD
+                                       +5       -5      -4      +1     +32       +4     +8       -2       17      72     +39
+  1985                                 Δ    v.  1572   Π    v.  1335    Π    v.  1399   Δ    v.  1630       1 -   7    - 0
+  Bye Team                             L          L    L          L     L          L    L          W     CS     OCS      PD
+                                      -40       -24    -57      -56    -20       -2      -3      +1     10.5      68     -201
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Josh Leckrone
+          Bradley  Ouambo
+
+                                                         Outstanding Trial Teams
+                                Earning bids to Opening Round Championship Series Tournament
+                                                    March 16-17, 2024, Cincinnati, Ohio
+
+Team         School                                                      Record
+1737         New York  Univ ersity                                       7.5 Wins (CS: 13, OCS: 72.5, PD: 89)        0
+1631         SUNY, University at Buffalo                                 6.5 Wins (CS: 18.5, OCS: 67, PD: 7)         0
+1165         University of Toronto                                       6.5 Wins (CS: 16, OCS: 63.5, PD: 59)        0
+1164         University of Toronto                                       6 Wins (CS: 17.5, OCS: 72.5, PD: 70)        0
+1710         Wesleyan University                                         6 Wins (CS: 11, OCS: 72, PD: 52)            0
+1336         Syracuse University                                         5.5 Wins (CS: 9.5, OCS: 72.5, PD: 36)       0
+
+Honorable Mention
+1738         New York  Univ ersity                                       5 Wins (CS: 17, OCS: 72, PD: 39)
+1238         Cornell University                                          5 Wins (CS: 15, OCS: 69.5, PD: 58)
+1632         SUNY, University at Buffalo                                 5 Wins (CS: 9.5, OCS: 74, PD: 67)
+1152         Binghamton Univ ersity                                      4.5 Wins (CS: 19.5, OCS: 58.5, PD: 4)
+1054         St. Bonaventure University                                  4.5 Wins (CS: 17.5, OCS: 69.5, PD: 3)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   30     1164           University of Toronto
+   29     1630           SUNY Geneseo                                    Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∏20                 James Wiesmore                                         1632      SUNY, University at Buffalo
+  ∏19                 Ziyad Rahman                                           1709      Wesleyan University
+  ∆19                 Joshua Weisman                                         1153      Binghamton Univ ersity
+  ∏18                 Simon Brzezinski                                       1153      Binghamton Univ ersity
+  ∏17                 Bella Fortenberry                                      1738      New York  Univ ersity
+  ∆17                 Brendan Malloy                                         1340      Rochester Institute of Technology
+  ∏16                 Carly Struthers                                        1164      University of Toronto
+  ∆16                 Olivia Khoury                                          1335      Syracuse University
+  ∆16                 Aarav Bhasin                                           1737      New York  Univ ersity
+  ∆16                 Bella LaFreniere                                       1631      SUNY, University at Buffalo
+  ∏16                 Brett Chapman                                          1686      Ithaca College
+  ∆16                 Ainsley Heaton                                         1165      University of Toronto
+
+
+                                                                                                                                                    Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                                Team #      School
+  ∆20                 Paisley Messer                                        1631      SUNY, University at Buffalo
+  ∆20                 Kara London Catellier                                 1165      University of Toronto
+  ∏19                 Tyler Michaels                                        1632      SUNY, University at Buffalo
+  ∏19                 Jessica Chernov                                       1153      Binghamton Univ ersity
+  ∆19                 Ayslin Exum                                           1737      New York  Univ ersity
+  ∏19                 Alicia Paglia                                         1709      Wesleyan University
+  ∏18                 Robert Winslow                                        1238      Cornell University
+  ∏18                 Michael Greifenstein                                  1336      Syracuse University
+  ∆18                 Bella Fortenberry                                     1738      New York  Univ ersity
+  ∆18                 Sahil Venkatesan                                      1238      Cornell University
+  ∏18                 India Aaron                                           1737      New York  Univ ersity
+  ∆18                 Maya Henderson                                        1054      St. Bonaventure University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

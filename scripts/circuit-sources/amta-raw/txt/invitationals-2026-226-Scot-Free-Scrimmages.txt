@@ -1,0 +1,118 @@
+Hosted by Macalester College in St. Paul, MN
+October 4-5, 2025
+Official Tabulation Summary
+
+
+                        Δ     v.   1130    Π      v.  1589     Π     v.   1619    Δ     v.   1396
+                        L            L     W            L      W           W      W            W       CS       OCS         PD
+                         -8        -19     +10        -5      +10         +8       +2        +9       12.00       77.50     +7
+                        Δ     v.   1619    Π      v.  1131     Π     v.   1589    Δ     v.   1130
+                        W            L      L           L      W           W      L            W       CS       OCS         PD
+                         +2        -7        -9       -2      +19         +8      -12        +5       13.00       76.50     +4
+                        Π     v.   1334    Δ      v.  1618     Δ     v.   1333    Π     v.   1370
+                        L            L      L           W      L            T     W            L       CS       OCS         PD
+                         -7        -6        -3       +4        -3        0       +12        -14      13.50       64.00     -17
+                        Π     v.   1006    Δ      v.  1370     Δ     v.   1368    Π     v.   1007
+                        W            W      L           W      L           W      W            L       CS       OCS         PD
+                         +8        +19       -3       +5        -1        +4      +12        -5       20.00       51.50     +39
+                        Π     v.   1368    Δ      v.  1007     Δ     v.   1370    Π     v.   1334
+                        W            L     W            W      L            L     L            W       CS       OCS         PD
+                         +7        -16      +9        +2       -12        -2        -4       +11      19.00       56.00     -5
+                        Π     v.   1618    Δ      v.  1334     Π     v.   1369    Δ     v.   1589
+                        W            W     W            W      W            L     W            W       CS       OCS         PD
+                       +11         +6       +1        +6       +7         -4      +35        +13      14.00       72.50     +75
+                        Π     v.   1396    Δ      v.  1333     Π     v.   1618    Δ     v.   1369
+                        L            L     W            W      W           W      L            L       CS       OCS         PD
+                         -3        -9       +5        +11      +7         +7      -29        -10      13.50       70.50     -21
+                        Δ     v.   1369    Π      v.  1153     Π     v.   1008    Δ     v.   1619
+                        L            L      L           L      W            T     L            L       CS       OCS         PD
+                         -1        -7        -5       -11      +3         0         -7       -8       16.50       58.00     -36
+                        Δ     v.   1008    Π      v.  1132     Π     v.   1396    Δ     v.   1131
+                        W            W      L           L      T            T     W            L       CS       OCS         PD
+                         +7        +6        -1       -6         0        0        +4        -11      16.50       66.50     -1
+                        Δ     v.   1131    Π      v.  1619     Π     v.   1130    Δ     v.   1618
+                        L            W     W            W      W            L     L            W       CS       OCS         PD
+                         -7        +16      +4        +9       +1         -4      -14        +14      14.00       73.00     +19
+                        Π     v.   1333    Δ      v.  1396     Δ     v.   1132    Π     v.   1153
+                        W            W     W            W      L           W      W            W       CS       OCS         PD
+                         +1        +7       +5        +7        -7        +4      +29        +10      15.50       64.00     +56
+                        Δ     v.   1589    Π      v.  1130     Π     v.   1131    Δ     v.   1008
+                        W            W     W            L      W           W      L            W       CS       OCS         PD
+                         +5        +14      +3        -5      +12         +2      -12        +14      12.50       74.50     +33
+                        Δ     v.   1153    Π      v.  1369     Δ     v.   1334    Π     v.   1006
+                        W            W      L           L      T            T     L            L       CS       OCS         PD
+                         +3        +9        -5       -7         0        0         -2       -9       20.00       57.50     -11
+                        Π     v.   1370    Δ      v.  1006     Δ     v.   1007    Π     v.   1132
+                        L            L      L           W      L            L     L            L       CS       OCS         PD
+                         -5        -14      -10       +5       -19        -8      -35        -13      22.00       51.50     -99
+                        Δ     v.   1132    Π      v.  1008     Δ     v.   1153    Π     v.   1368
+                        L            L     W            L      L            L     W            L       CS       OCS         PD
+                        -11        -6       +3        -4        -7        -7      +14        -14      18.50       55.00     -32
+                        Π     v.   1007    Δ      v.  1368     Δ     v.   1006    Π     v.   1333
+                        L            W      L           L      L            L     W            W       CS       OCS         PD
+                         -2        +7        -4       -9       -10        -8       +7        +8       15.50       55.50     -11
+
+
+
+
+                                                                                                                     P      1   f
+
+Team      School                                                       Record
+1369      Minnesota B                                                  7 Wins (CS: 15.5, OCS: 64, PD: 56)                    0
+1132      Macalester C                                                 7 Wins (CS: 14, OCS: 72.5, PD: 75)                    0
+1370      Minnesota C                                                  6 Wins (CS: 12.5, OCS: 74.5, PD: 33)                  0
+
+Outstanding Witnesses
+Points               Name                                                Team #      School
+ ∏20                 Ella Hankins                                          1153      UW Eau Claire
+ ∏19                 Maren Fricke                                          1132      Macalester C
+ ∏19                 Celina Schertz                                        1006      Cornell A
+ ∏18                 Claire Kachelmyer                                     1619      St. Olaf B
+  ∆17                Jo-z Wu                                               1132      Macalester C
+ ∏17                 Ava Annunziato                                        1131      Macalester B
+  ∆17                Kaden Legore                                          1008      Cornell C
+ ∏17                 Levi Thompson                                         1007      Cornell B
+ ∏16                 Elias Hanson                                          1619      St. Olaf B
+ ∏16                 Hayden Dylla                                          1368      Minnesota A
+  ∆16                Reagan Keppelman                                      1368      Minnesota A
+  ∆16                Audrey Goode                                          1334      Carleton B
+
+Outstanding Attorneys
+Points               Name                                                Team #      School
+  ∆20                Virginia Oliver                                       1396      Grinnell
+ ∏20                 Bill Phan                                             1369      Minnesota B
+ ∏20                 Maita Mungah                                          1131      Macalester B
+ ∏19                 Logan Juran                                           1368      Minnesota A
+ ∏18                 Sabri Abdusalam                                       1130      Macalester A
+  ∆18                Josie Mitchell                                        1130      Macalester A
+ ∏18                 Kaden Legore                                          1008      Cornell C
+ ∏18                 Luis Bonilla                                          1006      Cornell A
+ ∏17                 Maya Azevedo                                          1619      St. Olaf B
+ ∏17                 Jo-z Wu                                               1132      Macalester C
+  ∆17                Paramitha Pratha                                      1131      Macalester B
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                              P      2   f

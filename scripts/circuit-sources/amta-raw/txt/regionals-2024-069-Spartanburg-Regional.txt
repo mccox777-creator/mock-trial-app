@@ -1,0 +1,242 @@
+                AMTA Regional Tournament
+                Hosted by Wofford College in Spartanburg, SC
+                February 24-25, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+1115                                  Δ    v.  1137    Π    v.   1624   Δ    v.   1138   Π    v.   1714      5  -   2    - 1
+University of Georgia                 L          T     W          W     L          W     W          W      CS     OCS      PD
+                                       -1      0      +14        +10     -7       +8     +3        +15      14    62.5     +42
+1116                                  Π    v.  1138    Δ    v.   1194   Δ    v.   1707   Π    v.   1160      2  -   4    - 2
+University of Georgia                 T          T     L          L     L          W     W           L     CS     OCS      PD
+                                        0      0        -1       -3      -5       +10    +1        -4       21     58      -2
+1137                                  Π    v.  1115    Δ    v.   1734   Δ    v.   1160   Π    v.   1194      3  -   4    - 1
+University of Alabama                 W          T     L          W     L          L     L          W      CS     OCS      PD
+                                      +1       0        -2       +7      -4       -15     -6       +2     21.5    58.5     -17
+1138                                  Δ    v.  1116    Π    v.   1177   Π    v.   1115   Δ    v.   1384      4  -   1    - 3
+University of Alabama                 T          T     W          T     W          L     W          W      CS     OCS      PD
+                                        0      0       +1        0      +7        -8    +12        +3       14     69      +15
+1160                                  Δ    v.  1176    Π    v.   1413   Π    v.   1137   Δ    v.   1116      6  -   2    - 0
+Georgia Tech                          L          W     W          W     W          W     L          W      CS     OCS      PD
+                                       -7      +1     +25        +20    +4        +15     -1       +4     13.5    77.5     +61
+1161                                  Π    v.  1195    Δ    v.   1204   Δ    v.   1194   Π    v.   1652      6  -   2    - 0
+Georgia Tech                          W          W     W          W     L          W     W           L     CS     OCS      PD
+                                     +18       +1      +2        +2      -2       +10   +14        -8       18     69      +37
+1176                                  Π    v.  1160    Δ    v.   1707   Δ    v.   1734   Π    v.   1739      7  -   1    - 0
+University of South Carolina          W          L     W          W     W          W     W          W      CS     OCS      PD
+                                      +7       -1     +12        +27    +2        +1    +20        +14    15.5     60      +82
+1177                                  Π    v.  1225    Δ    v.   1138   Δ    v.   1740   Π    v.   1204      2  -   5    - 1
+University of South Carolina          L          L     L          T     W          W     L           L     CS     OCS      PD
+                                      -10      -9       -1       0     +31        +34     -2       -3       20    48.5     +40
+1194                                  Δ    v.  1652    Π    v.   1116   Π    v.   1161   Δ    v.   1137      6  -   2    - 0
+Duke University                       W          W     W          W     W          L     W           L     CS     OCS      PD
+                                      +8       +12     +1        +3     +2        -10    +6        -2     15.5    82.5     +20
+1195                                  Δ    v.  1161    Π    v.   1739   Δ    v.   1204   Π    v.   1734      3  -   5    - 0
+Duke University                       L          L     W          W     L          L     W           L     CS     OCS      PD
+                                      -18      -1      +9        +17     -5       -3    +12        -4       18     63      +7
+1204                                  Δ    v.  1739    Π    v.   1161   Π    v.   1195   Δ    v.   1177      6  -   2    - 0
+East Tennessee State University       W          W     L          L     W          W     W          W      CS     OCS      PD
+                                     +27       +17      -2       -2     +5        +3     +2        +3     13.5     72      +53
+1225                                  Δ    v.  1177    Π    v.   1652   Π    v.   1653   Δ    v.   1413      8  -   0    - 0
+Kennesaw State University             W          W     W          W     W          W     W          W      CS     OCS      PD
+                                     +10       +9      +3        +2     +2        +2     +5        +4     10.5     79      +37
+1384                                  Δ    v.  1653    Π    v.   1740   Δ    v.   1714   Π    v.   1138      2  -   4    - 2
+Western Carolina University           L          T     W          T     L          W     L           L     CS     OCS      PD
+                                       -9      0       +2        0       -6       +2     -12       -3       14     56      -26
+1413                                  Π    v.  1707    Δ    v.   1160   Δ    v.   1739   Π    v.   1225      0  -   8    - 0
+Berry College                         L          L     L          L     L          L     L           L     CS     OCS      PD
+                                      -17      -7      -25       -20     -1       -2      -5       -4     19.5     55      -81
+1624                                  Π    v.  1734    Δ    v.   1115   Δ    v.   1652   Π    v.   1740      2  -   6    - 0
+College of Charleston                 L          L     L          L     L          L     W          W      CS     OCS      PD
+                                      -15      -23     -14       -10    -50       -46    +8        +6       13     62      -144
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1652                                 Π     v.  1194   Δ    v.   1225   Π    v.  1624    Δ    v.  1161       3 -   5    - 0
+  Florida State University              L          L    L          L     W          W     L          W     CS     OCS      PD
+                                        -8       -12     -3       -2    +50       +46    -14       +8       22      57     +65
+  1653                                 Π     v.  1384   Δ    v.   1714   Δ    v.  1225    Π    v.  1707       4 -   2    - 2
+  Florida State University             W           T    W          W     L          L    W           T     CS     OCS      PD
+                                        +9       0     +19        +28     -2      -2      +1       0      17.5     53.5    +53
+  1707                                  Δ    v.  1413   Π    v.   1176   Π    v.  1116    Δ    v.  1653       3 -   4    - 1
+  East Tennessee State University      W          W     L          L     W          L     L          T     CS     OCS      PD
+                                       +17       +7     -12       -27    +5       -10      -1      0        15     73.5    -21
+  1714                                  Δ    v.  1740   Π    v.   1653   Π    v.  1384    Δ    v.  1115       3 -   5    - 0
+  Kennesaw State University            W          W     L          L     W          L     L          L     CS     OCS      PD
+                                       +14       +26    -19       -28    +6       -2       -3      -15      14      56     -21
+  1734                                  Δ    v.  1624   Π    v.   1137   Π    v.  1176    Δ    v.  1195       4 -   4    - 0
+  Georgia College & State              W          W     W          L     L          L     L          W     CS     OCS      PD
+  University                           +15       +23     +2       -7      -2      -1     -12       +4     15.5      68     +22
+  1739                                 Π     v.  1204   Δ    v.   1195   Π    v.  1413    Δ    v.  1176       2 -   6    - 0
+  New College of Florida                L          L    L          L     W          W     L          L     CS     OCS      PD
+                                       -27       -17     -9       -17    +1       +2     -20       -14      16     66.5    -101
+  1740                                 Π     v.  1714   Δ    v.   1384   Π    v.  1177    Δ    v.  1624       0 -   7    - 1
+  New College of Florida                L          L    L          T     L          L     L          L     CS     OCS      PD
+                                       -14       -26     -2       0      -31      -34      -8      -6     10.5      61     -121
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 3.5 Wins
+AMTA Representatives
+          Graham Henry
+          James Cowen
+
+                                                       Outstanding Trial Teams
+                                     Earning bids to the Opening Round Championship Series
+                                                    March 15-17, 2024, Greenville, SC
+
+Team        School                                                     Record
+1225        Kennesaw State University                                  8 Wins (CS: 10.5, OCS: 79, PD: 37)        0
+1176        University of South Carolina                               7 Wins (CS: 15.5, OCS: 60, PD: 82)        0
+1161        Georgia Tech                                               6 Wins (CS: 18, OCS: 69, PD: 37)          0
+1194        Duke University                                            6 Wins (CS: 15.5, OCS: 82.5, PD: 20)      0
+1160        Georgia Tech                                               6 Wins (CS: 13.5, OCS: 77.5, PD: 61)      0
+1204        East Tennessee State University                            6 Wins (CS: 13.5, OCS: 72, PD: 53)        0
+
+Honorable Mention
+1138        University of Alabama                                      5.5 Wins (CS: 14, OCS: 69, PD: 15)
+1115        University of Georgia                                      5.5 Wins (CS: 14, OCS: 62.5, PD: 42)
+1653        Florida State University                                   5 Wins (CS: 17.5, OCS: 53.5, PD: 53)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1624          College of Charleston
+
+
+
+Outstanding Witnesses
+Points                Name                                               Team #      School
+  ∆19                 Shelby Koerten                                      1204       East Tennessee State University
+  ∏18                 Pranay Nair                                         1225       Kennesaw State University
+  ∆18                 Brandon Badinski                                    1176       University of South Carolina
+  ∏18                 Alexander Montgomery                                1707       East Tennessee State University
+  ∏18                 Lyla Zedell                                         1160       Georgia Tech
+  ∆17                 Nicole Gleicher                                     1177       University of South Carolina
+  ∏17                 Lawrence Wu                                         1194       Duke University
+  ∆16                 Zierin Thomas                                       1176       University of South Carolina
+  ∆16                 Rory Manley                                         1225       Kennesaw State University
+
+
+
+
+
+
+
+                                                                                                                                                Page 3 of 4
+
+Outstanding Attorneys
+Points               Name                                               Team #      School
+  ∆20                Lyla Zedell                                         1160       Georgia Tech
+  ∆19                Sanjeev Viswan                                      1161       Georgia Tech
+  ∆19                Pranay Nair                                         1225       Kennesaw State University
+ ∏19                 Margaret Ann Vinson                                 1137       University of Alabama
+ ∏18                 Stelios Spirou                                      1734       Georgia College & State University
+ ∏18                 Maya Iyer                                           1160       Georgia Tech
+  ∆18                Makenna Metayer                                     1652       Florida State University
+ ∏17                 Logan Wyatt                                         1225       Kennesaw State University
+ ∏17                 Yinia  Hernandez-Tavarez                            1413       Berry  College
+ ∏17                 Lydia Ebbs                                          1115       University of Georgia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                              Page 4 of 4

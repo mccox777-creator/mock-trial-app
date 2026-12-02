@@ -1,0 +1,175 @@
+                Great Lakes Gauntlet
+                Hosted by Michigan State University in Kalamazoo, MI
+                January 17-18, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1001                                  Δ     v.  1445   Π     v.  1040    Δ    v.  1188    Π    v.   1120      1  -   6    - 1
+Wheaton College                       L           L    W           L     T          L     L           L    CS      OCS      PD
+                                      -15       -24     +3       -9       0       -1       -6       -7     17.5     56      -59
+1040                                  Π     v.  1240    Δ    v.  1001    Π    v.  1237    Δ    v.   1221      5  -   3    - 0
+Northwestern University               L           L     L          W    W           W     W          W     CS      OCS      PD
+                                       -6       -3      -3       +9      +6       +5     +12        +7     11.5     69      +27
+1117                                  Π     v.  1189    Δ    v.  1237    Δ    v.  1700    Π    v.   1257      6  -   1    - 1
+Loyola University                     W           T    W           W     L          W     W          W     CS      OCS      PD
+                                     +25        0      +17       +10      -4      +7      +3        +5       13    84.5     +63
+1120                                  Π     v.  1220    Δ    v.  1985    Π    v.  1189    Δ    v.   1001      3  -   5    - 0
+Loyola University                     L           L     L          L    W           L     W          W     CS      OCS      PD
+                                      -19       -37     -2       -4      +5       -2      +6        +7     13.5     66      -46
+1188                                  Π     v.  1514    Δ    v.  1700    Π    v.  1001    Δ    v.   1985      4  -   3    - 1
+University of Dayton                  L          W      L          L     T          W     W          W     CS      OCS      PD
+                                       -3       +3      -7       -19      0       +1      +1        +2       12     70      -22
+1189                                  Δ     v.  1117   Π     v.  1472    Δ    v.  1120    Π    v.   1742      1  -   6    - 1
+University of Dayton                  L           T     L          L     L          W     L           L    CS      OCS      PD
+                                      -25       0      -16       -12      -5      +2       -5       -15    18.5     52      -76
+1220                                  Δ     v.  1120   Π     v.  1445    Δ    v.  1257    Π    v.   1700      7  -   0    - 1
+Northwood University                  W          W     W           W    W           W     T          W     CS      OCS      PD
+                                     +19        +37     +4       +1     +12       +9        0       +1     16.5     79      +83
+1221                                  Π     v.  1985    Δ    v.  1514    Δ    v.  1240    Π    v.   1040      2  -   6    - 0
+Northwood University                  W           L     L          W     L          L     L           L    CS      OCS      PD
+                                     +17        -7      -3       +3     -11       -1      -12       -7       16    56.5     -21
+1237                                  Δ     v.  1742   Π     v.  1117    Δ    v.  1040    Π    v.   1699      3  -   5    - 0
+Indiana University                    W          W      L          L     L          L     L          W     CS      OCS      PD
+                                       +2       +5     -17       -10      -6      -5       -7       +1     19.5     50      -37
+1240                                  Δ     v.  1040   Π     v.  1257    Π    v.  1221    Δ    v.   1445      5  -   3    - 0
+Indiana University                    W          W      L          L    W           W     L          W     CS      OCS      PD
+                                       +6       +3      -4       -15    +11       +1       -9       +4       16    69.5     -3
+1257                                  Π     v.  1699    Δ    v.  1240    Π    v.  1220    Δ    v.   1117      4  -   4    - 0
+Vanderbilt University                 W          W     W           W     L          L     L           L    CS      OCS      PD
+                                       +5       +3      +4       +15    -12       -9       -3       -5       23    59.5     -2
+1445                                  Π     v.  1001    Δ    v.  1220    Δ    v.  1472    Π    v.   1240      5  -   3    - 0
+University of Illinois                W          W      L          L    W           W     W           L    CS      OCS      PD
+                                     +15        +24     -4       -1      +5       +10     +9        -4       19     64      +54
+1472                                  Π     v.  1700    Δ    v.  1189    Π    v.  1445    Δ    v.   1514      5  -   3    - 0
+Washington Univ. in St. Louis         L          W     W           W     L          L     W          W     CS      OCS      PD
+                                       -2       +5     +16       +12      -5      -10     +4        +14      14    76.5     +34
+1514                                  Δ     v.  1188   Π     v.  1221    Δ    v.  1699    Π    v.   1472      3  -   5    - 0
+Michigan State University             W           L    W           L     L          W     L           L    CS      OCS      PD
+                                       +3       -3      +3       -3       -8      +3       -4       -14    15.5     56      -23
+1699                                  Δ     v.  1257   Π     v.  1742    Π    v.  1514    Δ    v.   1237      4  -   4    - 0
+University of Chicago                 L           L    W           W    W           L     W           L    CS      OCS      PD
+                                       -5       -3      +1       +1      +8       -3      +7        -1       14    69.5     +5
+
+Great Lakes Gauntlet Tab Summary
+  Team                                  Round 1         Round 2         Round 3         Round 4            Summary
+  1700                                Δ    v.  1472   Π    v.  1188   Π    v.  1117   Δ    v.  1220      4  -   3   - 1
+  University of Chicago               W          L    W         W     W          L    T          L     CS     OCS     PD
+                                      +2       -5     +7       +19    +4       -7       0      -1     23.5    55.5    +19
+  1742                                Π    v.  1237   Δ    v.  1699   Π    v.  1985   Δ    v.  1189      4  -   4   - 0
+  Washington Univ. in St. Louis       L          L    L          L    W          W    W          W     CS     OCS     PD
+                                       -2      -5      -1      -1    +13       +9      +5      +15    11.5    65.5    +33
+  1985                                Δ    v.  1221   Π    v.  1120   Δ    v.  1742   Π    v.  1188      3  -   5   - 0
+  Bye Buster                          L         W     W         W     L          L    L          L     CS     OCS     PD
+                                      -17      +7     +2       +4     -13      -9      -1      -2     13.5     53     -29
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                     Page 2 of 3
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+AMTA Representatives
+           Diane Michalak
+           Hannah Ragnone
+                                                         Outstanding Trial Teams
+Team          School                                                      Record
+1220          Northwood Univ ersity                                       7.5 Wins (CS: 16.5, OCS: 79, PD: 83)                      0
+1117          Loyola University                                           6.5 Wins (CS: 13, OCS: 84.5, PD: 63)                      0
+1445          University of Illinois                                      5 Wins (CS: 19, OCS: 64, PD: 54)                          0
+1240          Indiana University                                          5 Wins (CS: 16, OCS: 69.5, PD: -3)                        0
+1472          Washington Univ. in St. Louis                               5 Wins (CS: 14, OCS: 76.5, PD: 34)                        0
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    30     1700           University of Chicago
+
+
+
+Outstanding Witnesses
+Points                 Name                                                 Team #      School
+   ∆20                 Conrad Waldie                                          1220      Northwood Univ ersity
+   ∆18                 Sonny Steinhauer                                       1445      University of Illinois
+   ∆17                 Victoria Vassell                                       1001      Wheaton College
+  ∏17                  Jackson Grubbs                                         1240      Indiana University
+   ∆17                 Naina Kapur                                            1117      Loyola University
+  ∏16                  Eugenio Garza Garcia                                   1699      University of Chicago
+  ∏16                  Isabella Smith                                         1188      University of Dayton
+   ∆16                 Sara Syed                                              1237      Indiana University
+   ∆16                 Lauren Poprik                                          1472      Washington Univ. in St. Louis
+  ∏16                  Genevieve Baynes                                       1117      Loyola University
+
+Outstanding Attorneys
+Points                 Name                                                 Team #      School
+∏19/∆16                Barrett Tefft                                          1220      Northwood Univ ersity
+  ∏18                  Georgia Levine                                         1700      University of Chicago
+   ∆18                 Evan Becker                                            1742      Washington Univ. in St. Louis
+   ∆18                 Anavi Jain                                             1257      Vanderbilt University
+   ∆17                 Maze Gusa                                              1220      Northwood Univ ersity
+∏17/∆17                Chloe Hawkins                                          1040      Northwestern Univ ersity
+   ∆17                 Sarah Tirloni Barreros                                 1237      Indiana University
+  ∏17                  Sonny Steinhauer                                       1445      University of Illinois
+  ∏16                  Lauren Poprik                                          1472      Washington Univ. in St. Louis
+   ∆16                 Eunice Park                                            1445      University of Illinois
+   ∆16                 Eunice Oluwafisoye                                     1117      Loyola University
+   ∆16                 Jaelyn Graham                                          1040      Northwestern Univ ersity
+
+
+                                                                                                                                                     Page 3 of 3

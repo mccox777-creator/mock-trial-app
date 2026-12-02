@@ -73,10 +73,10 @@ const HS_NAMES = {
 /** Splits "Duke University (#1234)", "Yale University A", "Henrico High School #5", "Robins Mock Trial 2". */
 function splitTeam(raw) {
   let m = raw.match(/^(.*?)\s*\(#(\d+)\)$/);
-  if (m) return { base: m[1], number: Number(m[2]), label: null };
+  if (m) return { ...splitTeam(m[1]), number: Number(m[2]) };
   m = raw.match(/^(.*?)\s+#(\d+)$/);
   if (m) return { base: m[1], number: null, label: m[2] };
-  m = raw.match(/^(.*?)\s+([A-D]|\d)$/);
+  m = raw.match(/^(.*?)\s+([A-H]|\d)$/);
   if (m) return { base: m[1], number: null, label: m[2] };
   return { base: raw, number: null, label: null };
 }
@@ -108,6 +108,43 @@ function labelTeams(raws, toSchool) {
 
 // ---------- Events ----------
 
+const STATES = {
+  alabama: 'AL', alaska: 'AK', arizona: 'AZ', arkansas: 'AR', california: 'CA', colorado: 'CO', connecticut: 'CT', delaware: 'DE',
+  florida: 'FL', georgia: 'GA', hawaii: 'HI', idaho: 'ID', illinois: 'IL', indiana: 'IN', iowa: 'IA', kansas: 'KS', kentucky: 'KY',
+  louisiana: 'LA', maine: 'ME', maryland: 'MD', massachusetts: 'MA', michigan: 'MI', minnesota: 'MN', mississippi: 'MS',
+  missouri: 'MO', montana: 'MT', nebraska: 'NE', nevada: 'NV', 'new hampshire': 'NH', 'new jersey': 'NJ', 'new mexico': 'NM',
+  'new york': 'NY', 'north carolina': 'NC', 'north dakota': 'ND', ohio: 'OH', oklahoma: 'OK', oregon: 'OR', pennsylvania: 'PA',
+  'rhode island': 'RI', 'south carolina': 'SC', 'south dakota': 'SD', tennessee: 'TN', texas: 'TX', utah: 'UT', vermont: 'VT',
+  virginia: 'VA', washington: 'WA', 'west virginia': 'WV', wisconsin: 'WI', wyoming: 'WY', 'district of columbia': 'DC',
+  ontario: 'ON',
+};
+
+/** "City, ST" (or the state alone): what the college and high school sections group schools by. Online events get none. */
+function regionOf(raw) {
+  if (!raw) return null;
+  const r = raw.replace(/[\u0000]/g, 'ti').replace(/\s+/g, ' ').trim();
+  if (/zoom|online|virtual|remote/i.test(r)) return null;
+  if (/washington,? d\.?\s?c\b/i.test(r)) return 'Washington, DC';
+  if (/^[A-Z]{2}$/.test(r)) return r;
+  // "Chestnut Hill, MA 02467", "Boulder CO, 80309", "Waco TX, Baylor Law"
+  const codes = new Set(Object.values(STATES));
+  const m = [...r.matchAll(/([A-Z][A-Za-z. ]*?),?\s+([A-Z]{2})\b/g)].find((x) => codes.has(x[2]));
+  if (m) {
+    const city = m[1].split(',').pop().split(/ in /).pop().trim().replace(/^.*\d\s*/, '');
+    return /^university of|^$/i.test(city) ? m[2] : `${city}, ${m[2]}`;
+  }
+  // "Philadelphia, Pennsylvania", "Middletown Connecticut"
+  for (const [name, code] of Object.entries(STATES)) {
+    const n = r.match(new RegExp(`^(.*?),?\\s*\\b${name}\\b`, 'i'));
+    if (n) {
+      const city = n[1].trim().split(',').pop().trim();
+      return city && !/^university of$/i.test(city) ? `${city}, ${code}` : code;
+    }
+  }
+  return null; // a building or campus name: the school's own listing places it
+}
+
+
 const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const SPRING_MONTHS = /January|February|March|April|May|June|July/;
 
@@ -123,10 +160,12 @@ function finishOf(place) {
 function makeEvent(level, src, toSchool) {
   const { term, season } = termOf(src.year, src.dates, src.term);
   const standings = src.standings ?? [];
-  const raws = [...new Set([...standings.filter(Boolean), ...(src.participants ?? [])])];
+  const raws = [...new Set([...standings.filter(Boolean), ...(src.participants ?? [])])].filter((r) => !isJunk(r));
   const teams = labelTeams(raws, toSchool);
   const results = [];
-  standings.forEach((raw, i) => {
+  // A bye-buster team in the printed order isn't a school; the next team moves up into its place.
+  const placed = standings.filter((raw, i) => raw === null || raw === undefined || !isJunk(raw) || i < 0);
+  placed.forEach((raw, i) => {
     if (!raw) return;
     const t = teams.get(raw);
     results.push({ school: t.school, team: t.team, finish: finishOf(i + 1), place: i + 1 });
@@ -140,7 +179,7 @@ function makeEvent(level, src, toSchool) {
     term,
     name: src.name,
     host: src.host ?? null,
-    region: src.city ?? src.state ?? null,
+    region: regionOf(src.city ?? src.state ?? null),
     dates: src.dates ? src.dates.replace(/,? \d{4}$/, '') : null,
     teamCount: src.teamCount ?? (participants.length || null),
     schoolCount: new Set(raws.map((r) => teams.get(r).school)).size || null,
@@ -177,17 +216,293 @@ function uniqueIds(events) {
   return events;
 }
 
+// ---------- AMTA tab summaries (scripts/circuit-sources/amta-raw/) ----------
+// 333 tab summary PDFs from AMTA's results tables (regionals and ORCS 2024-2026, invitationals 2024-25 and 2025-26),
+// downloaded and read on Chris's Mac on 2026-12-02. Hosts spell schools many ways ("Loyola University-Chicago",
+// "Loyola-Chicago A"), so names are matched by a normalized key, with an alias list for names that would otherwise collide
+// (Miami University vs University of Miami, Washington University vs University of Washington) or that use initials.
+
+const ALIASES = [
+  [/^(miami|miami university|miami oh|miami university oh)$/, 'Miami (OH)'],
+  [/^(university of miami|miami fl)$/, 'Miami (FL)'],
+  [/^(washington university( in)?( st louis)?|wash u|washu|washington university st louis)$/, 'WashU'],
+  [/^(university of washington|washington|uw)$/, 'Washington'],
+  [/^(penn|upenn|university of pennsylvania)$/, 'Penn'],
+  [/^(penn state|penn state university|pennsylvania state|pennsylvania state university)( state college)?$/, 'Penn State'],
+  [/^(ucla|uc los angeles|university of california los angeles)$/, 'UCLA'],
+  [/^(usc|university of southern california|southern california)$/, 'USC'],
+  [/^(uc|university of california) (berkeley|davis|irvine|merced|riverside|san diego|santa barbara|santa cruz)$/, (m) => `UC ${m[2].replace(/\b\w/g, (c) => c.toUpperCase())}`],
+  [/^(ucsd)$/, 'UC San Diego'], [/^(ucsb)$/, 'UC Santa Barbara'], [/^(uci)$/, 'UC Irvine'], [/^(cal|berkeley)$/, 'UC Berkeley'],
+  [/^(umbc|university of maryland baltimore county|university of maryland balt county|maryland baltimore county)$/, 'UMBC'],
+  [/^(umkc|university of missouri kansas city|missouri kansas city)$/, 'UMKC'],
+  [/^(unc|unc chapel hill|university of north carolina( at)?( chapel hill)?|north carolina( chapel hill)?)$/, 'North Carolina'],
+  [/^(unc charlotte|university of north carolina( at)? charlotte)$/, 'UNC Charlotte'],
+  [/^(uga|university of georgia|georgia)$/, 'Georgia'],
+  [/^(georgia tech|georgia institute of technology)$/, 'Georgia Tech'],
+  [/^(georgia college|georgia college and state university|georgia college and st u)$/, 'Georgia College'],
+  [/^fordham (university )?(at )?(lincoln center|lc)$|^fordham college at lincoln center$/, 'Fordham Lincoln Center'],
+  [/^fordham (university )?(at )?(rose hill|rh)$/, 'Fordham Rose Hill'],
+  [/^(cwru|case western|case western reserve|case western reserve university)$/, 'Case Western Reserve'],
+  [/^(cal poly|cal poly slo|cal poly san luis obispo|california polytechnic state university( san luis obispo)?)$/, 'Cal Poly SLO'],
+  [/^(suny buffalo|university at buffalo|suny university at buffalo|buffalo|ub)$/, 'Buffalo'],
+  [/^(suny binghamton|binghamton|binghamton university|suny binghamton university)$/, 'Binghamton'],
+  [/^(suny university at albany|university at albany|albany)$/, 'Albany'],
+  [/^(suny stony brook|stony brook|suny stony brook university|stony brook university)$/, 'Stony Brook'],
+  [/^(loyola chicago|loyola university chicago)$/, 'Loyola Chicago'],
+  [/^(air force|us air force academy|united states air force academy|usafa|air force academy)$/, 'Air Force'],
+  [/^(west point|army|united states military academy|us military academy)$/, 'Army'],
+  [/^(ut dallas|utd|university of texas dallas|texas dallas)$/, 'UT Dallas'],
+  [/^(ut austin|university of texas|texas|university of texas at austin|university of texas austin)$/, 'Texas'],
+  [/^(tcu|texas christian|texas christian university)$/, 'TCU'],
+  [/^(ut chattanooga|utc|university of tennessee chattanooga|tennessee chattanooga)$/, 'UT Chattanooga'],
+  [/^(tennessee|university of tennessee|tennessee knoxville|university of tennessee knoxville|ut knoxville)$/, 'Tennessee'],
+  [/^(illinois|university of illinois|university of illinois urbana champaign|uiuc|illinois urbana champaign)$/, 'Illinois'],
+  [/^(indiana|indiana university|indiana university bloomington|iu)$/, 'Indiana'],
+  [/^(iupui|indiana university indianapolis|indiana indianapolis|indiana university purdue university indianapolis( iupui)?)$/, 'IU Indianapolis'],
+  [/^(minnesota|university of minnesota|university of minnesota twin cities|minnesota twin cities)$/, 'Minnesota'],
+  [/^(wisconsin|university of wisconsin|university of wisconsin madison|uw madison|wisconsin madison)$/, 'Wisconsin'],
+  [/^(colorado|university of colorado|university of colorado boulder|cu boulder|colorado boulder)$/, 'Colorado'],
+  [/^(uccs|university of colorado colorado springs|colorado colorado springs)$/, 'UCCS'],
+  [/^(u s |united states |us )?air force( academy)?$|^usafa$/, 'Air Force'],
+  [/^(u s |united states |us )?military academy( west point)?$|^west point$|^army$/, 'Army'],
+  [/^(u s |united states |us )?naval academy$|^navy$/, 'Navy'],
+  [/^(university of )?texas (arlington|el paso|san antonio|rio grande valley)$|^ut (arlington|el paso|san antonio)$/, (m) => `UT ${(m[2] ?? m[3]).replace(/\b\w/g, (c) => c.toUpperCase())}`],
+  [/^(university of )?nebraska( lincoln)?$/, 'Nebraska'], [/^(university of )?nebraska omaha$/, 'Nebraska Omaha'],
+  [/^(university of )?illinois urbana ?champaign$/, 'Illinois'], [/^(university of )?illinois chicago$|^uic$/, 'UIC'],
+  [/^(university of )?illinois springfield$/, 'Illinois Springfield'],
+  [/^(university of )?maryland( college park)?$/, 'Maryland'],
+  [/^(university of )?massachusetts dartmouth$|^umass dartmouth$/, 'UMass Dartmouth'],
+  [/^(university of )?minnesota duluth$/, 'Minnesota Duluth'],
+  [/^(university of )?wisconsin eau claire$|^uw eau claire$|^eau claire$/, 'UW Eau Claire'],
+  [/^(university of )?wisconsin milwaukee$|^uw milwaukee$/, 'UW Milwaukee'],
+  [/^(university of )?wisconsin superior$/, 'UW Superior'],
+  [/^(university of )?nevada las vegas$|^unlv$/, 'UNLV'], [/^(university of )?nevada reno$/, 'Nevada Reno'],
+  [/^uncc$|^unc charlotte$/, 'UNC Charlotte'],
+  [/^(university of )?north carolina ?wilmington$|^uncw?$|^unc wilmington$/, 'UNC Wilmington'],
+  [/^(university of )?north carolina greensboro$/, 'UNC Greensboro'],
+  [/^(ut knoxville|utk|tn knoxville|tennessee knoxville)$/, 'Tennessee'], [/^tn chattanooga$/, 'UT Chattanooga'],
+  [/^(university of )?colorado boulder$/, 'Colorado'],
+  [/^(kansas city missouri|university of kansas missouri city|kansas missouri city)$/, 'UMKC'],
+  [/^(kansas|kansas university|university of kansas)$/, 'Kansas'],
+  [/^(middle tenn state|middle tennessee|middle tennessee state( university)?|mtsu)$/, 'Middle Tennessee State'],
+  [/^gsu$/, 'Georgia State'], [/^gt$/, 'Georgia Tech'], [/^sdsu$/, 'San Diego State'], [/^sjsu$/, 'San Jose State'],
+  [/^(csun|california state university northridge)$/, 'CSUN'],
+  [/^(tcnj|college of new jersey)$/, 'TCNJ'], [/^(rit|rochester institute of technology)$/, 'RIT'],
+  [/^(holy cross|college of (the )?holy cross)$/, 'Holy Cross'], [/^(la ?salle|la ?salle university)$/, 'La Salle'],
+  [/^(catholic|catholic university( of america)?)$/, 'Catholic University'],
+  [/^(university of )?southern ca$/, 'USC'],
+  [/^st thomas (houston|tx)$/, 'St. Thomas (TX)'], [/^st thomas (mn|minnesota)$/, 'St. Thomas (MN)'],
+  [/^harvard( college| university)?$/, 'Harvard'], [/^ole miss$/, 'Mississippi'], [/^wash u st louis$/, 'WashU'], [/^fresno( state)?$/, 'Fresno State'], [/^santa clara( uni)?$/, 'Santa Clara'], [/^kennesaw( state)?$/, 'Kennesaw State'], [/^oregon state( black| orange)?$/, 'Oregon State'], [/^howard( team)?$/, 'Howard'], [/^fordham college lincoln center$|^fordham college at lincoln center$/, 'Fordham Lincoln Center'], [/^siena( college| university)?$/, 'Siena'], [/^utica( college| university)?$/, 'Utica'],
+  [/^(college of )?st benedict ?s? ?st john ?s$/, "Saint Benedict/Saint John's"],
+  [/^(bryn mawr|bryn mawr college|bryn mawr mock trial)$/, 'Bryn Mawr College'], [/^muhlenberg( college| mock trial)?$/, 'Muhlenberg College'],
+  [/^(west chester|west chester university( of pennsylvania)?)$/, 'West Chester'],
+  [/^(millersville|millersville university( of pennsylvania)?)$/, 'Millersville'],
+  [/^(university of )?texas austin$/, 'Texas'], [/^(university of )?tennessee$/, 'Tennessee'],
+  [/^(new jersey city|new jersey city university)$/, 'New Jersey City'],
+  [/^(boston university|boston univ|bu)$/, 'Boston University'],
+  [/^(nyu|new york university)$/, 'NYU'], [/^(mit|massachusetts institute of technology)$/, 'MIT'],
+  [/^(uconn|university of connecticut|connecticut)$/, 'UConn'],
+  [/^(umass|umass amherst|university of massachusetts( amherst)?)$/, 'UMass Amherst'],
+  [/^(umass lowell|university of massachusetts lowell)$/, 'UMass Lowell'],
+  [/^(william and mary|college of william and mary|w and m)$/, 'William & Mary'],
+  [/^(msu denver|metropolitan state university( of denver)?|metro state)$/, 'MSU Denver'],
+  [/^(lsu|louisiana state|louisiana state university)$/, 'LSU'],
+  [/^(byu|brigham young|brigham young university)$/, 'BYU'],
+  [/^(smu|southern methodist|southern methodist university)$/, 'SMU'],
+  [/^(vcu|virginia commonwealth|virginia commonwealth university)$/, 'VCU'],
+  [/^(ucf|university of central florida|central florida)$/, 'UCF'],
+  [/^(fsu|florida state|florida state university)$/, 'Florida State'],
+  [/^(osu|ohio state|ohio state university|the ohio state university)$/, 'Ohio State'],
+  [/^(st louis|st louis university)$/, 'Saint Louis'],
+];
+
+/** Cleans a tab summary team name: drops "(#1234)", stray grid numbers some PDFs ran into the name, and "*" or "PD" tags. */
+const cleanRaw = (raw) =>
+  raw
+    .replace(/\s*\(#\d+\)\s*$/, '')
+    .replace(/\s+[-+]?\d+[-+][\d+\-. ]*.*$/, '') // grid numbers run into the name
+    .replace(/^[LWT] (?=[A-Z])/, '') // a ballot letter from the next column
+    .replace(/\s*\*+$/, '')
+    .replace(/\s+PD$/, '')
+    .replace(/Arizo n a Sta te/, 'Arizona State')
+    .replace(/Col l ege/, 'College')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** Grid fragments, bye-buster teams and the like: not schools. */
+const isJunk = (name) => /^(university of|(university of )?california,?|by\s*e?[- ]?bust.*|bye.*|howard team)$/i.test(cleanRaw(name).replace(/\s*\(#\d+\)$/, '').trim()) || /bye[- ]?bust/i.test(name);
+
+const keyOf = (name) =>
+  name
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/univeristy|universtiy|unviersity|univesity|uniersity|univerity|unniversity|univ\b\.?/g, 'university')
+    .replace(/^u\.? ?of /, 'university of ')
+    .replace(/gerogetown/g, 'georgetown').replace(/acadey/g, 'academy').replace(/luthern/g, 'lutheran')
+    .replace(/qunicy/g, 'quincy').replace(/wasburn/g, 'washburn').replace(/macalaster/g, 'macalester')
+    .replace(/marlyand/g, 'maryland').replace(/virgina/g, 'virginia').replace(/kennessaw/g, 'kennesaw').replace(/tenessee/g, 'tennessee')
+    .replace(/^university kansas$/, 'kansas')
+    .replace(/\bsaint\b/g, 'st')
+    .replace(/bovaventure/g, 'bonaventure')
+    .replace(/[.,'’()\-–/]/g, ' ').replace(/ at (?=dallas|austin|arlington|el paso|san antonio|boulder|lincoln|omaha|chapel hill|charlotte|greensboro|wilmington|west point)/, ' ')
+    .replace(/^the /, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+function aliasOf(key) {
+  for (const [re, name] of ALIASES) {
+    const m = key.match(re);
+    if (m) return typeof name === 'function' ? name(m) : name;
+  }
+  return null;
+}
+
+/**
+ * Builds one school-name function for every team name in the record. Names are grouped by a normalized key (aliases
+ * first, else the name without "University (of)"). AMTA team numbers then join spellings: two names that carry the same
+ * team number in the same season at two or more events are one school ("Swarthmore University (#1592)" is Swarthmore
+ * College). "Wheaton" also joins "Wheaton College" when nothing else claims it.
+ */
+function schoolNamer(entries) {
+  const keyFor = (base) => {
+    let k = keyOf(base);
+    const alias = aliasOf(k) ?? aliasOf(k.replace(/^university of /, '').replace(/ university$/, ''));
+    if (alias) return `=${alias}`;
+    return k.replace(/^university of /, '').replace(/ university$/, '').replace(/ university (?=\w)/, ' ');
+  };
+  const counts = new Map(); // key -> Map(display -> count)
+  const byNumber = new Map(); // season#number -> Map(key -> events)
+  for (const { raw, season, event } of entries) {
+    const clean = cleanRaw(raw);
+    const { base } = splitTeam(clean);
+    const k = keyFor(base);
+    const display = k.startsWith('=') ? k.slice(1) : base.replace(/Univeristy|Unviersity|Univesity|Uniersity|Univerity/g, 'University').replace(/^The /, '').replace(/^University of /, '').replace(/ University$/, '');
+    const c = counts.get(k) ?? new Map();
+    c.set(display, (c.get(display) ?? 0) + 1);
+    counts.set(k, c);
+    const num = raw.match(/\(#(\d+)\)/)?.[1];
+    if (num && season) {
+      const m = byNumber.get(`${season}#${num}`) ?? new Map();
+      m.set(k, (m.get(k) ?? new Set()).add(event));
+      byNumber.set(`${season}#${num}`, m);
+    }
+  }
+  // Union-find over keys.
+  const parent = new Map();
+  const find = (k) => (parent.has(k) && parent.get(k) !== k ? (parent.set(k, find(parent.get(k))), parent.get(k)) : k);
+  const total = (k) => [...(counts.get(k)?.values() ?? [])].reduce((a, b) => a + b, 0);
+  const union = (a, b) => {
+    const [ra, rb] = [find(a), find(b)];
+    if (ra === rb) return;
+    // An alias wins; otherwise the more common spelling.
+    const keep = ra.startsWith('=') ? ra : rb.startsWith('=') ? rb : total(ra) >= total(rb) ? ra : rb;
+    parent.set(ra, keep);
+    parent.set(rb, keep);
+  };
+  // Different schools whose names differ only by "College" ("Cornell" is Cornell University, "Cornell College" is in Iowa).
+  const DISTINCT = new Set(['cornell', 'boston', 'columbia', 'mississippi', 'trinity', 'georgetown', 'central', 'concordia', 'washington', 'wheaton (ma)']);
+  const head = (k) => (k.startsWith('=') ? keyOf(k.slice(1)) : k).split(' ')[0];
+  const mayJoin = (a, b) => {
+    if (head(a) !== head(b)) return false; // a scrambled PDF line, not a second spelling
+    const [x, y] = [a, b].map((k) => (k.startsWith('=') ? keyOf(k.slice(1)) : k)).sort((p, q) => p.length - q.length);
+    return !(y === `${x} college` && DISTINCT.has(x));
+  };
+  for (const m of byNumber.values()) {
+    const solid = [...m].filter(([, evs]) => evs.size >= 2).map(([k]) => k);
+    for (let i = 1; i < solid.length; i++) if (mayJoin(solid[0], solid[i])) union(solid[0], solid[i]);
+  }
+  for (const k of counts.keys()) if (!k.startsWith('=') && counts.has(`${k} college`) && !DISTINCT.has(k)) union(`${k} college`, k);
+  const displayOf = (root) => {
+    if (root.startsWith('=')) return root.slice(1);
+    const all = new Map();
+    for (const k of counts.keys()) if (find(k) === root) for (const [d, n] of counts.get(k)) all.set(d, (all.get(d) ?? 0) + n);
+    return [...all].sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0][0];
+  };
+  const cache = new Map();
+  return (base) => {
+    const k = keyFor(cleanRaw(base));
+    const root = find(k);
+    if (!cache.has(root)) cache.set(root, counts.has(root) || root.startsWith('=') ? displayOf(root) : cleanRaw(base));
+    return cache.get(root);
+  };
+}
+
+const KIND_NAME = { regionals: 'AMTA Regional Tournament', orcs: 'AMTA Opening Round Championship Series' };
+
+function amtaEvents(toSchool) {
+  const rows = read('./circuit-sources/amta-raw/amta-tab-summaries.json');
+  const wins = (rec) => {
+    const [w, l, t] = (rec ?? '').split('-').map(Number);
+    return Number.isFinite(w) ? w + (t || 0) / 2 : -1;
+  };
+  return rows.map((r) => {
+    const endYear = Number(r.season.slice(-4));
+    // Some PDFs print dates as "10/11-10/12"; AMTA's listing date always names the month.
+    const dates = /[A-Z][a-z]{2}/.test(r.dates ?? '') ? r.dates : r.listing_date || r.dates || '';
+    const fall = /Aug|Sep|Oct|Nov|Dec/.test(dates) && !/Jan|Feb|Mar|Apr|May/.test(dates);
+    // The printed award list (Outstanding Trial Teams, then Honorable Mention) is the official order. Where a PDF
+    // didn't print one, order the results grid AMTA's way: wins, then CS, then OCS, then PD.
+    let standings = (r.ranked ?? []).map(cleanRawKeepNumber);
+    if (!standings.length && r.team_records?.length) {
+      standings = [...r.team_records]
+        .sort((a, b) => wins(b.record) - wins(a.record) || +b.CS - +a.CS || +b.OCS - +a.OCS || parseFloat(b.PD) - parseFloat(a.PD))
+        .slice(0, 8)
+        .map((t) => cleanRawKeepNumber(t.team));
+    }
+    const participants = [...(r.teams ?? []), ...(r.team_records ?? []).map((t) => t.team)].map(cleanRawKeepNumber);
+    const listingName = (r.listing ?? '').split('|')[0].trim();
+    const name = KIND_NAME[r.kind] ?? (listingName || r.name);
+    const site = r.kind === 'invitationals' ? null : (r.site || listingName.replace(/\s+(Regional|ORCS).*$/i, '')) || null;
+    return {
+      kind: r.kind,
+      src: {
+        name,
+        site,
+        year: fall ? endYear - 1 : endYear,
+        term: fall ? 'Fall' : 'Spring',
+        dates: dates || null,
+        host: r.host || null,
+        city: r.site || null,
+        standings,
+        participants,
+        note: r.note && /missing|could not|couldn't|unreadable|scanned|garbled|partial/i.test(r.note) ? r.note : null,
+      },
+    };
+  });
+}
+
+/** Keeps the "(#1234)" team number (it tells two teams of one school apart) but drops the other clutter. */
+function cleanRawKeepNumber(raw) {
+  const num = raw.match(/\(#\d+\)/)?.[0];
+  const base = cleanRaw(raw);
+  return num ? `${base} ${num}` : base;
+}
+
 // ---------- Collegiate ----------
 
 function collegiate() {
   const raw = read('./circuit-sources/collegiate.json');
   const out = [];
+  // AMTA's own tab summaries replace the hand-collected copies of the same seasons.
+  // One school-name function for every source, so "University of Chicago A" (NCT draw) and "Chicago (#1543)" (a tab
+  // summary) land on the same school.
+  const rows = read('./circuit-sources/amta-raw/amta-tab-summaries.json');
+  const toSchool = schoolNamer([
+    ...rows.flatMap((r, event) =>
+      [...(r.teams ?? []), ...(r.ranked ?? []), ...(r.team_records ?? []).map((t) => t.team)].map((name) => ({ raw: name, season: r.season, event })),
+    ),
+    ...raw.flatMap((e, i) => [...(e.standings ?? []).filter(Boolean), ...(e.participants ?? [])].map((name) => ({ raw: name, season: String(e.year), event: `m${i}` }))),
+  ]);
+  const amta = amtaEvents(toSchool);
+  const covered = new Set(amta.map((a) => `${a.kind}:${termOf(a.src.year, a.src.dates, a.src.term).season}`));
+  const kindOf = (e) => (/Opening Round/.test(e.name) ? 'orcs' : /Regional/.test(e.name) ? 'regionals' : 'invitationals');
+  for (const a of amta) out.push(makeEvent('collegiate', a.src, toSchool));
   // The NCT runs two divisions whose winners meet in a final: one event per year, champion first, runner-up second,
   // everyone else in the field unplaced (division places beyond the winner aren't published).
   const nct = new Map();
   for (const e of raw) {
     if (!e.name.startsWith('AMTA National Championship')) {
-      out.push(makeEvent('collegiate', e, collegeName));
+      if (!covered.has(`${kindOf(e)}:${termOf(e.year, e.dates, e.term).season}`)) out.push(makeEvent('collegiate', e, toSchool));
       continue;
     }
     const y = nct.get(e.year) ?? { name: 'AMTA National Championship Tournament', year: e.year, participants: [], standings: [], notes: [] };
@@ -205,7 +520,7 @@ function collegiate() {
     // The final's two teams are written exactly as in the division draws, so they match the field.
     const missing = y.standings.filter((s) => !y.participants.includes(s));
     if (missing.length) throw new Error(`NCT ${y.year}: finalists not in the field: ${missing.join(', ')}`);
-    out.push(makeEvent('collegiate', { ...y, note: y.notes.join(' ') || null, teamCount: y.participants.length }, collegeName));
+    out.push(makeEvent('collegiate', { ...y, note: y.notes.join(' ') || null, teamCount: y.participants.length }, toSchool));
   }
   return order(uniqueIds(out));
 }

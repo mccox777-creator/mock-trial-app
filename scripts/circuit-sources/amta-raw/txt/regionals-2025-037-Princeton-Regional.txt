@@ -1,0 +1,235 @@
+                AMTA Regional Tournament
+                Hosted by Princeton University in Princeton, NJ
+                February 22-23, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1026                                  Δ     v.  1056   Π     v.  1608    Δ    v.  1704    Π    v.  1593       4  -   4    - 0
+George Washington University          W          W     W           L     L          W     L          L     CS      OCS      PD
+                                     +34        +6      +3       -2       -2      +1       -3      -2      20.5     57      +35
+1027                                  Δ     v.  1593   Π     v.  1775    Π    v.  1608    Δ    v.  1182       3  -   4    - 1
+George Washington University          W           T    W           L    W           L     L          L     CS      OCS      PD
+                                     +14        0      +31       -5      +8       -3       -6      -2      21.5    56.5     +37
+1056                                  Π     v.  1026    Δ    v.  1598    Π    v.  1765    Δ    v.  1402       3  -   5    - 0
+Rider University                      L           L    W           W    W           L     L          L     CS      OCS      PD
+                                      -34       -6     +10       +2      +9       -1     -18       -7      14.5     68      -45
+1182                                  Δ     v.  1454   Π     v.  1704    Δ    v.  1592    Π    v.  1027       6  -   2    - 0
+University of Maryland,               W          W     W           L     L          W    W           W     CS      OCS      PD
+Baltimore County                       +6       +2     +13       -2       -6      +8      +6       +2      17.5    78.5     +29
+1183                                  Π     v.  1343    Δ    v.  1781    Π    v.  1665    Δ    v.  1342       5  -   2    - 1
+University of Maryland,               W          W      L          T    W           W     L          W     CS      OCS      PD
+Baltimore County                       +3       +3     -22       0      +11       +10      -7      +7      14.5    66.5     +5
+1292                                  Δ     v.  1402   Π     v.  1593    Δ    v.  1775    Π    v.  1453       4  -   4    - 0
+Rutgers University                    L          W     W           L    W           W     L          L     CS      OCS      PD
+                                       -8       +8      +3       -1      +7       +4     -26       -8      21.5     60      -21
+1310                                  Π     v.  1665    Δ    v.  1572    Π    v.  1571    Δ    v.  1667       1  -   7    - 0
+Stockton University                   L           L     L          W     L          L     L          L     CS      OCS      PD
+                                      -35       -27     -6       +9     -26       -18    -11       -11       10     61      -125
+1342                                  Δ     v.  1704   Π     v.  1540    Δ    v.  1454    Π    v.  1183       4  -   4    - 0
+The College of New Jersey             L           L    W           W     L          W    W           L     CS      OCS      PD
+                                       -4       -3      +9       +5     -17       +3      +7       -7        18    62.5     -7
+1343                                  Δ     v.  1183   Π     v.  1454    Π    v.  1667    Δ    v.  1598       3  -   5    - 0
+The College of New Jersey             L           L     L          L    W           L    W           W     CS      OCS      PD
+                                       -3       -3     -27       -11    +10       -1      +9       +9        14     61      -17
+1402                                  Π     v.  1292    Δ    v.  1571    Δ    v.  1453    Π    v.  1056       6  -   2    - 0
+Georgetown University                 W           L    W           W     L          W    W           W     CS      OCS      PD
+                                       +8       -8     +24       +1       -3      +1     +18       +7        17    69.5     +48
+1453                                  Δ     v.  1667   Π     v.  1592    Π    v.  1402    Δ    v.  1292       6  -   2    - 0
+Princeton University                  W          W     W           L    W           L    W           W     CS      OCS      PD
+                                     +38        +10     +2       -6      +3       -1     +26       +8        17    72.5     +80
+1454                                  Π     v.  1182    Δ    v.  1343    Π    v.  1342    Δ    v.  1597       4  -   4    - 0
+Princeton University                  L           L    W           W    W           L     L          W     CS      OCS      PD
+                                       -6       -2     +27       +11    +17       -3       -7      +23       19     62      +60
+1540                                  Π     v.  1781    Δ    v.  1342    Π    v.  1598    Δ    v.  1572       2  -   5    - 1
+New Jersey City University            L           L     L          L     L          T    W           W     CS      OCS      PD
+                                      -23       -15     -9       -5     -13       0      +28       +28       12    65.5     -9
+1571                                  Δ     v.  1775   Π     v.  1402    Δ    v.  1310    Π    v.  1781       4  -   4    - 0
+U. S. Military Academy                L          W      L          L    W           W    W           L     CS      OCS      PD
+                                       -7       +1     -24       -1     +26       +18     +7       -17     16.5    58.5     +3
+1572                                  Δ     v.  1597   Π     v.  1310    Δ    v.  1593    Π    v.  1540       1  -   7    - 0
+U. S. Military Academy                L           L    W           L     L          L     L          L     CS      OCS      PD
+                                      -39       -26     +6       -9     -14       -11    -28       -28       15     47      -149
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4             Summary
+  1592                                  Π    v.  1765    Δ    v.  1453   Π     v.  1182   Δ    v.   1608      4  -   4   -  0
+  Fordham University, Lincoln          W           W     L         W     W          L     L           L    CS      OCS      PD
+  Center                               +28       +17     -2       +6      +6       -8      -6       -1       21    63.5     +40
+  1593                                  Π    v.  1027    Δ    v.  1292   Π     v.  1572   Δ    v.   1026      5  -   2   -  1
+  Fordham University, Lincoln           L          T     L         W     W          W     W          W     CS      OCS      PD
+  Center                               -14       0       -3       +1     +14       +11     +3       +2     12.5    78.5     +14
+  1597                                  Π    v.  1572    Δ    v.  1665   Δ     v.  1781   Π    v.   1454      6  -   2   -  0
+  Villanova University                 W           W    W          W     L          W     W           L    CS      OCS      PD
+                                       +39       +26    +25       +17     -9       +7      +7       -23    12.5    68.5     +89
+  1598                                  Δ    v.  1608   Π     v.  1056   Δ     v.  1540   Π    v.   1343      1  -   6   -  1
+  Villanova University                  L          L     L          L    W          T     L           L    CS      OCS      PD
+                                       -13       -5     -10       -2     +13       0       -9       -9     14.5    53.5     -35
+  1608                                  Π    v.  1598    Δ    v.  1026   Δ     v.  1027   Π    v.   1592      6  -   2   -  0
+  Cornell University                   W           W     L         W     L          W     W          W     CS      OCS      PD
+                                       +13       +5      -3       +2      -8       +3      +6       +1       13    77.5     +19
+  1665                                  Δ    v.  1310   Π     v.  1597   Δ     v.  1183   Π    v.   1775      2  -   6   -  0
+  West Chester University of           W           W     L          L    L          L     L           L    CS      OCS      PD
+  Pennsylvania                         +35       +27    -25       -17    -11       -10    -35       -29    16.5    50.5     -65
+  1667                                  Π    v.  1453    Δ    v.  1765   Δ     v.  1343   Π    v.   1310      3  -   5   -  0
+  West Chester University of            L          L     L          L    L          W     W          W     CS      OCS      PD
+  Pennsylvania                         -38       -10    -24       -20    -10       +1    +11        +11      13     57      -79
+  1704                                  Π    v.  1342    Δ    v.  1182   Π     v.  1026   Δ    v.   1765      6  -   2   -  0
+  University of Massachusetts,         W           W     L         W     W          L     W          W     CS      OCS      PD
+  Amherst                               +4       +3     -13       +2      +2       -1    +19        +4       17     72      +20
+  1765                                  Δ    v.  1592   Π     v.  1667   Δ     v.  1056   Π    v.   1704      3  -   5   -  0
+  Johns Hopkins University              L          L    W          W     L          W     L           L    CS      OCS      PD
+                                       -28       -17    +24       +20     -9       +1     -19       -4       16    65.5     -32
+  1775                                  Π    v.  1571    Δ    v.  1027   Π     v.  1292   Δ    v.   1665      4  -   4   -  0
+  University of Pennsylvania           W           L     L         W     L          L     W          W     CS      OCS      PD
+                                        +7       -1     -31       +5      -7       -4    +35        +29    13.5     76      +33
+  1781                                  Δ    v.  1540   Π     v.  1183   Π     v.  1597   Δ    v.   1571      5  -   2   -  1
+  University of Maryland               W           W    W           T    W          L     L          W     CS      OCS      PD
+                                       +23       +15    +22       0       +9       -7      -7       +17      18    55.5     +72
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Sam Hobbs
+           Josh Leckrone
+
+                                                        Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                    March 8-9, 2025, Washington, D.C.
+
+Team         School                                                     Record
+1182         University of Maryland, Baltimore County                   6 Wins (CS: 17.5, OCS: 78.5, PD: 29)      0
+1453         Princeton University                                       6 Wins (CS: 17, OCS: 72.5, PD: 80)        0
+1704         University of Massachusetts, Amherst                       6 Wins (CS: 17, OCS: 72, PD: 20)          0
+1402         Georgetown University                                      6 Wins (CS: 17, OCS: 69.5, PD: 48)        0
+1608         Cornell University                                         6 Wins (CS: 13, OCS: 77.5, PD: 19)        0
+1597         Villanova University                                       6 Wins (CS: 12.5, OCS: 68.5, PD: 89)      0
+
+Honorable Mention
+1781         University of Maryland                                     5.5 Wins (CS: 18, OCS: 55.5, PD: 72)
+1183         University of Maryland, Baltimore County                   5.5 Wins (CS: 14.5, OCS: 66.5, PD: 5)
+1593         Fordham University, Lincoln Center                         5.5 Wins (CS: 12.5, OCS: 78.5, PD: 14)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    28     1765          Johns Hopkins University
+    25     1402          Georgetown University                          Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                Team #     School
+  ∏19                 Gia Kaur                                             1781      University of Maryland
+   ∆19                Kaleigh Brendle                                      1597      Villanova University
+  ∏18                 Harrison Lavelle                                     1343      The College of New Jersey
+∏18/∆17               Isaiah Dunn                                          1182      University of Maryland, Baltimore County
+   ∆18                James Long                                           1402      Georgetown University
+   ∆17                Jenna Toulan                                         1026      George Washington University
+   ∆17                Sophia Vernon                                        1453      Princeton University
+   ∆17                Chelsea Sera                                         1343      The College of New Jersey
+   ∆17                Samantha Jaipersaud                                  1540      New Jersey  City  Univ ersity
+  ∏17                 Chanuthmi Abeysinghe                                 1765      Johns Hopkins University
+   ∆17                Alexa Forbes                                         1781      University of Maryland
+
+
+
+                                                                                                                                                Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                               Team #      School
+   ∆20                Abhay Desai                                          1597      Villanova University
+  ∏19                 Oluwaseun Femi- Falodun                              1183      University of Maryland, Baltimore County
+  ∏19                 Maya Silberman                                       1592      Fordham University, Lincoln Center
+∏19/∆18               Fadil Adeite                                         1182      University of Maryland, Baltimore County
+   ∆19                Michael King                                         1402      Georgetown University
+   ∆19                Chardon Black                                        1454      Princeton University
+  ∏18                 Viola Li                                             1704      University of Massachusetts, Amherst
+   ∆18                Sophie Glaser                                        1453      Princeton University
+   ∆18                Jonah Kozub                                          1704      University of Massachusetts, Amherst
+   ∆17                Abby Newman                                          1026      George Washington University
+   ∆17                Izabella Perkins                                     1593      Fordham University, Lincoln Center
+  ∏17                 Reese Yoshikawa                                      1402      Georgetown University
+  ∏17                 Flora Xia                                            1402      Georgetown University
+   ∆17                Anika Sharma                                         1781      University of Maryland
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

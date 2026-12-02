@@ -1,0 +1,97 @@
+                  3rd Annual Blues Bowl Invitational
+                  Hosted by University of Toronto in Zoom
+                  January 10-11, 2026
+                  Official Tabulation Summary
+
+Team                                         Round 1            Round 2            Round 3            Round 4               Summary
+1023                                      Π     v.   1835     Δ    v.   1094    Π     v.   1102     Δ    v.   1487        7  -   1    - 0
+Princeton University                      W            W     W            W      L           W     W            W      CS     OCS       PD
+                                           +4        +21      +4        +20       -3       +18      +8        +17       9.5     78      +89
+1044                                      Π     v.   1093     Δ    v.   1487    Π     v.   1094     Δ    v.   1434        5  -   2    - 1
+Case Western Reserve University            T           L     W            W     W            W     W            L      CS     OCS       PD
+                                             0       -17      +8        +6       +9        +4       +2        -11      15.5     75      +1
+1093                                       Δ    v.   1044    Π     v.   1434    Π     v.   1487     Δ    v.   1669        4  -   3    - 1
+University of Rochester                    T           W      L           W      L           W     W            L      CS     OCS       PD
+                                             0       +17       -3       +6        -4       +6       +2        -8         19     62      +16
+1094                                       Δ    v.   1434    Π     v.   1023     Δ    v.   1044    Π     v.   1435        2  -   6    - 0
+University of Rochester                    L           L      L           L      L           L     W            W      CS     OCS       PD
+                                           -22       -10       -4       -20       -9       -4       +1        +15      21.5     51      -53
+1102                                       Δ    v.   1669    Π     v.   1435     Δ    v.   1023    Π     v.   1835        2  -   6    - 0
+University of Toronto                      L           W      L           L     W            L      L           L      CS     OCS       PD
+                                            -1       +12      -13       -10      +3        -18       -2       -9         17    52.5     -38
+1434                                      Π     v.   1094     Δ    v.   1093     Δ    v.   1835    Π     v.   1044        6  -   2    - 0
+Florida State University                  W            W     W            L     W            W      L           W      CS     OCS       PD
+                                          +22        +10      +3        -6       +3        +5        -2       +11      14.5    75.5     +46
+1435                                      Π     v.   1487     Δ    v.   1102    Π     v.   1669     Δ    v.   1094        3  -   5    - 0
+Florida State University                   L           L     W            W      L           W      L           L      CS     OCS       PD
+                                            -7       -7      +13        +10       -2       +9        -1       -15      11.5    70.5     0
+1487                                       Δ    v.   1435    Π     v.   1044     Δ    v.   1093    Π     v.   1023        3  -   5    - 0
+Dickinson College                         W            W      L           L     W            L      L           L      CS     OCS       PD
+                                           +7        +7        -8       -6       +4        -6        -8       -17        20    55.5     -27
+1669                                      Π     v.   1102     Δ    v.   1835     Δ    v.   1435    Π     v.   1093        4  -   3    - 1
+Arizona State University                  W            L     W            T     W            L      L           W      CS     OCS       PD
+                                           +1        -12      +2        0        +2        -9        -2       +8         12     67      -10
+1835                                       Δ    v.   1023    Π     v.   1669    Π     v.   1434     Δ    v.   1102        2  -   5    - 1
+Dickinson College                          L           L      L           T      L           L     W            W      CS     OCS       PD
+                                            -4       -21       -2       0         -3       -5       +2        +9       19.5     53      -24
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                              Outstanding Trial Teams
+Team         School                                                           Record
+1023         Princeton University                                             7 Wins (CS: 9.5, OCS: 78, PD: 89)                             0
+1434         Florida State University                                         6 Wins (CS: 14.5, OCS: 75.5, PD: 46)                          0
+1044         Case Western Reserve University                                  5.5 Wins (CS: 15.5, OCS: 75, PD: 1)                           0
+
+Honorable Mention
+1093         University of Rochester                                          4.5 Wins (CS: 19, OCS: 62, PD: 16)
+1669         Arizona State University                                         4.5 Wins (CS: 12, OCS: 67, PD: -10)
+
+
+
+
+Outstanding Witnesses
+Points                  Name                                                     Team #      School
+  ∆19                   Aidan Moes                                                1023       Princeton University
+  ∏17                   Leila Goodwin                                             1434       Florida State University
+  ∏17                   Emma Howard                                               1487       Dickinson College
+  ∆17                   Elias Ramirez                                             1669       Arizona State University
+  ∆17                   Alexis Costas                                             1093       University of Rochester
+  ∏16                   Skylar Hunter                                             1434       Florida State University
+  ∆16                   William Edwards                                           1435       Florida State University
+  ∏15                   Kent Heo                                                  1023       Princeton University
+  ∆15                   Ace Boyle                                                 1093       University of Rochester
+  ∆15                   Alycia Overcast                                           1435       Florida State University
+
+Outstanding Attorneys
+Points                  Name                                                     Team #      School
+  ∏19                   Raghav Pradhan                                            1023       Princeton University
+  ∆18                   Dabie Isiofia                                             1023       Princeton University
+  ∆18                   Sarah Kwon                                                1023       Princeton University
+  ∏17                   Vivian Boetger                                            1669       Arizona State University
+  ∆17                   Aaron Sinclair                                            1044       Case Western Reserve University
+  ∏16                   Katie Young                                               1093       University of Rochester
+  ∏16                   Alycia Overcast                                           1435       Florida State University
+  ∏16                   Charles Clark                                             1434       Florida State University
+  ∏15                   Allison Hoge                                              1434       Florida State University
+  ∆15                   Jacob Colatosti                                           1102       University of Toronto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                        Page 3 of 3

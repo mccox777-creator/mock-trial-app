@@ -1,0 +1,77 @@
+                             Frohnmayer
+                             Hosted by University of Oregon in Eugene, Oregon
+                             October 19-20
+                             Official Tabulation Summary
+
+Team                                                                   Round 1                       Round 2                       Round 3                       Round 4                            Summary
+1108                                                               Π       v.    1475      Δ       v.    1474      Δ       v.    1254      Π       v.    1039                                   0   -      8     -   0
+University of Portland A                                           L                 L        L                 L        L                 L        L                  L        CS        OCS        PD
+                                                                     -5           -9             -4           -12        -16           -10          -9           -8           21.5         46        -73
+1109                                                               Π       v.    1474      Δ       v.    1255      Δ       v.    1475      Π       v.    1476                                   1   -      6     -   1
+University of Portland B                                           L                 L        L                 L        T                 W       L                  L        CS        OCS        PD
+                                                                   -12           -8             -8           -2              0           +1          -16           -16            21       48.5       -61
+1293                                                               Π       v.    1255      Δ       v.    1039      Δ       v.    1474      Π       v.    1475                                   3   -      5     -   0
+Oregon State Unviersity                                            W                W       W                 L        L                 L        L                  L        CS        OCS        PD
+                                                                    +3           +2           +2           -2          -20           -7             -7           -3           19.5         48        -32
+1254                                                               Π       v.    1039      Δ       v.    1476      Π       v.    1108      Δ       v.    1989                                   3   -      3     -   2
+Reed College A                                                     L                 L       W                 L       W                W       T                  T        CS        OCS        PD
+                                                                   -18           -8            +7           -12       +16           +10           0           0               17         67        -5
+1255                                                               Δ       v.    1293      Π       v.    1109      Δ       v.    1476      Π       v.    1474                                   2   -      6     -   0
+Reed College B                                                     L                 L       W                W       L                 L        L                  L        CS        OCS        PD
+                                                                     -3           -2            +8           +2            -7           -3             -9           -13            19         60        -27
+1039                                                               Δ       v.    1254      Π       v.    1293      Π       v.    1989      Δ       v.    1108                                   5   -      3     -   0
+Central Washington Unviersity                                      W                W       L                 W       L                 L       W                 W       CS        OCS        PD
+                                                                  +18           +8            -2           +2            -1           -18          +9           +8          12.5         78        +24
+1474                                                               Δ       v.    1109      Π       v.    1108      Π       v.    1293      Δ       v.    1255                                   8   -      0     -   0
+University of Oregon A                                             W                W       W                W       W                W       W                 W       CS        OCS        PD
+                                                                  +12           +8           +4           +12       +20           +7           +9           +13          6.5         81        +85
+1475                                                               Δ       v.    1108      Π       v.    1989      Π       v.    1109      Δ       v.    1293                                   4   -      3     -   1
+Unviersity of Oregon B                                             W                W       L                 L        T                 L       W                 W       CS        OCS        PD
+                                                                    +5           +9          -18           -3              0           -1            +7           +3             10         82        +2
+1476                                                               Δ       v.    1989      Π       v.    1254      Π       v.    1255      Δ       v.    1109                                   6   -      1     -   1
+Unviersity of Oregon C                                             T                 W       L                 W       W                W       W                 W       CS        OCS        PD
+                                                                      0           +8            -7           +12         +7           +3         +16           +16           13         77        +55
+1989                                                               Π       v.    1476      Δ       v.    1475      Δ       v.    1039      Π       v.    1254                                   4   -      1     -   3
+University of Oregon D                                             T                 L       W                W       W                W       T                  T        CS        OCS        PD
+                                                                      0           -8          +18           +3           +1           +18           0           0               20       52.5       +32
+
+                                                      Outstanding Trial Teams
+
+Team      School                                                                    Record
+1474       University of Oregon A                                       8 Wins (CS: 6.5, OCS: 81, PD: +85)
+1476       University of Oregon C                                       6 Wins (CS: 13, OCS: 77, PD: +55)
+1989       University of Oregon D                                       5.5 Wins (CS: 20, OCS: 52.5, PD: +32)
+
+Ho  norable MenƟon
+1039       Central Washington University                         5 Wins (CS: 12.5, OCS: 78, PD: +24)
+1475       University of Oregon B                                       4.5 Wins (CS: 10, OCS: 82, PD: +2)
+
+
+Outstanding Witnesses
+Points                     Name                                                     Team #                   School
+20                            Kasper Dunham                                   1475                       University of Oregon B
+20                            Rowan Bierwirth                                  1109                       University of Portland B
+20                            Maria Vorozhko                                    1255                       Reed College B
+19                            Emmy Walsh                                         1108                       University of Portland A
+17                            Dylan Kussman-Carter                        1989                       University of Oregon D
+16                            Maddie Kalde                                       1039                       Central Washington University
+15                            Jazmin Mason                                      1476                       University of Oregon C
+15                            Dan Culley                                             1039                       Central Washington University
+
+Outstanding AƩorneys
+Points                     Name                                                     Team #                   School
+20/16                     Emma Todorova                                   1474                       University of Oregon A
+19/19                     Karter Stanton                                      1254                       Reed College A
+19                            Apoorva Rao                                         1476                       University of Oregon C
+18/17                     Jonni Winn                                            1989                       University of Oregon D
+18                            Emmy Walsh                                         1109                       University of Portland B
+18                            Grace Denny                                         1474                       University of Oregon A
+18                            ColeƩe Reindl                                       1476                       University of Oregon C
+17                            Jordan Bowers                                      1475                       University of Oregon B
+17                            Ren Raskin                                            1255                       Reed College B
+
+
+
+
+
+

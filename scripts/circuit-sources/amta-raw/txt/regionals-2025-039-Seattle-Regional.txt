@@ -1,0 +1,236 @@
+                AMTA Regional Tournament
+                Hosted by the University of Washington in Seattle, WA
+                February 22-23, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1039                                  Δ    v.   1642   Π     v.  1475   Δ     v.  1769   Π     v.  1790       4 -    4   - 0
+Central Washington University         L          L     L          L     W          W     W           W     CS     OCS      PD
+                                       -6       -5      -9       -12     +7       +4     +13       +21      14     62.5    +13
+1040                                  Δ    v.   1476   Π     v.  1642   Δ     v.  1081   Π     v.  1641       3 -    5   - 0
+Central Washington University         W          W     W          L     L           L     L          L     CS     OCS      PD
+                                      +7        +28     +8       -4      -8       -4      -6       -7       24      48     +14
+1080                                  Δ    v.   1107   Π     v.  1108   Π     v.  1500    Δ    v.  1293       5 -    3   - 0
+Gonzaga University                    W          W     W          W     L           L     L          W     CS     OCS      PD
+                                     +23        +17     +5       +1     -18       -6      -8       +9       16     61.5    +23
+1081                                  Π    v.   1769   Δ     v.  1501   Π     v.  1040    Δ    v.  1757       7 -    1   - 0
+Gonzaga University                    W          W     L          W     W          W     W           W     CS     OCS      PD
+                                     +10        +17     -2       +6      +8       +4     +20       +22      14     77.5    +85
+1082                                  Π    v.   1255   Δ     v.  1641   Δ     v.  1642   Π     v.  1474       2 -    5   - 1
+Gonzaga University                    W          T     L          W     L           L     L          L     CS     OCS      PD
+                                      +1        0      -14       +9     -12       -9     -30       -6     22.5      54     -61
+1107                                  Π    v.   1080   Δ     v.  1516   Δ     v.  1109   Π     v.  1108       0 -    8   - 0
+Boise State University                L          L     L          L     L           L     L          L     CS     OCS      PD
+                                      -23       -17    -19       -2     -15       -15    -37       -28      15      58     -156
+1108                                  Π    v.   1790   Δ     v.  1080   Π     v.  1475    Δ    v.  1107       4 -    4   - 0
+University of Portland                W          W     L          L     L           L    W           W     CS     OCS      PD
+                                     +20        +5      -5       -1      -7       -2     +37       +28      11      65     +75
+1109                                  Π    v.   1641   Δ     v.  1255   Π     v.  1107    Δ    v.  1475       3 -    5   - 0
+University of Portland                W          L     L          L     W          W      L          L     CS     OCS      PD
+                                      +8        -8      -2       -6    +15        +15     -8       -17      16      60     -3
+1254                                  Π    v.   1474   Δ     v.  1769   Π     v.  1476    Δ    v.  1501       3 -    5   - 0
+Reed College                          L          L     W          W     W           L     L          L     CS     OCS      PD
+                                      -31       -17   +16        +15   +11        -4     -14       -4     19.5      61     -28
+1255                                  Δ    v.   1082   Π     v.  1109   Π     v.  1293    Δ    v.  1476       3 -    3   - 2
+Reed College                          L          T     W          W     W           T     L          L     CS     OCS      PD
+                                       -1       0       +2       +6    +34        0       -5       -4     14.5      67     +32
+1293                                  Π    v.   1516   Δ     v.  1474   Δ     v.  1255   Π     v.  1080       3 -    3   - 2
+Oregon State University               W          W     L          T     L           T    W           L     CS     OCS      PD
+                                     +23        +4      -9       0      -34       0       +8       -9     18.5      61     -17
+1474                                  Δ    v.   1254   Π     v.  1293   Π     v.  1501    Δ    v.  1082       6 -    1   - 1
+University of Oregon                  W          W     W          T     W           L    W           W     CS     OCS      PD
+                                     +31        +17     +9       0       +5       -5     +30       +6     15.5      80     +93
+1475                                  Π    v.   1500   Δ     v.  1039   Δ     v.  1108   Π     v.  1109       6 -    2   - 0
+University of Oregon                  L          L     W          W     W          W     W           W     CS     OCS      PD
+                                       -8       -9      +9       +12     +7       +2      +8       +17      19      58     +38
+1476                                  Π    v.   1040   Δ     v.  1790   Δ     v.  1254   Π     v.  1255       5 -    3   - 0
+University of Oregon                  L          L     W          W     L          W     W           W     CS     OCS      PD
+                                       -7       -28   +26        +32    -11       +4      +5       +4       10      73     +25
+1500                                  Δ    v.   1475   Π     v.  1776   Δ     v.  1080   Π     v.  1516       8 -    0   - 0
+University of California, Berkeley    W          W     W          W     W          W     W           W     CS     OCS      PD
+                                      +8        +9    +15        +7    +18        +6     +16       +29      17      72     +108
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4             Summary
+  1501                                 Δ    v.   1757   Π    v.  1081    Δ    v.  1474   Π    v.   1254      6  -   2   - 0
+  University of California, Berkeley   W          W     W          L     L         W     W          W     CS      OCS     PD
+                                      +36        +26    +2       -6      -5       +5    +14        +4     19.5     67     +76
+  1516                                 Δ    v.   1293   Π    v.  1107   Π     v.  1757   Δ    v.   1500      3  -   5   - 0
+  Ewha Womans University               L          L     W          W    W           L    L          L     CS      OCS     PD
+                                       -23       -4    +19       +2      +1       -6     -16       -29      15    68.5    -56
+  1641                                 Δ    v.   1109   Π    v.  1082   Π     v.  1776   Δ    v.   1040      6  -   2   - 0
+  University of Washington             L          W     W          L    W          W     W          W     CS      OCS     PD
+                                        -8       +8    +14       -9     +11       +1      +6       +7     11.5    84.5    +30
+  1642                                 Π    v.   1039   Δ    v.  1040   Π     v.  1082   Δ    v.   1776      6  -   2   - 0
+  University of Washington             W          W     L          W    W          W     L          W     CS      OCS     PD
+                                        +6       +5      -8      +4     +12       +9     -35       +12    12.5    82.5    +5
+  1757                                 Π    v.   1501   Δ    v.  1985    Δ    v.  1516   Π    v.   1081      3  -   5   - 0
+  Western Washington University        L          L     W          W     L         W     L          L     CS      OCS     PD
+                                       -36       -26    +6       +8      -1       +6     -20       -22      18    56.5    -85
+  1769                                 Δ    v.   1081   Π    v.  1254   Π     v.  1039   Δ    v.   1985      2  -   6   - 0
+  University of Oregon                 L          L     L          L     L          L    W          W     CS      OCS     PD
+                                       -10       -17    -16      -15     -7       -4    +10        +8       16    55.5    -51
+  1776                                 Π    v.   1985   Δ    v.  1500    Δ    v.  1641   Π    v.   1642      3  -   5   - 0
+  Oregon State University              W          W     L          L     L          L    W          L     CS      OCS     PD
+                                        +3       +8     -15      -7     -11       -1    +35        -12      22     49     0
+  1790                                 Δ    v.   1108   Π    v.  1476   Π     v.  1985   Δ    v.   1039      0  -   8   - 0
+  Boise State University               L          L     L          L     L          L    L          L     CS      OCS     PD
+                                       -20       -5     -26      -32     -3       -8     -13       -21      15     43     -128
+  1985                                 Δ    v.   1776   Π    v.  1757    Δ    v.  1790   Π    v.   1769      2  -   6   - 0
+  Bye Buster Team                      L          L     L          L    W          W     L          L     CS      OCS     PD
+                                        -3       -8      -6      -8      +3       +8     -10       -8        8     71     -32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          James Boyce
+          Adam Selcov
+
+                                                        Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                      March 14-16, 2025, St. Paul, MN
+
+Team         School                                                     Record
+1500         University of California, Berkeley                         8 Wins (CS: 17, OCS: 72, PD: 108)          0
+1081         Gonzaga University                                         7 Wins (CS: 14, OCS: 77.5, PD: 85)         0
+1474         University of Oregon                                       6.5 Wins (CS: 15.5, OCS: 80, PD: 93)       0
+1501         University of California, Berkeley                         6 Wins (CS: 19.5, OCS: 67, PD: 76)         0
+1475         University of Oregon                                       6 Wins (CS: 19, OCS: 58, PD: 38)           0
+1642         University of Washington                                   6 Wins (CS: 12.5, OCS: 82.5, PD: 5)        0
+
+Honorable Mention
+1641         University of Washington                                   6 Wins (CS: 11.5, OCS: 84.5, PD: 30)
+1080         Gonzaga University                                         5 Wins (CS: 16, OCS: 61.5, PD: 23)
+1476         University of Oregon                                       5 Wins (CS: 10, OCS: 73, PD: 25)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1254           Reed College
+   29     1776           Oregon State University                        Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                Team #      School
+  ∆19                 Fiona Casbarro                                        1108      University of Portland
+  ∆19                 Kasper Dunham                                         1474      University of Oregon
+  ∆18                 Josh Hizon                                            1501      University of California, Berkeley
+  ∆18                 Meghan  McQuade                                       1081      Gonzaga University
+  ∆17                 Kaia Savage                                           1500      University of California, Berkeley
+  ∆17                 Jazmin Mason                                          1475      University of Oregon
+  ∏17                 Samantha Flores                                       1769      University of Oregon
+  ∆17                 Alex Gomez                                            1641      University of Washington
+  ∏16                 Ian Morrison                                          1642      University of Washington
+  ∆16                 Milla Papenfuss                                       1082      Gonzaga University
+  ∏16                 Robert  McAnany                                       1293      Oregon State University
+  ∆16                 Kevin Pinkelman                                       1080      Gonzaga University
+  ∆16                 Mariia Vorozhko                                       1254      Reed College
+
+
+                                                                                                                                                  Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                               Team #      School
+  ∆20                 Sabrina Neal                                        1757       Western Washington University
+  ∆19                 Melinda Lu                                          1501       University of California, Berkeley
+  ∆18                 Daniel Rushlow (Portland)                           1985       By e Buster Team
+  ∆18                 Emmy Walsh                                          1108       University of Portland
+  ∆18                 Devika Narendra                                     1474       University of Oregon
+  ∆18                 Chloe Mau                                           1641       University of Washington
+  ∆17                 Prisha Bhadra                                       1500       University of California, Berkeley
+  ∏17                 Daisy Hu                                            1642       University of Washington
+  ∆17                 Emma Todorova                                       1475       University of Oregon
+  ∏17                 Parker Parker                                       1039       Central Washington University
+  ∆17                 Karter Stanton                                      1254       Reed College
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

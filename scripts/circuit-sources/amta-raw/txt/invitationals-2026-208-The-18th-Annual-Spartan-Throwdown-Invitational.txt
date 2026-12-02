@@ -1,0 +1,174 @@
+                  The 18th Annual Spartan Throwdown Invitational
+                  Hosted by Case Western Reserve University Mock Trial in Cleveland, Ohio
+                  October 25-26, 2025
+                  Official Tabulation Summary
+
+Team                                        Round 1           Round 2            Round 3            Round 4              Summary
+1371                                      Δ    v.  1689     Π     v.  1094     Δ    v.   1040    Π     v.  1805        2  -    6   -  0
+Bellarmine University A                  L            L     W           W      L           L     L            L     CS      OCS       PD
+                                         -24       -19     +13        +12       -3       -4      -11       -3       15.5     59.5     -39
+1372                                     Π     v.  1093     Δ     v.  1199    Π     v.   1221    Δ     v.  1208        4  -    4   -  0
+Bellarmine University B                  W           W      L           L     W            L     W            L     CS      OCS       PD
+                                         +18       +21       -4       -1       +5        -6       +9       -5       13.5     62.5     +37
+1044                                     Π     v.  1199     Δ     v.  1093     Δ    v.   1237    Π     v.  1040        4  -    4   -  0
+Case Western Reserve University A        W            L     W           W     W            L     L            L     CS      OCS       PD
+                                          +2       -13     +14        +27      +2        -1       -4       -11        15      61      +16
+1045                                      Δ    v.  1237     Π     v.  1101    Π     v.   1178    Δ     v.  1094        3  -    5   -  0
+Case Western Reserve University B        W            L     L           L      L           L     W           W      CS      OCS       PD
+                                          +3       -2        -3       -2       -10       -4      +11       +10      15.5      59      +3
+1199                                      Δ    v.  1044     Π     v.  1372    Π     v.   1208    Δ     v.  1573        5  -    3   -  0
+Eastern Kentucky University A            L           W      W           W     W            W     L            L     CS      OCS       PD
+                                           -2      +13       +4       +1       +8        +1      -13       -22      19.5     60.5     -10
+1200                                      Δ    v.  1220     Π     v.  1238     Δ    v.   1805    Π     v.  1207        3  -    5   -  0
+Eastern Kentucky University B            L           W      L           L      L           W     L           W      CS      OCS       PD
+                                           -9      +8        -6       -18      -10       +2       -8       +6         18      65      -35
+1049                                      Δ    v.  1178     Π     v.  1573     Δ    v.   1041    Π     v.  1093        3  -    5   -  0
+Hillsdale College A                      L           W      L           L      L           L     W           W      CS      OCS       PD
+                                         -28       +3       -13       -11       -4       -4       +9       +11      17.5     65.5     -37
+1237                                     Π     v.  1045     Δ     v.  1180    Π     v.   1044    Δ     v.  1178        4  -    4   -  0
+Indiana University A                     L           W      W           W      L           W     L            L     CS      OCS       PD
+                                           -3      +2        +3       +3        -2       +1      -10       -11        15      59      -17
+1238                                     Π     v.  1515     Δ     v.  1200    Π     v.   1573    Δ     v.  1101        5  -    2   -  1
+Indiana University B                     W           W      W           W      L           T     L           W      CS      OCS       PD
+                                          +2       +3        +6       +18       -5       0        -3       +4         21      71      +25
+1178                                     Π     v.  1049     Δ     v.  1041     Δ    v.   1045    Π     v.  1237        6  -    2   -  0
+Miami University A                       W            L     W           L     W            W     W           W      CS      OCS       PD
+                                         +28       -3        +4       -5      +10        +4      +10       +11        14      69      +59
+1180                                      Δ    v.  1101     Π     v.  1237     Δ    v.   1093    Π     v.  1220        2  -    6   -  0
+Miami University B                       L            L     L           L     W            W     L            L     CS      OCS       PD
+                                         -11       -1        -3       -3      +15        +12      -2       -3       14.5      54      +4
+1515                                      Δ    v.  1238     Π     v.  1220     Δ    v.   1207    Π     v.  1689        5  -    3   -  0
+Michigan State University A              L            L     W           W     W            W     W            L     CS      OCS       PD
+                                           -2      -3        +9       +7       +4        +10      +4       -2       19.5      66      +27
+1040                                     Π     v.  1207     Δ     v.  1805    Π     v.   1371    Δ     v.  1044        6  -    2   -  0
+Northwestern University A                W            L     L           W     W            W     W           W      CS      OCS       PD
+                                          +2       -3        -6       +1       +3        +4       +4       +11      13.5     64.5     +16
+1041                                      Δ    v.  1573     Π     v.  1178    Π     v.   1049    Δ     v.  1221        4  -    4   -  0
+Northwestern University B                L            L     L           W     W            W     L           W      CS      OCS       PD
+                                           -2      -2        -4       +5       +4        +4      -12       +2         21     64.5     -5
+1220                                     Π     v.  1200     Δ     v.  1515    Π     v.   1094    Δ     v.  1180        5  -    3   -  0
+Northwood University A                   W            L     L           L     W            W     W           W      CS      OCS       PD
+                                          +9       -8        -9       -7      +22        +13      +2       +3         10      66      +25
+
+The 18th Annual Spartan Throwdown Invitational Tab Summary
+  Team                                       Round 1            Round 2           Round 3            Round 4              Summary
+  1221                                     Π     v.  1805     Δ    v.  1207     Δ     v.  1372    Π     v.  1041        4  -   3    - 1
+  Northwood University B                   W           W     L            T     L           W     W            L     CS      OCS      PD
+                                            +3       +4        -6      0         -5       +6      +12       -2       15.5     68.5    +12
+  1573                                     Π     v.  1041     Δ    v.  1049     Δ     v.  1238    Π     v.  1199        7  -   0    - 1
+  The Ohio State University A              W           W     W           W     W            T     W           W      CS      OCS      PD
+                                            +2       +2      +13       +11      +5        0       +13       +22      17.5      79     +68
+  1689                                     Π     v.  1371     Δ    v.  1208     Π     v.  1101    Δ     v.  1515        5  -   2    - 1
+  The Ohio State University B              W           W     L           W     W            T     L           W      CS      OCS      PD
+                                          +24        +19     -17       +13      +2        0        -4       +2       16.5     65.5    +39
+  1805                                     Δ     v.  1221    Π     v.  1040     Π     v.  1200    Δ     v.  1371        4  -   4    - 0
+  University at Buffalo A                  L           L     W            L    W            L     W           W      CS      OCS      PD
+                                            -3       -4       +6       -1      +10        -2      +11       +3       15.5     62.5    +20
+  1207                                     Δ     v.  1040    Π     v.  1221     Π     v.  1515    Δ     v.  1200        3  -   4    - 1
+  University of Cincinnati A               L           W     W            T     L           L     W            L     CS      OCS      PD
+                                            -2       +3       +6       0         -4       -10      +8       -6       18.5     66.5    -5
+  1208                                     Δ     v.  1094    Π     v.  1689     Δ     v.  1199    Π     v.  1372        4  -   4    - 0
+  University of Cincinnati B               W           W     W            L     L           L     L           W      CS      OCS      PD
+                                          +16        +14     +17       -13       -8       -1       -9       +5       14.5     63.5    +21
+  1093                                     Δ     v.  1372    Π     v.  1044     Π     v.  1180    Δ     v.  1049        0  -   8    - 0
+  University of Rochester A                L           L     L            L     L           L     L            L     CS      OCS      PD
+                                           -18       -21     -14       -27      -15       -12      -9       -11        13     60.5    -127
+  1094                                     Π     v.  1208     Δ    v.  1371     Δ     v.  1220    Π     v.  1045        0  -   8    - 0
+  University of Rochester B                L           L     L            L     L           L     L            L     CS      OCS      PD
+                                           -16       -14     -13       -12      -22       -13     -11       -10        14     55.5    -111
+  1101                                     Π     v.  1180     Δ    v.  1045     Δ     v.  1689    Π     v.  1238        5  -   2    - 1
+  University of Toronto A                  W           W     W           W      L           T     W            L     CS      OCS      PD
+                                          +11        +1       +3       +2        -2       0        +3       -4         16     67.5    +14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                             Outstanding Trial Teams
+Team         School                                                          Record
+1573         The Ohio State University A                                     7.5 Wins (CS: 17.5, OCS: 79, PD: 68)                        0
+1178         Miami University A                                              6 Wins (CS: 14, OCS: 69, PD: 59)                            0
+1040         Northwestern University A                                       6 Wins (CS: 13.5, OCS: 64.5, PD: 16)                        0
+1238         Indiana University B                                            5.5 Wins (CS: 21, OCS: 71, PD: 25)                          0
+1689         The Ohio State University B                                     5.5 Wins (CS: 16.5, OCS: 65.5, PD: 39)                      0
+
+Honorable Mention
+1101         University of Toronto A                                         5.5 Wins (CS: 16, OCS: 67.5, PD: 14)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   30      1041           Northwestern University B
+   29      1220           Northwood University A                             Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                    Team #      School
+   ∆20                 Jordyn Howard                                             1041      Northwestern University B
+   ∆20                 Lindsey Gunderloy                                         1044      Case Western Reserve University A
+  ∏19                  Deen Choudhry                                             1101      University of Toronto A
+∏18/∆17                April Arabian                                             1040      Northwestern University A
+  ∏18                  Kira Kent                                                 1199      Eastern Kentucky University A
+   ∆17                 Avery Turner                                              1372      Bellarmine University B
+   ∆17                 Justin Hwang                                              1045      Case Western Reserve University B
+  ∏17                  La'kori Carson                                            1372      Bellarmine University B
+  ∏16                  Jackie Tomassi                                            1805      University at Buffalo A
+   ∆16                 Paisley Messer                                            1805      University at Buffalo A
+  ∏16                  Ben Shapiro                                               1041      Northwestern University B
+   ∆16                 Tulasi Rao                                                1238      Indiana University B
+
+Outstanding Attorneys
+Points                 Name                                                    Team #      School
+  ∏20                  Lessie Clemmons                                           1199      Eastern Kentucky University A
+   ∆19                 David Jones                                               1573      The Ohio State University A
+  ∏19                  Marija Buzanin                                            1101      University of Toronto A
+∏19/∆18                Maze Gusa                                                 1221      Northwood University B
+  ∏19                  Paisley Messer                                            1805      University at Buffalo A
+   ∆18                 Kayla Bundick                                             1044      Case Western Reserve University A
+  ∏18                  Lydia Bielski                                             1237      Indiana University A
+  ∏17                  Gavin Addington                                           1573      The Ohio State University A
+  ∏17                  Ali Hussain                                               1207      University of Cincinnati A
+  ∏17                  Brody Young                                               1372      Bellarmine University B
+   ∆17                 Jess Williams                                             1805      University at Buffalo A
+  ∏17                  Sam Montoya                                               1200      Eastern Kentucky University B
+                                                                                           ####
+
+                                                                                                                                                     Page 3 of 4

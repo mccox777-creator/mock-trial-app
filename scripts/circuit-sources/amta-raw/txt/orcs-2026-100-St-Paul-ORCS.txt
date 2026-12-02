@@ -1,0 +1,243 @@
+                AMTA ORCS Tournament
+                Hosted by Macalester College in St. Paul, MN
+                March 13 - 15, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1028                                  Δ     v.  1780   Π     v.  1130    Δ    v.  1736    Π    v.  1496       2  -   6    - 0
+University of Nebraska, Lincoln       L          W      L          L     L          L    W           L     CS      OCS      PD
+                                       -5       +11     -7       -7      -1       -7      +8       -10       18    52.5     -18
+1040                                  Π     v.  1131    Δ    v.  1828    Δ    v.  1699    Π    v.  1118       5  -   3    - 0
+Northwestern University               L           L    W           W     L          W    W           W     CS      OCS      PD
+                                      -10       -4     +11       +33    -10       +5     +12       +13       16     66      +50
+1041                                  Π     v.  1751    Δ    v.  1659    Π    v.  1130    Δ    v.  1683       3  -   4    - 1
+Northwestern University               T           L    W           W    W           L     L          L     CS      OCS      PD
+                                        0       -7      +3       +1      +1       -15      -5      -1      17.5    61.5     -23
+1113                                  Δ     v.  1438   Π     v.  1368    Δ    v.  1659    Π    v.  1684       4  -   4    - 0
+Gonzaga University                    L           L    W           L    W           W    W           L     CS      OCS      PD
+                                       -5       -5      +3       -4     +21       +15     +7       -9        17    57.5     +23
+1117                                  Π     v.  1827    Δ    v.  1369    Π    v.  1750    Δ    v.  1700       4  -   4    - 0
+Loyola University Chicago             W           L    W           L     L          W    W           L     CS      OCS      PD
+                                       +4       -1      +6       -1      -7       +1      +2       -6        14     71      -2
+1118                                  Π     v.  1684    Δ    v.  1131    Π    v.  1368    Δ    v.  1040       1  -   5    - 2
+Loyola University Chicago             W           T     L          L     L          T     L          L     CS      OCS      PD
+                                       +2       0      -10       -7      -8       0      -12       -13       22    52.5     -48
+1130                                  Π     v.  1828    Δ    v.  1028    Δ    v.  1041    Π    v.  1438       6  -   2    - 0
+Macalester College                    W          W     W           W     L          W    W           L     CS      OCS      PD
+                                     +13        +22     +7       +7      -1       +15     +8       -5      11.5     72      +66
+1131                                  Δ     v.  1040   Π     v.  1118    Δ    v.  1369    Π    v.  1751       8  -   0    - 0
+Macalester College                    W          W     W           W    W           W    W           W     CS      OCS      PD
+                                     +10        +4     +10       +7      +6       +2      +7       +8      13.5    79.5     +54
+1267                                  Δ     v.  1368   Π     v.  1438    Δ    v.  1751    Π    v.  1736       3  -   5    - 0
+University of Missouri, Kansas        L          W      L          L     L          W    W           L     CS      OCS      PD
+City                                   -5       +27     -4       -1      -5       +4     +12       -7        19    67.5     +21
+1368                                  Π     v.  1267    Δ    v.  1113    Δ    v.  1118    Π    v.  1780       5  -   2    - 1
+University of Minnesota, Twin         W           L     L          W    W           T    W           W     CS      OCS      PD
+Cities                                 +5       -27     -3       +4      +8       0       +8       +1        13     74      -4
+1369                                  Δ     v.  1699   Π     v.  1117    Π    v.  1131    Δ    v.  1827       4  -   4    - 0
+University of Minnesota, Twin         L          W      L          W     L          L    W           W     CS      OCS      PD
+Cities                                 -1       +2      -6       +1      -6       -2     +14       +5        20    58.5     +7
+1438                                  Π     v.  1113    Δ    v.  1267    Π    v.  1683    Δ    v.  1130       6  -   2    - 0
+University of Iowa                    W          W     W           W    W           L     L          W     CS      OCS      PD
+                                       +5       +5      +4       +1      +2       -17      -8      +5        20    61.5     -3
+1496                                  Δ     v.  1750   Π     v.  1700    Π    v.  1827    Δ    v.  1028       2  -   4    - 2
+University of Portland                T           T     L          L    W           L     L          W     CS      OCS      PD
+                                        0       0      -30       -10     +4       -10      -8      +10       12     69      -44
+1659                                  Δ     v.  1683   Π     v.  1041    Π    v.  1113    Δ    v.  1828       2  -   6    - 0
+Reed College                          L           L     L          L     L          L    W           W     CS      OCS      PD
+                                       -5       -11     -3       -1     -21       -15    +18       +3      14.5     65      -35
+1683                                  Π     v.  1659    Δ    v.  1751    Δ    v.  1438    Π    v.  1041       7  -   1    - 0
+University of Oregon                  W          W     W           W     L          W    W           W     CS      OCS      PD
+                                       +5       +11    +11       +22     -2       +17     +5       +1        14    73.5     +70
+
+AMTA ORCS Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4            Summary
+  1684                                 Δ    v.  1118    Π    v.  1780   Π     v.  1828   Δ    v.  1113       3 -    4   - 1
+  University of Oregon                 L          T     L          L    W          W     L          W     CS     OCS      PD
+                                        -2      0        -3      -2     +10       +11     -7      +9        10    71.5    +16
+  1699                                 Π    v.  1369    Δ    v.  1827   Π     v.  1040   Δ    v.  1750       6 -    2   - 0
+  University of Chicago                W          L    W           W    W          L     W          W     CS     OCS      PD
+                                        +1      -2      +4       +8     +10       -5     +4       +9        14     71     +29
+  1700                                 Π    v.  1736    Δ    v.  1496    Δ    v.  1780   Π    v.  1117       5 -    3   - 0
+  University of Chicago                W          L    W           W     L         W     L          W     CS     OCS      PD
+                                      +16       -4     +30       +10     -3       +13     -2      +6        16     55     +66
+  1736                                 Δ    v.  1700    Π    v.  1750   Π     v.  1028   Δ    v.  1267       5 -    3   - 0
+  Brigham Young University             L          W    W           L    W          W     L          W     CS     OCS      PD
+                                       -16      +4      +6       -3      +1       +7     -12      +7        13     71     -6
+  1750                                 Π    v.  1496    Δ    v.  1736    Δ    v.  1117   Π    v.  1699       2 -    4   - 2
+  University of Washington             T          T     L          W    W          L     L          L     CS     OCS      PD
+                                         0      0        -6      +3      +7       -1      -4      -9        18     53     -10
+  1751                                 Δ    v.  1041    Π    v.  1683   Π     v.  1267   Δ    v.  1131       2 -    5   - 1
+  University of Washington             T          W     L          L    W          L     L          L     CS     OCS      PD
+                                         0      +7     -11       -22     +5       -4      -7      -8      21.5     64     -40
+  1780                                 Π    v.  1028    Δ    v.  1684   Π     v.  1700   Δ    v.  1368       4 -    4   - 0
+  University of Wisconsin              W          L    W           W    W          L     L          L     CS     OCS      PD
+                                        +5      -11     +3       +2      +3       -13     -8      -1        16     57     -20
+  1827                                 Δ    v.  1117    Π    v.  1699    Δ    v.  1496   Π    v.  1369       2 -    6   - 0
+  U. S. Air Force Academy              L          W     L          L     L         W     L          L     CS     OCS      PD
+                                        -4      +1       -4      -8      -4       +10    -14      -5        17     60     -28
+  1828                                 Δ    v.  1130    Π    v.  1040    Δ    v.  1684   Π    v.  1659       0 -    8   - 0
+  U. S. Air Force Academy              L          L     L          L     L         L     L          L     CS     OCS      PD
+                                       -13      -22    -11       -33    -10       -11    -18      -3      16.5     52     -121
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+AMTA ORCS Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Dennis Kerwin
+          Jacinth Sohi
+
+                                                      Outstanding Trial Teams
+                                             Earning bids to The National Championship
+                                                 April 17 - 19, 2026, Washington, D.C.
+
+Team        School                                                     Record
+1131        Macalester College                                         8 Wins (CS: 13.5, OCS: 79.5, PD: 54)                   0
+1683        University of Oregon                                       7 Wins (CS: 14, OCS: 73.5, PD: 70)                     0
+1438        University of Iowa                                         6 Wins (CS: 20, OCS: 61.5, PD: -3)                     0
+1699        University of Chicago                                      6 Wins (CS: 14, OCS: 71, PD: 29)                       0
+1130        Macalester College                                         6 Wins (CS: 11.5, OCS: 72, PD: 66)                     0
+1368        University of Minnesota, Twin Cities                       5.5 Wins (CS: 13, OCS: 74, PD: -4)                     0
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1683          University of Oregon
+   28     1780          University of Wisconsin                        Honorable Mention
+
+
+
+Outstanding Witnesses
+Points               Name                                               Team #      School
+  ∆18                Amelia Tripp                                         1750      University of Washington
+  ∆18                Stella Schumock                                      1683      University of Oregon
+ ∏18                 David Truman                                         1130      Macalester College
+ ∏17                 Aaron Sprindys                                       1118      Loyola University Chicago
+ ∏17                 Samuel Tselnik                                       1683      University of Oregon
+ ∏17                 Davi Leal                                            1040      Northwestern Univ ersity
+ ∏17                 Elinor Widdows                                       1750      University of Washington
+ ∏17                 Rory Behm                                            1368      University of Minnesota, Twin Cities
+ ∏16                 Genevieve Baynes                                     1117      Loyola University Chicago
+ ∏16                 Riley Goldstein                                      1684      University of Oregon
+ ∏16                 Dayton Enloe                                         1684      University of Oregon
+ ∏16                 Zack Nemec                                           1700      University of Chicago
+  ∆16                Samantha Flores                                      1684      University of Oregon
+ ∏16                 Sabri Abdusalam                                      1131      Macalester College
+
+Outstanding Attorneys
+Points               Name                                               Team #      School
+ ∏20                 Emberlynn St Hilaire                                 1699      University of Chicago
+  ∆19                Shubhangi Mohan                                      1368      University of Minnesota, Twin Cities
+                                                                                                                                              Page 3 of 4
+
+∆19                Nicholas Hy len                                      1113      Gonzaga University
+∆18                Karter Stanton                                       1659      Reed College
+∏18                Kate Caulder                                         1131      Macalester College
+∆17                Ainsley Meyer                                        1130      Macalester College
+∏17                Sydney Moneke                                        1684      University of Oregon
+∆17                Kieran McLean                                        1040      Northwestern Univ ersity
+∆17                Jacob Ackerman                                       1700      University of Chicago
+∏17                Peyton Schoone                                       1028      University of Nebraska, Lincoln
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                            Page 4 of 4
