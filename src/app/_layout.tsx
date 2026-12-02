@@ -48,6 +48,7 @@ function Nav() {
       <Stack.Screen name="emailed-results" options={{ title: 'Emailed results' }} />
       <Stack.Screen name="tournament/judge" options={{ title: 'Volunteer to judge', presentation: 'modal' }} />
       <Stack.Screen name="tournament/pair" options={{ title: 'Pair a round' }} />
+      <Stack.Screen name="tournament/numbers" options={{ title: 'AMTA tab setup' }} />
       <Stack.Screen name="tournament/roster" options={{ title: 'Team roster', presentation: 'modal' }} />
       <Stack.Screen name="tournament/award" options={{ title: 'Give an award', presentation: 'modal' }} />
       <Stack.Screen name="stats/index" options={{ title: 'Awards and stats' }} />

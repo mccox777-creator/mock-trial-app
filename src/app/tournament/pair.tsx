@@ -1,13 +1,13 @@
 import { useMemo, useState } from 'react';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
-import { Body, Button, Card, Field, H2, Label, Loading, Pill, Row, Screen, SideTag } from '../../components/ui';
+import { Body, Button, Card, Field, H2, Label, Loading, Pill, Row, Screen, Segmented, SideTag } from '../../components/ui';
 import { DateTimeField, daysBetween } from '../../components/DateField';
 import { newId, useStore } from '../../lib/store';
 import { describePairing, pairingSettings, suggestPairings, teamName } from '../../lib/scoring';
 import { autoAssign, hasConflict, isLocked } from '../../lib/judging';
 import { elimDraw, isElimRound, lastRound, prelimMatches, roundName, tiedAtCutoff } from '../../lib/elims';
-import type { AppData, Match, Tournament } from '../../lib/types';
+import type { AppData, CoinFace, Match, Tournament } from '../../lib/types';
 import { fmtDateTime, isValidDateTime, nextRoundTime, nowLocal, todayLocal } from '../../lib/format';
 import { radius, space, useTheme } from '../../lib/theme';
 
@@ -58,6 +58,16 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const roomName = (i: number) => prevRooms[i] ?? letter(i);
 
   const [seed, setSeed] = useState(round * 31);
+  // AMTA Round 3 (and other odd power rounds): the tab room flips a coin for sides after impermissibles are fixed.
+  const amta = pairingSettings(t).powerStyle === 'amta' && !elim;
+  const sideCoinRound = amta && round >= 3 && round % 2 === 1;
+  const [sideCoin, setSideCoin] = useState<CoinFace | null>(t.coinFlips?.[String(round)] ?? null);
+  const numberOf = (tid: string) => t.teamNumbers?.[tid];
+  const label = (tid: string) => (numberOf(tid) ? `${numberOf(tid)} ${teamName(data.teams, tid)}` : teamName(data.teams, tid));
+  const settingsFor = (coin: CoinFace | null) => {
+    const base = pairingSettings(t);
+    return sideCoinRound ? { ...base, sideCoins: { ...(t.coinFlips ?? {}), ...(coin ? { [String(round)]: coin } : {}) } } : base;
+  };
   const draw = useMemo(() => {
     if (elim) {
       const e = elimDraw(t, round, data.matches, data.ballots, confirmed);
@@ -65,14 +75,14 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
     }
     const prior = prelimMatches(t, mine).filter((m) => m.round < round);
     const r = suggestPairings({
-      ...pairingSettings(t), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed,
+      ...settingsFor(sideCoin), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed,
       schoolOf: (tid) => data.teams.find((x) => x.id === tid)?.programId,
-      nameOf: (tid) => teamName(data.teams, tid),
+      nameOf: label,
       credit: { byes: t.byes, ballotsPerRound: t.ballotsPerRound },
     });
     return { ...r, blocked: false, seedOf: new Map<string, number>() };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [seed]);
+  }, [seed, sideCoin]);
 
   const fromDraw = (): Slot[] => draw.pairs.map((p, i) => ({ key: `n${seed}-${i}`, courtroom: roomName(i), startsAt: '', judgeIds: [], scored: false, ...p }));
   const fromExisting = (): Slot[] => existing.map((m) => ({ key: m.id, matchId: m.id, courtroom: m.courtroom, startsAt: m.startsAt, pTeamId: m.pTeamId, dTeamId: m.dTeamId, judgeIds: m.judgeIds, scored: scoredIds.has(m.id) }));
@@ -104,7 +114,7 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
   const missing = prev.reduce((n, m) => n + Math.max(0, t.ballotsPerRound - data.ballots.filter((b) => b.matchId === m.id).length), 0);
   const needsResults = !editing && round > 1 && missing > 0 && (elim || (t.pairingMethod === 'power' && round > t.randomRounds));
 
-  const nameOf = (tid: string) => teamName(data.teams, tid);
+  const nameOf = label;
   const notConfirmed = (tid: string) => !confirmed.includes(tid);
 
   function tapTeam(target: Pick) {
@@ -195,7 +205,10 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
       if (!elim && sit.length === 1) byes[String(round)] = sit[0];
       else delete byes[String(round)];
       const status = t.status === 'registration_open' || t.status === 'registration_closed' ? 'in_progress' : t.status;
-      if (JSON.stringify(byes) !== JSON.stringify(t.byes ?? {}) || status !== t.status) await save('tournaments', { ...t, byes, status });
+      const coinFlips = { ...(t.coinFlips ?? {}) };
+      if (sideCoinRound && sideCoin) coinFlips[String(round)] = sideCoin;
+      if (JSON.stringify(byes) !== JSON.stringify(t.byes ?? {}) || status !== t.status || JSON.stringify(coinFlips) !== JSON.stringify(t.coinFlips ?? {}))
+        await save('tournaments', { ...t, byes, status, coinFlips });
       if (notify) {
         const when = isValidDateTime(roundTime) ? ` starts ${fmtDateTime(roundTime)}` : '';
         await save('bulletins', {
@@ -244,6 +257,29 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
         <Card style={{ borderColor: c.warn, borderWidth: 1 }}>
           <Label>Ballots still out</Label>
           <Body>{`${missing} ballot${missing === 1 ? ' is' : 's are'} still missing from ${roundName(t, round - 1)}. ${elim ? 'The bracket' : 'Power matching'} uses the results so far, so these pairings may change once they're in. You can still post now.`}</Body>
+        </Card>
+      )}
+      {amta && !editing && round > 1 && !t.coinFlips?.tiebreak && (
+        <Card style={{ borderColor: c.warn, borderWidth: 1 }}>
+          <Label>Tiebreak coin flip not entered</Label>
+          <Body>AMTA flips one coin before Round 1 ballots come back to break ties between teams level on ballots, CS and point differential. Until you enter it, the app uses its own flip.</Body>
+          <Button small kind="secondary" title="Enter team numbers and coin flip" onPress={() => router.push(`/tournament/numbers?id=${t.id}`)} />
+        </Card>
+      )}
+      {sideCoinRound && !editing && (
+        <Card>
+          <Label>{`Side coin flip for Round ${round}`}</Label>
+          <Body muted>Flip after the impermissible trials are fixed. Heads: the left-hand column (#1, #4, #5, #8…) is plaintiff/prosecution. Tails: defense.</Body>
+          <Segmented<CoinFace | 'none'>
+            value={sideCoin ?? 'none'}
+            onChange={(v) => {
+              const coin = v === 'none' ? null : v;
+              setSideCoin(coin);
+              setPicked(null);
+              setSlots(fromDrawNext(seed, coin));
+            }}
+            options={[{ id: 'heads', label: 'Heads' }, { id: 'tails', label: 'Tails' }, { id: 'none', label: 'Not yet' }]}
+          />
         </Card>
       )}
       {draw.notes.length > 0 && !editing && (
@@ -332,12 +368,12 @@ function PairRound({ t, round, data }: { t: Tournament; round: number; data: App
     </Screen>
   );
 
-  function fromDrawNext(nextSeed: number): Slot[] {
+  function fromDrawNext(nextSeed: number, coin: CoinFace | null = sideCoin): Slot[] {
     const prior = prelimMatches(t, mine).filter((m) => m.round < round);
     const r = suggestPairings({
-      ...pairingSettings(t), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed: nextSeed,
+      ...settingsFor(coin), teamIds: confirmed, round, priorMatches: prior, ballots: data.ballots, seed: nextSeed,
       schoolOf: (tid) => data.teams.find((x) => x.id === tid)?.programId,
-      nameOf: (tid) => teamName(data.teams, tid),
+      nameOf: label,
       credit: { byes: t.byes, ballotsPerRound: t.ballotsPerRound },
     });
     // Keep the existing trials' ids, so judges and notices follow the courtroom.

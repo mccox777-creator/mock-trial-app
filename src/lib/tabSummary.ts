@@ -15,6 +15,8 @@ export interface TabRound {
 
 export interface TabRow {
   rank: number;
+  /** AMTA team number, when entered. */
+  number: number | null;
   team: string;
   rounds: TabRound[];
   ballots: number;
@@ -27,6 +29,7 @@ export interface TabRow {
 export function tabSummary(t: Tournament, matches: Match[], ballots: Ballot[], teams: Team[]): TabRow[] {
   const mine = matches.filter((m) => m.tournamentId === t.id && m.round <= t.prelimRounds);
   const nameOf = (id: string) => teams.find((x) => x.id === id)?.name ?? 'Unknown team';
+  const numbered = (id: string) => (t.teamNumbers?.[id] ? `${t.teamNumbers[id]} ${nameOf(id)}` : nameOf(id));
   const standings = prelimStandings(t, mine, ballots);
   return standings.map((s) => {
     const rounds: TabRound[] = [];
@@ -44,10 +47,10 @@ export function tabSummary(t: Tournament, matches: Match[], ballots: Ballot[], t
         won += diff > 0 ? 1 : diff === 0 ? 0.5 : 0;
         return `${diff > 0 ? 'W' : diff < 0 ? 'L' : 'T'} ${signed(diff)}`;
       });
-      rounds.push({ round, side: isP ? 'P' : 'D', opponent: nameOf(isP ? m.dTeamId : m.pTeamId), ballots: marks, won });
+      rounds.push({ round, side: isP ? 'P' : 'D', opponent: numbered(isP ? m.dTeamId : m.pTeamId), ballots: marks, won });
     }
     const lost = s.ballotsPossible - s.ballots;
-    return { rank: s.rank, team: nameOf(s.teamId), rounds, ballots: s.ballots, record: `${ballotsText(s.ballots)}-${ballotsText(lost)}`, cs: s.cs, ocs: s.ocs, pd: s.pointDiff };
+    return { rank: s.rank, number: t.teamNumbers?.[s.teamId] ?? null, team: nameOf(s.teamId), rounds, ballots: s.ballots, record: `${ballotsText(s.ballots)}-${ballotsText(lost)}`, cs: s.cs, ocs: s.ocs, pd: s.pointDiff };
   });
 }
 
@@ -58,15 +61,20 @@ const cell = (v: string | number) => {
 
 /** The tab summary as CSV, ready for a spreadsheet. */
 export function tabSummaryCsv(t: Tournament, rows: TabRow[]): string {
-  const head = ['Rank', 'Team'];
+  const head = ['Rank', 'Team #', 'Team'];
   for (let r = 1; r <= t.prelimRounds; r++) head.push(`R${r} Side`, `R${r} Opponent`, `R${r} Ballots`);
   head.push('Ballots won', 'Ballot record', 'CS', 'OCS', 'PD');
   const lines = [head.map(cell).join(',')];
   for (const row of rows) {
-    const out: (string | number)[] = [row.rank, row.team];
+    const out: (string | number)[] = [row.rank, row.number ?? '', row.team];
     for (const r of row.rounds) out.push(r.side, r.opponent, r.ballots.join('; '));
     out.push(ballotsText(row.ballots), row.record, ballotsText(row.cs), ballotsText(row.ocs), row.pd);
     lines.push(out.map(cell).join(','));
+  }
+  const coins = Object.entries(t.coinFlips ?? {}).sort(([a], [b]) => (a === 'tiebreak' ? -1 : b === 'tiebreak' ? 1 : Number(a) - Number(b)));
+  if (coins.length) {
+    lines.push('');
+    for (const [k, v] of coins) lines.push(cell(k === 'tiebreak' ? `Tiebreak coin flip: ${v}` : `Round ${k} side coin flip: ${v}`));
   }
   return lines.join('\n') + '\n';
 }

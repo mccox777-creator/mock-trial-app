@@ -166,8 +166,10 @@ export interface PairingSettings {
   rankBy?: RankBy;
   /** Fixes the competition's coin flip (AMTA tiebreak). Usually the competition id. */
   coinKey?: string;
-  /** The coin flip's result, when the organizer flipped a real coin. Otherwise it comes from coinKey. */
+  /** The tiebreak coin flip, when the tab room entered it. Otherwise it comes from coinKey. */
   coin?: 'heads' | 'tails';
+  /** Side coin flips the tab room entered, by round ("3"). Otherwise the app flips. */
+  sideCoins?: Record<string, 'heads' | 'tails'>;
   /** Regional Round 4 under AMTA rules: the number of bids, which sets the Primary and Secondary Brackets. 0 or unset: high-high. */
   amtaBids?: number;
   /** AMTA's Bye-Buster team. Defaults to a team named "Bye-Buster" (or "Bye Buster"). */
@@ -446,7 +448,10 @@ export function amtaPlacement(rows: Standing[], matches: Match[], ballots: Ballo
   return ids.map((id, i) => ({ ...byId.get(id)!, rank: i + 1 }));
 }
 
-/** AMTA's Bye-Buster team fills an odd field. The app spots it by name. */
+/** AMTA's Bye-Buster team always carries number 1985, the year AMTA was founded. */
+export const BYE_BUSTER_NUMBER = 1985;
+
+/** AMTA's Bye-Buster team fills an odd field. Without team numbers, the app spots it by name. */
 export function isByeBusterName(name: string) {
   return /\bbye[\s-]*(buster|team)\b/i.test(name);
 }
@@ -732,8 +737,11 @@ function amtaPairings(opts: Parameters<typeof suggestPairings>[0]): PairingResul
   if (sideConstrained) {
     pairs = left.map((p, i) => ({ pTeamId: p, dTeamId: right[i] }));
   } else {
-    const heads = rand() < 0.5;
-    notes.push(`Coin flip: ${heads ? 'heads' : 'tails'}. The left-column teams (#1, #4, #5, #8…) take ${heads ? 'plaintiff/prosecution' : 'defense'}.`);
+    const entered = opts.sideCoins?.[String(round)];
+    const heads = entered ? entered === 'heads' : rand() < 0.5;
+    notes.push(
+      `${entered ? 'Side coin flip' : 'No side coin flip entered, so the app flipped one'}: ${heads ? 'heads' : 'tails'}. The left-column teams (#1, #4, #5, #8…) take ${heads ? 'plaintiff/prosecution' : 'defense'}.`,
+    );
     pairs = left.map((a, i) => (heads ? { pTeamId: a, dTeamId: right[i] } : { pTeamId: right[i], dTeamId: a }));
   }
   return { pairs, bye, order: ranked, notes };
@@ -750,7 +758,14 @@ function shuffle<T>(xs: T[], rand: () => number): T[] {
 /** A competition's pairing settings, with defaults for older rows. */
 export function pairingSettings(t: Tournament): PairingSettings {
   if (t.powerStyle === 'amta' && t.pairingMethod === 'power')
-    return { method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta', coinKey: t.id, amtaBids: Number(t.rules?.amtaBids) || 0 };
+    return {
+      method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta',
+      coinKey: t.id, amtaBids: Number(t.rules?.amtaBids) || 0,
+      coin: t.coinFlips?.tiebreak,
+      sideCoins: t.coinFlips,
+      numberOf: (id) => t.teamNumbers?.[id],
+      ...(t.teamNumbers && Object.values(t.teamNumbers).includes(BYE_BUSTER_NUMBER) ? { isByeBuster: (id: string) => t.teamNumbers?.[id] === BYE_BUSTER_NUMBER } : {}),
+    };
   return {
     method: t.pairingMethod,
     randomRounds: t.randomRounds,

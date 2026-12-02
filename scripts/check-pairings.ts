@@ -330,7 +330,24 @@ check('AMTA Round 3: snake R1 v R2, R4 v R3, coin flip for sides', () => {
   assert.ok(met(o[0], o[1]) && met(o[3], o[2]) && met(o[4], o[5]) && met(o[7], o[6]), `${o} ${JSON.stringify(r.pairs)}`);
   const leftIsP = r.pairs[0].pTeamId === o[0];
   assert.equal(r.pairs[1].pTeamId === o[3], leftIsP);
-  assert.ok(r.notes.some((n) => n.startsWith('Coin flip')));
+  assert.ok(r.notes.some((n) => n.includes('coin flip')));
+  // A side coin the tab room entered decides the sides: heads puts the left column (#1, #4, #5, #8) on plaintiff.
+  for (const face of ['heads', 'tails'] as const) {
+    const e = suggestPairings({ ...amta, sideCoins: { '3': face }, teamIds: T(8), round: 3, priorMatches: [...r1.m, ...r2.m], ballots: [...r1.b, ...r2.b], seed: 3 });
+    const top = e.pairs.find((p) => p.pTeamId === e.order[0] || p.dTeamId === e.order[0])!;
+    assert.equal(top.pTeamId === e.order[0], face === 'heads');
+    assert.ok(e.notes.some((n) => n.startsWith('Side coin flip')));
+  }
+});
+
+check('AMTA: the entered tiebreak coin and team numbers break ties', () => {
+  // t1 and t2 are level on everything after Round 1. Heads: the larger team number ranks higher; tails: the smaller.
+  const r1 = scored(1, [['t1', 't3', [3, 3]], ['t2', 't4', [3, 3]]]);
+  const numbers: Record<string, number> = { t1: 1100, t2: 1200, t3: 1300, t4: 1400 };
+  for (const [coin, first] of [['heads', 't2'], ['tails', 't1']] as const) {
+    const r = suggestPairings({ ...amta, coin, numberOf: (id) => numbers[id], teamIds: T(4), round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1 });
+    assert.equal(r.order[0], first);
+  }
 });
 
 check('AMTA placement: head-to-head, then CS, then OCS, then PD', () => {
