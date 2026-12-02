@@ -1,3 +1,4 @@
+import { CLASS_YEARS_BY_LEVEL } from '../../lib/types';
 import { useEffect, useState } from 'react';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Body, Button, Card, Empty, H2, Label, Loading, Screen } from '../../components/ui';
@@ -48,7 +49,7 @@ export default function RosterScreen() {
       <Card>
         <Label>Roster for</Label>
         <H2>{`${team?.name ?? 'Team'} · ${t.name}`}</H2>
-        <Body muted>{t.level === 'law_school' ? 'Mark each student 2L, 3L or Other as of this competition.' : 'List the coaches and students on this team.'}</Body>
+        <Body muted>{`List the coaches and students on this team, and mark each student's year as of this competition (${CLASS_YEARS_BY_LEVEL[t.level].map((y) => y.label).join(', ')}).`}</Body>
       </Card>
       <RosterEditor rows={rows} onChange={setRows} level={t.level} kind={data.cases.find((c) => c.id === t.caseId)?.kind} />
       {err && <Body style={{ color: '#B3261E' }}>{err}</Body>}

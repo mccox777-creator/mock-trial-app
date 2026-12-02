@@ -1,3 +1,4 @@
+import { classYearLabel } from '../../lib/types';
 import { useMemo } from 'react';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import { View } from 'react-native';
@@ -27,7 +28,7 @@ export default function PersonScreen() {
         <H1>{p.name}</H1>
         <Body muted>{`${coach ? 'Coach' : 'Student'} · ${school}`}</Body>
         <Row>
-          {!coach && p.classYear && <Pill text={p.classYear === 'other' ? 'Other' : p.classYear} />}
+          {!coach && p.classYear && <Pill text={classYearLabel(p.classYear)} />}
           <Pill text={`${p.events.length} competition${p.events.length === 1 ? '' : 's'}`} />
           <Pill text={`${p.wins}-${p.losses}${pct !== null ? ` · ${pct}%` : ''}`} tone="accent" />
           <Pill text={`${p.awards.length} award${p.awards.length === 1 ? '' : 's'}${coach ? ' by students' : ''}`} tone={p.awards.length ? 'good' : 'neutral'} />
@@ -51,7 +52,7 @@ export default function PersonScreen() {
       {p.events.map((e) => (
         <Card key={e.t.id} onPress={() => router.push(`/tournament/${e.t.id}`)}>
           <H2>{e.t.name}</H2>
-          <Body muted>{`${fmtRange(e.t.startDate, e.t.endDate)} · ${teamName(data.teams, e.teamId)}${!coach && e.classYear ? ` · ${e.classYear === 'other' ? 'Other' : e.classYear}` : ''}`}</Body>
+          <Body muted>{`${fmtRange(e.t.startDate, e.t.endDate)} · ${teamName(data.teams, e.teamId)}${!coach && e.classYear ? ` · ${classYearLabel(e.classYear)}` : ''}`}</Body>
           <Row style={{ gap: space.sm }}>
             {e.rank && <Pill text={`Place ${e.rank} of ${e.of}`} tone={e.rank <= 3 ? 'good' : 'neutral'} />}
             <Mono muted>{`${e.wins}-${e.losses} · ${sideText(e.side)}`}</Mono>

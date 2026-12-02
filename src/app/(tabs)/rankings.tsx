@@ -15,7 +15,7 @@ import { radius, space, useTheme } from '../../lib/theme';
 
 export default function ResultsScreen() {
   const d = useLevelData();
-  const { data } = useStore();
+  const { data, level } = useStore();
   const { events: history } = useHistory();
   const elo = useMemo(() => (history && history.length ? eloFor(history) : null), [history]);
   const c = useTheme();
@@ -45,8 +45,8 @@ export default function ResultsScreen() {
       <Segmented value={view} onChange={setView} options={[{ id: 'rankings', label: 'Rankings' }, { id: 'archive', label: 'In the app' }, { id: 'history', label: 'Circuit history' }]} />
       {view !== 'history' && (
         <Card onPress={() => router.push('/stats')}>
-          <H2>Individual awards and stats</H2>
-          <Body muted>Which schools win best advocate and best witness most, plus records for every student and coach.</Body>
+          <H2>{level === 'high_school' ? 'School records and head-to-head' : 'Individual awards and stats'}</H2>
+          <Body muted>{level === 'high_school' ? 'Every school’s record in competitions run in the app, and how two schools have done against each other.' : 'Which schools win best advocate and best witness most, plus records for every student and coach.'}</Body>
         </Card>
       )}
 

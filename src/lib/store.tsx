@@ -2,7 +2,10 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { AppState } from 'react-native';
 import { createBackend, type Backend, type TableName } from './backend';
 import { openAlertsOnTap, registerForPush } from './push';
-import type { AppData, Level, PastEvent, Profile, Tournament } from './types';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { LEVELS, type AppData, type Level, type PastEvent, type Profile, type Tournament } from './types';
+
+const LEVEL_KEY = 'mocktrial.circuit';
 import { DEMO_USERS } from './sampleData';
 import { closedCompetitionEvents } from './closedCompetitions';
 import { schoolOfTeam } from './history';
@@ -37,7 +40,17 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = useState<AppData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [me, setMe] = useState<Profile | null>(null);
-  const [picked, setLevel] = useState<Level>('law_school');
+  const [picked, setPicked] = useState<Level>('law_school');
+  // A visitor's circuit choice sticks across visits (signed-in accounts use their own circuit).
+  useEffect(() => {
+    AsyncStorage.getItem(LEVEL_KEY)
+      .then((v) => v && LEVELS.some((l) => l.id === v) && setPicked(v as Level))
+      .catch(() => {});
+  }, []);
+  const setLevel = useCallback((l: Level) => {
+    setPicked(l);
+    AsyncStorage.setItem(LEVEL_KEY, l).catch(() => {});
+  }, []);
   // A signed-in account sees only its own circuit; visitors who aren't signed in can look around.
   const level = me?.level ?? picked;
 

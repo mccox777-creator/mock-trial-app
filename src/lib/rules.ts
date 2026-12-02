@@ -1,6 +1,8 @@
 // Catalog of rules competitions commonly set. Organizers tick the ones that apply in the
 // wizard; ticked rules (with any values) appear on the competition's page.
 
+import type { Level } from './types';
+
 export type RuleValue = boolean | number | string;
 export type RuleSet = Record<string, RuleValue>;
 
@@ -10,6 +12,8 @@ export interface RuleDef {
   help?: string;
   /** Extra numeric detail shown when the rule is ticked. */
   value?: { id: string; label: string; unit: string; default: number };
+  /** Circuits the rule applies to; every circuit when left out. */
+  levels?: Level[];
 }
 
 export interface RuleGroup {
@@ -84,7 +88,10 @@ export const RULE_GROUPS: RuleGroup[] = [
       { id: 'teamsPerSchool', label: 'Limit on teams per school', value: { id: 'teamsPerSchoolMax', label: 'Most teams per school', unit: 'teams', default: 2 } },
       { id: 'rosterMin', label: 'Minimum team roster', value: { id: 'rosterMinCount', label: 'At least', unit: 'students', default: 4 } },
       { id: 'rosterMax', label: 'Maximum team roster', value: { id: 'rosterMaxCount', label: 'At most', unit: 'students', default: 6 } },
-      { id: 'upperLevelOnly', label: 'Only 2L and 3L students may compete' },
+      { id: 'upperLevelOnly', label: 'Only 2L and 3L students may compete', levels: ['law_school'] },
+      { id: 'undergradOnly', label: 'Only undergraduate students may compete', levels: ['collegiate'] },
+      { id: 'sameSchoolOnly', label: 'Every student must attend the school they compete for', levels: ['high_school'] },
+      { id: 'adultSupervision', label: 'A teacher or adult coach must attend with each team', levels: ['high_school'] },
     ],
   },
 ];

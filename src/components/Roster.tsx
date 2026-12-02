@@ -3,7 +3,7 @@ import { router } from 'expo-router';
 import { Body, Button, Label, Pill, Row, Segmented } from './ui';
 import { newId } from '../lib/store';
 import { personKey } from '../lib/stats';
-import { CLASS_YEARS, TRIAL_ROLES, trialRoleLabel, type ClassYear, type Level, type RosterEntry, type TrialRole } from '../lib/types';
+import { CLASS_YEARS_BY_LEVEL, TRIAL_ROLES, trialRoleLabel, type ClassYear, type Level, type RosterEntry, type TrialRole } from '../lib/types';
 import { radius, space, useTheme } from '../lib/theme';
 
 /** A roster row being edited. id is set for rows already saved. */
@@ -21,15 +21,18 @@ type CaseKind = 'civil' | 'criminal' | undefined;
 let seq = 0;
 export const blankRow = (role: RosterEntry['role'], level: Level): RosterDraft => ({
   key: `new-${++seq}`, name: '', role, classYear: role === 'student' && level === 'law_school' ? '2L' : null, roles: [],
+  // Collegiate and high school ask for a year too, but start blank: there's no usual default the way 2L is.
 });
 
 export const draftsFrom = (entries: RosterEntry[]): RosterDraft[] =>
   entries.map((e) => ({ id: e.id, key: e.id, name: e.name, role: e.role, classYear: e.classYear, roles: e.roles ?? [] }));
 
-/** What's wrong with a roster, or null. Class years are asked for at law school competitions. */
+/** What's wrong with a roster, or null. Every circuit asks for each student's year. */
 export function rosterProblem(rows: RosterDraft[], level: Level): string | null {
   const filled = rows.filter((r) => r.name.trim());
-  if (level === 'law_school' && filled.some((r) => r.role === 'student' && !r.classYear)) return 'Mark each student 2L, 3L or Other.';
+  const years = CLASS_YEARS_BY_LEVEL[level];
+  if (filled.some((r) => r.role === 'student' && (!r.classYear || !years.some((y) => y.id === r.classYear))))
+    return `Mark each student's year (${years.map((y) => y.label).join(', ')}).`;
   if (filled.some((r) => r.role === 'student' && r.roles.length === 0)) return 'Pick at least one part (attorney or witness, and side) for each student.';
   const names = filled.map((r) => `${r.role}:${r.name.trim().toLowerCase()}`);
   if (new Set(names).size !== names.length) return 'Someone is listed twice.';
@@ -69,8 +72,8 @@ export function RosterEditor({ rows, onChange, level, kind }: { rows: RosterDraf
             <NameInput value={r.name} onChangeText={(name) => set(r.key, { name })} placeholder={role === 'coach' ? 'Coach name' : 'Student name'} />
             <RemoveButton onPress={() => drop(r.key)} />
           </Row>
-          {role === 'student' && level === 'law_school' && (
-            <Segmented<ClassYear> value={r.classYear ?? '2L'} onChange={(classYear) => set(r.key, { classYear })} options={CLASS_YEARS} />
+          {role === 'student' && (
+            <Segmented<ClassYear> value={r.classYear ?? ('' as ClassYear)} onChange={(classYear) => set(r.key, { classYear })} options={CLASS_YEARS_BY_LEVEL[level]} />
           )}
           {role === 'student' && (
             <RoleToggles value={r.roles} kind={kind} onChange={(roles) => set(r.key, { roles })} />

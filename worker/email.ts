@@ -132,8 +132,9 @@ export async function handleEmail(message: IncomingEmail, env: EmailEnv): Promis
     return;
   }
 
-  // The level is the sender's own circuit when they have an account (the database decides); law school otherwise.
-  const level: Level = 'law_school';
+  // The sender's own circuit when they have an account (the database files it there too); law school otherwise, and the
+  // owner can move it (move_emailed_result, migration 0020). Before 0020 runs the lookup fails and law school is used.
+  const level: Level = (await db.rpc<Level | null>('sender_level', { p_from: fromAddress }).catch(() => null)) || 'law_school';
   const today = new Date().toISOString().slice(0, 10);
   const bodyText = (email.text?.trim() || htmlToText(email.html || '')).slice(0, MAX_TEXT);
 
