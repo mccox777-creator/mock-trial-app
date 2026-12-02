@@ -235,6 +235,7 @@ export default function TournamentScreen() {
           {organizer && !locked && (
             <View style={{ gap: space.sm }}>
               <Button title="Edit competition" kind="secondary" onPress={() => router.push(`/tournament/new?id=${t.id}`)} />
+              {t.powerStyle === 'amta' && t.pairingMethod === 'power' && <Button title="Tab room: team numbers and coin flips" kind="secondary" onPress={() => router.push(`/tournament/tabroom?id=${t.id}`)} />}
               <Button title="Post a bulletin to teams" kind="secondary" onPress={() => router.push(`/bulletin/new?tournamentId=${t.id}`)} />
             </View>
           )}
@@ -395,15 +396,6 @@ function PairingsTab({ t, matches }: { t: Tournament; matches: Match[] }) {
           />
           {missing > 0 && <Body muted>{`${missing} ballot${missing === 1 ? ' is' : 's are'} still out from ${roundName(t, nextRound - 1)}. ${isElimRound(t, nextRound) || (t.pairingMethod === 'power' && nextRound > t.randomRounds) ? 'Pairing waits on results, so it\'s best to pair once they\'re in.' : ''}`}</Body>}
         </View>
-      )}
-      {editable && pairingSettings(t).powerStyle === 'amta' && (
-        <Card>
-          <Label>AMTA tab setup</Label>
-          <Body muted>
-            {`${Object.keys(t.teamNumbers ?? {}).length} of ${approved} team numbers entered · tiebreak coin flip: ${t.coinFlips?.tiebreak ?? 'not entered yet'}`}
-          </Body>
-          <Button small kind="secondary" title="Team numbers and coin flip" onPress={() => router.push(`/tournament/numbers?id=${t.id}`)} />
-        </Card>
       )}
       {rounds.length === 0 ? (
         <Empty title="No rounds posted yet" body="Pairings, courtrooms, sides, and start times appear here as soon as the organizer posts them." />

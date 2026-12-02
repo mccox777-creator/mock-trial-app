@@ -166,8 +166,6 @@ export type TournamentStatus = 'draft' | 'registration_open' | 'registration_clo
 
 export type BallotRelease = 'end' | 'round' | 'auto';
 
-export type CoinFace = 'heads' | 'tails';
-
 export interface Tournament {
   id: string;
   level: Level;
@@ -240,13 +238,6 @@ export interface Tournament {
   elimTeams?: number;
   /** Which team sat out each preliminary round with a bye, by round number: { "3": "team-id" }. */
   byes?: Record<string, string>;
-  /** AMTA team numbers (1001-1999; 1985 is the Bye-Buster), by team id. They break coin-flip ties and head the tab summary. */
-  teamNumbers?: Record<string, number>;
-  /**
-   * Coin flips the tab room entered. "tiebreak": the one flip before Round 1 ballots come back (heads, the larger team
-   * number wins a tie). A round number ("3"): that round's side flip (heads, the left-hand column is plaintiff).
-   */
-  coinFlips?: Record<string, CoinFace>;
   /** The simulator (Trial Reps) competition code this competition's simulator round uses. Only the site owner sets it. */
   simCode?: string | null;
 }

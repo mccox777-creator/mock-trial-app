@@ -1,6 +1,7 @@
 // Checks for the pairing engine. Run with: npm run check:pairings
 import assert from 'node:assert/strict';
-import { amtaPlacement, computeStandings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
+import { amtaPlacement, computeStandings, pairingSettings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
+import { coinOf, numbered, sideCoinOf, teamNumberOf, teamNumberProblem, teamNumbers, withCoin, withTeamNumber } from '../src/lib/amta.ts';
 import { bracketOrder, elimDraw, elimOutcome, finalPlaces, roundName } from '../src/lib/elims.ts';
 import { ballotsBack, released } from '../src/lib/judging.ts';
 import { nextRoundTime } from '../src/lib/format.ts';
@@ -330,24 +331,54 @@ check('AMTA Round 3: snake R1 v R2, R4 v R3, coin flip for sides', () => {
   assert.ok(met(o[0], o[1]) && met(o[3], o[2]) && met(o[4], o[5]) && met(o[7], o[6]), `${o} ${JSON.stringify(r.pairs)}`);
   const leftIsP = r.pairs[0].pTeamId === o[0];
   assert.equal(r.pairs[1].pTeamId === o[3], leftIsP);
-  assert.ok(r.notes.some((n) => n.includes('coin flip')));
-  // A side coin the tab room entered decides the sides: heads puts the left column (#1, #4, #5, #8) on plaintiff.
-  for (const face of ['heads', 'tails'] as const) {
-    const e = suggestPairings({ ...amta, sideCoins: { '3': face }, teamIds: T(8), round: 3, priorMatches: [...r1.m, ...r2.m], ballots: [...r1.b, ...r2.b], seed: 3 });
-    const top = e.pairs.find((p) => p.pTeamId === e.order[0] || p.dTeamId === e.order[0])!;
-    assert.equal(top.pTeamId === e.order[0], face === 'heads');
-    assert.ok(e.notes.some((n) => n.startsWith('Side coin flip')));
-  }
+  assert.ok(r.notes.some((n) => n.startsWith('Coin flip')));
 });
 
-check('AMTA: the entered tiebreak coin and team numbers break ties', () => {
-  // t1 and t2 are level on everything after Round 1. Heads: the larger team number ranks higher; tails: the smaller.
-  const r1 = scored(1, [['t1', 't3', [3, 3]], ['t2', 't4', [3, 3]]]);
-  const numbers: Record<string, number> = { t1: 1100, t2: 1200, t3: 1300, t4: 1400 };
-  for (const [coin, first] of [['heads', 't2'], ['tails', 't1']] as const) {
-    const r = suggestPairings({ ...amta, coin, numberOf: (id) => numbers[id], teamIds: T(4), round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1 });
-    assert.equal(r.order[0], first);
-  }
+check('AMTA Round 3: the side coin the tab room enters decides which column is plaintiff', () => {
+  const r1 = scored(1, [['t1', 't5', [4, 4]], ['t2', 't6', [3, 3]], ['t3', 't7', [2, 2]], ['t4', 't8', [1, 1]]]);
+  const r2 = scored(2, [['t5', 't2', [-1, -1]], ['t6', 't1', [-1, -1]], ['t7', 't4', [-1, -1]], ['t8', 't3', [-1, -1]]]);
+  for (const sideCoin of ['heads', 'tails'] as const)
+    for (const seed of [1, 2, 3, 4]) {
+      const r = suggestPairings({ ...amta, sideCoin, teamIds: T(8), round: 3, priorMatches: [...r1.m, ...r2.m], ballots: [...r1.b, ...r2.b], seed });
+      // Left column is #1, #4, #5, #8.
+      assert.equal(r.pairs[0].pTeamId === r.order[0], sideCoin === 'heads');
+      assert.equal(r.pairs[1].pTeamId === r.order[3], sideCoin === 'heads');
+      assert.ok(r.notes.some((n) => n.startsWith(`Coin flip (entered by the tab room): ${sideCoin}`)));
+    }
+});
+
+check('AMTA team numbers and coin flips: stored in the rules, used for pairing ties', () => {
+  let rules = withTeamNumber({ amtaBids: 6 }, 't1', 1234);
+  rules = withTeamNumber(rules, 't2', 1001);
+  rules = withTeamNumber(rules, 'bb', 1985);
+  rules = withCoin(rules, 'tails');
+  rules = withCoin(rules, 'heads', 3);
+  const t = { id: 'c', rules, powerStyle: 'amta', pairingMethod: 'power' } as unknown as Tournament;
+  assert.equal(teamNumberOf(t, 't1'), 1234);
+  assert.equal(teamNumbers(t).size, 3);
+  assert.equal(numbered(t, 't2', 'Hillsdale'), '#1001 Hillsdale');
+  assert.equal(coinOf(t), 'tails');
+  assert.equal(sideCoinOf(t, 3), 'heads');
+  assert.equal(sideCoinOf(t, 4), undefined);
+  assert.equal(teamNumberOf({ rules: withTeamNumber(rules, 't1', null) }, 't1'), undefined);
+  assert.match(teamNumberProblem(new Map([['a', 1001], ['b', 1001]]), (id) => id) ?? '', /both have number 1001/);
+  assert.equal(teamNumberProblem(new Map([['a', 1001], ['b', null]]), (id) => id), null);
+  const s = pairingSettings(t);
+  assert.equal(s.coin, 'tails');
+  assert.equal(s.numberOf?.('t1'), 1234);
+  assert.ok(s.isByeBuster?.('bb'));
+  // Tied after Round 1 (same ballots and PD): tails, so the smaller team number ranks better.
+  const r1 = scored(1, [['t1', 't3', [5, 5]], ['t2', 't4', [5, 5]]]);
+  const r = suggestPairings({ ...s, teamIds: ['t1', 't2', 't3', 't4'], round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1 });
+  assert.ok(r.order.indexOf('t2') < r.order.indexOf('t1'), r.order.join(','));
+  const heads = suggestPairings({ ...pairingSettings({ ...t, rules: withCoin(rules, 'heads') }), teamIds: ['t1', 't2', 't3', 't4'], round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1 });
+  assert.ok(heads.order.indexOf('t1') < heads.order.indexOf('t2'), heads.order.join(','));
+});
+
+check('AMTA: team number 1985 is the Bye-Buster, whatever it is called', () => {
+  const r1 = scored(1, [['bb', 't1', [9, 9]], ['t2', 't3', [1, 1]]]);
+  const r = suggestPairings({ ...amta, isByeBuster: (id) => id === 'bb', teamIds: ['bb', 't1', 't2', 't3'], round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1, nameOf: (id) => (id === 'bb' ? 'Ithaca College B' : id) });
+  assert.equal(r.order[r.order.length - 1], 'bb');
 });
 
 check('AMTA placement: head-to-head, then CS, then OCS, then PD', () => {

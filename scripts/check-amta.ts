@@ -4,7 +4,8 @@
 //
 // Regionals, Rounds 2-4, are paired by the Tab Manual and must keep matching at least as many rounds as today (see the
 // floors at the end). Round 4 needs the Regional's bid count; the summaries don't print it, so the replay tries the
-// usual counts (4 to 8) and takes the one that reproduces the round. Final placement must keep matching the order
+// usual counts (4 to 8) and takes the one that reproduces the round, under that season's rules (the Tab Manual changed
+// Round 4 for 2026). Final placement must keep matching the order
 // of award-winning teams at Regionals and ORCS.
 // ORCS pairing (A-D groups) isn't built yet, and invitational hosts may pair their own way, so those rounds are
 // reported, not required.
@@ -56,9 +57,9 @@ function rebuild(teams: TeamRow[], bpr: number) {
   return { matches, ballots };
 }
 
-const settings = (coin: 'heads' | 'tails', sideCoin: 'heads' | 'tails', bids: number, round: number): PairingSettings => ({
+const settings = (coin: 'heads' | 'tails', sideCoin: 'heads' | 'tails', bids: number, season: number): PairingSettings => ({
   method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta',
-  coin, sideCoins: { [String(round)]: sideCoin }, numberOf: Number, amtaBids: bids, isByeBuster: (id) => id === '1985',
+  coin, sideCoin, numberOf: Number, amtaBids: bids, amtaSeason: season, isByeBuster: (id) => id === '1985',
 });
 
 type Tally = { rounds: number; exact: number; excused: number; trials: number; same: number };
@@ -72,6 +73,8 @@ let skipped = 0;
 for (const file of readdirSync(new URL('txt/', DIR)).sort()) {
   files++;
   const kind = file.split('-')[0];
+  // The season by the year it ends: "regionals-2025-..." is 2024-25. The Tab Manual changed Round 4 for 2026.
+  const season = Number(file.split('-')[1]);
   const teams = parse(readFileSync(new URL(`txt/${file}`, DIR), 'utf8'));
   const ids = new Set(teams.map((t) => t.id));
   const nr = Math.max(0, ...teams.map((t) => t.sides.length));
@@ -86,17 +89,21 @@ for (const file of readdirSync(new URL('txt/', DIR)).sort()) {
 
   for (const r of [2, 3, 4]) {
     const key = (p: string, d: string) => `${p}|${d}`;
+    const blind = (p: string, d: string) => [p, d].sort().join('|');
     const act = matches.filter((m) => m.round === r);
     const actual = new Set(act.map((m) => key(m.pTeamId, m.dTeamId)));
     const prior = matches.filter((m) => m.round < r);
     const bidsTry = kind === 'regionals' && r === 4 ? [info?.honorable_mention_from ? info.honorable_mention_from - 1 : 6, 4, 5, 6, 7, 8] : [0];
+    const actualBlind = new Set(act.map((m) => blind(m.pTeamId, m.dTeamId)));
+    let sameOpponents = false;
     let best = 0;
     let bestNotes: string[] = [];
     search: for (const bids of bidsTry)
       for (const coin of ['heads', 'tails'] as const)
         for (const sideCoin of r === 3 ? (['heads', 'tails'] as const) : (['heads'] as const)) {
-          const res = suggestPairings({ ...settings(coin, sideCoin, bids, r), teamIds: [...ids], round: r, priorMatches: prior, ballots, seed: 1, schoolOf: (id) => school.get(id) });
+          const res = suggestPairings({ ...settings(coin, sideCoin, bids, season), teamIds: [...ids], round: r, priorMatches: prior, ballots, seed: 1, schoolOf: (id) => school.get(id) });
           const same = res.pairs.filter((p) => actual.has(key(p.pTeamId, p.dTeamId))).length;
+          if (res.pairs.every((p) => actualBlind.has(blind(p.pTeamId, p.dTeamId)))) sameOpponents = true;
           if (same > best) {
             best = same;
             bestNotes = res.notes;
@@ -116,6 +123,7 @@ for (const file of readdirSync(new URL('txt/', DIR)).sort()) {
     const met = (a: string, b: string) => prior.some((m) => (m.pTeamId === a && m.dTeamId === b) || (m.pTeamId === b && m.dTeamId === a));
     const reasons: string[] = [];
     if (r !== 3 && act.some((m) => lastSide(m.pTeamId) === 'P' || lastSide(m.dTeamId) === 'D')) reasons.push('a team kept its side in a side-switch round');
+    if (r === 3 && sameOpponents) reasons.push('the right opponents, but sides that no single coin flip gives');
     if (act.some((m) => met(m.pTeamId, m.dTeamId))) reasons.push('a rematch');
     if (act.some((m) => school.get(m.pTeamId) === school.get(m.dTeamId) && m.pTeamId !== '1985' && m.dTeamId !== '1985')) reasons.push('a same-school trial');
     if (!reasons.length && !bestNotes.some((n) => n.includes('not allowed')) && !(kind === 'regionals' && r === 4)) reasons.push('teams moved although the straight deal had no impermissible trial');
@@ -147,9 +155,9 @@ if (list) console.log(`\n${misses.join('\n')}`);
 
 // Floors at today's counts, so any change that moves the app away from AMTA's practice fails. The rounds that still
 // differ are listed by --list; most are places where AMTA's own published pairing breaks the manual (sides not
-// switched, a rematch, teams moved with nothing to fix, a swap chosen against the manual's tie order) or Round 4
+// switched, sides no single Round 3 coin gives, a rematch, teams moved with nothing to fix, a swap chosen against the manual's tie order) or Round 4
 // bracket calls that need the Regional's bid count, which the summaries don't print.
-const floor = { 'regionals R2': 80, 'regionals R3': 81, 'regionals R4': 71 } as const;
+const floor = { 'regionals R2': 80, 'regionals R3': 81, 'regionals R4': 75 } as const;
 for (const [k, n] of Object.entries(floor)) assert.ok(tally[k].exact >= n, `${k}: ${tally[k].exact} rounds match AMTA, down from ${n} (run with --list)`);
 assert.ok(placedOk >= 107, `Final placement: ${placedOk} tournaments match AMTA's award order, down from 107`);
 console.log('\namta checks passed');
