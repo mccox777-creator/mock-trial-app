@@ -1,0 +1,236 @@
+                 AMTA Regional Tournament
+                 Hosted by Washington University in St. Louis in St. Louis, MO
+                 February 17-18, 2024
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3           Round 4             Summary
+1011                                  Π     v.  1329    Δ    v.   1565   Π     v.  1375    Δ    v.  1298       6  -   2    - 0
+Illinois State University             W           W     L          L     W          W     W           W     CS      OCS      PD
+                                       +7       +5       -6       -35     +4       +7      +5       +4        16    72.5     -9
+1012                                  Π     v.  1375    Δ    v.   1058   Δ     v.  1352   Π     v.  1093       3  -   4    - 1
+Illinois State University              T          L     L          L     L          W     W           W     CS      OCS      PD
+                                        0       -5       -5       -11     -2       +1     +15       +17     13.5     64      +10
+1047                                   Δ    v.  9999    Π    v.   1059   Δ     v.  1732   Π     v.  1678       2  -   5    - 1
+Columbia College *                     L          L     L          L     W          W      T          L     CS      OCS      PD
+                                       -1       -1      -31       -15     +2       +10      0       -8         9    43.5     -44
+1052                                   Δ    v.  1718    Π    v.   1374   Δ     v.  1677   Π     v.  1566       2  -   6    - 0
+University of Illinois, Springfield   W           W     L          L     L           L     L          L     CS      OCS      PD
+                                      +21       +22      -5       -5      -2       -3     -16       -29     18.5    62.5     -17
+1058                                   Δ    v.  1096    Π    v.   1012   Π     v.  1374    Δ    v.  1073       7  -   1    - 0
+Rhodes College                        W           W     W          W     W           L    W           W     CS      OCS      PD
+                                       +1       +10     +5        +11     +1       -1     +10       +12       16     69      +49
+1059                                  Π     v.  1565    Δ    v.   1047   Π     v.  1298    Δ    v.  1374       3  -   4    - 1
+Rhodes College                         L          L     W          W     W           L     L          T     CS      OCS      PD
+                                      -12       -9     +31        +15     +4       -10    -16       0         18     63      +3
+1073                                  Π     v.  1097    Δ    v.   1678   Δ     v.  1329   Π     v.  1058       2  -   6    - 0
+University of Central Missouri         L          L     W          W     L           L     L          L     CS      OCS      PD
+                                      -37       -28    +11        +25    -18       -7     -10       -12       22    56.5     -76
+1092                                  Π     v.  9999    Δ    v.   1297   Δ     v.  1678   Π     v.  1732       0  -   8    - 0
+Washburn University *                  L          L     L          L     L           L     L          L     CS      OCS      PD
+                                       -1       -1       -5       -24     -1       -2      -5       -2        11     42      -41
+1093                                   Δ    v.  9999    Π    v.   1096   Π     v.  1985    Δ    v.  1012       0  -   8    - 0
+Washburn University *                  L          L     L          L     L           L     L          L     CS      OCS      PD
+                                       -1       -1      -45       -40    -16       -20    -15       -17       14    33.5     -155
+1096                                  Π     v.  1058    Δ    v.   1093   Π     v.  1351    Δ    v.  1565       4  -   4    - 0
+Miami University                       L          L     W          W     W           L     L          W     CS      OCS      PD
+                                       -1       -10    +45        +40   +21        -6     -14       +2        18    68.5     +77
+1097                                   Δ    v.  1073    Π    v.   1677   Π     v.  1565    Δ    v.  1375       7  -   1    - 0
+Miami University                      W           W     W          W     W           L    W           W     CS      OCS      PD
+                                      +37       +28    +24        +9      +7       -18    +14       +29     14.5     79      +130
+1297                                   Δ    v.  1352    Π    v.   1092   Δ     v.  1566   Π     v.  1329       5  -   2    - 1
+University of Missouri                W           W     W          W     L           L    W           T     CS      OCS      PD
+                                       +4       +4      +5        +24    -10       -7     +12       0       16.5     54      +32
+1298                                   Δ    v.  1374    Π    v.   1564   Δ     v.  1059   Π     v.  1011       3  -   5    - 0
+University of Missouri                 L          L     W          W     L          W      L          L     CS      OCS      PD
+                                       -6       -17    +12        +9      -4       +10     -5       -4        18    61.5     -5
+1329                                   Δ    v.  1011    Π    v.   1718   Π     v.  1073    Δ    v.  1297       4  -   3    - 1
+Truman State University                L          L     W          W     W          W      L          T     CS      OCS      PD
+                                       -7       -5     +23        +12   +18        +7     -12       0       13.5    69.5     +36
+1351                                   Δ    v.  1564    Π    v.   1566   Δ     v.  1096   Π     v.  1677       5  -   3    - 0
+Saint Louis University                W           W     L          L     L          W     W           W     CS      OCS      PD
+                                      +16       +39     -13       -8     -21       +6      +4       +5        18     62      +28
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1352                                 Π     v.  1297   Δ    v.   1375   Π    v.  1012    Δ    v.  1564       4 -   4    - 0
+  Saint Louis University                L          L    L          W     W          L    W           W     CS     OCS      PD
+                                        -4       -4      -6       +1     +2       -1      +4       +9     13.5     62.5    +1
+  1374                                 Π     v.  1298   Δ    v.   1052   Δ    v.  1058    Π    v.  1059       6 -   1    - 1
+  Washington University in St.         W          W     W          W     L          W    W           T     CS     OCS      PD
+  Louis                                 +6       +17     +5       +5      -1      +1     +16       0      15.5     70.5    +49
+  1375                                  Δ    v.  1012   Π    v.   1352   Δ    v.  1011    Π    v.  1097       2 -   5    - 1
+  Washington University in St.          T         W     W          L     L          L     L          L     CS     OCS      PD
+  Louis                                  0       +5      +6       -1      -4      -7     -14       -29    20.5     57.5    -44
+  1564                                 Π     v.  1351   Δ    v.   1298   Δ    v.  1718    Π    v.  1352       2 -   6    - 0
+  Western Illinois University           L          L    L          L     W          W     L          L     CS     OCS      PD
+                                       -16       -39    -12       -9    +21       +10      -4      -9       12     64.5    -58
+  1565                                  Δ    v.  1059   Π    v.   1011   Δ    v.  1097    Π    v.  1096       6 -   2    - 0
+  University of Chicago                W          W     W          W     L          W    W           L     CS     OCS      PD
+                                       +12       +9      +6       +35     -7      +18    +14       -2     20.5     66.5    +85
+  1566                                 Π     v.  1678   Δ    v.   1351   Π    v.  1297    Δ    v.  1052       8 -   0    - 0
+  University of Chicago                W          W     W          W     W          W    W           W     CS     OCS      PD
+                                        +7       +39   +13        +8    +10       +7     +16       +29      16     65.5    +129
+  1677                                 Π     v.  1732   Δ    v.   1097   Π    v.  1052    Δ    v.  1351       4 -   4    - 0
+  Western Kentucky University          W          W     L          L     W          W     L          L     CS     OCS      PD
+                                        +9       +51    -24       -9     +2       +3       -4      -5       16      64     +23
+  1678                                  Δ    v.  1566   Π    v.   1073   Π    v.  1092    Δ    v.  1047       3 -   4    - 1
+  Western Kentucky University           L          L    L          L     W          W     T          W     CS     OCS      PD
+                                        -7       -39    -11       -25    +1       +2       0       +8     12.5      58     -71
+  1718                                 Π     v.  1052   Δ    v.   1329   Π    v.  1564    Δ    v.  1985       0 -   8    - 0
+  Marquette University                  L          L    L          L     L          L     L          L     CS     OCS      PD
+                                       -21       -22    -23       -12    -21      -10      -7      -7       15      46     -123
+  1732                                  Δ    v.  1677   Π    v.   1985   Π    v.  1047    Δ    v.  1092       2 -   6    - 0
+  University of Kansas                  L          L    L          L     L          L    W           W     CS     OCS      PD
+                                        -9       -51     -8       -6      -2      -10     +5       +2       13      38     -79
+  1985                                 Π     v.         Δ    v.   1732   Δ    v.  1093    Π    v.  1718       6 -   0    - 1
+  Bye Buster                                       T    W          W     W          W    W           W     CS     OCS      PD
+                                                 0       +8       +6    +16       +20     +7       +7         2     42     +64
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+  * Teams 1047, 1092, 1093 arrived for round 2.  Only 22 teams competed in round 1.
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          James Boyce
+
+                                                         Outstanding Trial Teams
+                                       Earning bids to the Opening Round Championship Series
+                                             March 8-10, 2024, Geneva, IL or Memphis, TN
+
+Team         School                                                      Record
+1566         University of Chicago                                       8 Wins (CS: 16, OCS: 65.5, PD: 129)         0
+1058         Rhodes College                                              7 Wins (CS: 16, OCS: 69, PD: 49)            0
+1097         Miami University                                            7 Wins (CS: 14.5, OCS: 79, PD: 130)         0
+1374         Washington University in St. Louis                          6.5 Wins (CS: 15.5, OCS: 70.5, PD: 49)0
+1565         University of Chicago                                       6 Wins (CS: 20.5, OCS: 66.5, PD: 85)        0
+1011         Illinois State University                                   6 Wins (CS: 16, OCS: 72.5, PD: -9)          0
+
+Honorable Mention
+1297         University of Missouri                                      5.5 Wins (CS: 16.5, OCS: 54, PD: 32)
+1351         Saint Louis University                                      5 Wins (CS: 18, OCS: 62, PD: 28)
+1329         Truman State University                                     4.5 Wins (CS: 13.5, OCS: 69.5, PD: 36)
+1096         Miami University                                            4 Wins (CS: 18, OCS: 68.5, PD: 77)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1329           Truman State University
+   29     1352           Saint Louis University                          Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∏20                 Theodore Legler                                        1329      Truman State University
+  ∆19                 Penelope  Stinson                                      1566      University of Chicago
+  ∏18                 Delysia Bowe                                           1677      Western Kentucky University
+  ∆18                 Shruti Punnachalil                                     1351      Saint Louis University
+  ∏18                 Trinity Allen                                          1012      Illinois State University
+  ∏18                 Juliana Mothersbaugh                                   1565      University of Chicago
+  ∆17                 Owen O'Neill                                           1732      University of Kansas
+  ∏17                 Cade Gawley                                            1097      Miami University
+  ∏17                 Max Fritsch                                            1565      University of Chicago
+  ∆16                 Elisha Clayton                                         1985      By e Buster
+  ∆16                 Varnika Kailash                                        1374      Washington University in St. Louis
+  ∆16                 Jillian Rogers                                         1073      University of Central Missouri
+  ∏16                 Serena White                                           1678      Western Kentucky University
+
+
+
+                                                                                                                                                     Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                                Team #      School
+  ∆20                 Ally Steger                                           1352      Saint Louis University
+  ∆20                 Ally Mediratta                                        1374      Washington University in St. Louis
+  ∏19                 Sydney Percival                                       1329      Truman State University
+  ∆19                 Sam Farnsworth                                        1565      University of Chicago
+  ∆19                 Emma Taylor                                           1058      Rhodes College
+  ∆19                 Anderson Lynch                                        1566      University of Chicago
+  ∏19                 Myah Brantley                                         1012      Illinois State University
+  ∏18                 James Crider                                          1677      Western Kentucky University
+  ∏18                 Sophia Sierra                                         1732      University of Kansas
+  ∆17                 Hannah Baity                                          1052      University of Illinois, Springfield
+  ∏17                 Anthony Palacios                                      1566      University of Chicago
+  ∏17                 Ava Knapp                                             1011      Illinois State University
+  ∏17                 Kathryn Morris                                        1096      Miami University
+  ∏17                 Judy Zhang                                            1565      University of Chicago
+  ∏17                 Ethan  Donovan                                        1565      University of Chicago
+  ∆17                 Emersen Kolb                                          1097      Miami University
+  ∏17                 Virginia Zanella                                      1298      University of Missouri
+  ∏17                 Shruti Punnachalil                                    1351      Saint Louis University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

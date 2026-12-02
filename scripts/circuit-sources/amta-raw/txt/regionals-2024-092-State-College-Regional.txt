@@ -1,0 +1,239 @@
+                AMTA Regional Tournament
+                Hosted by Pennsylvania State University in State College, PA
+                February 3-4, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1016                                  Π    v.   1634   Δ     v.  1393   Π     v.  1048    Δ    v.  1550       6  -   1   -  1
+Juniata College                       W          W     L          W     W           T    W           W     CS      OCS      PD
+                                     +27        +19    -11       +5      +4       0      +12       +2        16    82.5     +58
+1017                                  Δ    v.   1274   Π     v.  1584    Δ    v.  1548   Π     v.  1049       6  -   2   -  0
+Juniata College                       L          W     W          W      L         W     W           W     CS      OCS      PD
+                                       -1       +1    +34        +22    -10       +1      +7       +4      14.5     68      +58
+1048                                  Δ    v.   1711   Π     v.  1692    Δ    v.  1016   Π     v.  1332       6  -   1   -  1
+Dickinson College                     W          W     W          W      L          T    W           W     CS      OCS      PD
+                                       +9       +6    +36        +27     -4       0      +41       +21       17    68.5     +136
+1049                                  Δ    v.   1166   Π     v.  1274   Π     v.  1711    Δ    v.  1017       3  -   4   -  1
+Dickinson College                     L          W     W           L    W           T     L          L     CS      OCS      PD
+                                       -5       +5      +1       -1      +8       0       -7       -4      15.5     67      -3
+1166                                  Π    v.   1049   Δ     v.  1332   Π     v.  1274    Δ    v.  1394       4  -   4   -  0
+University of Toronto                 W          L     L          W     W          W      L          L     CS      OCS      PD
+                                       +5       -5      -7       +11     +7       +6      -7       -3      16.5     62      +7
+1237                                  Π    v.   1393   Δ     v.  1634    Δ    v.  1500   Π     v.  1985       2  -   6   -  0
+Bucknell University                   L          L     L           L     L          L    W           W     CS      OCS      PD
+                                      -23       -15     -6       -16    -20       -7     +10       +2        12    64.5     -75
+1274                                  Π    v.   1017   Δ     v.  1049    Δ    v.  1166   Π     v.  1634       3  -   5   -  0
+Kent State University                 W          L     L          W      L          L    W           L     CS      OCS      PD
+                                       +1       -1      -1       +1      -7       -6      +5       -3      16.5     64      -11
+1332                                  Δ    v.   1584   Π     v.  1166   Π     v.  1692    Δ    v.  1048       4  -   4   -  0
+Saint Vincent College                 L          W     W           L    W          W      L          L     CS      OCS      PD
+                                       -2       +7      +7       -11     +7       +10    -41       -21     17.5     66      -44
+1360                                  Π    v.   1985   Δ     v.  1550   Π     v.  1393    Δ    v.  1711       7  -   0   -  1
+Georgetown University                 W          W     T          W     W          W     W           W     CS      OCS      PD
+                                       +6       +6       0       +8     +10       +10     +7       +6        12     80      +53
+1361                                  Δ    v.   1633   Π     v.  1548   Π     v.  1550    Δ    v.  1584       7  -   1   -  0
+Georgetown University                 W          W     W           L    W          W     W           W     CS      OCS      PD
+                                     +17        +9      +5       -6      +8       +15    +29       +12     10.5     79      +89
+1393                                  Δ    v.   1237   Π     v.  1016    Δ    v.  1360   Π     v.  1548       4  -   4   -  0
+University of Rochester               W          W     W           L     L          L    W           L     CS      OCS      PD
+                                     +23        +15   +11        -5     -10       -10    +11       -3        21     59      +32
+1394                                  Π    v.   1550   Δ     v.  1419    Δ    v.  1634   Π     v.  1166       6  -   2   -  0
+University of Rochester               L          L     W          W     W          W     W           W     CS      OCS      PD
+                                       -3       -4    +11        +5     +10       +13     +7       +3      12.5     74      +42
+1419                                  Δ    v.   1692   Π     v.  1394    Δ    v.  1985   Π     v.  1633       3  -   5   -  0
+University of Guelph                  L          L     L           L     L         W     W           W     CS      OCS      PD
+                                       -8       -6     -11       -5      -5       +7      +7       +14       13    56.5     -7
+1500                                  Δ    v.   1548   Π     v.  1711   Π     v.  1237    Δ    v.  1692       2  -   6   -  0
+Washington and Jefferson College      L          L     L           L    W          W      L          L     CS      OCS      PD
+                                      -10       -21     -2       -3     +20       +7      -2       -2      13.5     66      -13
+1548                                  Π    v.   1500   Δ     v.  1361   Π     v.  1017    Δ    v.  1393       5  -   3   -  0
+Pennsylvania State University         W          W     L          W     W           L     L          W     CS      OCS      PD
+                                     +10        +21     -5       +6     +10       -1     -11       +3        19    59.5     +33
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4             Summary
+  1550                                 Δ    v.  1394    Π    v.  1360    Δ    v.  1361   Π    v.  1016       2 -    5   - 1
+  Pennsylvania State University        W          W     T          L     L         L     L          L     CS     OCS      PD
+                                        +3      +4       0       -8      -8       -15    -12      -2        27     51     -38
+  1584                                 Π    v.  1332    Δ    v.  1017    Δ    v.  1633   Π    v.  1361       3 -    5   - 0
+  Millersville University              W          L     L          L    W          W     L          L     CS     OCS      PD
+                                        +2      -7     -34       -22    +14       +17    -29      -12       17    58.5    -71
+  1633                                 Π    v.  1361    Δ    v.  1985   Π     v.  1584   Δ    v.  1419       0 -    8   - 0
+  SUNY, University at Buffalo          L          L     L          L     L         L     L          L     CS     OCS      PD
+                                       -17      -9       -6      -3     -14       -17     -7      -14       16     53     -87
+  1634                                 Δ    v.  1016    Π    v.  1237   Π     v.  1394   Δ    v.  1274       3 -    5   - 0
+  SUNY, University at Buffalo          L          L    W           W     L         L     L          W     CS     OCS      PD
+                                       -27      -19     +6       +16    -10       -13     -5      +3      17.5     57     -49
+  1692                                 Π    v.  1419    Δ    v.  1048    Δ    v.  1332   Π    v.  1500       4 -    4   - 0
+  Kent State University                W          W     L          L     L         L     W          W     CS     OCS      PD
+                                        +8      +6     -36       -27     -7       -10     +2      +2      15.5     61     -62
+  1711                                 Π    v.  1048    Δ    v.  1500    Δ    v.  1049   Π    v.  1360       2 -    5   - 1
+  Wesleyan University                  L          L    W           W     L         T     L          L     CS     OCS      PD
+                                        -9      -6      +2       +3      -8       0       -7      -6      19.5     58     -31
+  1985                                 Δ    v.  1360    Π    v.  1633   Π     v.  1419   Δ    v.  1237       3 -    5   - 0
+  Bye Buster Team                      L          L    W           W    W          L     L          L     CS     OCS      PD
+                                        -6      -6      +6       +3      +5       -7     -10      -2      12.5     53     -17
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Michael D'Ippolito
+          Angela Minor
+
+                                                       Outstanding Trial Teams
+                                        Earning bids to Opening Ronud Championship Series
+                                                    March 16-17, 2024, Cincinnati, OH
+
+Team        School                                                     Record
+1360        Georgetown University                                      7.5 Wins (CS: 12, OCS: 80, PD: 53)       0
+1361        Georgetown University                                      7 Wins (CS: 10.5, OCS: 79, PD: 89)       0
+1016        Juniata College                                            6.5 Wins (CS: 16, OCS: 82.5, PD: 58)     0
+1048        Dickinson College                                          6.5 Wins (CS: 17, OCS: 68.5, PD: 136)0
+1017        Juniata College                                            6 Wins (CS: 14.5, OCS: 68, PD: 58)       0
+1394        University of Rochester                                    6 Wins (CS: 12.5, OCS: 74, PD: 42)       0
+
+Honorable Mention
+1548        Pennsylvania State University                              5 Wins (CS: 19, OCS: 59.5, PD: 33)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1049          Dickinson College
+   28     1048          Dickinson College                              Honorable Mention
+
+
+
+Outstanding Witnesses
+Points               Name                                               Team #      School
+ ∏20                 Amanda Kalaydjian                                    1237      Bucknell Univ ersity
+ ∏20                 Rose Martyn                                          1274      Kent State University
+ ∏19                 Peyton DeForce                                       1692      Kent State University
+  ∆19                Rich Wei                                             1016      Juniata College
+  ∆18                Sadie Korchma                                        1394      University of Rochester
+ ∏17                 Meredith Hetrick                                     1048      Dickinson College
+ ∏16                 Daniel Kline                                         1048      Dickinson College
+ ∏16                 Naina Bhamidipati                                    1360      Georgetown University
+ ∏16                 Camille Furer                                        1361      Georgetown University
+  ∆16                Rohan Patel                                          1360      Georgetown University
+  ∆16                Matan Kotler-Berkowitz                               1394      University of Rochester
+
+
+
+
+
+
+                                                                                                                                               Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                              Team #      School
+  ∏19                 Bry ce Garland                                      1017      Juniata College
+  ∏19                 Emma Browning                                       1048      Dickinson College
+∏19/∆17               Alexander Maslo                                     1500      Washington and Jefferson College
+   ∆19                Matt Shin                                           1360      Georgetown University
+   ∆19                Cynthia Lu                                          1361      Georgetown University
+  ∏18                 Daniel Cummins                                      1016      Juniata College
+  ∏18                 Caleb Chastain                                      1049      Dickinson College
+  ∏18                 Nathan Cho                                          1394      University of Rochester
+  ∏17                 Shealynn Langille                                   1017      Juniata College
+  ∏17                 Brooke Shaughnessy                                  1166      University of Toronto
+  ∏17                 Marissa Wang                                        1361      Georgetown University
+  ∏17                 Taylor Pierce                                       1692      Kent State University
+  ∏17                 Adam Hamdan                                         1360      Georgetown University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                             Page 4 of 4

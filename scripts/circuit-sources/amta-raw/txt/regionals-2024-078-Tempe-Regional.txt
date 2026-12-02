@@ -1,0 +1,250 @@
+                 AMTA Regional Tournament
+                 Hosted by Arizona State University in Tempe, Arizona
+                 February 17-18, 2024
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3           Round 4             Summary
+1099                                   Δ    v.  1683    Π    v.   1643   Δ     v.  1679   Π     v.  1562       4  -   4    - 0
+University of Arizona                 W           W     L          L     L           L    W           W     CS      OCS      PD
+                                       +1       +8       -3       -5      -4       -7      +9       +4        21     63      +3
+1100                                  Π     v.  1198    Δ    v.   1447   Δ     v.  1563   Π     v.  1643       3  -   5    - 0
+University of Arizona                  L          W    W           L     L           L    W           L     CS      OCS      PD
+                                       -1       +1      +2        -1      -5       -4      +7       -11       17     61      -12
+1198                                   Δ    v.  1100    Π    v.   1683   Δ     v.  1305   Π     v.  1563       3  -   5    - 0
+Northern Arizona University           W           L     L          L     W          W      L          L     CS      OCS      PD
+                                       +1       -1     -12        -24   +21        +15    -13       -5        14     64      -18
+1199                                   Δ    v.  1673    Π    v.   1985   Δ     v.  1447   Π     v.  1305       2  -   6    - 0
+Northern Arizona University            L          L    W           L     L           L    W           L     CS      OCS      PD
+                                      -32       -8      +2        -17    -19       -14     +8       -8        13     62      -88
+1305                                   Δ    v.  1985    Π    v.   1563   Π     v.  1198    Δ    v.  1199       2  -   6    - 0
+California State University,           L          L    W           L     L           L     L          W     CS      OCS      PD
+Northridge                            -34       -29    +13        -26    -21       -15     -8       +8        15     57      -112
+1445                                   Δ    v.  1562    Π    v.   1644   Δ     v.  1643   Π     v.  1475       6  -   2    - 0
+Arizona State University              W           W    W           W     W          W      L          L     CS      OCS      PD
+                                       +7       +6      +8        +3      +2       +6     -17       -2        16     65      +13
+1447                                   Δ    v.  1643    Π    v.   1100   Π     v.  1199    Δ    v.  1683       4  -   4    - 0
+Arizona State University               L          L     L          W     W          W      L          W     CS      OCS      PD
+                                       -7       -4       -2       +1    +19        +14     -7       +6        14     63      +20
+1475                                   Δ    v.  1644    Π    v.   1562   Π     v.  1985    Δ    v.  1445       2  -   6    - 0
+University of Texas, El Paso           L          L     L          L     L           L    W           W     CS      OCS      PD
+                                       -9       -6     -30        -30    -20       -30    +17       +2        20     58      -106
+1562                                  Π     v.  1445    Δ    v.   1475   Π     v.  1673    Δ    v.  1099       4  -   4    - 0
+University of California, Irvine       L          L    W           W     W          W      L          L     CS      OCS      PD
+                                       -7       -6     +30        +30     +4       +12     -9       -4        14     76      +50
+1563                                  Π     v.  1679    Δ    v.   1305   Π     v.  1100    Δ    v.  1198       5  -   3    - 0
+University of California, Irvine       L          L     L          W     W          W     W           W     CS      OCS      PD
+                                      -21       -15    -13        +26     +5       +4     +13       +5        16     62      +4
+1643                                  Π     v.  1447    Δ    v.   1099   Π     v.  1445    Δ    v.  1100       5  -   3    - 0
+University of Southern California     W           W    W           W     L           L     L          W     CS      OCS      PD
+                                       +7       +4      +3        +5      -2       -6      -7       +11       17     68      +15
+1644                                  Π     v.  1475    Δ    v.   1445   Π     v.  1683    Δ    v.  1673       5  -   3    - 0
+University of Southern California     W           W     L          L     W           L    W           W     CS      OCS      PD
+                                       +9       +6       -8       -3    +15        -8     +16       +10       14     71      +37
+1673                                  Π     v.  1199    Δ    v.   1679   Δ     v.  1562   Π     v.  1644       2  -   6    - 0
+University of Nevada, Las Vegas       W           W     L          L     L           L     L          L     CS      OCS      PD
+                                      +32       +8     -26        -16     -4       -12    -16       -10       19     57      -44
+1679                                   Δ    v.  1563    Π    v.   1673   Π     v.  1099    Δ    v.  1985       8  -   0    - 0
+University of California, Los         W           W    W           W     W          W     W           W     CS      OCS      PD
+Angeles                               +21       +15    +26        +16     +4       +7     +16       +25       16     70      +130
+1683                                  Π     v.  1099    Δ    v.   1198   Δ     v.  1644   Π     v.  1447       4  -   4    - 0
+University of California, Los          L          L    W           W     L          W     W           L     CS      OCS      PD
+Angeles                                -1       -8     +12        +24    -15       +8      +7       -6        16     63      +21
+
+AMTA Regional Tournament Tab Summary
+ Team                               Round 1       Round 2        Round 3        Round 4          Summary
+ 1985                             Π    v. 1305   Δ   v.  1199   Δ   v.  1475  Π    v. 1679     5  -  3   - 0
+ Bye Buster Team                  W         W    L        W    W         W    L         L    CS    OCS     PD
+                                  +34     +29     -2     +17   +20      +30   -16     -25     14     64    +87
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+5th place after round 3: 3 Wins
+AMTA Representatives
+           Jeremy Zarzycki
+           Adam Selcov
+
+                                                         Outstanding Trial Teams
+                                 Earning bids to Opening Round Championship Series Tournament
+                                                      March 9-10, 2024, Los Angeles, CA
+
+Team          School                                                      Record
+1679          University of California, Los Angeles                       8 Wins (CS: 16, OCS: 70, PD: 130)          0
+1445          Arizona State University                                    6 Wins (CS: 16, OCS: 65, PD: 13)           0
+1643          University of Southern California                           5 Wins (CS: 17, OCS: 68, PD: 15)           0
+1563          University of California, Irvine                            5 Wins (CS: 16, OCS: 62, PD: 4)            0
+
+Honorable Mention
+1644          University of Southern California                           5 Wins (CS: 14, OCS: 71, PD: 37)
+1099          University of Arizona                                       4 Wins (CS: 21, OCS: 63, PD: 3)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    27     1673           University of Nevada, Las Vegas
+    27     1985           By e Buster Team                                Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                 Team #      School
+  ∏19                  Emma Rose Maloney                                     1679       University of California, Los Angeles
+∆19/∏18                Jake Dueck                                            1445       Arizona State University
+   ∆19                 Jad Soucar                                            1679       University of California, Los Angeles
+   ∆18                 Adam Taylor                                           1100       University of Arizona
+   ∆17                 Meghna Nair                                           1683       University of California, Los Angeles
+   ∆16                 Brody  Dexter                                         1198       Northern Arizona Univ ersity
+   ∆16                 Kiersten San Juan (UNLV)                              1985       By e Buster Team
+  ∆/∏                  Jake Dueck                                            1445       Arizona State University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                     Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                                 Team #      School
+  ∏20                 Sarah Turner                                          1447       Arizona State University
+  ∆20                 Andrew Ashlock (UCLA)                                 1985       By e Buster Team
+  ∏19                 Khushi Patel                                          1562       University of California, Irvine
+  ∏19                 Alice Gao                                             1683       University of California, Los Angeles
+  ∏18                 Meena Ravishankar                                     1099       University of Arizona
+  ∆18                 Andrew Ashlock                                        1679       University of California, Los Angeles
+  ∏18                 Ellery Pendergrass                                    1100       University of Arizona
+  ∆18                 Amy Nam                                               1644       University of Southern California
+  ∏17                 Ria Debnath                                           1679       University of California, Los Angeles
+  ∏17                 Alex Kang                                             1643       University of Southern California
+  ∏17                 Jaidan Bhakta                                         1445       Arizona State University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                    Page 4 of 4

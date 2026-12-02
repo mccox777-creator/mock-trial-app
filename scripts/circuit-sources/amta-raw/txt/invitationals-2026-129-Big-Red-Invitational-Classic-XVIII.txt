@@ -1,0 +1,109 @@
+                  Big Red Invitational Classic XVIII
+                  Hosted by Cornell University in Ithaca, NY
+                  January 17-18, 2026
+                  Official Tabulation Summary
+
+Team                                        Round 1           Round 2            Round 3            Round 4              Summary
+1020                                     Π     v.   1065    Δ     v.  1527     Π    v.   1802    Δ     v.  1614        7  -    1   -  0
+Juniata College A                         L          W      W           W     W            W     W           W      CS      OCS       PD
+                                           -7       +7       +1       +13      +9        +4      +11       +22        16     64.5     +60
+1021                                      Δ    v.   1614    Π     v.  1551     Π    v.   1552    Δ     v.  1527        2  -    5   -  1
+Juniata College B                         L           T     L           L     W            W     L            L     CS      OCS       PD
+                                           -4       0        -4       -8       +2        +7      -21       -4         14      57      -32
+1065                                      Δ    v.   1020    Π     v.  1613     Δ    v.   1102    Π     v.  1486        3  -    3   -  2
+Binghamton University A                  W            L     L           T      T           W     W            L     CS      OCS       PD
+                                          +7        -7       -3       0          0       +12      +9       -1       18.5     70.5     +17
+1066                                     Π     v.   1985    Δ     v.  1102     Δ    v.   1613    Π     v.  1522        7  -    0   -  1
+Binghamton University B                  W           W      W           W     W            W     T           W      CS      OCS       PD
+                                          +9        +6     +19        +12     +13        +5        0       +3       11.5     75.5     +67
+1102                                      Δ    v.   1551    Π     v.  1066     Π    v.   1065    Δ     v.  1802        1  -    6   -  1
+University of Toronto A                   L          W      L           L      T           L     L            L     CS      OCS       PD
+                                           -7       +4      -19       -12        0       -12      -1       -4       19.5      58      -51
+1486                                      Δ    v.   1802    Π     v.  1522     Π    v.   1551    Δ     v.  1065        5  -    2   -  1
+Dickinson College A                      W           W      L           T     W            W     L           W      CS      OCS       PD
+                                          +3        +5       -2       0        +1        +3       -9       +1       17.5     67.5     +2
+1522                                     Π     v.   1527    Δ     v.  1486     Π    v.   1614    Δ     v.  1066        4  -    1   -  3
+Tufts University A                       W           W      W           T     W            T     T            L     CS      OCS       PD
+                                         +14        +22      +2       0        +6        0         0       -3         21      61      +41
+1527                                      Δ    v.   1522    Π     v.  1020     Δ    v.   1985    Π     v.  1021        4  -    4   -  0
+Boston College A                          L           L     L           L     W            W     W           W      CS      OCS       PD
+                                         -14        -22      -1       -13     +27        +10     +21       +4         15     68.5     +12
+1551                                     Π     v.   1102    Δ     v.  1021     Δ    v.   1486    Π     v.  1613        4  -    4   -  0
+Hamilton College A                       W            L     W           W      L           L     W            L     CS      OCS       PD
+                                          +7        -4       +4       +8        -1       -3       +1       -4         14     68.5     +8
+1552                                      Δ    v.   1613    Π     v.  1614     Δ    v.   1021    Π     v.  1985        2  -    6   -  0
+Hamilton College B                        L           L     L           L      L           L     W           W      CS      OCS       PD
+                                           -4       -18     -16       -20       -2       -7      +14       +14        11      66      -39
+1613                                     Π     v.   1552    Δ     v.  1065     Π    v.   1066    Δ     v.  1551        4  -    3   -  1
+Fordham Rose Hill A                      W           W      W           T      L           L     L           W      CS      OCS       PD
+                                          +4        +18      +3       0        -13       -5       -1       +4       17.5      55      +10
+1614                                     Π     v.   1021    Δ     v.  1552     Δ    v.   1522    Π     v.  1020        3  -    3   -  2
+Fordham Rose Hill B                      W            T     W           W      L           T     L            L     CS      OCS       PD
+                                          +4        0      +16        +20       -6       0       -11       -22        17      62      +1
+1802                                     Π     v.   1486    Δ     v.  1985     Δ    v.   1020    Π     v.  1102        4  -    4   -  0
+University of Buffalo A                   L           L     W           W      L           L     W           W      CS      OCS       PD
+                                           -3       -5     +21        +5        -9       -4       +1       +4         14     70.5     +10
+1985                                      Δ    v.   1066    Π     v.  1802     Π    v.   1527    Δ     v.  1552        0  -    8   -  0
+Bye Bust                                  L           L     L           L      L           L     L            L     CS      OCS       PD
+                                           -9       -6      -21       -5       -27       -10     -14       -14      17.5     51.5     -106
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                            Outstanding Trial Teams
+Team         School                                                        Record
+1066         Binghamton University B                                       7.5 Wins (CS: 11.5, OCS: 75.5, PD: 67)                      0
+1020         Juniata College A                                             7 Wins (CS: 16, OCS: 64.5, PD: 60)                          0
+1522         Tufts University A                                            5.5 Wins (CS: 21, OCS: 61, PD: 41)                          0
+1486         Dickinson College A                                           5.5 Wins (CS: 17.5, OCS: 67.5, PD: 2)                       0
+
+Honorable Mention
+1613         Fordham Rose Hill A                                           4.5 Wins (CS: 17.5, OCS: 55, PD: 10)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1985           Bye Bust
+   27     1486           Dickinson College A                               Honorable Mention
+
+
+Outstanding Witnesses
+Points                 Name                                                   Team #     School
+∆19/∏0                 Andrew Ashinoff                                         1065      Binghamton University A
+∆19/∏0                 Alexa Wolfson                                           1551      Hamilton College A
+∏17/∆0                 Annie Davis                                             1802      University of Buffalo A
+∆17/∏0                 Catherine Thompson                                      1552      Hamilton College B
+∏17/∆0                 Maddie Herold                                           1020      Juniata College A
+∆17/∏0                 Isaac Forson                                            1613      Fordham Rose Hill A
+∆17/∏0                 Miles Sims                                              1551      Hamilton College A
+∆17/∏0                 Whitney Egbe                                            1614      Fordham Rose Hill B
+∏16/∆0                 Zoe Renazile-Winter                                     1522      Tufts University A
+
+Outstanding Attorneys
+Points                 Name                                                   Team #     School
+∏20/∆0                 Zachary Riggall                                         1020      Juniata College A
+∆20/∏0                 Aurora Gerber                                           1066      Binghamton University B
+∏20/∆0                 Ethan Dennis                                            1021      Juniata College B
+∏18/∆0                 Isaac Forson                                            1613      Fordham Rose Hill A
+∆18/∏0                 Katie Scott                                             1613      Fordham Rose Hill A
+∆18/∏0                 Lena Sirbak                                             1614      Fordham Rose Hill B
+∆18/∏0                 Maddie Herold                                           1020      Juniata College A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                   Page 3 of 3

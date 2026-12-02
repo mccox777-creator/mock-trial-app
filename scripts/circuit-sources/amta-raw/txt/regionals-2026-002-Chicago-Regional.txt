@@ -1,0 +1,251 @@
+                             AMTA Regional Tournament
+                             Hosted by The University of Chicago in Chicago, IL
+                             February 28 - March 1, 2026
+                             Official Tabulation Summary
+
+Team                                                                  Round 1                      Round 2                       Round 3                      Round 4                           Summary
+1001                                                               Δ       v.    1754     Π      v.    1387     Π      v.    1118      Δ       v.    1439                                    3   -      5     -   0
+Wheaton College                                                    L                 W       W                W       L                 L        L                  L        CS        OCS        PD
+                                                                    -3           +1        +16           +12         -7           -13        -10           -8           17.5       64.5       -12
+1008                                                              Π      v.    1201      Δ       v.    1041      Δ       v.    1530      Π      v.    1387                                   3   -      5     -   0
+Cornell College                                                   W                 L        L                 L        L                 W       W                 L        CS        OCS        PD
+                                                                   +1           -1          -48           -41          -7           +23        +6           -13         15.5       59.5       -80
+1041                                                               Δ       v.    1118     Π      v.    1008      Δ       v.    1702     Π      v.    1120                                    7   -      0     -   1
+Northwestern University                                            T                 W       W                W       W                W       W                W       CS        OCS        PD
+                                                                     0           +8        +48           +41        +6           +9          +8           +4          17.5       70.5       +124
+1042                                                               Δ       v.    1703     Π      v.    1543      Δ       v.    1120     Π      v.    1615                                    7   -      1     -   0
+Northwestern University                                            L                 W       W                W       W                W       W                W       CS        OCS        PD
+                                                                  -18           +4        +42           +24        +8           +9        +25           +13          9.5       79.5       +107
+1118                                                              Π      v.    1041      Δ       v.    1615      Δ       v.    1001      Π      v.    1438                                   5   -      2     -   1
+Loyola University Chicago                                          T                 L       W                W       W                W       W                 L        CS        OCS        PD
+                                                                     0           -8         +19           +31        +7           +13        +4           -6              17       71.5       +60
+1120                                                               Δ       v.    1387     Π      v.    1703     Π      v.    1042      Δ       v.    1041                                    3   -      5     -   0
+Loyola University Chicago                                         W                W       W                 L        L                 L        L                  L        CS        OCS        PD
+                                                                 +17           +21        +4           -10          -8           -9            -8           -4           21.5         55        +3
+1201                                                               Δ       v.    1008     Π      v.    1728      Δ       v.    1615     Π      v.    1780                                    3   -      5     -   0
+Luther College                                                     L                 W       W                 L        L                 W       L                  L        CS        OCS        PD
+                                                                    -1           +1          +4           -2            -6           +8         -29           -35            17         62        -60
+1387                                                              Π      v.    1120      Δ       v.    1001     Π      v.    1543      Δ       v.    1008                                    3   -      5     -   0
+Concordia College                                                  L                 L        L                 L       W                W       L                 W       CS        OCS        PD
+                                                                  -17           -21        -16           -12       +20           +6           -6           +13             9       74.5       -33
+1438                                                               Δ       v.    1721     Π      v.    1702     Π      v.    1703      Δ       v.    1118                                    4   -      4     -   0
+University of Iowa                                                W                W       L                 L       W                 L        L                 W       CS        OCS        PD
+                                                                 +32           +58         -5           -6           +7           -2            -4           +6          17.5       65.5       +86
+1439                                                              Π      v.    1488      Δ       v.    1755      Δ       v.    1780      Π      v.    1001                                   6   -      2     -   0
+University of Iowa                                                W                W       W                W       L                 L       W                W       CS        OCS        PD
+                                                                 +11           +4          +8           +9         -17           -7         +10           +8             18         63        +26
+1488                                                               Δ       v.    1439     Π      v.    1721      Δ       v.    1755     Π      v.    1728                                    2   -      6     -   0
+Illinois Institute of Technology                                   L                 L       W                W       L                 L        L                  L        CS        OCS        PD
+                                                                  -11           -4         +10           +3         -13           -3            -8           -22         16.5       53.5       -48
+1530                                                               Δ       v.    1702     Π      v.    1985     Π      v.    1008      Δ       v.    1721                                    2   -      6     -   0
+University of Wisconsin-Milwaukee                                  L                 L        L                 L       W                 L        L                 W       CS        OCS        PD
+                                                                  -32           -10          -1           -10         +7           -23          -1           +3             16         57        -67
+1543                                                              Π      v.    1755      Δ       v.    1042      Δ       v.    1387      Π      v.    1985                                   0   -      8     -   0
+Marquette University                                               L                 L        L                 L        L                 L        L                  L        CS        OCS        PD
+                                                                  -21           -22        -42           -24        -20           -6            -2           -9              20       42.5       -146
+1615                                                               Δ       v.    1728     Π      v.    1118     Π      v.    1201      Δ       v.    1042                                    2   -      5     -   1
+Aurora University                                                  T                 W       L                 L       W                 L        L                  L        CS        OCS        PD
+                                                                     0           +3         -19           -31         +6           -8          -25           -13            19         54        -87
+1702                                                              Π      v.    1530      Δ       v.    1438     Π      v.    1041      Δ       v.    1754                                    6   -      2     -   0
+University of Chicago                                             W                W       W                W       L                 L       W                W       CS        OCS        PD
+                                                                 +32           +10        +5           +6           -6           -9           +3           +9          16.5       71.5       +50
+
+AMTA Regional Tournament Tab Summary
+   Team                                                                 Round 1                      Round 2                      Round 3                      Round 4                          Summary
+   1703                                                             Π      v.    1042      Δ       v.    1120      Δ       v.    1438      Π      v.    1755                                 4   -      4     -   0
+   University of Chicago                                            W                 L        L                 W       L                 W       W                 L        CS        OCS        PD
+                                                                   +18           -4            -4           +10         -7           +2        +13           -1              19       60.5       +27
+   1721                                                             Π      v.    1438      Δ       v.    1488      Δ       v.    1985      Π      v.    1530                                 2   -      6     -   0
+   Iowa State University                                             L                 L        L                 L        L                 W       W                 L        CS        OCS        PD
+                                                                    -32           -58        -10           -3            -5           +10        +1           -3              13         62        -100
+   1728                                                             Π      v.    1615      Δ       v.    1201     Π      v.    1754      Δ       v.    1488                                  3   -      4     -   1
+   Concordia College                                                 T                 L        L                 W       L                 L       W                W       CS        OCS        PD
+                                                                        0           -3            -4           +2         -11           -16         +8           +22        10.5         73        -2
+   1754                                                             Π      v.    1001      Δ       v.    1780      Δ       v.    1728      Π      v.    1702                                 3   -      5     -   0
+   University of Illinois, Chicago                                  W                 L        L                 L       W                W       L                  L        CS        OCS        PD
+                                                                     +3           -1          -19           -15       +11           +16         -3           -9           20.5       61.5       -17
+   1755                                                              Δ       v.    1543     Π      v.    1439     Π      v.    1488      Δ       v.    1703                                  5   -      3     -   0
+   University of Illinois, Chicago                                  W                W       L                 L       W                W       L                 W       CS        OCS        PD
+                                                                   +21           +22         -8           -9         +13           +3         -13           +1             12       73.5       +30
+   1780                                                              Δ       v.    1985     Π      v.    1754     Π      v.    1439      Δ       v.    1201                                  8   -      0     -   0
+   University of Wisconsin                                          W                W       W                W       W                W       W                W       CS        OCS        PD
+                                                                   +11           +26      +19           +15      +17           +7        +29           +35           17       67.5       +159
+   1985                                                             Π      v.    1780      Δ       v.    1530     Π      v.    1721      Δ       v.    1543                                  5   -      3     -   0
+   Bye Buster Team                                                   L                 L       W                W       W                 L       W                W       CS        OCS        PD
+                                                                    -11           -26         +1           +10        +5           -10         +2           +9             12         66        -20
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 3 Wins
+AMTA Representatives
+              Ryne Cannon
+              Johnathan Woodward
+
+                                                                                Outstanding Trial Teams
+                                            Earning bids to the Opening Round Championship Series Tournament
+                                                                             March 13 - 15, 2026, St. Paul, MN
+
+Team           School                                                                                      Record
+1780            University of Wisconsin                                                        8 Wins (CS: 17, OCS: 67.5, PD: 159)                                                   0
+1041            Northwestern University                                                      7.5 Wins (CS: 17.5, OCS: 70.5, PD: 124)                                                 0
+1042            Northwestern University                                                      7 Wins (CS: 9.5, OCS: 79.5, PD: 107)                                                    0
+1439            University of Iowa                                                                  6 Wins (CS: 18, OCS: 63, PD: 26)                                                 0
+1702            University of Chicago                                                            6 Wins (CS: 16.5, OCS: 71.5, PD: 50)                                                0
+1118            Loyola University Chicago                                                    5.5 Wins (CS: 17, OCS: 71.5, PD: 60)                                                    0
+
+Honorable Mention
+1755            University of Illinois, Chicago                                              5 Wins (CS: 12, OCS: 73.5, PD: 30)
+1703            University of Chicago                                                            4 Wins (CS: 19, OCS: 60.5, PD: 27)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    30       1721               Iowa State University
+    27       1201               Luther College                                                        Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                         Name                                                                                              SchoolTeam #
+   ∏19                         Ahmed Khan                                                                                  University of Wisconsin1780
+   ∆19                         Vibha Srikanth                                                                               Loyola University Chicago1118
+   ∏18                         Megan Quinn                                                                                 University of Iowa1438
+   ∆17                         Indy Espin                                                                                       University of Illinois, Chicago1754
+   ∆16                         Sydney Obaseki                                                                             Luther College1201
+   ∏16                         Zaylex Ballantyne                                                                          University of Iowa1439
+   ∆16                         Julianna Pacheco                                                                          Loyola University Chicago1120
+   ∆16                         Lillie Sunby                                                                                     University of Wisconsin1780
+
+Outstanding Attorneys
+Points                         Name                                                                                              SchoolTeam #
+   ∆19                         Olivia Moore                                                                1201          Luther College
+   ∆18                         Jaelyn Graham                                                               1042          Northwestern University
+   ∆18                         Ana Armesto                                                                 1702          University of Chicago
+   ∏18                         Sydney Bellinghausen                                                        1439          University of Iowa
+   ∏18                         Chloe Bishop                                                                1042          Northwestern University
+   ∆18                         Katherine Geerdes                                                           1438          University of Iowa
+   ∏18                         Lily Gerami                                                                 1041          Northwestern University
+
+                                                                                                                                                                                                     Page 3 of 4
+
+∆17                  Chloe Hawkins                                            1042      Northwestern University
+∆17                  Victoria Vassell                                         1001      Wheaton College
+∆17                  Amruta Sunil Menon                                       1755      University of Illinois, Chicago
+∏17                  Olivia Vande Berg                                        1439      University of Iowa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

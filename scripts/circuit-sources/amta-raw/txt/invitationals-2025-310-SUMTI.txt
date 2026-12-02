@@ -1,0 +1,107 @@
+                 SUMTI 2024
+                 Hosted by Stanford University in Stanford, CA
+                 10/26/24-10/27/24
+                 Official Tabulation Summary
+
+Team                                              Round 1           Round 2           Round 3            Round 4              Summary
+1108                                            Π    v.  1133     Δ    v.   1698    Δ     v.  1512     Π     v.  1172       3  -   5   -  0
+University of Portland A                       W           W      L           L     L           L      W           L     CS      OCS      PD
+                                                +3       +4      -10        -9      -14       -4        +3       -8        15     68      -35
+1109                                            Π    v.  1305     Δ    v.   1173    Π     v.  1555     Δ     v.  1697       2  -   6   -  0
+University of Portland B                        L           L    W           W      L           L      L           L     CS      OCS      PD
+                                               -22       -19     +23        +1      -21       -21       -4       -10     16.5     57      -73
+1133                                            Δ    v.  1108     Π    v.   1512    Π     v.  1173     Δ     v.  1985       4  -   3   -  1
+San Jose State University A                     L           L     T           L     W           W      W           W     CS      OCS      PD
+                                                 -3      -4        0        -5     +52        +11       +6       +10        9    65.5     +67
+1172                                            Π    v.  1306     Δ    v.   1555    Π     v.  1697     Δ     v.  1108       2  -   6   -  0
+Pepperdine University A                         L           L     L           L     W           L      L           W     CS      OCS      PD
+                                               -24       -8        -3       -3       +1       -13       -3       +8      18.5     62      -45
+1173                                            Δ    v.  1985     Π    v.   1109    Δ     v.  1133     Π     v.  1190       0  -   8   -  0
+Pepperdine University B                         L           L     L           L     L           L      L           L     CS      OCS      PD
+                                               -16       -8      -23        -1      -52       -11      -37       -46       14     59      -194
+1190                                            Π    v.  1698     Δ    v.   1697    Π     v.  1306     Δ     v.  1173       5  -   2   -  1
+Stanford University A                           L           T    W           W      W           L      W           W     CS      OCS      PD
+                                                 -4      0        +9        +15      +3       -2       +37       +46       16    65.5     ###
+1243                                            Π    v.  1555     Δ    v.   1306    Π     v.  1985     Δ     v.  1698       5  -   3   -  0
+Pomona College A                               W           W      L           L     W           W      L           W     CS      OCS      PD
+                                                +2       +6        -8       -7     +14        +10      -29       +6      17.5    72.5     -6
+1305                                            Δ    v.  1109     Π    v.   1985    Π     v.  1698     Δ     v.  1555       8  -   0   -  0
+University of California, San Diego A          W           W     W           W      W           W      W           W     CS      OCS      PD
+                                               +22       +19      +1        +9       +5       +5        +4       +4      12.5    72.5     +69
+1306                                            Δ    v.  1172     Π    v.   1243    Δ     v.  1190     Π     v.  1512       7  -   1   -  0
+University of California, San Diego B          W           W     W           W      L           W      W           W     CS      OCS      PD
+                                               +24       +8       +8        +7       -3       +2        +7       +3      16.5     71      +56
+1512                                            Π    v.  1697     Δ    v.   1133    Π     v.  1108     Δ     v.  1306       3  -   3   -  2
+Cal Poly, San Luis Obispo A                     T           L     T          W      W           W      L           L     CS      OCS      PD
+                                                 0       -5        0        +5     +14        +4        -7       -3        19     54      +8
+1555                                            Δ    v.  1243     Π    v.   1172    Δ     v.  1109     Π     v.  1305       4  -   4   -  0
+University of California, Santa Cruz A          L           L    W           W      W           W      L           L     CS      OCS      PD
+                                                 -2      -6       +3        +3     +21        +21       -4       -4        17     65      +32
+1697                                            Δ    v.  1512     Π    v.   1190    Δ     v.  1172     Π     v.  1109       4  -   3   -  1
+Southern Methodist University A                 T          W      L           L     L           W      W           W     CS      OCS      PD
+                                                 0       +5        -9       -15      -1       +13       +4       +10     13.5     70      +7
+1698                                            Δ    v.  1190     Π    v.   1108    Δ     v.  1305     Π     v.  1243       4  -   3   -  1
+Southern Methodist University B                W            T    W           W      L           L      W           L     CS      OCS      PD
+                                                +4       0       +10        +9       -5       -5       +29       -6      21.5     61      +36
+1985                                            Π    v.  1173     Δ    v.   1305    Δ     v.  1243     Π     v.  1133       2  -   6   -  0
+Bye-Bust Team                                  W           W      L           L     L           L      L           L     CS      OCS      PD
+                                               +16       +8        -1       -9      -14       -10       -6       -10     17.5     53      -26
+
+SUMTI 2024 Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                                 Outstanding Trial Teams
+Team          School                                                                  Record
+1305          University of California, San Diego A                                   8 Wins (CS: 12.5, OCS: 72.5, PD: 69)           0
+1306          University of California, San Diego B                                   7 Wins (CS: 16.5, OCS: 71, PD: 56)             0
+1190          Stanford University A                                                   5.5 Wins (CS: 16, OCS: 65.5, PD: 104)          0
+1243          Pomona College A                                                        5 Wins (CS: 17.5, OCS: 72.5, PD: -6)           0
+1698          Southern Methodist University B                                         4.5 Wins (CS: 21.5, OCS: 61, PD: 36)           0
+
+Honorable Mention
+1697          Southern Methodist University A                                         4.5 Wins (CS: 13.5, OCS: 70, PD: 7)
+1133          San Jose State University A                                             4.5 Wins (CS: 9, OCS: 65.5, PD: 67)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    27     1133           San Jose State University A
+    27     1555           University of California, Santa Cruz A                      Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                             Team #       School
+   ∆18                 Emmy Walsh                                                        1108        University of Portland A
+   ∆18                 Santiago Larson                                                   1305        University of California, San Diego A
+  ∏17                  Jude Lugo                                                         1698        Southern Methodist University B
+   ∆17                 Finian Arentz                                                     1109        University of Portland B
+   ∆17                 Samuel Ma                                                         1306        University of California, San Diego B
+   ∆16                 Jack Litwin                                                       1697        Southern Methodist University A
+   ∆16                 Nataly a Ley den                                                  1190        Stanford University A
+  ∏16                  Anisha Saboo                                                      1243        Pomona College A
+
+Outstanding Attorneys
+Points                 Name                                                             Team #       School
+∆20/∏18                Emory Woodruff                                                    1697        Southern Methodist University A
+   ∆20                 Harveen Kaur                                                      1133        San Jose State University A
+   ∆20                 Max Newsom                                                        1190        Stanford University A
+  ∏18                  Daniel Gonzalez                                                   1698        Southern Methodist University B
+   ∆18                 Sawyer Trepp                                                      1512        Cal Poly, San Luis Obispo A
+  ∏18                  Sophia Diaz                                                       1133        San Jose State University A
+  ∏17                  Citlali Arredondo                                                 1698        Southern Methodist University B
+  ∏17                  Simon Roberts                                                     1306        University of California, San Diego B
+   ∆17                 Stella Lopresti-Busick                                            1305        University of California, San Diego A
+
+
+
+
+
+
+                                                                                                                                                              Page 3 of 3

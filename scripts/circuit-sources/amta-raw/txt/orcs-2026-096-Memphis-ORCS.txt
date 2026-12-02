@@ -1,0 +1,241 @@
+                AMTA ORCS Tournament
+                Hosted by Rhodes College in Memphis, TN
+                March 20 -22, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4            Summary
+1013                                  Δ    v.   1635   Π     v.  1594   Δ     v.  1357   Π     v.  1203       6 -    2   - 0
+University of Texas, Austin           W          W     W          W     L          W     W           L     CS     OCS      PD
+                                     +18        +13     +2       +17    -13       +8      +2       -1      20.5    68.5    +46
+1014                                  Δ    v.   1467   Π     v.  1047   Δ     v.  1203   Π     v.  1357       7 -    1   - 0
+University of Texas, Austin           W          W     W          W     W          W     W           L     CS     OCS      PD
+                                     +12        +6    +17        +22     +3       +10     +5       -2      17.5    69.5    +73
+1047                                  Π    v.   1634   Δ     v.  1014   Π     v.  1398    Δ    v.  1211       3 -    4   - 1
+University of Mississippi             L          T     L           L    W           L    W           W     CS     OCS      PD
+                                      -22       0      -17       -22     +2       -1      +5       +3       16     63.5    -52
+1056                                  Δ    v.   1544   Π     v.  1595   Π     v.  1133    Δ    v.  1634       2 -    6   - 0
+Auburn University                     W          W     L           L    L           L     L          L     CS     OCS      PD
+                                      +8        +10     -1       -10    -16       -2      -5       -2      17.5    51.5    -18
+1083                                  Π    v.   1358   Δ     v.  1203   Δ     v.  1595   Π     v.  1594       4 -    4   - 0
+Missouri State University             W          W     L           L    W          W      L          L     CS     OCS      PD
+                                      +4        +3      -6       -1      +5       +6     -17       -2      16.5     63     -8
+1085                                  Δ    v.   1134   Π     v.  1257   Π     v.  1634    Δ    v.  1133       5 -    3   - 0
+Rhodes College                        W          W     W           L    L           L    W           W     CS     OCS      PD
+                                     +15        +12   +10        -4      -1       -7     +16       +13     21.5     50     +54
+1086                                  Δ    v.   1398   Π     v.  1243   Δ     v.  1358   Π     v.  1654       6 -    1   - 1
+Rhodes College                        W          W     W           L    W           T    W           W     CS     OCS      PD
+                                     +12        +11     +4       -1      +9       0       +8       +1         6    76.5    +44
+1133                                  Δ    v.   1243   Π     v.  1398   Δ     v.  1056   Π     v.  1085       5 -    3   - 0
+Baylor University                     W          L     W          W     W          W      L          L     CS     OCS      PD
+                                      +5        -1    +12        +8    +16        +2     -16       -13      10      79     +13
+1134                                  Π    v.   1085   Δ     v.  1654   Π     v.  1635    Δ    v.  1257       2 -    5   - 1
+Baylor University                     L          L     L          W     W           T     L          L     CS     OCS      PD
+                                      -15       -12     -9       +5      +4       0      -10       -18      17      68     -55
+1203                                  Δ    v.   1211   Π     v.  1083   Π     v.  1014    Δ    v.  1013       5 -    3   - 0
+University of Alabama                 W          W     W          W     L           L     L          W     CS     OCS      PD
+                                     +11        +18     +6       +1      -3       -10     -2       +1       18     70.5    +22
+1211                                  Π    v.   1203   Δ     v.  1358   Δ     v.  1594   Π     v.  1047       1 -    7   - 0
+Trinity University                    L          L     L          W     L           L     L          L     CS     OCS      PD
+                                      -11       -18    -10       +1      -7       -7      -5       -3       16     65.5    -60
+1243                                  Π    v.   1133   Δ     v.  1086   Π     v.  1257    Δ    v.  1635       2 -    6   - 0
+University of Tennessee,              L          W     L          W     L           L     L          L     CS     OCS      PD
+Chattanooga                            -5       +1      -4       +1      -9       -5      -9       -1       22      42     -31
+1257                                  Π    v.   1654   Δ     v.  1085   Δ     v.  1243   Π     v.  1134       7 -    1   - 0
+Vanderbilt University                 W          W     L          W     W          W     W           W     CS     OCS      PD
+                                      +8        +5     -10       +4      +9       +5     +10       +18      11      81     +49
+1357                                  Δ    v.   1595   Π     v.  1467   Π     v.  1013    Δ    v.  1014       6 -    2   - 0
+University of Georgia                 W          W     W          W     W           L     L          W     CS     OCS      PD
+                                     +16        +6      +5       +21   +13        -8      -5       +2       20      67     +50
+1358                                  Δ    v.   1083   Π     v.  1211   Π     v.  1086    Δ    v.  1397       1 -    6   - 1
+University of Georgia                 L          L     W           L    L           T     L          L     CS     OCS      PD
+                                       -4       -3    +10        -1      -9       0       -6       -4       16      51     -17
+
+AMTA ORCS Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3         Round 4             Summary
+  1397                                 Δ     v.  1594   Π    v.  1635    Δ    v.  1654   Π     v.  1358      4  -   3   - 1
+  University of Oklahoma               L          L     L          W    W           T    W          W     CS      OCS     PD
+                                       -10       -6     -13      +3     +13       0       +6       +4     12.5     67     -3
+  1398                                 Π     v.  1086   Δ    v.  1133    Δ    v.  1047   Π     v.  1467      1  -   7   - 0
+  University of Oklahoma               L          L     L          L     L         W      L          L    CS      OCS     PD
+                                       -12       -11    -12      -8       -2      +1      -9       -10      18    47.5    -63
+  1467                                 Π     v.  1014   Δ    v.  1357    Π    v.  1544    Δ    v.  1398      3  -   5   - 0
+  Texas A&M University                 L          L     L          L    W           L    W          W     CS      OCS     PD
+                                       -12       -6      -5      -21     +6       -4      +9       +10    15.5    71.5    -23
+  1544                                 Π     v.  1056   Δ    v.  1634    Δ    v.  1467   Π     v.  1595      1  -   6   - 1
+  Dillard University                   L          L     L          T     L         W      L          L    CS      OCS     PD
+                                        -8       -10    -13      0        -6      +4     -10       -4       16    58.5    -47
+  1594                                 Π     v.  1397   Δ    v.  1013    Π    v.  1211    Δ    v.  1083      6  -   2   - 0
+  Tulane University                    W          W     L          L    W          W     W          W     CS      OCS     PD
+                                      +10        +6      -2      -17     +7       +7     +17       +2     15.5    65.5    +30
+  1595                                 Π     v.  1357   Δ    v.  1056    Π    v.  1083    Δ    v.  1544      4  -   4   - 0
+  Tulane University                    L          L     W          W     L          L    W          W     CS      OCS     PD
+                                       -16       -6     +1       +10      -5      -6     +10       +4     13.5     70     -8
+  1634                                 Δ     v.  1047   Π    v.  1544    Δ    v.  1085   Π     v.  1056      6  -   0   - 2
+  Georgia State University             W          T     W          T    W          W     W          W     CS      OCS     PD
+                                      +22        0     +13       0       +1       +7      +5       +2       12     71     +50
+  1635                                 Π     v.  1013   Δ    v.  1397    Δ    v.  1134   Π     v.  1243      3  -   4   - 1
+  Georgia State University             L          L     W          L     L          T    W          W     CS      OCS     PD
+                                       -18       -13   +13       -3       -4      0       +9       +1       15     72     -15
+  1654                                 Δ     v.  1257   Π    v.  1134    Π    v.  1397    Δ    v.  1086      1  -   6   - 1
+  Southern Methodist University        L          L     W          L     L          T     L          L    CS      OCS     PD
+                                        -8       -5     +9       -5     -13       0       -8       -1     20.5    46.5    -31
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4.5 Wins
+AMTA Representatives
+           Ryan Nolte
+           Michael Walsh
+
+                                                         Outstanding Trial Teams
+                                               Earning bids to The National Championship
+                                                    April 17-19, 2026, Washington, D.C.
+
+Team          School                                                     Record
+1014          University of Texas, Austin                                7 Wins (CS: 17.5, OCS: 69.5, PD: 73)                      0
+1634          Georgia State University                                   7 Wins (CS: 12, OCS: 71, PD: 50)                          0
+1257          Vanderbilt University                                      7 Wins (CS: 11, OCS: 81, PD: 49)                          0
+1086          Rhodes College                                             6.5 Wins (CS: 6, OCS: 76.5, PD: 44)                       0
+1013          University of Texas, Austin                                6 Wins (CS: 20.5, OCS: 68.5, PD: 46)                      0
+1357          University of Georgia                                      6 Wins (CS: 20, OCS: 67, PD: 50)                          0
+
+Honorable Mention
+1594          Tulane University                                          6 Wins (CS: 15.5, OCS: 65.5, PD: 30)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    27     1467          Texas A&M University
+    27     1014          University of Texas, Austin                     Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                Team #      School
+  ∏18                  Advay Bhattacharya                                    1467      Texas A&M University
+  ∏18                  Kyle Steward                                          1397      University of Oklahoma
+   ∆17                 Tanelly Mojica                                        1398      University of Oklahoma
+   ∆17                 Elijah Palmer                                         1086      Rhodes College
+∏16/∆17                Isabel  Gameros                                       1014      University of Texas, Austin
+   ∆17                 Isabel Sultana                                        1595      Tulane University
+   ∆17                 Mark Williamson                                       1397      University of Oklahoma
+  ∏16                  Alex Dean                                             1357      University of Georgia
+   ∆16                 Hadley Wright                                         1085      Rhodes College
+
+Outstanding Attorneys
+Points                 Name                                                Team #      School
+   ∆19                 Natalie Weems                                         1133      Bay lor Univ ersity
+   ∆19                 Beau Hinton                                           1203      University of Alabama
+   ∆18                 Prisha Mehta                                          1013      University of Texas, Austin
+  ∏18                  Zoe Haug                                              1085      Rhodes College
+   ∆18                 Ruby Kelly                                            1357      University of Georgia
+                                                                                                                                                   Page 3 of 4
+
+∆17                 Stephanie Diaz                                        1083      Missouri State University
+∆17                 Avin French                                           1013      University of Texas, Austin
+∏17                 Jordan Katz                                           1257      Vanderbilt University
+∆17                 Jackson Faggard                                       1056      Auburn University
+∆17                 Molly Smith                                           1595      Tulane University
+∏17                 Kaden Carr                                            1014      University of Texas, Austin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

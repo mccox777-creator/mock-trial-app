@@ -1,0 +1,172 @@
+                            Badger the Witness
+                            Hosted by University of Wisconsin in Madison, WI
+                            11/9/24-11/10/24
+                            Official Tabulation Summary
+
+Team                                                                Round 1                      Round 2                      Round 3                       Round 4                          Summary
+1023                                                             Δ       v.    1044      Π       v.    1159      Δ       v.    1372      Π       v.    1166                               7   -      4      -   1
+University of Wisconsin - Madison                               W      W       W       W       L        L       W      W       W       T       L        L        CS        OCS        PD
+                                                                +37   +19  +34         +4    -8    -8            +6   +21  +6             0    -5    -4              28       96.5       +102
+1043                                                             Δ       v.    1166      Π       v.    1058      Π       v.    1159      Δ       v.    1373                               6   -      4      -   2
+Case Western A                                                  W       T       W       W      W       W       L       L        L        L       W        T        CS        OCS        PD
+                                                                  +7     0    +9         +28    +8   +15          -1    -7    -1             -5   +15  0                33         95         +68
+1044                                                             Π       v.    1023      Δ       v.    1444      Δ       v.    1985      Π       v.    1636                               3   -      9      -   0
+Case Western B                                                   L       L        L        L       L        L        L       L        L       W      W       W       CS        OCS        PD
+                                                                 -37   -19   -34         -19   -10   -1           -11    -1    -2            +6    +9   +7          21.5       85.5       -112
+1049                                                             Π       v.    1444      Δ       v.    1167      Δ       v.    1221      Π       v.    1372                               4   -      7      -   1
+Macalester A                                                    W       L       W       L       L        L        L       W       T       W       L        L        CS        OCS        PD
+                                                                  +5    -5    +16        -20   -25   -17         -11    +5   0             +2    -2    -5           25.5       90.5       -57
+1050                                                             Π       v.    1373      Δ       v.    1445      Π       v.    1189      Δ       v.    1413                               2   -      9      -   1
+Macalester B                                                     L       L        L        L       T        L       W       L       W       L       L        L        CS        OCS        PD
+                                                                 -11    -5    -1           -10     0    -11          +3    -6    +11        -32   -29   -14         21.5         94         -105
+1051                                                             Π       v.    1222      Δ       v.    1412      Π       v.    1058      Δ       v.    1188                               6   -      6      -   0
+Macalester C                                                    W       L       W       L       L        L       W       L       W       L       W       W       CS        OCS        PD
+                                                                  +3    -7    +12        -27   -16   -15          +3    -2    +3            -1    +3   +11        27.5       95.5       -33
+1058                                                             Π       v.    1188      Δ       v.    1043      Δ       v.    1051      Π       v.    1985                               5   -      7      -   0
+Cornell College A                                               W       L        L        L       L        L        L       W       L       W      W       W       CS        OCS        PD
+                                                                  +2    -4    -9           -28    -8    -15           -3    +2   -3            +5    +7   +6             24      104.5      -48
+1059                                                             Δ       v.    1159      Π       v.    1985      Δ       v.    1636      Π       v.    1444                               4   -      8      -   0
+Cornell College B                                                L       L        L       W       L        L       W      W       W       L       L        L        CS        OCS        PD
+                                                                 -13   -11   -7            +4    -4    -2          +10   +14  +23          -8   -12   -6              25       82.5       -12
+1104                                                             Δ       v.    1636      Π       v.    1372      Δ       v.    1462      Π       v.    1222                               6   -      6      -   0
+Drake                                                           W      W       W       W       L        L        L       W       L       W       L        L        CS        OCS        PD
+                                                                +14    +7   +11         +7    -6    -3           -37   +14  -16          +1    -6    -5              21       86.5       -19
+1159                                                             Π       v.    1059      Δ       v.    1023      Δ       v.    1043      Π       v.    1167                             11   -      1      -   0
+Indiana A                                                       W      W       W       L       W       W       W      W       W       W      W       W       CS        OCS        PD
+                                                                +13   +11  +7            -4    +8   +8           +1    +7   +1           +8    +1   +4             25        113        +65
+1160                                                             Π       v.    1412      Δ       v.    1221      Δ       v.    1444      Π       v.    1445                               8   -      4      -   0
+Indiana B                                                        L       L        L       W      W       W       W      W       W       W       L        W       CS        OCS        PD
+                                                                 -11    -5    -13          +3   +10  +10       +10   +14  +18         +2    -2    +13        29.5       91.5       +49
+1166                                                             Π       v.    1043      Δ       v.    1188      Π       v.    1413      Δ       v.    1023                               7   -      3      -   2
+Hillsdale A                                                      L       T        L        L       W       W       W      W       W       T       W       W       CS        OCS        PD
+                                                                   -7     0    -9             -4   +10  +7           +1    +6   +7             0    +5   +4             25      112.5      +20
+1167                                                             Δ       v.    1189      Π       v.    1049      Π       v.    1412      Δ       v.    1159                               6   -      5      -   1
+Hillsdale B                                                     W      W       W       W      W       W       T       L        L        L       L        L        CS        OCS        PD
+                                                                  +5   +19  +13       +20   +25  +17           0    -6    -9             -8    -1    -4              27        100        +71
+1188                                                             Δ       v.    1058      Π       v.    1166      Δ       v.    1222      Π       v.    1051                               5   -      7      -   0
+Carleton A                                                       L       W       W       W       L        L        L       L       W       W       L        L        CS        OCS        PD
+                                                                   -2    +4   +9           +4   -10   -7             -6    -8    +3           +1    -3    -11            26       94.5       -26
+1189                                                             Π       v.    1167      Δ       v.    1462      Δ       v.    1050      Π       v.    1221                               1   -     11    -   0
+Carleton B                                                       L       L        L        L       L        L        L       W       L        L       L        L        CS        OCS        PD
+                                                                   -5   -19   -13         -10    -1    -4             -3    +6   -11         -19   -11   -22            22         91         -112
+
+Badger the Witness Tab Summary
+   Team                                                                Round 1                      Round 2                      Round 3                      Round 4                          Summary
+   1221                                                             Δ       v.    1413      Π       v.    1160      Π       v.    1049      Δ       v.    1189                              5   -      5      -   2
+   Minnesota A                                                      L       W       T        L       L        L       W       L        T       W      W       W       CS        OCS        PD
+                                                                      -5    +3   0              -3   -10   -10        +11    -5    0           +19   +11  +22           19      102.5      +33
+   1222                                                             Δ       v.    1051      Π       v.    1636      Π       v.    1188      Δ       v.    1104                              7   -      5      -   0
+   Minnesota B                                                      L       W       L       W       L       W       W      W       L        L       W       W       CS        OCS        PD
+                                                                      -3    +7   -12          +9    -7    +6           +6    +8   -3             -1    +6   +5             18       94.5       +21
+   1372                                                            Π       v.    1462      Δ       v.    1104      Π       v.    1023      Δ       v.    1049                               6   -      6      -   0
+   Northwestern A                                                  W       L       W       L       W       W       L       L        L        L       W       W       CS        OCS        PD
+                                                                     +7    -4    +8            -7    +6   +3            -6   -21   -6             -2    +2   +5             25         98         -15
+   1373                                                             Δ       v.    1050      Π       v.    1413      Δ       v.    1445      Π       v.    1043                              8   -      2      -   2
+   Northwestern B                                                  W      W       W       W       L       W       T       W       W       W       L        T        CS        OCS        PD
+                                                                   +11    +5   +1           +6    -1    +1             0   +10  +7           +5   -15   0                21      105.5      +30
+   1412                                                             Δ       v.    1160      Π       v.    1051      Δ       v.    1167      Π       v.    1462                            10   -      1      -   1
+   Illinois A                                                      W      W       W       W      W       W       T       W       W       W       L        W       CS        OCS        PD
+                                                                   +11    +5   +13       +27   +16  +15           0    +6   +9         +19   -12   +11        27.5      107.5      +120
+   1413                                                            Π       v.    1221      Δ       v.    1373      Δ       v.    1166      Π       v.    1050                               5   -      6      -   1
+   Illinois B                                                      W       L        T        L       W       L        L       L        L       W      W       W       CS        OCS        PD
+                                                                     +5    -3    0              -6    +1   -1             -1    -6    -7          +32   +29  +14        25.5       86.5       +57
+   1444                                                             Δ       v.    1049      Π       v.    1044      Π       v.    1160      Δ       v.    1059                              7   -      5      -   0
+   Iowa A                                                           L       W       L       W      W       W       L       L        L       W      W       W       CS        OCS        PD
+                                                                      -5    +5   -16        +19   +10  +1          -10   -14   -18          +8   +12  +6          19.5      101.5      -2
+   1445                                                             Δ       v.    1985      Π       v.    1050      Π       v.    1373      Δ       v.    1160                              5   -      5      -   2
+   Iowa B                                                           L       W       W       W       T       W       T       L        L        L       W        L        CS        OCS        PD
+                                                                      -5    +8   +7         +10     0    +11           0   -10   -7             -2    +2   -13         25.5         90         +1
+   1462                                                             Δ       v.    1372      Π       v.    1189      Π       v.    1104      Δ       v.    1412                              7   -      5      -   0
+   Wash U. St. Louis A                                              L       W       L       W      W       W       W       L       W       L       W        L        CS        OCS        PD
+                                                                      -7    +4   -8          +10    +1   +4         +37   -14   +16        -19   +12  -11         23.5       95.5       +25
+   1636                                                            Π       v.    1104      Δ       v.    1222      Π       v.    1059      Δ       v.    1044                               1   -     11    -   0
+   St. Olaf                                                         L       L        L        L       W       L        L       L        L        L       L        L        CS        OCS        PD
+                                                                    -14    -7    -11           -9    +7   -6           -10   -14   -23           -6    -9    -7              20       85.5       -109
+   1985                                                            Π       v.    1445      Δ       v.    1059      Π       v.    1044      Δ       v.    1058                               6   -      6      -   0
+   Bye-Bust                                                        W       L        L        L       W       W       W      W       W       L       L        L        CS        OCS        PD
+                                                                     +5    -8    -7             -4    +4   +2         +11    +1   +2            -5    -7    -6              18         96         -12
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                                         Page 2 of 3
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+AMTA Representatives
+               Kate Hayner-Slattery
+               Nat Parisi
+                                                                                     Outstanding Trial Teams
+Team           School                                                                                      Record
+1159            Indiana A                                                                                 11 Wins (CS: 25, OCS: 113, PD: 65)                             0
+1412            Illinois A                                                                                10.5 Wins (CS: 27.5, OCS: 107.5, PD: 120)0
+1373            Northwestern B                                                                     9 Wins (CS: 21, OCS: 105.5, PD: 30)                                   0
+1160            Indiana B                                                                                 8 Wins (CS: 29.5, OCS: 91.5, PD: 49)                           0
+1166            Hillsdale A                                                                               8 Wins (CS: 25, OCS: 112.5, PD: 20)                            0
+
+Honorable Mention
+1023            University of Wisconsin - Madison                                     7.5 Wins (CS: 28, OCS: 96.5, PD: 102)
+
+
+
+
+Outstanding Witnesses
+Points                         Name                                                                                              SchoolTeam #
+    ∆30                         Aubrey Williams                                                                            Drake1104
+∏28/∆27                    Genna Horvath                                                                              Indiana A1159
+    ∆27                         Gabe Higbie                                                                                   Hillsdale B1167
+   ∏27                        Justin Rodriguez                                                                            Carleton A1188
+   ∏27                        Levi Thompson                                                                              Cornell College A1058
+   ∏26                        Ben Hempker                                                                                 Northwestern A1372
+   ∏25                        Rachel Ruisch                                                                                 Cornell College B1059
+    ∆24                         Kaori Hirano                                                                                   Carleton B1189
+    ∆24                         Lydia Bielski                                                                                   Indiana B1160
+   ∏24                        Lillian Ali                                                                                         Northwestern B1373
+    ∆24                         Saamiyah Khan                                                                              Northwestern A1372
+   ∏24                        Eunice Park                                                                                    Illinois B1413
+
+Outstanding Attorneys
+Points                         Name                                                                                              SchoolTeam #
+   ∏30                          Daniele Ebert                                                                   1058          Cornell College A
+    ∆29                         Brendan Burke                                                                   1412          Illinois A
+   ∏29                          Aubrey Williams                                                                 1104          Drake
+   ∏29                          Audrey Goode                                                                    1188          Carleton A
+    ∆27                         Surya Sethi                                                                     1023          University of Wisconsin - Madison
+    ∆27                         Lauren Stoneman                                                                 1023          University of Wisconsin - Madison
+   ∏27                          Nicole Casady                                                                   1444          Iowa A
+    ∆27                         Shubhangi Mohan                                                                 1221          Minnesota A
+   ∏26                          Hannah Koster                                                                   1222          Minnesota B
+   ∏26                          Sean Liston                                                                     1159          Indiana A
+    ∆26                         Aaliyah Dobson                                                                  1167          Hillsdale B
+
+
+
+
+
+
+
+                                                                                                                                                                                                               Page 3 of 3

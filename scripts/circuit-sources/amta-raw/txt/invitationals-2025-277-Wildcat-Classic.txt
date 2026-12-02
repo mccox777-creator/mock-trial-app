@@ -1,0 +1,100 @@
+                Wildcat Classic
+                Hosted by Villanova University in Villanova, PA
+                Nov ember 9th-10th, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1007                                  Π     v.  1010    Δ    v.  1597    Δ    v.  1300    Π    v.   1736      3  -   4    - 1
+Stevenson University                  L           L    W           L     L          T     W          W      CS     OCS      PD
+                                      -18       -16    +14       -1       -8      0       +2        +10    12.5     64.5    -17
+1009                                  Δ     v.  1692   Π     v.  1736    Δ    v.  1488    Π    v.   1584      8  -   0    - 0
+Miami University A                    W          W     W           W    W           W     W          W      CS     OCS      PDPD
+                                       +1       +10    +44       +19    +17       +17    +12        +30    13.5     74.5    +150
+1010                                  Δ     v.  1007   Π     v.  1323    Π    v.  1071    Δ    v.   1693      7  -   1    - 0
+Miami University B                    W          W     W           W    W           L     W          W      CS     OCS      PD
+                                     +18        +16    +29       +17    +13       -3     +11        +8       17     62.5    +109
+1071                                  Π     v.  1484    Δ    v.  1584    Δ    v.  1010    Π    v.   1300      6  -   1    - 1
+Drexel University A                   W          W      T          W     L          W     W          W      CS     OCS      PD
+                                       +5       +7       0       +11    -13       +3      +2        +10      17      70     +25
+1073                                  Π     v.  1584    Δ    v.  1484    Δ    v.  1736    Π    v.   1597      3  -   5    - 0
+Drexel University C                   L           L     L          L     L          W     W          W      CS     OCS      PD
+                                      -19       -1      -7       -13      -5      +2      +1        +1      8.5     72.5    -41
+1300                                  Δ     v.  1736   Π     v.  1693    Π    v.  1007    Δ    v.   1071      3  -   4    - 1
+Dickinson College                     W          W      L          L    W           T     L           L     CS     OCS      PD
+                                       +7       +13    -12       -33     +8       0        -2       -10      14     65.5    -29
+1323                                  Π     v.  1597    Δ    v.  1010    Δ    v.  1484    Π    v.   1488      4  -   4    - 0
+Temple University                     W          W      L          L     L          W     W           L     CS     OCS      PD
+                                       +5       +13    -29       -17      -2      +5      +3        -11      15      71     -33
+1484                                  Δ     v.  1071   Π     v.  1073    Π    v.  1323    Δ    v.   1692      3  -   5    - 0
+University of Delaware                L           L    W           W    W           L     L           L     CS     OCS      PD
+                                       -5       -7      +7       +13     +2       -5      -21       -1     18.5     56.5    -17
+1488                                  Δ     v.  1693   Π     v.  1692    Π    v.  1009    Δ    v.   1323      4  -   4    - 0
+Swarthmore College                    W          W     W           L     L          L     L          W      CS     OCS      PD
+                                       +1       +1      +3       -4     -17       -17      -3       +11      20     62.5    -25
+1584                                  Δ     v.  1073   Π     v.  1071    Π    v.  1693    Δ    v.   1009      3  -   4    - 1
+Lehigh University                     W          W      T          L    W           L     L           L     CS     OCS      PD
+                                     +19        +1       0       -11     +1       -13     -12       -30    20.5      57     -45
+1597                                  Δ     v.  1323   Π     v.  1007    Π    v.  1692    Δ    v.   1073      1  -   7    - 0
+Villanova University                  L           L     L          W     L          L     L           L     CS     OCS      PD
+                                       -5       -13    -14       +1     -32       -18      -1       -1     15.5      52     -83
+1692                                  Π     v.  1009    Δ    v.  1488    Δ    v.  1597    Π    v.   1484      5  -   3    - 0
+Johns Hopkins University A            L           L     L          W    W           W     W          W      CS     OCS      PD
+                                       -1       -10     -3       +4     +32       +18    +21        +1       16     67.5    +62
+1693                                  Π     v.  1488    Δ    v.  1300    Δ    v.  1584    Π    v.   1010      3  -   5    - 0
+Johns Hopkins University B            L           L    W           W     L          W     L           L     CS     OCS      PD
+                                       -1       -1     +12       +33      -1      +13     -11       -8       18     71.5    +36
+1736                                  Π     v.  1300    Δ    v.  1009    Π    v.  1073    Δ    v.   1007      1  -   7    - 0
+Bryn Mawr College                     L           L     L          L    W           L     L           L     CS     OCS      PD
+                                       -7       -13    -44       -19     +5       -2       -2       -10      18     48.5    -92
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+
+                                                          Outstanding Trial Teams
+Team         School                                                        Record
+1009         Miami University A                                            8 Wins (CS:        13.5, OCS:          74.5, PD:  150)
+1010         Miami University B                                            7 Wins          (CS:        17, OCS:          62.5, PD:  109)
+1071         Drexel University A                                           6.5    Wins          (CS:        17, OCS:          70, PD:  25)       0
+1692         Johns Hopkins University A                                    5 Wins          (CS:        16, OCS:          67.5, PD:  62)       0
+
+Honorable Mention
+1488         Swarthmore College                                            4 Wins          (CS:        20, OCS:          62.5, PD:       -25)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27     1300            Dickinson College
+
+
+
+Outstanding Witnesses
+ Points                Name                                                  Team #       School
+  ∆20                  Anja Gilbert                                            1693       Johns Hopkins University B
+  ∏19                  Cody Crates                                             1010       Miami University B
+  ∆19                  Jai Dixon                                               1010       Miami University B
+  ∆19                  Rori Li                                                 1692       Johns Hopkins University A
+  ∆18                  Georgia Hines                                           1300       Dickinson College
+  ∆18                  Melanie Lopez                                           1007       Stevenson University
+  ∏17                  Samuel Schoen                                           1009       Miami University A
+  ∏16                  Daniel Molica                                           1009       Miami University A
+  ∏16                  Martin Jakard                                           1484       University of Delaware
+  ∏16                  Andreas Maravgos                                        1584       Lehigh University
+  ∏16                  Sadie Subedi                                            1071       Drexel University A
+  ∆16                  Erica Johnson                                           1597       Villanova University
+  ∆16                  Cade Gawley                                             1009       Miami University A
+
+Outstanding Attorneys
+ Points                Name                                                  Team #       School
+  ∆20                  Kathryn Morris                                          1009       Miami University A
+  ∆20                  Sarah Doherty                                           1597       Villanova University
+  ∆20                  Audrey An                                               1693       Johns Hopkins University B
+  ∆18                  Izzy Leonettie                                          1692       Johns Hopkins University A
+  ∆18                  Adrian Duran Rey                                        1488       Swarthmore College
+  ∏17                  Julia Robinson                                          1009       Miami University A
+  ∏17                  Jai Dixon                                               1010       Miami University B
+  ∏16                  Claudia Offutt                                          1071       Drexel University A
+  ∏16                  Emerson Kolb                                            1010       Miami University B
+  ∏16                  Quinn Nessen                                            1597       Villanova University

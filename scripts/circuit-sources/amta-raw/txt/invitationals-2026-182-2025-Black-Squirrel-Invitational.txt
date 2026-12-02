@@ -1,0 +1,141 @@
+TEAM               ROUND 1            ROUND 2           ROUND 3           ROUND 4             SUMMARY
+
+
+
+                    Δ   v.  1181      π   v.  1022      π    v. 1486       Δ   v.  1261       2   -  4   -  2
+                   W         T        L         L       L         W        L        T
+                   +30       0        -3       -6       -4       +1        -4       0
+
+                    Δ   v.  1481      π   v.  1592      Δ    v. 1384       π   v.  1013       4   -  4   -  0
+                   W         W        W         L       L         W        L        L
+                   +6        +9       +2       -4       -1        8        -5       -2
+
+                    π   v.  1213      Δ    v. 1261       π   v. 1789       Δ   v.  1010       6   -  2   -  0
+                    L         L       W        W        W         W       W         W
+                   -10       -7      +26       +24      +16       +8      +5        +2
+
+                    π   v.  1231      Δ    v. 1009       π   v. 1213       Δ   v.  1521       4   -  3   -  1
+                    L        W        W        W         L        L       W         T
+                    -5       +8       +3       +6       -4        -4      +12       0
+
+                    Δ   v.  1789      π    v. 1102       π   v. 1522       Δ   v.  1213       6   -  2   -  0
+                    L        W        W        W        W         W       W         L
+                    -3      +12       +4       +15      +7        +5      +1       -12
+
+                    π   v.  1261      Δ    v. 1213       π   v. 1521       Δ   v.  1486       4   -  4   -  0
+                    W        W        L         L        L        W       W         L
+                   +16      +11       -22       -7      -9        +5      +10       -1
+
+                    π   v.  1486      Δ    v. 1023       π   v. 1263       Δ   v.  1522       4   -  4   -  0
+                    W         L       L         L       W         W        L        W
+                    +1       -12      -4       -15      +2        +8       -9       +8
+
+                    π   v.  1009      Δ    v. 1231       π   v. 1261       Δ   v.  1789       1   -  6   -  1
+                    L         T       L         L       W         L        L        L
+                   -30        0       -2        -8      +3        -1       -5      -21
+
+                    Δ   v.  1013      π    v. 1101       Δ   v. 1022       π   v.  1023       7   -  1   -  0
+                    W        W        W        W        W         w        L        W
+                   +10       +7      +22       +7       +4        +4       -1      +12
+
+                    Δ   v.  1022      π    v. 1181       π   v. 1592       Δ   v.  1481       3   -  5   -  0
+                    W         L       W        W         L        L        L        L
+                    +5       -8       +2       +8       -6        -5       -4       -6
+
+Δ    v.  1101       π   v.  1013       Δ   v.  1181       π    v. 1009        2   -   5   -  1
+L         L         L         L        L        W         W         T
+-16      -11       -26       -24       -3       +1        +4        0
+
+Δ    v.  1522       π   v.  1521       π   v.  1481       Δ    v. 1263        1   -   6   -  1
+L         T         L         L        L         L        W         L
+-5        0        -12       -16      -14        -2       +3        -4
+
+ Δ   v.  1592       π   v.  1481       Δ    v. 1102       π    v. 1262        2   -   6   -  0
+ L         L       W          L        L         L        L         W
+-1        -2       +9        -10       -2        -8       -3        +4
+
+ Δ   v.  1521       π   v.  1522       π    v. 1010       Δ    v. 1592        6   -   2   -  0
+W         W         L        W         W         L        W         W
++3        +5        -7       +6        +1        -8       +3        +3
+
+ π   v.  1010       Δ   v.  1263       Δ    v. 1262       π    v. 1231        5   -   3   -  0
+ L         L        L        W         W         W        W         W
+-6        -9        -9       +10      +14        +2       +4        +6
+
+ Δ   v.  1102       π   v.  1789       Δ    v. 1009       π    v. 1101        4   -   4   -  0
+ L        W         L        W         W         L        L         W
+-1       +12        -2       +1        +4        -1      -10        +1
+
+ π   v.  1384       Δ   v.  1262       Δ    v. 1101       π    v. 1022        3   -   4   -  1
+ L         L       W         W         W         L        L         T
+-3        -5       +12       +16       +9        -5      -12        0
+
+ π   v.  1262       Δ   v.  1384       Δ    v. 1023       π    v. 1102        3   -   4   -  1
+W          T       W          L        L         L        W         L
++5         0       +7         -6       -7        -5       +9        -8
+
+ π   v.  1263       Δ   v.  1010       Δ    v. 1231       π    v. 1384        5   -   3   -  0
+W         W         L        W         W         W        L         L
++1        +2        -2       +4        +6        +5       -3        -3
+
+ π   v.  1023       Δ   v.  1486       Δ    v. 1013       Δ    v. 1181        4   -   4   -  0
+W          L       W          L        L         L        W         W
++3        -12      +2         -1      -16        -8       +5       +21
+
+TEAM            SCHOOL                              RECORD
+1213            Yale University                     7 wins (CS: 20.5, OCS: 69.5, PD: +65)
+1023            Princeton University B              6 wins (CS: 18.5, OCS: 71, PD: +29)
+1013            University of Texas                 6 wins (CS: 17.5, OCS: 74.5, PD: +64)
+1384            Georgetown University               6 wins (CS: 16, OCS: 70.5, PD: +6)
+1592            Swarthmore College                  5 wins (CS: 15, OCS: 69.5, PD: +10)
+
+
+
+HONORABLE MENTION
+1481            Drexel University                   5 wins (CS: 10.5, OCS: 67.5, PD: +12)
+
+
+
+
+
+
+SPIRIT OF BLACK SQUIRREL AWARD
+
+    29     1013            University of Texas
+
+
+HARDEST NUT TO CRACK
+
+  1022 and 1023            Princeton University
+
+POINTS        NAME                           TEAM #       SCHOOL
+Δ18           Rose West                      1592         Swarthmore College
+Δ18           Jacqueline Correa              1384         Georgetown University
+Δ18           Abby Olukoya                   1262         University of Maryland,
+                                                          Baltimore County B
+Δ17           Dennett Stibel                 1521         Tufts University A
+π17           Kent Heo                       1023         Princeton University B
+Δ17           Nathan Quinn                   1789         University of Maryland,
+                                                          College Park
+π17           Khy Stubblefield               1592         Swarthmore College
+
+
+
+
+
+
+POINTS        NAME                           TEAM #       SCHOOL
+Δ20           Alysha Carter                  1262         University of Maryland,
+                                                          Baltimore County B
+Δ19           Savvy Thompson                 1522         Tufts University B
+π19           Everett Parker-Noblitt         1213         Yale University
+π19           Anna Kim                       1261         University of Maryand,
+                                                          Baltimore County A
+π18           Marija Buzanin                 1101         University of Toronto A
+Δ18           Megan Mulligan                 1789         University of Maryland,
+                                                          College Park
+π18           Yuval Levy                     1102         University of Toronto B
+Δ18           Sophie Glaser                  1023         Princeton University B
+π18           Amanda Parks                   1010         American University B
+π18           Sahaana Sriram                 1789         University of Maryland,
+                                                          College Park

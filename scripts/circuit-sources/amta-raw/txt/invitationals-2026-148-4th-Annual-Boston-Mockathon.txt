@@ -1,0 +1,175 @@
+                 4th Annual Boston Mockathon
+                 Hosted by Boston College in 307 Beacon St, Chestnut Hill, MA 02467
+                 November 22nd-23rd, 2025
+                 Official Tabulation Summary
+
+Team                                       Round 1           Round 2           Round 3            Round 4              Summary
+1034                                     Δ    v.   1411    Π     v.  1624    Δ     v.  1555    Π     v.  1625        1  -   7    - 0
+Suffolk University A                     L           L     L           L     L           W     L            L     CS      OCS      PD
+                                         -19       -17     -12       -24     -10       +2      -30       -7         13     62.5    -117
+1035                                     Δ    v.   1680    Π     v.  1521    Π     v.  1125    Δ     v.  1585        2  -   5    - 1
+Suffolk University B                     L          W      L           L     L           W     L            T     CS      OCS      PD
+                                          -2       +1       -1       -7       -8       +4        -3      0        19.5     60.5    -16
+1125                                     Δ    v.   1585    Π     v.  1802    Δ     v.  1035    Π     v.  1696        4  -   4    - 0
+Colby College                            L           L     L           W     W           L     W           W      CS      OCS      PD
+                                         -11       -12      -7       +4       +8       -4      +13       +16      12.5     62.5    +7
+1170                                     Π    v.   1637    Δ     v.  1625    Π     v.  1586    Δ     v.  1624        6  -   1    - 1
+Northeastern University A               W            L     W           T     W           W     W           W      CS      OCS      PD
+                                         +3        -8      +4        0      +14        +20      +7       +17      12.5      67     +57
+1171                                     Δ    v.   1270    Π     v.  1586    Δ     v.  1802    Π     v.  1555        4  -   4    - 0
+Northeastern University B                L          W      L           L     W           L     W           W      CS      OCS      PD
+                                          -9       +3       -2       -2       +4       -3       +6       +6         14      58     +3
+1173                                     Δ    v.   1624    Π     v.  1411    Π     v.  1271    Δ     v.  1637        5  -   3    - 0
+Wellesley College                       W           W      L           L     L           W     W           W      CS      OCS      PD
+                                        +15        +11     -14       -5      -14       +3       +2       +2       16.5     66.5    0
+1270                                     Π    v.   1171    Δ     v.  1637    Δ     v.  1410    Π     v.  1486        6  -   2    - 0
+Boston University A                     W            L     W           W     W           W     W            L     CS      OCS      PD
+                                         +9        -3      +4        +8     +15        +14      +5       -10        16      69     +42
+1271                                     Δ    v.   1696    Π     v.  1528    Δ     v.  1173    Π     v.  1410        5  -   3    - 0
+Boston University B                     W           W      L           L     W           L     W           W      CS      OCS      PD
+                                         +9        +15      -1       -4     +14        -3       +6       +6       15.5      67     +42
+1410                                     Δ    v.   1802    Π     v.  1585    Π     v.  1270    Δ     v.  1271        3  -   5    - 0
+University of Connecticut A             W           W      W           L     L           L     L            L     CS      OCS      PD
+                                         +2        +9      +2        -2      -15       -14       -6      -6       19.5      61     -30
+1411                                     Π    v.   1034    Δ     v.  1173    Π     v.  1528    Δ     v.  1695        4  -   3    - 1
+University of Connecticut B             W           W      W           W     L           T     L            L     CS      OCS      PD
+                                        +19        +17    +14        +5       -1       0         -9      -17        18     68.5    +28
+1486                                     Π    v.   1625    Δ     v.  1803    Π     v.  1695    Δ     v.  1270        6  -   2    - 0
+Dickinson College                       W           W      W           W     W           L     L           W      CS      OCS      PD
+                                         +3        +8      +2        +16      +1       -1        -5      +10      16.5     72.5    +34
+1521                                     Π    v.   1695    Δ     v.  1035    Π     v.  1585    Δ     v.  1528        6  -   1    - 1
+Tufts University                        W            L     W           W     W           W     T           W      CS      OCS      PD
+                                         +4        -3      +1        +7       +9       +4        0       +5         19     74.5    +27
+1528                                     Π    v.   1555    Δ     v.  1271    Δ     v.  1411    Π     v.  1521        5  -   1    - 2
+Boston College                          W           W      W           W     W           T     T            L     CS      OCS      PD
+                                        +18        +16     +1        +4       +1       0         0       -5       17.5      65     +35
+1555                                     Δ    v.   1528    Π     v.  1696    Π     v.  1034    Δ     v.  1171        1  -   6    - 1
+Williams College                         L           L     L           T     W           L     L            L     CS      OCS      PD
+                                         -18       -16      -3       0      +10        -2        -6      -6       12.5      58     -41
+1585                                     Π    v.   1125    Δ     v.  1410    Δ     v.  1521    Π     v.  1035        4  -   3    - 1
+Amherst College A                       W           W      L           W     L           L     W            T     CS      OCS      PD
+                                        +11        +12      -2       +2       -9       -4       +3       0          16     70.5    +13
+
+4th Annual Boston Mockathon Tab Summary
+  Team                                      Round 1           Round 2          Round 3           Round 4              Summary
+  1586                                    Π    v.  1803     Δ    v.  1171    Δ     v.  1170    Π     v.  1802       2  -   5    - 1
+  Amherst College B                       L           T    W           W     L           L     L           L     CS      OCS      PD
+                                           -4      0        +2       +2      -14       -20     -10       -9        16      57     -53
+  1624                                    Π    v.  1173     Δ    v.  1034    Δ     v.  1803    Π     v.  1170       4  -   4    - 0
+  Iona                                    L           L    W           W     W           W     L           L     CS      OCS      PD
+                                          -15      -11     +12       +24     +10       +8       -7       -17       14      59     +4
+  1625                                    Δ    v.  1486    Π     v.  1170    Π     v.  1680    Δ     v.  1034       2  -   4    - 2
+  MIT                                     L           L     L          T     T           L     W           W     CS      OCS      PD
+                                           -3      -8        -4      0         0       -9     +30        +7        18      55     +13
+  1637                                    Δ    v.  1170    Π     v.  1270    Δ     v.  1696    Π     v.  1173       3  -   5    - 0
+  Wesleyan University                     L          W      L          L     W           W     L           L     CS      OCS      PD
+                                           -3      +8        -4      -8      +14       +23      -2       -2        19     58.5    +26
+  1680                                    Π    v.  1035     Δ    v.  1695    Δ     v.  1625    Π     v.  1803       4  -   3    - 1
+  UMass Amherst                           W           L     L          L     T           W     W           W     CS      OCS      PD
+                                          +2       -1      -20       -8        0       +9       +1       +8        13      76     -9
+  1695                                    Δ    v.  1521    Π     v.  1680    Δ     v.  1486    Π     v.  1411       6  -   2    - 0
+  Umass Lowell A                          L          W     W           W     L           W     W           W     CS      OCS      PD
+                                           -4      +3      +20       +8       -1       +1       +9       +17     21.5     66.5    +53
+  1696                                    Π    v.  1271     Δ    v.  1555    Π     v.  1637    Δ     v.  1125       1  -   6    - 1
+  UMass Lowell B                          L           L    W           T     L           L     L           L     CS      OCS      PD
+                                           -9      -15      +3       0       -14       -23     -13       -16     13.5     59.5    -87
+  1802                                    Π    v.  1410     Δ    v.  1125    Π     v.  1171    Δ     v.  1586       4  -   4    - 0
+  University at Buffalo A                 L           L    W           L     L           W     W           W     CS      OCS      PD
+                                           -2      -9       +7       -4       -4       +3     +10        +9      13.5      62     +10
+  1803                                    Δ    v.  1586    Π     v.  1486    Π     v.  1624    Δ     v.  1680       1  -   6    - 1
+  University at Buffalo B                 W           T     L          L     L           L     L           L     CS      OCS      PD
+                                          +4       0         -2      -16     -10       -8       -1       -8        17     59.5    -41
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                            Page 2 of 3
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                             Outstanding Trial Teams
+Team          School                                                         Record
+1521          Tufts University                                               6.5 Wins (CS: 19, OCS: 74.5, PD: 27)                        0
+1170          Northeastern University A                                      6.5 Wins (CS: 12.5, OCS: 67, PD: 57)                        0
+1695          Umass Lowell A                                                 6 Wins (CS: 21.5, OCS: 66.5, PD: 53)                        0
+
+Honorable Mention
+1528          Boston College                                                 6 Wins (CS: 17.5, OCS: 65, PD: 35)
+1486          Dickinson College                                              6 Wins (CS: 16.5, OCS: 72.5, PD: 34)
+1270          Boston University A                                            6 Wins (CS: 16, OCS: 69, PD: 42)
+1173          Wellesley College                                              5 Wins (CS: 16.5, OCS: 66.5, PD: 0)
+1271          Boston University B                                            5 Wins (CS: 15.5, OCS: 67, PD: 42)
+1411          University of Connecticut B                                    4.5 Wins (CS: 18, OCS: 68.5, PD: 28)
+1585          Amherst College A                                              4.5 Wins (CS: 16, OCS: 70.5, PD: 13)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   XX      1521           Tufts University
+   XX      1170           Northeastern University A                          Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                    Team #      School
+  ∏20                  Abby Chapman                                             1271       Boston University B
+  ∏20                  Mihir Sharma                                             1521       Tufts University
+   ∆20                 Breana Hamann                                            1271       Boston University B
+   ∆20                 Margaret Henderson                                       1486       Dickinson College
+  ∏20                  Rena McFall                                              1695       Umass Lowell A
+  ∏19                  Patrick Schwab                                           1528       Boston College
+   ∆19                 Jaden Smith                                              1637       Wesleyan University
+   ∆18                 Oz Santa Lucia                                           1411       University of Connecticut B
+  ∏18                  Michael Gredler                                          1555       Williams College
+
+Outstanding Attorneys
+Points                 Name                                                    Team #      School
+  ∏20                  Oz Santa Lucia                                           1411       University of Connecticut B
+   ∆20                 Harrison Michaels                                        1802       University at Buffalo A
+   ∆19                 Jonah Blanchard                                          1410       University of Connecticut A
+∆19/∏17                Sheeba Nabiryo                                           1695       Umass Lowell A
+  ∏18                  Nora Kenny                                               1528       Boston College
+∏18/∆17                Naomi Meyer                                              1586       Amherst College B
+   ∆18                 Adrianna Smith                                           1624       Iona
+  ∏17                  Jaimie Han                                               1585       Amherst College A
+  ∏17                  Christine Guarnieri                                      1170       Northeastern University A
+  ∏17                  Aisha Bah                                                1637       Wesleyan University
+
+
+
+
+                                                                                                                                                     Page 3 of 3

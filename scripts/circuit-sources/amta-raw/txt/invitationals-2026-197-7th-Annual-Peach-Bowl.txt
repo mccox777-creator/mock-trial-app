@@ -1,0 +1,252 @@
+                  7th Annual Peach Bowl
+                  Hosted by Emory University in Atlanta, GA
+                  10/25-10/26 2025
+                  Official Tabulation Summary
+
+Team                                        Round 1           Round 2            Round 3            Round 4               Summary
+1049                                      Δ    v.   2001    Π     v.  1086     Δ     v.  1085    Π     v.   1229        3  -   3    - 2
+Hillsdale College                         L           T     W            T     L           L     W            W      CS     OCS       PD
+                                           -2       0        +8       0        -11       -10     +10        +3         16     63      -2
+1085                                      Δ    v.   1594    Π     v.  1357     Π     v.  1049     Δ    v.   1149        6  -   2    - 0
+Rhodes College A                          L           W     W            L     W           W     W            W      CS     OCS       PD
+                                          -24       +5       +2       -2      +11        +10      +4        +7         16     66      +13
+1086                                      Π    v.   1216    Δ     v.  1049     Π     v.  1635     Δ    v.   1358        4  -   3    - 1
+Rhodes College B                         W            L     L            T     W           L     W            W      CS     OCS       PD
+                                          +5        -18       -8      0         +2       -2      +11        +2         15     64      -8
+1149                                      Δ    v.   1357    Π     v.  1594     Δ     v.  1257    Π     v.   1085        4  -   4    - 0
+Georgia Institute of Technology A         L           W     W           W      L           W      L           L      CS     OCS       PD
+                                           -6       +16     +13       +7        -1       +9        -4       -7       18.5     63      +27
+1150                                      Π    v.   1635    Δ     v.  1154     Π     v.  1217     Δ    v.   1516        4  -   3    - 1
+Georgia Institute of Technology B        W            W     L            T     W           L      L           W      CS     OCS       PD
+                                          +6        +2        -5      0         +6       -10       -6       +4         17     58.5    -3
+1154                                      Δ    v.   1229    Π     v.  1150     Π     v.  1470     Δ    v.   1217        3  -   4    - 1
+University of Tennessee - Knoxville      W            W     W            T     L           L      L           L      CS     OCS       PD
+                                          +7        +10      +5       0        -17       -2        -4       -5       20.5     57      -6
+1216                                      Δ    v.   1086    Π     v.  2001     Π     v.  1376     Δ    v.   1243        5  -   2    - 1
+University of Florida A                   L           W     W            T     W           L     W            W      CS     OCS       PD
+                                           -5       +18      +5       0         +1       -1      +15        +20        16     67      +53
+1217                                      Π    v.   1434    Δ     v.  1358     Δ     v.  1150    Π     v.   1154        6  -   2    - 0
+University of Florida B                  W            L     W           W      L           W     W            W      CS     OCS       PD
+                                         +16        -1       +6       +9        -6       +10      +4        +5         11     71.5    +43
+1229                                      Π    v.   1154    Δ     v.  1635     Π     v.  1634     Δ    v.   1049        2  -   5    - 1
+Stetson University                        L           L     L            T     W           W      L           L      CS     OCS       PD
+                                           -7       -10       -4      0         +3       +3       -10       -3       13.5     65.5    -28
+1243                                      Π    v.   1376    Δ     v.  1634     Δ     v.  1434    Π     v.   1216        3  -   4    - 1
+University of Tennessee -                 L           L     T           W      W           W      L           L      CS     OCS       PD
+Chattanooga                               -22       -7        0       +9        +4       +3       -15       -20        14     66.5    -48
+1257                                      Π    v.   1282    Δ     v.  1434     Π     v.  1149     Δ    v.   1470        4  -   3    - 1
+Vanderbilt University                    W            L     W           W      W           L      L           T      CS     OCS       PD
+                                          +3        -4      +14       +20       +1       -9       -18       0        15.5     69      +7
+1282                                      Δ    v.   1257    Π     v.  1516     Π     v.  1357     Δ    v.   1376        3  -   5    - 0
+Kennesaw State University                 L           W     W            L     W           L      L           L      CS     OCS       PD
+                                           -3       +4       +1       -13       +2       -10      -13       -13      18.5     63.5    -45
+1357                                      Π    v.   1149    Δ     v.  1085     Δ     v.  1282    Π     v.   2001        5  -   3    - 0
+University of Georgia A                  W            L     L           W      L           W     W            W      CS     OCS       PD
+                                          +6        -16       -2      +2        -2       +10     +12        +10        16     71.5    +20
+1358                                      Δ    v.   1516    Π     v.  1217     Δ     v.  1594    Π     v.   1086        2  -   6    - 0
+University of Georgia B                   L           W     L            L     L           W      L           L      CS     OCS       PD
+                                           -2       +5        -6      -9        -3       +2       -11       -2       17.5     54      -26
+1376                                      Δ    v.   1243    Π     v.  1470     Δ     v.  1216    Π     v.   1282        5  -   3    - 0
+Emory University                         W            W     L            L     L           W     W            W      CS     OCS       PD
+                                         +22        +7        -5      -1        -1       +1      +13        +13      19.5     64      +49
+
+7th Annual Peach Bowl Tab Summary
+  Team                                       Round 1            Round 2           Round 3            Round 4              Summary
+  1434                                     Δ     v.  1217    Π     v.  1257     Π     v.  1243    Δ     v.  1634        1  -   7    - 0
+  Florida State University                 L           W      L           L     L           L     L            L     CS      OCS      PD
+                                           -16       +1      -14       -20       -4       -3       -5       -4       16.5      55     -65
+  1470                                     Π     v.  1634     Δ    v.  1376     Δ     v.  1154    Π     v.  1257        7  -   0    - 1
+  Washington University in St. Louis       W           W     W           W     W            W     W            T     CS      OCS      PD
+                                          +22        +3       +5       +1      +17        +2      +18       0        15.5      70     +68
+  1516                                     Π     v.  1358     Δ    v.  1282     Δ     v.  2001    Π     v.  1150        4  -   4    - 0
+  College of William & Mary                W           L      L          W      L           W     W            L     CS      OCS      PD
+                                            +2       -5        -1      +13       -4       +1       +6       -4       12.5     71.5    +8
+  1594                                     Π     v.  1085     Δ    v.  1149     Π     v.  1358    Δ     v.  1635        3  -   5    - 0
+  Tulane University                        W           L      L           L    W            L     L           W      CS      OCS      PD
+                                          +24        -5      -13       -7       +3        -2       -6       +12      15.5     66.5    +6
+  1634                                     Δ     v.  1470    Π     v.  1243     Δ     v.  1229    Π     v.  1434        2  -   5    - 1
+  Georgia State University A               L           L      T           L     L           L     W           W      CS      OCS      PD
+                                           -22       -3        0       -9        -3       -3       +5       +4       14.5     59.5    -31
+  1635                                     Δ     v.  1150    Π     v.  1229     Δ     v.  1086    Π     v.  1594        3  -   4    - 1
+  Georgia State University B               L           L     W            T     L           W     W            L     CS      OCS      PD
+                                            -6       -2       +4       0         -2       +2       +6       -12      14.5      61     -10
+  2001                                     Π     v.  1049     Δ    v.  1216     Π     v.  1516    Δ     v.  1357        2  -   4    - 2
+  University of South Carolina             W           T      L           T    W            L     L            L     CS      OCS      PD
+                                            +2       0         -5      0        +4        -1      -12       -10      18.5     60.5    -22
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                Page 2 of 4
+
+  Tournament Directors: Amaya Salter and Chloe Busracamwongs
+  Tab Directors: Keyton Kodatt and David Ott
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                             Outstanding Trial Teams
+Team         School                                                         Record
+1470         Washington University in St. Louis                             7.5 Wins (CS: 15.5, OCS: 70, PD: 68)                         0
+1085         Rhodes College A                                               6 Wins (CS: 16, OCS: 66, PD: 13)                             0
+1217         University of Florida B                                        6 Wins (CS: 11, OCS: 71.5, PD: 43)                           0
+1216         University of Florida A                                        5.5 Wins (CS: 16, OCS: 67, PD: 53)                           0
+1376         Emory University                                               5 Wins (CS: 19.5, OCS: 64, PD: 49)                           0
+
+Honorable Mention
+1357         University of Georgia A                                        5 Wins (CS: 16, OCS: 71.5, PD: 20)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     2001            University of South Carolina
+   30     1376            Emory University                                  Honorable Mention
+
+
+Outstanding Witnesses
+Points                 Name                                                    Team #      School
+∆19/∏0                 Alisha Tan                                               1149       Georgia Institute of Technology A
+∆19/∏0                 Justine Asman                                            1216       University of Florida A
+∏19/∆0                 Patrick McDonald                                         1049       Hillsdale College
+∆18/∏0                 Gautham Sudhakar                                         1470       Washington University in St. Louis
+∆18/∏0                 Allison Sellers                                          1257       Vanderbilt University
+∆17/∏0                 Jack Whitener                                            1243       University of Tennessee - Chattanooga
+∆17/∏0                 Elliot Atwood                                            1243       University of Tennessee - Chattanooga
+∆17/∏0                 Ivan Goponenko                                           1216       University of Florida A
+∏17/∆0                 Kira Slevin                                              1635       Georgia State University B
+∏17/∆0                 Ben Hastie                                               1634       Georgia State University A
+∆17/∏0                 Milo Karnes                                              1150       Georgia Institute of Technology B
+∆17/∏0                 Eli Palmer                                               1086       Rhodes College B
+∆16/∏0                 Jack Goldstein                                           1357       University of Georgia A
+∏16/∆0                 Mitchell Leander                                         1085       Rhodes College A
+∏16/∆0                 Ethan Jeanfils                                           1149       Georgia Institute of Technology A
+
+Outstanding Attorneys
+Points                 Name                                                    Team #      School
+∆20/∏0                 AJ Coots                                                 1217       University of Florida B
+∆20/∏0                 Jayden Adjodha                                           1216       University of Florida A
+∆18/∏0                 Alexis Weeks                                             1634       Georgia State University A
+∆18/∏0                 Gavin Cohen                                              1470       Washington University in St. Louis
+∏18/∆0                 Joanne Gosal                                             1149       Georgia Institute of Technology A
+∆17/∏0                 Kira Slevin                                              1635       Georgia State University B
+∆17/∏0                 Hannah Byrd                                              1243       University of Tennessee - Chattanooga
+∆17/∏0                 Aidan Stearns                                            1516       College of William & Mary
+∏17/∆0                 Rebbekkah Pei                                            1150       Georgia Institute of Technology B
+∏17/∆0                 Landon Watson                                            2001       University of South Carolina
+∏17/∆0                 Temi Adediji                                             1229       Stetson University
+∏17/∆0                 Grace Abbott                                             1470       Washington University in St. Louis
+
+                                                                                                                                                     Page 3 of 4
+
+∏17/∆0                Valerie Check                                            1049       Hillsdale College
+∏17/∆0                Zoya Bandukwala                                          1634       Georgia State University A
+∏17/∆0                Victoria McClure                                         1217       University of Florida B
+∏17/∆0                Harrison Biddle                                          1358       University of Georgia B
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                    Page 4 of 4

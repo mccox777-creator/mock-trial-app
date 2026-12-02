@@ -1,0 +1,238 @@
+                 AMTA Regional Tournament
+                 Hosted by Pennsylvania State University, State College in State College, PA
+                 February 14 - 15, 2026
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3           Round 4             Summary
+1020                                   Δ    v.  1772    Π    v.  1427    Δ     v.  1022   Π     v.  1729       6  -   2   -  0
+Juniata College                       W           W    W           W     L           L    W           W     CS      OCS      PD
+                                      +14       +5      +4       +10     -10       -7     +37       +25       17     68      +78
+1021                                   Δ    v.  1182    Π    v.  1426    Δ     v.  1344   Π     v.  1223       4  -   4   -  0
+Juniata College                        L          L     L          L     W          W     W           W     CS      OCS      PD
+                                       -9       -1       -5      -7       +9       +7      +7       +13     14.5     67      +14
+1022                                   Δ    v.  1426    Π    v.  1182    Π     v.  1020    Δ    v.  1103       7  -   1   -  0
+Princeton University                  W           W    W           L     W          W     W           W     CS      OCS      PD
+                                       +8       +2      +2       -1     +10        +7      +5       +28       19    74.5     +61
+1023                                   Δ    v.  1829    Π    v.  1103    Π     v.  1756    Δ    v.  1353       8  -   0   -  0
+Princeton University                  W           W    W           W     W          W     W           W     CS      OCS      PD
+                                       +8       +20     +1       +2     +12        +1     +13       +2        12    75.5     +59
+1103                                  Π     v.  1405    Δ    v.  1023    Δ     v.  1427   Π     v.  1022       2  -   6   -  0
+University of Toronto                 W           W     L          L     L           L     L          L     CS      OCS      PD
+                                      +46       +20      -1      -2       -1       -6      -5       -28       19     58      +23
+1182                                  Π     v.  1021    Δ    v.  1022    Δ     v.  1553   Π     v.  1427       6  -   2   -  0
+Pennsylvania State University         W           W     L          W     L          W     W           W     CS      OCS      PD
+                                       +9       +1       -2      +1       -3       +4      +2       +2      19.5     67      +14
+1184                                   Δ    v.  1553    Π    v.  1647    Δ     v.  1646   Π     v.  1426       5  -   3   -  0
+Pennsylvania State University          L          W    W           W     L          W     W           L     CS      OCS      PD
+                                       -1       +2     +22       +14     -10       +5      +4       -20     18.5    62.5     +16
+1223                                   Δ    v.  1647    Π    v.  1553    Π     v.  1772    Δ    v.  1021       1  -   6   -  1
+Washington and Jefferson College       L          W     T          L     L           L     L          L     CS      OCS      PD
+                                       -2       +4       0       -12      -2       -9      -7       -13     14.5     57      -41
+1344                                   Δ    v.  1427    Π    v.  1772    Π     v.  1021    Δ    v.  1441       2  -   6   -  0
+Saint Vincent College                  L          L    W           L     L           L     L          W     CS      OCS      PD
+                                      -13       -21    +11       -1       -9       -7      -3       +3        14    54.5     -40
+1353                                  Π     v.  1441    Δ    v.  1756    Δ     v.  1771   Π     v.  1023       2  -   6   -  0
+University of Scranton                W           W     L          L     L           L     L          L     CS      OCS      PD
+                                      +11       +16      -1      -10     -20       -4     -13       -2      21.5     55      -23
+1405                                   Δ    v.  1103    Π    v.  1829    Π     v.  1441    Δ    v.  1647       0  -   8   -  0
+Frostburg State University             L          L     L          L     L           L     L          L     CS      OCS      PD
+                                      -46       -20    -11       -4      -15       -33    -10       -7        11     53      -146
+1426                                  Π     v.  1022    Δ    v.  1021    Π     v.  1829    Δ    v.  1184       5  -   3   -  0
+University of Pittsburgh               L          L    W           W     W          W      L          W     CS      OCS      PD
+                                       -8       -2      +5       +7     +12        +16     -4       +20       19     68      +46
+1427                                  Π     v.  1344    Δ    v.  1020    Π     v.  1103    Δ    v.  1182       4  -   4   -  0
+University of Pittsburgh              W           W     L          L     W          W      L          L     CS      OCS      PD
+                                      +13       +21      -4      -10      +1       +6      -2       -2        16    69.5     +23
+1441                                   Δ    v.  1353    Π    v.  1761    Δ     v.  1405   Π     v.  1344       3  -   5   -  0
+Bucknell University                    L          L     L          L     W          W     W           L     CS      OCS      PD
+                                      -11       -16    -10       -7     +15        +33     +3       -3       8.5     63      +4
+1553                                  Π     v.  1184    Δ    v.  1223    Π     v.  1182    Δ    v.  1756       4  -   3   -  1
+Lehigh University                     W           L     T          W     W           L     L          W     CS      OCS      PD
+                                       +1       -2       0       +12      +3       -4     -12       +6      17.5    71.5     +4
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1646                                  Δ    v.  1757   Π    v.   1771   Π    v.  1184    Δ    v.  1772      6  -   2    - 0
+  Franklin & Marshall College          W          W     W          L     W          L    W           W     CS     OCS      PD
+                                        +4       +3      +1       -8    +10       -5     +11       +2     16.5     66      +18
+  1647                                 Π     v.  1223   Δ    v.   1184   Δ    v.  1729    Π    v.  1405      3  -   5    - 0
+  Franklin & Marshall College          W          L     L          L     L          L    W           W     CS     OCS      PD
+                                        +2       -4     -22       -14     -2      -4     +10       +7      9.5     61.5    -27
+  1729                                  Δ    v.  1771   Π    v.   1757   Π    v.  1647    Δ    v.  1020      3  -   5    - 0
+  Elmira College                        L         W     L          L     W          W     L          L     CS     OCS      PD
+                                       -13       +4      -9       -1     +2       +4     -37       -25    17.5     58.5    -75
+  1756                                  Δ    v.  1761   Π    v.   1353   Δ    v.  1023    Π    v.  1553      5  -   3    - 0
+  Kent State University                W          W     W          W     L          L    W           L     CS     OCS      PD
+                                       +10       +7      +1       +10    -12      -1     +12       -6       19     67.5    +21
+  1757                                 Π     v.  1646   Δ    v.   1729   Π    v.  1761    Δ    v.  1829      3  -   5    - 0
+  Kent State University                 L         L     W          W     L          L     L          W     CS     OCS      PD
+                                        -4       -3      +9       +1     -21      -10     -1       +7     16.5     66.5    -22
+  1761                                 Π     v.  1756   Δ    v.   1441   Δ    v.  1757    Π    v.  1771      4  -   3    - 1
+  University of Toronto                 L         L     W          W     W          W     T          L     CS     OCS      PD
+                                       -10       -7    +10        +7    +21       +10      0       -2     16.5     59.5    +29
+  1771                                 Π     v.  1729   Δ    v.   1646   Π    v.  1353    Δ    v.  1761      5  -   2    - 1
+  Lafayette College                    W          L     L          W     W          W     T          W     CS     OCS      PD
+                                       +13       -4      -1       +8    +20       +4       0       +2     15.5     72      +42
+  1772                                 Π     v.  1020   Δ    v.   1344   Δ    v.  1223    Π    v.  1646      3  -   5    - 0
+  Lafayette College                     L         L     L          W     W          W     L          L     CS     OCS      PD
+                                       -14       -5     -11       +1     +2       +9     -11       -2     15.5     62      -31
+  1829                                 Π     v.  1023   Δ    v.   1405   Δ    v.  1426    Π    v.  1757      3  -   5    - 0
+  University of Baltimore               L         L     W          W     L          L    W           L     CS     OCS      PD
+                                        -8       -20   +11        +4     -12      -16     +1       -7       16     58.5    -47
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Tom Parker
+          Maggy Randels Schuette
+
+                                                        Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                    March 14 - 15, 2026, Hamilton, OH
+
+Team         School                                                      Record
+1023         Princeton University                                        8 Wins (CS: 12, OCS: 75.5, PD: 59)                        0
+1022         Princeton University                                        7 Wins (CS: 19, OCS: 74.5, PD: 61)                        0
+1182         Pennsylvania State University                               6 Wins (CS: 19.5, OCS: 67, PD: 14)                        0
+1020         Juniata College                                             6 Wins (CS: 17, OCS: 68, PD: 78)                          0
+1646         Franklin & Marshall College                                 6 Wins (CS: 16.5, OCS: 66, PD: 18)                        0
+1771         Lafayette College                                           5.5 Wins (CS: 15.5, OCS: 72, PD: 42)                      0
+
+Honorable Mention
+1426         University of Pittsburgh                                    5 Wins (CS: 19, OCS: 68, PD: 46)
+1756         Kent State University                                       5 Wins (CS: 19, OCS: 67.5, PD: 21)
+1184         Pennsylvania State University                               5 Wins (CS: 18.5, OCS: 62.5, PD: 16)
+1553         Lehigh University                                           4.5 Wins (CS: 17.5, OCS: 71.5, PD: 4)
+1761         University of Toronto                                       4.5 Wins (CS: 16.5, OCS: 59.5, PD: 29)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1405           Frostburg State University
+   28     1103           University of Toronto                           Honorable Mention
+   28     1441                                       Bucknell Univ ersity
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∆20                 Zipporah Cameau                                       1405       Frostburg State University
+  ∏19                 Sam Smith                                             1427       University of Pittsburgh
+  ∆19                 Eddie Chisholm                                        1646       Franklin & Marshall College
+  ∏18                 Reilly Stedge                                         1729       Elmira College
+  ∆18                 Michael Sun                                           1761       University of Toronto
+  ∏18                 Maddie Herold                                         1020       Juniata College
+  ∆18                 Braeden Crousey                                       1223       Washington and Jefferson College
+  ∏17                 Mary McConville                                       1344       Saint Vincent College
+  ∆17                 Mazah Sherif                                          1023       Princeton University
+  ∆17                 Rebekah Lazar                                         1771       Lafayette College
+  ∆17                 Michael Elaro                                         1757       Kent State University
+                                                                                       ###
+
+
+                                                                                                                                                   Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                               Team #      School
+  ∆19                 Raafay Khan                                          1426      University of Pittsburgh
+  ∆19                 Chardon Black                                        1022      Princeton University
+  ∏18                 Faith Ingber                                         1729      Elmira College
+  ∆18                 Serena Mokhtari                                      1353      University of Scranton
+  ∏17                 Jackson Kramp                                        1553      Lehigh University
+  ∆17                 Alex Woolsey                                         1182      Pennsylvania State University
+  ∏17                 Grace Cuevas                                         1426      University of Pittsburgh
+  ∆17                 Briana Pacouloute                                    1103      University of Toronto
+  ∆17                 Nathan DeDominic                                     1021      Juniata College
+  ∏17                 Rachel Bjorkman                                      1647      Franklin & Marshall College
+  ∏17                 Alyssa Clark                                         1020      Juniata College
+  ∆17                 Jette Schulten                                       1771      Lafayette College
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

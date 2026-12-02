@@ -1,0 +1,245 @@
+                  AMTA Regional Tournament
+                  Hosted by University of California, San Diego in San Diego, CA
+                  February 21 - 22, 2026
+                  Official Tabulation Summary
+
+Team                                         Round 1            Round 2            Round 3            Round 4               Summary
+1059                                       Δ    v.   1320    Π     v.   1476    Δ     v.   1413    Π     v.  1303         6  -   2    - 0
+University of California, Riverside       L            W     W            L     W           W      W            W      CS     OCS       PD
+                                            -1       +6       +8        -19     +14        +15      +2       +9        13.5     70.5    +34
+1060                                       Δ    v.   1275    Π     v.   1985    Π     v.   1668    Δ     v.  1715         3  -   5    - 0
+University of California, Riverside       L            L     W            W     W            L     L            L      CS     OCS       PD
+                                            -7       -30      +3        +10      +4        -1      -21       -25       19.5      61     -67
+1071                                       Δ    v.   1321    Π     v.   1715    Δ     v.   1320    Π     v.  1273         3  -   5    - 0
+Northern Arizona University               W            W     L            L     L           W      L            L      CS     OCS       PD
+                                           +3        +22     -23        -21       -3       +5      -31       -24       21.5     58.5    -72
+1072                                      Π     v.   1247    Δ     v.   1669    Π     v.   1414    Δ     v.  1668         5  -   2    - 1
+Northern Arizona University               W            W     L            W     W            T     L            W      CS     OCS       PD
+                                          +12        +5        -3       +10      +7        0        -3       +2          14     68.5    +30
+1247                                       Δ    v.   1072    Π     v.   1718    Π     v.   1314    Δ     v.  1985         2  -   6    - 0
+Glendale Community College                L            L     L            L     W            L     L            W      CS     OCS       PD
+                                          -12        -5      -18        -40      +3        -8       -6       +1          13      51     -85
+1273                                      Π     v.   1825    Δ     v.   1414    Π     v.   1567    Δ     v.  1071         8  -   0    - 0
+University of California, Irvine          W            W     W            W     W           W      W            W      CS     OCS       PD
+                                           +9        +11      +8        +38      +3        +3      +31       +24         14     78.5    +127
+1275                                      Π     v.   1060    Δ     v.   1474    Π     v.   1715    Δ     v.  1414         6  -   2    - 0
+University of California, Irvine          W            W     W            W     L            L     W            W      CS     OCS       PD
+                                           +7        +30      +1        +2      -21        -20     +12       +10       19.5     72.5    +21
+1303                                       Δ    v.   1476    Π     v.   1320    Π     v.   1669    Δ     v.  1059         3  -   5    - 0
+University of California, Santa           W            W     W            L     L            L     L            L      CS     OCS       PD
+Barbara                                    +5        +1       +2        -7      -10        -15      -2       -9          19     64.5    -35
+1314                                       Δ    v.   1567    Π     v.   1413    Δ     v.   1247    Π     v.  1321         2  -   6    - 0
+Loyola Marymount University               L            L     L            L     L           W      W            L      CS     OCS       PD
+                                            -9       -4      -10        -6        -3       +8       +7       -3        13.5      58     -20
+1315                                      Π     v.   1474    Δ     v.   1566    Π     v.   1985    Δ     v.  1825         1  -   6    - 1
+Loyola Marymount University               L            L     L            L     W            T     L            L      CS     OCS       PD
+                                          -11        -16       -5       -33      +4        0        -1       -7          13      60     -69
+1320                                      Π     v.   1059    Δ     v.   1303    Π     v.   1071    Δ     v.  1567         3  -   5    - 0
+Pepperdine University                     W            L     L            W     W            L     L            L      CS     OCS       PD
+                                           +1        -6        -2       +7       +3        -5       -3       -6          18      71     -11
+1321                                      Π     v.   1071    Δ     v.   1825    Π     v.   1718    Δ     v.  1314         2  -   5    - 1
+Pepperdine University                     L            L     W            T     L            L     L            W      CS     OCS       PD
+                                            -3       -22      +9        0       -22        -16      -7       +3        11.5     64.5    -58
+1413                                      Π     v.   1669    Δ     v.   1314    Π     v.   1059    Δ     v.  1566         3  -   5    - 0
+San Diego State University                L            L     W            W     L            L     L            W      CS     OCS       PD
+                                          -10        -1      +10        +6      -14        -15      -9       +5        16.5     61.5    -28
+1414                                       Δ    v.   1718    Π     v.   1273    Δ     v.   1072    Π     v.  1275         2  -   5    - 1
+San Diego State University                W            W     L            L     L            T     L            L      CS     OCS       PD
+                                          +11        +6        -8       -38       -7       0       -12       -10       23.5     60.5    -58
+1474                                       Δ    v.   1315    Π     v.   1275    Π     v.   1566    Δ     v.  1718         6  -   2    - 0
+University of California, San Diego       W            W     L            L     W           W      W            W      CS     OCS       PD
+                                          +11        +16       -1       -2       +1        +8      +17       +16       14.5      64     +66
+
+AMTA Regional Tournament Tab Summary
+  Team                                       Round 1            Round 2           Round 3            Round 4              Summary
+  1476                                     Π     v.  1303     Δ    v.  1059     Π     v.  1825    Δ     v.  1669        4  -   3    - 1
+  University of California, San Diego      L           L      L          W      W           W     T           W      CS      OCS      PD
+                                            -5       -1        -8      +19     +12        +3        0       +4         17      65     +24
+  1566                                     Δ     v.  1715    Π     v.  1315     Δ     v.  1474    Π     v.  1413        3  -   5    - 0
+  University of Arizona                    L           L     W           W      L           L     W            L     CS      OCS      PD
+                                           -10       -15      +5       +33       -1       -8       +9       -5       18.5      59     +8
+  1567                                     Π     v.  1314     Δ    v.  1668     Δ     v.  1273    Π     v.  1320        6  -   2    - 0
+  University of Arizona                    W           W     W           W      L           L     W           W      CS      OCS      PD
+                                            +9       +4      +14       +17       -3       -3       +3       +6         17     61.5    +47
+  1668                                     Δ     v.  1985    Π     v.  1567     Δ     v.  1060    Π     v.  1072        4  -   4    - 0
+  Arizona State University                 W           W      L           L     L           W     W            L     CS      OCS      PD
+                                            +4       +5       -14      -17       -4       +1       +3       -2         16      61     -24
+  1669                                     Δ     v.  1413    Π     v.  1072     Δ     v.  1303    Π     v.  1476        5  -   2    - 1
+  Arizona State University                 W           W     W            L     W           W     T            L     CS      OCS      PD
+                                           +10       +1       +3       -10     +10        +15       0       -4         16     66.5    +25
+  1715                                     Π     v.  1566     Δ    v.  1071     Δ     v.  1275    Π     v.  1060        8  -   0    - 0
+  University of California, Los Angeles    W           W     W           W      W           W     W           W      CS      OCS      PD
+                                           +10       +15     +23       +21     +21        +20     +21       +25        15      79     +156
+  1718                                     Π     v.  1414     Δ    v.  1247     Δ     v.  1321    Π     v.  1474        4  -   4    - 0
+  University of California, Los Angeles    L           L     W           W      W           W     L            L     CS      OCS      PD
+                                           -11       -6      +18       +40     +22        +16     -17       -16        13     62.5    +46
+  1825                                     Δ     v.  1273    Π     v.  1321     Δ     v.  1476    Π     v.  1315        2  -   5    - 1
+  University of Nevada, Las Vegas          L           L      L           T     L           L     W           W      CS      OCS      PD
+                                            -9       -11       -9      0        -12       -3       +1       +7       16.5     55.5    -36
+  1985                                     Π     v.  1668     Δ    v.  1060     Δ     v.  1315    Π     v.  1247        1  -   6    - 1
+  Bye Buster Team                          L           L      L           L     L           T     W            L     CS      OCS      PD
+                                            -4       -5        -3      -10       -4       0        +6       -1       10.5     61.5    -21
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Ryne Cannon
+           Kate Hayner-Slattery
+
+                                                               Outstanding Trial Teams
+                                  Earning bids to the Opening Round Championship Series Tournament
+                                                             March 21 - 22, 2026, Phoenix, AZ
+
+Team          School                                                           Record
+1715          University of California, Los Angeles                            8 Wins (CS: 15, OCS: 79, PD: 156)                             0
+1273          University of California, Irvine                                 8 Wins (CS: 14, OCS: 78.5, PD: 127)                           0
+1275          University of California, Irvine                                 6 Wins (CS: 19.5, OCS: 72.5, PD: 21)                          0
+1567          University of Arizona                                            6 Wins (CS: 17, OCS: 61.5, PD: 47)                            0
+1474          University of California, San Diego                              6 Wins (CS: 14.5, OCS: 64, PD: 66)                            0
+1059          University of California, Riverside                              6 Wins (CS: 13.5, OCS: 70.5, PD: 34)                          0
+
+Honorable Mention
+1669          Arizona State University                                         5.5 Wins (CS: 16, OCS: 66.5, PD: 25)
+1072          Northern Arizona University                                      5.5 Wins (CS: 14, OCS: 68.5, PD: 30)
+1476          University of California, San Diego                              4.5 Wins (CS: 17, OCS: 65, PD: 24)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   30      1060            University of California, Riverside
+
+
+
+Outstanding Witnesses
+Points                  Name                                                      Team #      School
+  ∆19                   Stella Lopresti-Busick                                     1474       University of California, San Diego
+  ∏18                   Ellie Wang                                                 1474       University of California, San Diego
+  ∆18                   Sawyer Hall                                                1414       San Diego State University
+  ∏18                   Lillian Welty                                              1072       Northern Arizona University
+  ∏18                   Jeannine Briggs                                            1715       University of California, Los Angeles
+  ∆18                   Claire Cover                                               1476       University of California, San Diego
+  ∆17                   Rhea Jain                                                  1715       University of California, Los Angeles
+  ∏17                   Michael Stuart                                             1315       Loyola Marymount University
+  ∏17                   Alexi Melki                                                1715       University of California, Los Angeles
+  ∆16                   Elias Ramirez                                              1669       Arizona State University
+  ∏16                   Brian Migliaccio                                           1273       University of California, Irvine
+
+Outstanding Attorneys
+Points                  Name                                                      Team #      School
+  ∏20                   Colin Michieli                                             1072       Northern Arizona University
+  ∏20                   Ella McCrossan                                             1985       Bye Buster Team
+  ∏19                   Liana Issaian                                              1476       University of California, San Diego
+  ∏19                   Jack Knowles                                               1715       University of California, Los Angeles
+                                                                                                                                                          Page 3 of 4
+
+∏19                  Vivian Boetger                                             1669       Arizona State University
+∏18                  Khushi Patel                                               1273       University of California, Irvine
+∆18                  Lydia Faris                                                1715       University of California, Los Angeles
+∆18                  Gayathri Viswanath                                         1275       University of California, Irvine
+∆18                  Samuel Ma                                                  1474       University of California, San Diego
+∏18                  Avery Cross                                                1314       Loyola Marymount University
+∆18                  Michael Machhor                                            1273       University of California, Irvine
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                       Page 4 of 4

@@ -1,0 +1,242 @@
+                 Hoosier Hoedown
+                 Hosted by Indiana University in Bloomington, IN
+                 January 18-19, 2025
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3          Round 4             Summary
+1023                                  Π     v.  1368    Δ    v.  1259    Π    v.   1166   Δ     v.  1366       4 -    4   - 0
+University of Wisconsin               W           W    W           W     L          L     L           L     CS     OCS      PD
+                                      +11       +8      +8       +1      -11       -2      -7       -8     22.5      53     0
+1043                                  Π     v.  1160    Δ    v.  1716    Π    v.   1366   Δ     v.  1365       5 -    3   - 0
+Case Western Reserve University       W           W     L          W     W          L     W           L     CS     OCS      PD
+                                       +5       +1       -3      +8      +4        -2      +8       -5       22     68.5    +16
+1044                                  Π     v.  1412    Δ    v.  1167    Δ    v.   1084   Π     v.  1234       4 -    3   - 1
+Case Western Reserve University        L          L     T          W     W          L     W           W     CS     OCS      PD
+                                       -3       -3       0       +13     +1        -7    +10        +2       13      62     +13
+1084                                  Π     v.  1444    Δ    v.  1233    Π    v.   1044   Δ     v.  1412       4 -    4   - 0
+University of Michigan                W           L     L          W     L          W     L           W     CS     OCS      PD
+                                       +3       -13      -1      +7       -1       +7      -9       +8       16      61     +1
+1160                                   Δ    v.  1043    Π    v.  1234    Δ    v.   1193   Π     v.  1716       5 -    3   - 0
+Indiana University                     L          L    W           W     W          W     W           L     CS     OCS      PD
+                                       -5       -1     +14       +12    +17        +6      +2       -1       17      69     +44
+1161                                  Π     v.  1193    Δ    v.  1215    Δ    v.   1234   Π     v.  1368       2 -    6   - 0
+Indiana University                     L          L     L          W     L          L     W           L     CS     OCS      PD
+                                      -11       -7       -4      +2       -2       -1      +2       -13    13.5     55.5    -34
+1166                                  Π     v.  1215    Δ    v.  1193    Δ    v.   1023   Π     v.  1398       8 -    0   - 0
+Hillsdale College                     W           W    W           W     W          W     W           W     CS     OCS      PD
+                                      +21       +23    +11       +13    +11        +2      +2       +7       16     74.5    +90
+1167                                   Δ    v.  1365    Π    v.  1044    Π    v.   1399   Δ     v.  1444       2 -    5   - 1
+Hillsdale College                      L          L     T          L     W          W     L           L     CS     OCS      PD
+                                       -6       -12      0       -13    +10        +17     -2       -7     15.5     60.5    -13
+1193                                   Δ    v.  1161    Π    v.  1166    Π    v.   1160   Δ     v.  1399       4 -    4   - 0
+University of Dayton                  W           W     L          L     L          L     W           W     CS     OCS      PD
+                                      +11       +7     -11       -13     -17       -6    +14        +3       15     61.5    -12
+1194                                   Δ    v.  1234    Π    v.  1366    Δ    v.   1215   Π     v.  1233       1 -    7   - 0
+University of Dayton                   L          W     L          L     L          L     L           L     CS     OCS      PD
+                                       -9       +4     -18       -12      -3       -7     -11       -9     15.5     58.5    -65
+1215                                   Δ    v.  1166    Π    v.  1161    Π    v.   1194   Δ     v.  1259       3 -    4   - 1
+University of Illinois, Chicago        L          L    W           L     W          W     L           T     CS     OCS      PD
+                                      -21       -23     +4       -2      +3        +7      -5       0      16.5     55.5    -37
+1233                                   Δ    v.  1398    Π    v.  1084    Π    v.   1444   Δ     v.  1194       3 -    5   - 0
+Eastern Kentucky University            L          L    W           L     L          L     W           W     CS     OCS      PD
+                                       -8       -10     +1       -7      -18       -11   +11        +9     14.5     67.5    -33
+1234                                  Π     v.  1194    Δ    v.  1160    Π    v.   1161   Δ     v.  1044       3 -    5   - 0
+Eastern Kentucky University           W           L     L          L     W          W     L           L     CS     OCS      PD
+                                       +9       -4     -14       -12     +2        +1     -10       -2     12.5      59     -30
+1259                                   Δ    v.  1399    Π    v.  1023    Δ    v.   1368   Π     v.  1215       5 -    2   - 1
+Xavier University                     W           W     L          L     W          W     W           T     CS     OCS      PD
+                                       +5       +6       -8      -1      +4        +13     +5       0      10.5     65.5    +24
+1365                                  Π     v.  1167    Δ    v.  1444    Δ    v.   1398   Π     v.  1043       6 -    2   - 0
+University of Notre Dame              W           W    W           W     L          W     L           W     CS     OCS      PD
+                                       +6       +12     +2       +7       -1       +6      -8       +5       17     73.5    +29
+
+Hoosier Hoedown Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1366                                 Π     v.  1716   Δ    v.   1194   Δ    v.  1043    Π    v.  1023       6 -   2    - 0
+  University of Notre Dame             W           L    W          W     L          W    W           W     CS     OCS      PD
+                                        +3       -2    +18        +12     -4      +2      +7       +8       15     79.5    +44
+  1368                                  Δ    v.  1023   Π    v.   1399   Π    v.  1259    Δ    v.  1161       3 -   5    - 0
+  Vanderbilt University                 L          L    W          W     L          L     L          W     CS     OCS      PD
+                                       -11       -8      +3       +5      -4      -13      -2      +13    11.5     61.5    -17
+  1398                                 Π     v.  1233   Δ    v.   1412   Π    v.  1365    Δ    v.  1166       4 -   3    - 1
+  Wheaton College                      W          W     W          T     W          L     L          L     CS     OCS      PD
+                                        +8       +10     +2       0      +1       -6       -2      -7     20.5     65.5    +6
+  1399                                 Π     v.  1259   Δ    v.   1368   Δ    v.  1167    Π    v.  1193       0 -   8    - 0
+  Wheaton College                       L          L    L          L     L          L     L          L     CS     OCS      PD
+                                        -5       -6      -3       -5     -10      -17    -14       -3       15     52.5    -63
+  1412                                  Δ    v.  1044   Π    v.   1398   Δ    v.  1716    Π    v.  1084       3 -   4    - 1
+  University of Illinois               W          W     L          T     L          L    W           L     CS     OCS      PD
+                                        +3       +3      -2       0       -6      -30     +9       -8       18      69     -31
+  1444                                  Δ    v.  1084   Π    v.   1365   Δ    v.  1233    Π    v.  1167       5 -   3    - 0
+  University of Iowa                    L         W     L          L     W          W    W           W     CS     OCS      PD
+                                        -3       +13     -2       -7    +18       +11     +2       +7     15.5      63     +39
+  1716                                  Δ    v.  1366   Π    v.   1043   Π    v.  1412    Δ    v.  1160       5 -   3    - 0
+  University of Kentucky                L         W     W          L     W          W     L          W     CS     OCS      PD
+                                        -3       +2      +3       -8     +6       +30      -2      +1     19.5      72     +29
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+4th place after round 3: 4 Wins
+AMTA Representatives
+          Diane Michalak
+          Hannah Moore
+
+                                                       Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                                           ,
+
+Team        School                                                      Record
+1166        Hillsdale College                                           8 Wins (CS: 16, OCS: 74.5, PD: 90)        0
+1365        University of Notre Dame                                    6 Wins (CS: 17, OCS: 73.5, PD: 29)        0
+1366        University of Notre Dame                                    6 Wins (CS: 15, OCS: 79.5, PD: 44)        0
+
+Honorable Mention
+1259        Xavier University                                           5.5 Wins (CS: 10.5, OCS: 65.5, PD: 24)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1233          Eastern Kentucky University
+   29     1412          University of Illinois                          Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                               Team #      School
+  ∆19                 Gunnar Hartman                                       1084      University of Michigan
+  ∏18                 Lucy Chapman                                         1398      Wheaton College
+  ∆18                 David Izzo                                           1023      University of Wisconsin
+  ∏17                 Herishma Athysivam                                   1167      Hillsdale College
+  ∏17                 Aanya Roy                                            1215      University of Illinois, Chicago
+  ∏17                 Ella Huang                                           1368      Vanderbilt University
+  ∆16                 Valerie Check                                        1166      Hillsdale College
+  ∆16                 Chloe Noller                                         1166      Hillsdale College
+  ∏16                 Isabella Smith                                       1193      University of Dayton
+  ∏16                 Brenna Staser                                        1716      University of Kentucky
+  ∏16                 Grace Fox                                            1259      Xavier University
+  ∏16                 Megan Toussaint                                      1366      University of Notre Dame
+
+Outstanding Attorneys
+Points                Name                                               Team #      School
+  ∏20                 Sanjana Srinivas                                     1023      University of Wisconsin
+  ∏20                 Arnav Shandilya                                      1215      University of Illinois, Chicago
+  ∏19                 Valerie Check                                        1166      Hillsdale College
+  ∏19                 Rachel Winkler                                       1444      University of Iowa
+  ∆18                 Jasmine Hickman                                      1160      Indiana University
+                                                                                                                                                 Page 3 of 4
+
+∏18                Avery Gahler                                        1365       University of Notre Dame
+∏18                Yuna Kang                                           1044       Case Western Reserve University
+∆18                Aashka Gupta                                        1043       Case Western Reserve University
+∏17                Lessie Clemmons                                     1234       Eastern Kentucky University
+∆17                Megan Toussaint                                     1366       University of Notre Dame
+∏17                Gunnar Hartman                                      1084       University of Michigan
+∆17                Nathan Smith                                        1044       Case Western Reserve University
+∏17                Alisha Thomas                                       1412       University of Illinois
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                            Page 4 of 4

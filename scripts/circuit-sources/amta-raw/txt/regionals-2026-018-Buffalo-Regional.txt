@@ -1,0 +1,239 @@
+                AMTA Regional Tournament
+                Hosted by University at Buffalo in Buffalo, NY
+                February 21 - 22, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1044                                  Π     v.  1708   Δ     v.  1603   Π     v.  1101    Δ    v.  1067       5  -   3   -  0
+Case Western Reserve University       W          W     W          W      L          L     L          W     CS      OCS      PD
+                                     +39        +10     +1       +1      -1       -2       -2      +9        19    61.5     +55
+1045                                  Δ     v.  1093   Π     v.  1856    Δ    v.  1404    Π    v.  1805       6  -   2   -  0
+Case Western Reserve University       L          W     W          W     W           L    W           W     CS      OCS      PD
+                                       -5       +9    +20        +35     +4       -8      +6       +5        17    65.5     +66
+1067                                  Π     v.  1599   Δ     v.  1760    Δ    v.  1707    Π    v.  1044       3  -   5   -  0
+SUNY, Binghamton University           W           L    L           L    W           L    W           L     CS      OCS      PD
+                                       +9       -8      -1       -8     +17       -4      +2       -9        21     62      -2
+1075                                  Δ     v.  1094   Π     v.  1604   Π     v.  1599    Δ    v.  1760       3  -   5   -  0
+Siena University                      W           L    W          W      L          L     L          L     CS      OCS      PD
+                                       +1       -3      +5       +9      -1       -3       -9      -12       21     60      -13
+1076                                  Π     v.  1404   Δ     v.  1345    Δ    v.  1805    Π    v.  1604       2  -   6   -  0
+Siena University                      L           L    W          W      L          L     L          L     CS      OCS      PD
+                                      -40       -21   +44        +26    -21       -13      -5      -6        14     55      -36
+1093                                  Π     v.  1045   Δ     v.  1525   Π     v.  1760    Δ    v.  1599       5  -   3   -  0
+University of Rochester               W           L    W          W      L          L    W           W     CS      OCS      PD
+                                       +5       -9      +8       +15     -3       -8      +9       +10       21     65      +27
+1094                                  Π     v.  1075   Δ     v.  1759    Δ    v.  1248    Π    v.  1404       4  -   4   -  0
+University of Rochester               L          W     W           L    W           W     L          L     CS      OCS      PD
+                                       -1       +3      +2       -6     +11       +5       -1      -1        20     67      +12
+1101                                  Δ     v.  1110   Π     v.  1248    Δ    v.  1044    Π    v.  1707       8  -   0   -  0
+University of Toronto                 W          W     W          W     W           W    W           W     CS      OCS      PD
+                                     +14        +11   +27        +21     +1       +2      +5       +13     14.5    69.5     +94
+1102                                  Π     v.  1345   Δ     v.  1404    Δ    v.  1759    Π    v.  1603       3  -   5   -  0
+University of Toronto                 W          W     L          W      L          L     L          L     CS      OCS      PD
+                                     +26        +27     -5       +2     -10       -9       -2      -4        19     53      +25
+1110                                  Π     v.  1101   Δ     v.  1805   Π     v.  1345    Δ    v.  1416       2  -   5   -  1
+SUNY Fredonia                         L           L    L           L    W           W     T          L     CS      OCS      PD
+                                      -14       -11     -6       -18    +16       +8       0       -5      15.5     55      -30
+1248                                  Π     v.  1805   Δ     v.  1101   Π     v.  1094    Δ    v.  1856       4  -   4   -  0
+St. Bonaventure University            W          W     L           L     L          L    W           W     CS      OCS      PD
+                                       +1       +5     -27       -21    -11       -5      +8       +1        18     64      -49
+1345                                  Δ     v.  1102   Π     v.  1076    Δ    v.  1110    Π    v.  1804       0  -   8   -  0
+Canisius University                   L           L    L           L     L          L     L          L     CS      OCS      PD
+                                      -26       -27    -44       -26    -16       -8     -26       -38     11.5     57      -211
+1404                                  Δ     v.  1076   Π     v.  1102   Π     v.  1045    Δ    v.  1094       6  -   2   -  0
+Juniata College                       W          W     W           L     L          W    W           W     CS      OCS      PD
+                                     +40        +21     +5       -2      -4       +8      +1       +1        15     70      +70
+1406                                  Π     v.  1760   Δ     v.  1599    Δ    v.  1604    Π    v.  1708       2  -   6   -  0
+Niagara University                    L           L    L           L     L          L    W           W     CS      OCS      PD
+                                       -4       -7      -5       -2      -8       -16     +3       +3        19    52.5     -36
+1416                                  Π     v.  1603   Δ     v.  1708    Δ    v.  1804    Π    v.  1110       3  -   4   -  1
+Rochester Institute of Technology     L           L    W           L     L          W     T          W     CS      OCS      PD
+                                      -26       -4    +21        -1      -8       +5       0       +5      14.5     50      -8
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3         Round 4             Summary
+  1525                                 Δ     v.  1804   Π    v.  1093    Δ    v.  1603   Π     v.  1759      2  -   6   - 0
+  Syracuse University                  W          W     L          L     L          L     L          L     CS     OCS     PD
+                                        +2       +1      -8      -15      -8      -6      -5       -13      22     56     -52
+  1599                                 Δ     v.  1067   Π    v.  1406    Δ    v.  1075   Π     v.  1093      5  -   3   - 0
+  Syracuse University                  L          W     W          W    W           W     L          L     CS     OCS     PD
+                                        -9       +8     +5       +2      +1       +3      -9       -10      13     82     -9
+  1603                                 Δ     v.  1416   Π    v.  1044    Π    v.  1525    Δ    v.  1102      6  -   2   - 0
+  Duquesne University                  W          W     L          L    W           W    W          W      CS     OCS     PD
+                                      +26        +4      -1      -1      +8       +6      +2       +4     13.5    74.5    +48
+  1604                                 Π     v.  1759   Δ    v.  1075    Π    v.  1406    Δ    v.  1076      4  -   4   - 0
+  Duquesne University                  L          L     L          L    W           W    W          W      CS     OCS     PD
+                                        -6       -10     -5      -9      +8       +16     +5       +6       14     67     +5
+  1707                                 Δ     v.  1856   Π    v.  1804    Π    v.  1067    Δ    v.  1101      3  -   5   - 0
+  St. John Fisher University           L          W     W          L     L          W     L          L     CS     OCS     PD
+                                        -2       +13    +2       -1     -17       +4      -5       -13      17     59     -19
+  1708                                 Δ     v.  1044   Π    v.  1416    Π    v.  1856    Δ    v.  1406      2  -   6   - 0
+  St. John Fisher University           L          L     L          W     L          W     L          L     CS     OCS     PD
+                                       -39       -10    -21      +1     -11       +1      -3       -3     12.5    67.5    -85
+  1759                                 Δ     v.  1604   Π    v.  1094    Π    v.  1102    Δ    v.  1525      7  -   1   - 0
+  Cornell University                   W          W     L          W    W           W    W          W      CS     OCS     PD
+                                        +6       +10     -2      +6     +10       +9      +5       +13      13     75     +57
+  1760                                 Δ     v.  1406   Π    v.  1067    Δ    v.  1093   Π     v.  1075      8  -   0   - 0
+  Cornell University                   W          W     W          W    W           W    W          W      CS     OCS     PD
+                                        +4       +7     +1       +8      +3       +8      +9       +12      13     82     +52
+  1804                                 Π     v.  1525   Δ    v.  1707    Π    v.  1416    Δ    v.  1345      4  -   4   - 0
+  SUNY, University at Buffalo          L          L     L          W    W           L    W          W      CS     OCS     PD
+                                        -2       -1      -2      +1      +8       -5     +26       +38     8.5     65     +63
+  1805                                 Δ     v.  1248   Π    v.  1110    Π    v.  1076    Δ    v.  1045      4  -   4   - 0
+  SUNY, University at Buffalo          L          L     W          W    W           W     L          L     CS     OCS     PD
+                                        -1       -5     +6       +18    +21       +13     -6       -5     14.5    64.5    +41
+  1856                                 Π     v.  1707   Δ    v.  1045    Δ    v.  1708   Π     v.  1248      2  -   6   - 0
+  SUNY Buffalo State College           W          L     L          L    W           L     L          L     CS     OCS     PD
+                                        +2       -13    -20      -35    +11       -1      -8       -1       15    64.5    -65
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          J. Daniel Everson
+          Kyle Thomason
+
+                                                        Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                    March 14 - 15, 2026, Hamilton, OH
+
+Team         School                                                      Record
+1101         University of Toronto                                       8 Wins (CS: 14.5, OCS: 69.5, PD: 94)                     0
+1760         Cornell University                                          8 Wins (CS: 13, OCS: 82, PD: 52)                         0
+1759         Cornell University                                          7 Wins (CS: 13, OCS: 75, PD: 57)                         0
+1045         Case Western Reserve University                             6 Wins (CS: 17, OCS: 65.5, PD: 66)                       0
+1404         Juniata College                                             6 Wins (CS: 15, OCS: 70, PD: 70)                         0
+1603         Duquesne University                                         6 Wins (CS: 13.5, OCS: 74.5, PD: 48)                     0
+
+Honorable Mention
+1093         University of Rochester                                     5 Wins (CS: 21, OCS: 65, PD: 27)
+1044         Case Western Reserve University                             5 Wins (CS: 19, OCS: 61.5, PD: 55)
+1599         Syracuse University                                         5 Wins (CS: 13, OCS: 82, PD: -9)
+
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∆20                 Caelyn  Frantzen                                      1804       SUNY, University at Buffalo
+  ∏19                 Marz Quinteros-Chavez                                 1110       SUNY Fredonia
+  ∏19                 Celise Springer                                       1404       Juniata College
+  ∏19                 Sabrina Soto                                          1044       Case Western Reserve University
+  ∆19                 Faiqa Ali                                             1067       SUNY, Binghamton University
+  ∏19                 Marija Buzanin                                        1101       University of Toronto
+  ∆18                 Nicole Slade                                          1599       Syracuse University
+  ∏18                 Laila Larkin                                          1760       Cornell University
+  ∏18                 Aaron Sinclair                                        1045       Case Western Reserve University
+  ∏17                 Sean Rohde                                            1805       SUNY, University at Buffalo
+  ∆17                 Daniel Menis                                          1093       University of Rochester
+
+Outstanding Attorneys
+Points                Name                                                 Team #      School
+  ∆20                 Ellie Bleharski                                       1760       Cornell University
+  ∏20                 Rachael Strickland                                    1805       SUNY, University at Buffalo
+  ∆20                 Nick  Freilino                                        1603       Duquesne University
+  ∏19                 Nelo Afzali                                           1075       Siena University
+  ∆19                 Tyler Freeeman                                        1804       SUNY, University at Buffalo
+  ∏19                 Caroline Colclasure                                   1760       Cornell University
+
+                                                                                                                                                   Page 3 of 4
+
+∏19                 Nia M cLaughlin                                      1045       Case Western Reserve University
+∏19                 Karina Pandurangadu                                  1101       University of Toronto
+∆18                 Abigail O'Neill                                      1076       Siena University
+∆18                 Sarah Leclerc                                        1075       Siena University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

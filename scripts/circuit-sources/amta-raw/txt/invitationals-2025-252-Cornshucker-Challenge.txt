@@ -1,0 +1,251 @@
+                Cornshucker Challenge
+                Hosted by University of Iowa in Iowa City, Iowa
+                December 7-8, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1013                                  Π     v.  1398    Δ    v.  1134    Δ    v.  1139    Π    v.   1274      5  -   3    - 0
+Loyola University-Chicago             L           L    W           W     L          W     W          W      CS     OCS      PD
+                                       -7       -10     +1       +1       -4      +2      +3        +9       13      76     -5
+1023                                  Δ     v.  1222   Π     v.  1561    Π    v.  1398    Δ    v.   1058      5  -   3    - 0
+University of Wisconsin               L          W     W           L    W           L     W          W      CS     OCS      PD
+                                       -5       +9     +11       -9      +6       -18     +4        +10      15     65.5    +8
+1049                                  Π     v.  1274    Δ    v.  1139    Δ    v.  1412    Π    v.   1365      6  -   2    - 0
+Macalester College                    W          W     W           W     L          L     W          W      CS     OCS      PD
+                                       +3       +2      +4       +4       -4      -4     +11        +7       17     72.5    +23
+1058                                  Δ     v.  1561   Π     v.  1222    Δ    v.  1365    Π    v.   1023      3  -   4    - 1
+Cornell College                       L           T    W           W     L          W     L           L     CS     OCS      PD
+                                       -1       0      +11       +6       -5      +1       -4       -10    15.5     58.5    -2
+1069                                  Π     v.  1444    Δ    v.  1184    Π    v.  1221    Δ    v.   1398      3  -   5    - 0
+Illinois State University             L           L    W           W    W           L     L           L     CS     OCS      PD
+                                       -1       -6      +3       +4      +2       -1       -7       -1       15      63     -7
+1134                                  Δ     v.  1412   Π     v.  1013    Δ    v.  1184    Π    v.   1139      3  -   5    - 0
+University of Nebraska                L           L     L          L    W           W     W           L     CS     OCS      PD
+                                      -15       -7      -1       -1      +2       +4     +12        -4       16      65     -10
+1139                                  Δ     v.  1221   Π     v.  1049    Π    v.  1013    Δ    v.   1134      3  -   5    - 0
+Tufts University                      W           L     L          L    W           L     L          W      CS     OCS      PD
+                                     +10        -5      -4       -4      +4       -2      -12       +4       19     56.5    -9
+1184                                  Δ     v.  1365   Π     v.  1069    Π    v.  1134    Δ    v.   1222      0  -   8    - 0
+University of Michigan                L           L     L          L     L          L     L           L     CS     OCS      PD
+                                       -2       -16     -3       -4       -2      -4       -7       -6       14      56     -44
+1221                                  Π     v.  1139    Δ    v.  1274    Δ    v.  1069    Π    v.   1561      5  -   3    - 0
+University of Minnesota               L          W     W           L     L          W     W          W      CS     OCS      PD
+                                      -10       +5     +10       -3       -2      +1     +14        +1     10.5     72.5    +16
+1222                                  Π     v.  1023    Δ    v.  1058    Δ    v.  1274    Π    v.   1184      4  -   4    - 0
+University of Minnesota               W           L     L          L     L          W     W          W      CS     OCS      PD
+                                       +5       -9     -11       -6       -1      +17     +7        +6     10.5     64.5    +8
+1274                                  Δ     v.  1049   Π     v.  1221    Π    v.  1222    Δ    v.   1013      2  -   6    - 0
+Colorado College                      L           L     L          W    W           L     L           L     CS     OCS      PD
+                                       -3       -2     -10       +3      +1       -17      -3       -9       20      51     -40
+1365                                  Π     v.  1184    Δ    v.  1444    Π    v.  1058    Δ    v.   1049      4  -   4    - 0
+University of Notre Dame              W          W      L          W    W           L     L           L     CS     OCS      PD
+                                       +2       +16     -3       +6      +5       -1      -11       -7     14.5      64     +7
+1398                                  Δ     v.  1013   Π     v.  1412    Δ    v.  1023    Π    v.   1069      5  -   3    - 0
+Wheaton College                       W          W      L          L     L          W     W          W      CS     OCS      PD
+                                       +7       +10     -5       -19      -6      +18     +7        +1       21      62     +13
+1412                                  Π     v.  1134    Δ    v.  1398    Π    v.  1049    Δ    v.   1444      8  -   0    - 0
+University of Illinois                W          W     W           W    W           W     W          W      CS     OCS      PD
+                                     +15        +7      +5       +19     +4       +4      +8        +5       19     71.5    +67
+1444                                  Δ     v.  1069   Π     v.  1365    Δ    v.  1561    Π    v.   1412      5  -   3    - 0
+University of Iowa                    W          W     W           L    W           W     L           L     CS     OCS      PD
+                                       +1       +6      +3       -6     +10       +9       -8       -5     17.5      67     +10
+
+Cornshucker Challenge Tab Summary
+ Team                                Round 1        Round 2       Round 3        Round 4           Summary
+ 1561                              Π    v. 1058   Δ    v. 1023   Π   v.  1444   Δ   v.  1221     2  -  5   - 1
+ Michigan State University         W         T    L        W     L         L    L         L    CS    OCS     PD
+                                   +1      0      -11     +9    -10      -9    -14      -1    18.5    58.5   -35
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                            Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+4th place after round 3: 4 Wins
+AMTA Representatives
+          Diane Michalak
+          Mike Walsh
+
+                                                        Outstanding Trial Teams
+                                                                            ,
+
+Team         School                                                      Record
+1412         University of Illinois                                      8 Wins (CS: 19, OCS: 71.5, PD: 67)         0
+1049         Macalester College                                          6 Wins (CS: 17, OCS: 72.5, PD: 23)         0
+1398         Wheaton College                                             5 Wins (CS: 21, OCS: 62, PD: 13)           0
+
+Honorable Mention
+1444         University of Iowa                                          5 Wins (CS: 17.5, OCS: 67, PD: 10)
+1023         University of Wisconsin                                     5 Wins (CS: 15, OCS: 65.5, PD: 8)
+1013         Loyola University-Chicago                                   5 Wins (CS: 13, OCS: 76, PD: -5)
+1221         University of Minnesota                                     5 Wins (CS: 10.5, OCS: 72.5, PD: 16)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27     1412           University of Illinois
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∏18                 Zainab Shaikh                                         1013       Loyola University-Chicago
+  ∆18                 Lauren Martin                                         1134       University of Nebraska
+  ∆18                 Isabella Leak                                         1365       University of Notre Dame
+  ∏18                 Lucy Chapman                                          1398       Wheaton College
+  ∆18                 Isabela Silvares                                      1139       Tufts University
+  ∏17                 Maya Tadmor                                           1412       University of Illinois
+  ∏17                 Logan Juran                                           1222       University of Minnesota
+  ∆16                 Namita Nair                                           1023       University of Wisconsin
+
+Outstanding Attorneys
+Points                Name                                                 Team #      School
+  ∏20                 Connor Marrott                                        1365       University of Notre Dame
+  ∏20                 Maita Mungah                                          1049       Macalester College
+  ∆18                 Casey Monk                                            1013       Loyola University-Chicago
+  ∆18                 Shubhangi Mohan                                       1221       University of Minnesota
+  ∆18                 Helen Jones                                           1412       University of Illinois
+  ∏17                 Avey Riberdy                                          1274       Colorado College
+  ∏17                 William Akis                                          1184       University of Michigan
+  ∏17                 Anna Fleck                                            1412       University of Illinois
+                                                                                                                                                   Page 3 of 4
+
+∏17                Rebecca Caven                                      1398      Wheaton College
+∏17                Shreya Srinivasan                                  1221      University of Minnesota
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                         Page 4 of 4

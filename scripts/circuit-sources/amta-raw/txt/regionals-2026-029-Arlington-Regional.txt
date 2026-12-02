@@ -1,0 +1,233 @@
+                 AMTA Regional Tournament
+                 Hosted by University of Texas, Arlington in Arlington, TX
+                 February 14 - 15, 2026
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3          Round 4             Summary
+1013                                  Π     v.  1090    Δ    v.  1211    Π    v.   1169   Δ     v.  1655       8 -    0   - 0
+University of Texas, Austin           W           W    W           W     W          W     W           W     CS     OCS      PD
+                                       +9       +13     +4       +5      +2        +14   +33        +28      15     77.5     ###
+1015                                  Π     v.  1116    Δ    v.  1467    Δ    v.   1468   Π     v.  1494       6 -    2   - 0
+University of Texas, Austin           W           W     L          W     W          W     W           L     CS     OCS      PD
+                                      +22       +46      -9      +1     +11        +14     +8       -12    15.5     67.5    +81
+1058                                  Π     v.  1133    Δ    v.  1655    Δ    v.   1091   Π     v.  1774       3 -    5   - 0
+Collin College                        W           L     L          W     L          L     W           L     CS     OCS      PD
+                                       +7       -7       -4      +5      -12       -11     +3       -17    15.5     62.5    -36
+1090                                   Δ    v.  1013    Π    v.  1495    Π    v.   1133   Δ     v.  1846       3 -    5   - 0
+University of Texas, Arlington         L          L    W           L     L          L     W           W     CS     OCS      PD
+                                       -9       -13     +4       -2       -6       -21   +11        +10    19.5     54.5    -26
+1091                                  Π     v.  1467    Δ    v.  1847    Π    v.   1058   Δ     v.  1211       4 -    4   - 0
+University of Texas, Arlington         L          L    W           W     W          W     L           L     CS     OCS      PD
+                                       -9       -15    +22       +23    +12        +11     -4       -3       15     69.5    +37
+1116                                   Δ    v.  1015    Π    v.  1985    Π    v.   1846   Δ     v.  1849       0 -    8   - 0
+St. Mary's University                  L          L     L          L     L          L     L           L     CS     OCS      PD
+                                      -22       -46    -34       -14      -2       -6     -12       -8       16     38.5    -144
+1133                                   Δ    v.  1058    Π    v.  1654    Δ    v.   1090   Π     v.  1848       5 -    2   - 1
+Baylor University                      L          W     L          T     W          W     W           W     CS     OCS      PD
+                                       -7       +7       -7      0       +6        +21   +23        +19    14.5      75     +62
+1134                                   Δ    v.  1212    Π    v.  1800    Δ    v.   1848   Π     v.  1468       5 -    2   - 1
+Baylor University                     W           W    W           L     W          W     L           T     CS     OCS      PD
+                                       +2       +2      +7       -13    +12        +12     -3       0      18.5      56     +19
+1169                                  Π     v.  1712    Δ    v.  1559    Δ    v.   1013   Π     v.  1212       4 -    4   - 0
+University of Texas, Dallas           W           W    W           W     L          L     L           L     CS     OCS      PD
+                                      +11       +19    +24       +7       -2       -14     -6       -2       19      64     +37
+1211                                   Δ    v.  1495    Π    v.  1013    Δ    v.   1494   Π     v.  1091       5 -    3   - 0
+Trinity University                    W           W     L          L     L          W     W           W     CS     OCS      PD
+                                       +4       +2       -4      -5       -1       +4      +4       +3       20     60.5    +7
+1212                                  Π     v.  1134    Δ    v.  1846    Π    v.   1655   Δ     v.  1169       5 -    3   - 0
+Trinity University                     L          L    W           W     L          W     W           W     CS     OCS      PD
+                                       -2       -2      +2       +7       -3       +1      +6       +2     14.5     70.5    +11
+1467                                   Δ    v.  1091    Π    v.  1015    Δ    v.   1654   Π     v.  1712       7 -    1   - 0
+Texas A&M University                  W           W    W           L     W          W     W           W     CS     OCS      PD
+                                       +9       +15     +9       -1      +1        +5    +41        +22    17.5      70      ###
+1468                                  Π     v.  1847    Δ    v.  1848    Π    v.   1015   Δ     v.  1134       4 -    3   - 1
+Texas A&M University                  W           W     L          W     L          L     W           T     CS     OCS      PD
+                                      +30       +23      -1      +22     -11       -14     +3       0      14.5      70     +52
+1494                                   Δ    v.  1654    Π    v.  1774    Π    v.   1211   Δ     v.  1015       4 -    4   - 0
+Texas Christian University             L          L    W           W     W          L     L           W     CS     OCS      PD
+                                       -7       -1     +25       +3      +1        -4      -8       +12    19.5      70     +21
+1495                                  Π     v.  1211    Δ    v.  1090    Δ    v.   1774   Π     v.  1847       4 -    4   - 0
+Texas Christian University             L          L     L          W     L          W     W           W     CS     OCS      PD
+                                       -4       -2       -4      +2       -1       +3    +22        +13      11      70     +29
+
+AMTA Regional Tournament Tab Summary
+  Team                                    Round 1          Round 2          Round 3          Round 4            Summary
+  1559                                  Δ    v.  1849    Π    v.  1169    Δ    v.  1712    Π    v.  1654       4 -    4   - 0
+  University of Texas, Rio Grande       W          W     L          L    W           W     L          L     CS     OCS      PD
+  Valley                                +1       +7     -24       -7     +12       +6       -8      -24     15.5    64.5    -37
+  1654                                  Π    v.  1494    Δ    v.  1133    Π    v.  1467    Δ    v.  1559       5 -    2   - 1
+  Southern Methodist University         W          W    W           T     L          L    W           W     CS     OCS      PD
+                                        +7       +1      +7       0        -1      -5      +8       +24     20.5     67     +41
+  1655                                  Δ    v.  1774    Π    v.  1058    Δ    v.  1212    Π    v.  1013       3 -    5   - 0
+  Southern Methodist University         L          W    W           L    W           L     L          L     CS     OCS      PD
+                                         -8      +3      +4       -5      +3       -1     -33       -28       19     59     -65
+  1712                                  Δ    v.  1169    Π    v.  1849    Π    v.  1559    Δ    v.  1467       2 -    6   - 0
+  University of Dallas                  L          L    W           W     L          L     L          L     CS     OCS      PD
+                                        -11      -19     +4       +6     -12       -6     -41       -22       19     58     -101
+  1774                                  Π    v.  1655    Δ    v.  1494    Π    v.  1495    Δ    v.  1058       3 -    5   - 0
+  University of Texas, San Antonio      W          L     L          L    W           L     L          W     CS     OCS      PD
+                                        +8       -3     -25       -3      +1       -3       -3      +17       14     65     -11
+  1800                                  Π    v.  1846    Δ    v.  1134         v.               v.             5 -    1   - 2
+  Rice University **                    W          W     L          W     T          W     T          W     CS     OCS      PD
+                                       +11       +10      -7      +13      0       +1       0       +1       7.5    32.5    +29
+  1846                                  Δ    v.  1800    Π    v.  1212    Δ    v.  1116    Π    v.  1090       2 -    6   - 0
+  University of St. Thomas              L          L     L          L    W           W     L          L     CS     OCS      PD
+  (Houston)                             -11      -10      -2      -7      +2       +6     -11       -10       14    57.5    -43
+  1847                                  Δ    v.  1468    Π    v.  1091    Π    v.  1849    Δ    v.  1495       0 -    8   - 0
+  University of St. Thomas              L          L     L          L     L          L     L          L     CS     OCS      PD
+  (Houston)                             -30      -23    -22       -23      -6      -14    -22       -13     16.5    46.5    -153
+  1848                                  Δ    v.  1985    Π    v.  1468    Π    v.  1134    Δ    v.  1133       3 -    5   - 0
+  University of Texas, El Paso          W          W    W           L     L          L     L          L     CS     OCS      PD
+                                        +7       +1      +1       -22    -12       -12    -23       -19     19.5    50.5    -79
+  1849                                  Π    v.  1559    Δ    v.  1712    Δ    v.  1847    Π    v.  1116       4 -    4   - 0
+  University of Texas, El Paso          L          L     L          L    W           W    W           W     CS     OCS      PD
+                                         -1      -7       -4      -6      +6       +14    +12       +8         6     67     +22
+  1985                                  Π    v.  1848    Δ    v.  1116         v.               v.             4 -    4   - 0
+  Bye Buster                            L          L    W           W     L          W     L          W     CS     OCS      PD
+                                         -7      -1     +34       +14     +1       +1      +1       +1         3    35.5    +44
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                           Page 2 of 4
+
+   **Team 1800 was disqualified after round 2, the bye buster was removed to maintain an even number of teams.
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Sam Hobbs
+           Joe Ludmir
+
+                                                         Outstanding Trial Teams
+                              Earning bids to the Opening Round Championship Series Tournament
+                                                      March 20 - 22, 2026, Memphis, TN
+
+Team          School                                                      Record
+1013          University of Texas, Austin                                 8 Wins (CS: 15, OCS: 77.5, PD: 108)                       0
+1467          Texas A&M University                                        7 Wins (CS: 17.5, OCS: 70, PD: 101)                       0
+1015          University of Texas, Austin                                 6 Wins (CS: 15.5, OCS: 67.5, PD: 81)                      0
+1654          Southern Methodist University                               5.5 Wins (CS: 20.5, OCS: 67, PD: 41)                      0
+1134          Bay lor Univ ersity                                         5.5 Wins (CS: 18.5, OCS: 56, PD: 19)                      0
+1133          Bay lor Univ ersity                                         5.5 Wins (CS: 14.5, OCS: 75, PD: 62)                      0
+
+Honorable Mention
+1211          Trinity University                                          5 Wins (CS: 20, OCS: 60.5, PD: 7)
+1212          Trinity University                                          5 Wins (CS: 14.5, OCS: 70.5, PD: 11)
+1468          Texas A&M University                                        4.5 Wins (CS: 14.5, OCS: 70, PD: 52)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    29     1211           Trinity University
+    28     1467           Texas A&M University                            Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                 Team #      School
+   ∆19                 Ben  Bosch                                             1495      Texas Christian University
+   ∆18                 Faith Bryant                                           1015      University of Texas, Austin
+  ∏18                  Jude Self                                              1712      University of Dallas
+∆17/∏16                Isha Kurlekar                                          1013      University of Texas, Austin
+   ∆17                 Rosemary Joseph                                        1134      Bay lor Univ ersity
+  ∏17                  Sai  Vithala                                           1015      University of Texas, Austin
+  ∏17                  Herman Pio  Herder Conde                               1846      University of St. Thomas (Houston)
+  ∏17                  Gabriella  Gonzales                                    1134      Bay lor Univ ersity
+   ∆16                 Alix Delbarre                                          1467      Texas A&M University
+  ∏16                  Michael Shehata                                        1494      Texas Christian University
+  ∏16                  Athena Montgomery                                      1774      University of Texas, San Antonio
+   ∆16                 Caden Joe                                              1133      Bay lor Univ ersity
+   ∆16                 Mariajose Florido                                      1849      University of Texas, El Paso
+  ∏16                  Nicole M ao                                            1212      Trinity University
+  ∏16                  Advay Bhattacharya                                     1467      Texas A&M University
+                                                                                                                                                     Page 3 of 4
+
+  ∆16                 Shreeya Prabu                                        1654       Southern Methodist University
+  ∆16                 Emilia Ornelas                                       1212       Trinity University
+  ∆16                 Samantha Gregory                                     1468       Texas A&M University
+
+Outstanding Attorneys
+Points                Name                                                Team #      School
+  ∆20                 Archer VanDenburgh                                   1655       Southern Methodist University
+  ∏19                 Maxwell Reppucci                                     1654       Southern Methodist University
+  ∆19                 Aiden Yakas                                          1495       Texas Christian University
+  ∆19                 Natalie Weems                                        1133       Bay lor Univ ersity
+  ∏19                 Jonathan Fredricks                                   1013       University of Texas, Austin
+  ∆19                 Jude Bedenbaugh                                      1134       Bay lor Univ ersity
+  ∏19                 Aayush Bhakkad                                       1467       Texas A&M University
+  ∆18                 Herman Pio  Herder Conde                             1846       University of St. Thomas (Houston)
+  ∏18                 Spencer Burnfield                                    1133       Bay lor Univ ersity
+  ∏16                 Serene  Issa                                         1091       University of Texas, Arlington
+  ∏16                 Jackson Geisen                                       1494       Texas Christian University
+  ∆16                 Olivia Kerber                                        1134       Bay lor Univ ersity
+  ∆16                 Maxine  Perez                                        1849       University of Texas, El Paso
+  ∏16                 Victoria Tucker                                      1495       Texas Christian University
+  ∆16                 Rafa Joseph                                          1212       Trinity University
+  ∏16                 Regina Gonzalez                                      1846       University of St. Thomas (Houston)
+  ∆16                 Nandana Dinesh                                       1468       Texas A&M University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

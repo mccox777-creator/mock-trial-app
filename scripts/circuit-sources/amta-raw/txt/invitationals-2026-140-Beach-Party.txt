@@ -1,0 +1,208 @@
+                       Beach Party Tab Summary
+                       January 10th and 11th of 2026
+
+
+                       Hosted by UC Irvine Mock Trial
+
+       Team               Round 1             Round 2              Round 3             Round 4             Summary
+ 1013                    D v 1273             P v 1302            P v 1663            D v 1715*
+ Texas A                    W T                 W W                 W W                T W W L
+                            +6, 0              +8, +7              +10, +4          0, +10, +10, -5      10.75 Wins*
+ 1014                     P v 1274            D v 1301            D v 1664            P v 1716*             PD +81
+ Texas B                    W L                 W W                  L L               W W L L
+                          +10, -2              +21, +7              -3, -2           +9, +4, -9, -4
+
+ 1040                     P v 1663            D v 1474            D v 1220             P v 1699
+ Northwestern A             W L                 W W                 W W                  W W
+                           +5, -4              +2, +17              +7, +5              -2, -10             9 Wins
+ 1041                    D v 1475             P v 1664            P v 1221             D v 1700             PD +14
+ Northwestern B             W L                  L L                W W                  W L
+                          +1, -14               -3, -3             +8, +12              +5, -2
+
+ 1052                     P v 1715            D v 1635            D v 1474             P v 1274
+ UC Berkeley A              L L                 W W                  T W                 W L
+                           -3, -6              +7, +14              0, +1               +3, -2             6.5 Wins
+ 1053                    D v 1634             P v 1716            P v 1475             D v 1273             PD -33
+ UC Berkeley B              L L                  L L                 W L                 W L
+                           -7, -6              -23, -3             +8, -13              +2, -5
+
+1061                       D v 1699               P v 1450              P v 1634               D v 1221
+UC Davis A                    L L                    L L                   L L                   W W
+                            -17, -22                -9, -6               -11, -17              +15, +15               5 Wins
+1062                       P v 1700              D v 1451               D v 1635               P v 1220               PD -88
+UC Davis B                    L L                   W W                    T T                    L L
+                            -24, -11              +11, +12                 0, 0                 -4, -20
+
+1220                       P v 1301              D v 1274               P v 1040               D v 1062
+Northwood A                   W L                   T W                    L L                   W W
+                             +8, -3                 0, +9                 -5, -7               +20, +4               5.5 Wins
+1221                       D v 1302               P v 1273              D v 1041               P v 1061               PD -48
+Northwood B                   W L                    L L                   L L                    L L
+                            +7, -14               -12, -15                -8, -2               -15, -15
+
+1273                       P v 1013              D v 1221               D v 1699               P v 1053
+UC Irvine A                   T L                   W W                    W L                   W L
+                              0, -6               +12, +15               +18, -4                 +5, -2               8 Wins
+1274                       D v 1014               P v 1220              P v 1700               D v 1052               PD +20
+UC Irvine B                   W L                    L T                   W L                   W L
+                            +2, -10                 -9, 0                 +2, -2                 +2, -3
+
+1301                       D v 1220               P v 1014              P v 1450               D v 1634
+UCSB A                        W L                    L L                   L W                   T W
+                             +3, -8                -21, -7              -12, +12                 0, +2               7.5 Wins
+1302                       P v 1221              D v 1013               D v 1451               P v 1635               PD -30
+UCSB B                        W L                    L L                   W L                   W W
+                            +14, -7                 -7, -8                +1, -1                +8, +1
+
+
+1450                       P v 1641              D v 1061               D v 1301               P v 1474
+Cal Poly SLO A                L L                   W W                    W L                   W L
+                            -15, -10               +6, +9               +12, -12                +10, -9                5 Wins
+1451                       D v 1642               P v 1062              P v 1302               D v 1475                PD -91
+Cal Poly SLO B                L L                    L L                   W L                    L L
+                            -22, -19              -12, -11                +1, -1                -10, -8
+
+1474                       D v 1664               P v 1040              P v 1052               D v 1450
+UCSD A                       W W                     L L                   T L                   W L
+                            +7, +6                 -17, -2                 0, -1                +9, -10              7.5 Wins
+1475                       P v 1041              D v 1663               D v 1053               P v 1451                PD +2
+UCSD B                        L W                    L L                  W W                    W W
+                            -1, +14                -8, -18               +13, -8                +10, +8
+
+1634                       P v 1053              D v 1715               D v 1061               P v 1301
+Georgia State A              W W                     L L                  W W                     T L
+                            +7, +6                  -5, -3              +11, +17                 0, -2               5.5 Wins
+1635                       D v 1716               P v 1052              P v 1062               D v 1302                PD -23
+Georgia State B               L L                    L L                   T T                    L L
+                            -12, -12               -7, -14                 0, 0                  -8, -1
+
+1641                       D v 1450               P v 1699              P v 1715               D v 1663
+Stanford A                   W W                     L L                   W T                   W W
+                           +15, +10                 -4, -5                +5, 0                 +16, +3              10.5 Wins
+1642                       P v 1451              D v 1700               D v 1716               P v 1664               PD +80
+Stanford B                   W W                    W W                    L L                   W L
+                           +22, +19                +6, +4                 -6, -5                 +4, -4
+
+
+ 1663                       D v 1040               P v 1475               D v 1013               P v 1641
+ ASU A                         W L                    W W                    L L                    L L
+                              +4, -5                +18, +8                 -16, -3               -16, -3
+ 1664                        P v 1474              D v 1041               P v 1014               D v 1642                8 Wins
+ ASU B                          L L                   W W                   W W                     W L                  PD -10
+                               -6, -7                +3, +3                 +3, +2                 +4, -4
+
+ 1699                        P v 1061              D v 1641               P v 1273               D v 1040
+ UChicago A                    W W                    W W                    W L                   W W
+                             +17, +22                +4, +5                +4, -18                +2, +10
+ 1700                       D v 1062               P v 1642               D v 1274               P v 1041               11 Wins
+ UChicago B                    W W                     L L                   W L                    W L                  PD +68
+                            +24, +11                 -6, -4                 +2, -2                 +2, -5
+
+ 1715                       D v 1052               P v 1634               D v 1641              P v 1013*
+ UCLA A                        W W                    W W                    L T                 T L L W
+                              +3, +6                 +5, +3                  -5, 0            0, -10, -10, +5         12.25 Wins*
+ 1716                        P v 1636              D v 1053               P v 1642              P v 1014*                PD +58
+ UCLA B                        W W                    W W                   W W                  W W L L
+                            +12, +12                +3, +23                 +6, +5             +9, +4, -9, -4
+
+*Round 4 ballots were divided by 2 to produce final win count listed here for CS purposes and final win count.
+
+
+
+
+
+
+
+
+                                 TOP TEAMS
+
+1st Place (Champions): Texas
+
+2nd Place (Division Winner): UCLA
+
+3rd Place: UChicago
+
+4th Place (Semifinalist): Stanford
+
+5th Place: Northwestern
+
+HM 6th Place: UC Irvine
+
+ HM 7th Place (Semifinalist): ASU
+
+
+
+
+
+
+                  Spirit of Beach Party Award
+
+
+           Winner: University of Chicago
+
+
+                     Honorable Mention: UC Davis
+
+
+
+
+
+
+
+
+
+
+                   OUTSTANDING WITNESSES
+
+           20   D    Lillian Ali                    Northwestern
+           20   P    Maia Bowman                    UCLA
+           20   D    Max Blackwell                  Stanford
+
+           19   D    Kate Nidome                    UCLA
+           19   D    Stephanie Stahovich            UCI
+
+           18   P    Jackson Nichols                Texas
+           18   D    Jack Martinez                  UChicago
+
+           17   P    Cora Reyes-Castelloe           UCI
+           17   P    Rie Kim                        Northwestern
+           17   P    Niah Maduakolam                Stanford
+
+
+
+
+                  OUTSTANDING ATTORNEYS
+
+          20/19   D/P   Max Newsom                   Stanford
+          20      D     Gabriel Frank McPheter       Stanford
+
+          19      D     Michael Machhor              UCI
+          19      D     Kieran Mclean                Northwestern
+          19      D     Matt Crothers                ASU
+          19      D     Ashna Parekh                 UC Davis
+          19      D     Barrett Tefft                Northwood
+
+          18      P     Emberlynn St. Hilaire        UChicago
+          18      P     Zoya Bandukwala              Georgia State
+          18      D     Mia Wercinski                UCSB
+          18      P     Yasamin Navvab               UCSB
+
+
+
+
+                               Best Judge Award
+                                Presented by MG+M Law
+
+                                 Winner: Julie Abing
+
+
+
+
+
+
+
+
+                            Spirit of Service Award
+                          Presented by Wesierski & Zurek, L.L.P.
+
+                                 Winner: Saga Chidella

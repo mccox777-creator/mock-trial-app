@@ -1,0 +1,233 @@
+                AMTA Regional Tournament
+                Hosted by University of Wisconsin, Madison in Madison, WI
+                February 14 - 15, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1040                                  Π     v.  1107    Δ    v.  1701    Δ    v.  1130    Π    v.  1590       8  -   0    - 0
+Northwestern University               W          W     W           W    W           W    W           W     CS      OCS      PD
+                                     +25        +30     +5       +3     +15       +9     +28       +32     18.5    74.5     ###
+1107                                  Δ     v.  1040   Π     v.  1743    Π    v.  1198    Δ    v.  1131       3  -   4    - 1
+St. Norbert College                   L           L     T          W    W           W     L          L     CS      OCS      PD
+                                      -25       -30      0       +7     +10       +17      -6      -17     18.5     71      -44
+1117                                  Δ     v.  1590   Π     v.  1466    Δ    v.  1781    Π    v.  1299       6  -   1    - 1
+Loyola University Chicago             L          W     W           W     T          W    W           W     CS      OCS      PD
+                                       -2       +9     +41       +26      0       +7     +15       +17     11.5    75.5     ###
+1119                                  Π     v.  1589    Δ    v.  1333    Δ    v.  1590    Π    v.  1781       5  -   2    - 1
+Loyola University Chicago             T          W     W           W    W           W     L          L     CS      OCS      PD
+                                        0       +20    +14       +5     +28       +12      -4      -7      13.5     81      +68
+1130                                  Π     v.  1197    Δ    v.  1838    Π    v.  1040    Δ    v.  1333       6  -   2    - 0
+Macalester College                    W          W     W           W     L          L    W           W     CS      OCS      PD
+                                       +9       +9     +10       +17    -15       -9     +12       +14       18    70.5     +47
+1131                                  Π     v.  1985    Δ    v.  1299    Δ    v.  1700    Π    v.  1107       6  -   2    - 0
+Macalester College                    W          W     W           W     L          L    W           W     CS      OCS      PD
+                                     +21        +15    +30       +22      -2      -2      +6       +17     20.5     62      ###
+1153                                  Δ     v.  1334   Π     v.  1198    Π    v.  1300    Δ    v.  1619       4  -   4    - 0
+University of Wisconsin, Eau          L           L     L          L    W           W    W           W     CS      OCS      PD
+Claire                                -13       -1      -6       -17    +10       +18    +16       +6         8     70      +13
+1197                                  Δ     v.  1130   Π     v.  1841    Δ    v.  1299    Π    v.  1370       4  -   4    - 0
+Carthage College                      L           L    W           W     L          W    W           L     CS      OCS      PD
+                                       -9       -9     +17       +18      -1      +1      +7       -11     15.5    61.5     +13
+1198                                  Π     v.  1333    Δ    v.  1153    Δ    v.  1107    Π    v.  1985       2  -   6    - 0
+Carthage College                      L           L    W           W     L          L     L          L     CS      OCS      PD
+                                      -27       -3      +6       +17    -10       -17    -17       -4      16.5    54.5     -55
+1299                                  Δ     v.  1841   Π     v.  1131    Π    v.  1197    Δ    v.  1117       3  -   5    - 0
+University of St. Thomas (MN)         W          W      L          L    W           L     L          L     CS      OCS      PD
+                                     +20        +22    -30       -22     +1       -1     -15       -17     17.5    61.5     -42
+1300                                  Π     v.  1701    Δ    v.  1985    Δ    v.  1153    Π    v.  1618       0  -   8    - 0
+University of St. Thomas (MN)         L           L     L          L     L          L     L          L     CS      OCS      PD
+                                      -38       -38    -22       -18    -10       -18    -13       -31       19    43.5     -188
+1333                                  Δ     v.  1198   Π     v.  1119    Δ    v.  1370    Π    v.  1130       3  -   5    - 0
+Carleton College                      W          W      L          L     L          W     L          L     CS      OCS      PD
+                                     +27        +3     -14       -5       -2      +2     -12       -14       19     60      -15
+1334                                  Π     v.  1153    Δ    v.  1700    Π    v.  1619    Δ    v.  1701       4  -   4    - 0
+Carleton College                      W          W      L          L    W           W     L          L     CS      OCS      PD
+                                     +13        +1     -34       -8      +3       +14    -15       -27       20    54.5     -53
+1370                                  Π     v.  1618    Δ    v.  1619    Π    v.  1333    Δ    v.  1197       5  -   2    - 1
+University of Minnesota, Twin         T          W     W           W    W           L     L          W     CS      OCS      PD
+Cities                                  0       +12    +30       +11     +2       -2       -7      +11       12    60.5     +57
+1466                                  Π     v.  1619    Δ    v.  1117    Π    v.  1743    Δ    v.  1841       1  -   7    - 0
+University of Minnesota, Duluth       L           L     L          L     L          L     L          W     CS      OCS      PD
+                                      -16       -6     -41       -26    -22       -9       -2      +5        12    55.5     -117
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4             Summary
+  1589                                  Δ    v.  1119   Π     v.  1781   Δ     v.  1618   Π    v.   1838      2  -   4   - 2
+  Bethany Lutheran College              T          L     L          L    T          W     W          L     CS      OCS     PD
+                                         0       -20    -17       -23      0       +1      +1       -6       16    65.5    -64
+  1590                                  Π    v.  1117    Δ    v.  1618   Π     v.  1119   Δ    v.   1040      3  -   5   - 0
+  Bethany Lutheran College             W           L    W          W     L          L     L          L     CS      OCS     PD
+                                        +2       -9     +16       +2     -28       -12    -28       -32      23     55     -89
+  1618                                  Δ    v.  1370   Π     v.  1590   Π     v.  1589   Δ    v.   1300      2  -   4   - 2
+  St. Olaf College                      T          L     L          L    T          L     W          W     CS      OCS     PD
+                                         0       -12    -16       -2       0       -1    +13        +31    11.5     70     +13
+  1619                                  Δ    v.  1466   Π     v.  1370   Δ     v.  1334   Π    v.   1153      2  -   6   - 0
+  St. Olaf College                     W          W      L          L    L          L     L          L     CS      OCS     PD
+                                       +16       +6     -30       -11     -3       -14    -16       -6     14.5     52     -58
+  1700                                  Δ    v.  1781   Π     v.  1334   Π     v.  1131   Δ    v.   1743      8  -   0   - 0
+  University of Chicago                W          W     W          W     W          W     W          W     CS      OCS     PD
+                                       +16       +12    +34       +8      +2       +2    +19        +26      17     79      ###
+  1701                                  Δ    v.  1300   Π     v.  1040   Δ     v.  1838   Π    v.   1334      6  -   2   - 0
+  University of Chicago                W          W      L          L    W          W     W          W     CS      OCS     PD
+                                       +38       +38     -5       -3    +16        +13   +15        +27      15     75      ###
+  1743                                  Π    v.  1838    Δ    v.  1107   Δ     v.  1466   Π    v.   1700      2  -   5   - 1
+  Wisconsin Lutheran College            L          L     T          L    W          W     L          L     CS      OCS     PD
+                                       -17       -18      0       -7    +22        +9     -19       -26    15.5     65     -56
+  1781                                  Π    v.  1700    Δ    v.  1589   Π     v.  1117   Δ    v.   1119      4  -   3   - 1
+  University of Wisconsin               L          L    W          W     T          L     W          W     CS      OCS     PD
+                                       -16       -12    +17       +23      0       -7      +4       +7       23     58     +16
+  1838                                  Δ    v.  1743   Π     v.  1130   Π     v.  1701   Δ    v.   1589      3  -   5   - 0
+  Winona State University              W          W      L          L    L          L     L          W     CS      OCS     PD
+                                       +17       +18    -10       -17    -16       -13     -1       +6     17.5    64.5    -16
+  1841                                  Π    v.  1299    Δ    v.  1197   Δ     v.  1985   Π    v.   1466      1  -   7   - 0
+  St. Norbert College                   L          L     L          L    L          L     W          L     CS      OCS     PD
+                                       -20       -22    -17       -18    -11       -8      +2       -5       14     54     -99
+  1985                                  Δ    v.  1131   Π     v.  1300   Π     v.  1841   Δ    v.   1198      6  -   2   - 0
+  Midlands State University             L          L    W          W     W          W     W          W     CS      OCS     PD
+                                       -21       -15    +22       +18   +11        +8    +17        +4        9     70     +44
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Tristan Bullington
+           Diane Michalak
+
+                                                         Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                      March 13 - 15, 2026, St. Paul, MN
+
+Team          School                                                      Record
+1040          Northwestern Univ ersity                                    8 Wins (CS: 18.5, OCS: 74.5, PD: 147)                    0
+1700          University of Chicago                                       8 Wins (CS: 17, OCS: 79, PD: 119)                        0
+1117          Loyola University Chicago                                   6.5 Wins (CS: 11.5, OCS: 75.5, PD: 113)                  0
+1131          Macalester College                                          6 Wins (CS: 20.5, OCS: 62, PD: 107)                      0
+1130          Macalester College                                          6 Wins (CS: 18, OCS: 70.5, PD: 47)                       0
+1701          University of Chicago                                       6 Wins (CS: 15, OCS: 75, PD: 139)                        0
+
+Honorable Mention
+1119          Loyola University Chicago                                   5.5 Wins (CS: 13.5, OCS: 81, PD: 68)
+1370          University of Minnesota, Twin Cities                        5.5 Wins (CS: 12, OCS: 60.5, PD: 57)
+1781          University of Wisconsin                                     4.5 Wins (CS: 23, OCS: 58, PD: 16)
+1334          Carleton College                                            4 Wins (CS: 20, OCS: 54.5, PD: -53)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    29     1040           Northwestern Univ ersity
+
+
+
+Outstanding Witnesses
+Points                 Name                                                Team #      School
+   ∆20                 Samuel Morse                                          1700      University of Chicago
+  ∏19                  Ella Hunkins                                          1153      University of Wisconsin, Eau Claire
+∏19/∆19                Leena Saif                                            1701      University of Chicago
+  ∏19                  Linnea Plichta                                        1334      Carleton College
+  ∏19                  Zev Charlson                                          1333      Carleton College
+  ∏18                  Kylie York                                            1619      St. Olaf College
+  ∏18                  Davi Leal                                             1040      Northwestern Univ ersity
+   ∆17                 Marcus Lemons                                         1197      Carthage College
+   ∆17                 Kate Caulder                                          1131      Macalester College
+  ∏16                  Quincy Davis                                          1370      University of Minnesota, Twin Cities
+   ∆16                 Viktor Maletin                                        1333      Carleton College
+   ∆16                 Vye Nayaka                                            1370      University of Minnesota, Twin Cities
+   ∆16                 Rose Hissom                                           1299      University of St. Thomas (MN)
+  ∏16                  Rie Kim                                               1040      Northwestern Univ ersity
+   ∆16                 Owen Keegan                                           1130      Macalester College
+                                                                                                                                                   Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                               Team #      School
+  ∏20                 Allie Farris                                        1107       St. Norbert College
+  ∏20                 Audrey Goode                                        1334       Carleton College
+  ∆20                 Kieran McLean                                       1040       Northwestern Univ ersity
+  ∏20                 Jordyn Howard                                       1040       Northwestern Univ ersity
+  ∆19                 Kaden Balfour                                       1701       University of Chicago
+  ∏19                 Eunice Oluwafisoye                                  1117       Loyola University Chicago
+  ∆19                 Quincy Davis                                        1370       University of Minnesota, Twin Cities
+  ∆19                 Zack Nemec                                          1700       University of Chicago
+  ∏19                 Jo-Z Wu                                             1131       Macalester College
+  ∏18                 Paramitha Pratha                                    1985       Midlands State University
+  ∏18                 Cody Ackerman                                       1700       University of Chicago
+  ∆18                 Josie Mitchell                                      1131       Macalester College
+  ∆18                 Ella Weasler                                        1781       University of Wisconsin
+  ∆18                 Ainsley Meyer                                       1130       Macalester College
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

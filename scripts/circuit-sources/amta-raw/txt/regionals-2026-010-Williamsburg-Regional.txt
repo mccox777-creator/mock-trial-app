@@ -1,0 +1,238 @@
+                AMTA Regional Tournament
+                Hosted by College of William & Mary in Williamsburg, VA
+                February 21 - 22, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+1005                                  Δ    v.  1137    Π    v.   1425   Π    v.   1518   Δ     v.  1373      5  -   3    - 0
+Patrick Henry College                 L          W     W          W     W          L     L          W      CS     OCS      PD
+                                       -5      +5     +36        +35   +12        -1      -4       +8       15      65     +86
+1009                                  Δ    v.  1554    Π    v.   1459   Δ    v.   1517   Π     v.  1822      7  -   1    - 0
+American University                   W          W     W          W     L          W     W          W      CS     OCS      PD
+                                     +11       +7     +21        +5     -11       +2    +21        +4       15      68     +60
+1010                                  Π    v.  1192    Δ    v.   1136   Δ    v.   1822   Π     v.  1819      6  -   2    - 0
+American University                   W          W     L          L     W          W     W          W      CS     OCS      PD
+                                     +23       +3      -24       -1     +6        +5    +36        +11    15.5      69     +59
+1136                                  Δ    v.  1210    Π    v.   1010   Δ    v.   1386   Π     v.  1425      8  -   0    - 0
+University of Richmond                W          W     W          W     W          W     W          W      CS     OCS      PD
+                                     +45       +29    +24        +1     +5        +2    +21        +17      17     66.5    ###
+1137                                  Π    v.  1005    Δ    v.   1819   Π    v.   1261   Δ     v.  1518      4  -   4    - 0
+University of Richmond                W          L     W          W     L          L     L          W      CS     OCS      PD
+                                      +5       -5     +42        +20    -14       -13    -17       +20    20.5      56     +38
+1192                                  Δ    v.  1010    Π    v.   1799   Π    v.   1373   Δ     v.  1261      2  -   6    - 0
+Shenandoah University                 L          L     W          W     L          L     L           L     CS     OCS      PD
+                                      -23      -3     +28        +14    -33       -6     -24       -21    17.5     57.5    -68
+1209                                  Δ    v.  1837    Π    v.   1373   Π    v.   1262   Δ     v.  1374      5  -   3    - 0
+The Catholic University of            W          W     W          L     W          W     L           L     CS     OCS      PD
+America                              +18       +7      +4        -4     +7        +5      -3       -1     14.5      70     +33
+1210                                  Π    v.  1136    Δ    v.   1798   Δ    v.   1819   Π     v.  1386      4  -   4    - 0
+The Catholic University of            L          L     W          W     L          W     W           L     CS     OCS      PD
+America                               -45      -29    +32        +29     -3       +15     +7       -11    16.5     63.5    -5
+1261                                  Δ    v.  1297    Π    v.   1374   Δ    v.   1137   Π     v.  1192      7  -   0    - 1
+University of Maryland,               W          W     W          T     W          W     W          W      CS     OCS      PD
+Baltimore County                     +23       +11     +4        0     +14        +13   +24        +21    13.5     71.5    ###
+1262                                  Δ    v.  1374    Π    v.   1297   Δ    v.   1209   Π     v.  1517      2  -   4    - 2
+University of Maryland,               W          T     W          T     L          L     L           L     CS     OCS      PD
+Baltimore County                     +14       0       +6        0       -7       -5      -8       -5     19.5     63.5    -5
+1297                                  Π    v.  1261    Δ    v.   1262   Π    v.   1374   Δ     v.  1799      2  -   5    - 1
+Roanoke College                       L          L     L          T     L          L     W          W      CS     OCS      PD
+                                      -23      -11      -6       0      -23       -17   +21        +12    15.5     62.5    -47
+1373                                  Π    v.  1386    Δ    v.   1209   Δ    v.   1192   Π     v.  1005      4  -   4    - 0
+Howard University                     L          L     L          W     W          W     W           L     CS     OCS      PD
+                                       -4      -1       -4       +4    +33        +6      +4       -8       17     65.5    +30
+1374                                  Π    v.  1262    Δ    v.   1261   Δ    v.   1297   Π     v.  1209      4  -   2    - 2
+Howard University                     L          T     L          T     W          W     W          W      CS     OCS      PD
+                                      -14      0        -4       0     +23        +17     +3       +1       18      63     +26
+1386                                  Δ    v.  1373    Π    v.   1837   Π    v.   1136   Δ     v.  1210      5  -   3    - 0
+Georgetown University                 W          W     W          W     L          L     L          W      CS     OCS      PD
+                                      +4       +1     +11        +11     -5       -2      -7       +11    18.5      66     +24
+1425                                  Π    v.  1819    Δ    v.   1005   Π    v.   1799   Δ     v.  1136      2  -   6    - 0
+University of Mount Olive             L          L     L          L     W          W     L           L     CS     OCS      PD
+                                      -18      -18     -36       -35   +11        +9     -21       -17      16     59.5    -125
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1459                                 Π     v.  1517   Δ    v.   1009   Δ    v.  1798    Π    v.  1837       3 -   5    - 0
+  University of North Carolina at       L          L    L          L     W          W    W           L     CS     OCS      PD
+  Chapel Hill                           -9       -6     -21       -5    +47       +24     +7       -1       17      58     +36
+  1517                                  Δ    v.  1459   Π    v.   1554   Π    v.  1009    Δ    v.  1262       7 -   1    - 0
+  William & Mary                       W          W     W          W     W          L    W           W     CS     OCS      PD
+                                        +9       +6    +27        +7    +11       -2      +8       +5     15.5     68.5    +71
+  1518                                  Δ    v.  1799   Π    v.   1822   Δ    v.  1005    Π    v.  1137       5 -   3    - 0
+  William & Mary                       W          W     W          L     L          W    W           L     CS     OCS      PD
+                                       +40       +26   +20        -7     -12      +1     +17       -20    11.5     65.5    +65
+  1554                                 Π     v.  1009   Δ    v.   1517   Δ    v.  1837    Π    v.  1798       2 -   5    - 1
+  Stevenson University                  L          L    L          L     L          T    W           W     CS     OCS      PD
+                                       -11       -7     -27       -7      -8      0      +37       +29      17      58     +6
+  1798                                  Δ    v.  1822   Π    v.   1210   Π    v.  1459    Δ    v.  1554       0 -   7    - 1
+  Morgan State University               L          T    L          L     L          L     L          L     CS     OCS      PD
+                                       -16       0      -32       -29    -47      -24    -37       -29      12      69     -214
+  1799                                 Π     v.  1518   Δ    v.   1192   Δ    v.  1425    Π    v.  1297       0 -   8    - 0
+  Morgan State University               L          L    L          L     L          L     L          L     CS     OCS      PD
+                                       -40       -26    -28       -14    -11      -9     -21       -12    11.5     60.5    -161
+  1819                                  Δ    v.  1425   Π    v.   1137   Π    v.  1210    Δ    v.  1010       3 -   5    - 0
+  Virginia Commonwealth                W          W     L          L     W          L     L          L     CS     OCS      PD
+  University                           +18       +18    -42       -20    +3       -15    -36       -11      16     68.5    -85
+  1822                                 Π     v.  1798   Δ    v.   1518   Π    v.  1010    Δ    v.  1009       2 -   5    - 1
+  Roanoke College                      W           T    L          W     L          L     L          L     CS     OCS      PD
+                                       +16       0      -20       +7      -6      -5     -21       -4     18.5      54     -33
+  1837                                 Π     v.  1209   Δ    v.   1386   Π    v.  1554    Δ    v.  1459       2 -   5    - 1
+  U. S. Naval Academy                   L          L    L          L     W          T     L          W     CS     OCS      PD
+                                       -18       -7     -11       -11    +8       0        -7      +1     15.5      67     -45
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Clio Koller
+          Josh Leckrone
+
+                                                       Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                 March 21 - 22, 2026, Washington, D.C.
+
+Team         School                                                     Record
+1136         University of Richmond                                     8 Wins (CS: 17, OCS: 66.5, PD: 144)                      0
+1261         University of Maryland, Baltimore County                   7.5 Wins (CS: 13.5, OCS: 71.5, PD: 110)                  0
+1517         William & Mary                                             7 Wins (CS: 15.5, OCS: 68.5, PD: 71)                     0
+1009         American University                                        7 Wins (CS: 15, OCS: 68, PD: 60)                         0
+1010         American University                                        6 Wins (CS: 15.5, OCS: 69, PD: 59)                       0
+1386         Georgetown University                                      5 Wins (CS: 18.5, OCS: 66, PD: 24)                       0
+
+Honorable Mention
+1374         Howard University                                          5 Wins (CS: 18, OCS: 63, PD: 26)
+1005         Patrick Henry College                                      5 Wins (CS: 15, OCS: 65, PD: 86)
+1209         The Catholic University of America                         5 Wins (CS: 14.5, OCS: 70, PD: 33)
+1518         William & Mary                                             5 Wins (CS: 11.5, OCS: 65.5, PD: 65)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1009          American University
+
+
+
+Outstanding Witnesses
+Points                Name                                                Team #     School
+  ∆20                 Elizabeth Heffern                                    1210      The Catholic University of America
+  ∏20                 Michael Medebem                                      1374      Howard University
+  ∆19                 Cristopher Melendez                                  1136      University of Richmond
+  ∏18                 Tommy Sear                                           1009      American University
+  ∆18                 Patrick Brennan                                      1297      Roanoke College
+  ∆17                 Nathan Yates                                         1261      University of Maryland, Baltimore County
+  ∆16                 Olive Saucier                                        1799      Morgan State University
+  ∏16                 Olivia Santos                                        1386      Georgetown University
+  ∏16                 Owen Perry                                           1137      University of Richmond
+  ∏16                 Kaia Robertson                                       1261      University of Maryland, Baltimore County
+  ∏16                 Naija Shah                                           1518      William & Mary
+  ∆16                 Anna Oliver                                          1209      The Catholic University of America
+
+Outstanding Attorneys
+Points                Name                                                Team #     School
+                                                                                                                                                 Page 3 of 4
+
+∏19                 Josie Mastandrea                                     1136      University of Richmond
+∏18                 Haniyyah Zia                                         1010      American University
+∏18                 Destiny Russell                                      1262      University of Maryland, Baltimore County
+∏18                 Christina Wu                                         1518      William & Mary
+∏18                 Devon Selmon                                         1373      Howard University
+∏18                 Ishinae Briggs                                       1374      Howard University
+∏17                 John Jensen                                          1005      Patrick Henry College
+∆17                 Alysha Carter                                        1261      University of Maryland, Baltimore County
+∏17                 Will Mueller                                         1009      American University
+∆17                 Ellie Turchetta                                      1386      Georgetown University
+∏17                 Harrison Landis                                      1005      Patrick Henry College
+∆17                 Fadil Adeite                                         1261      University of Maryland, Baltimore County
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                              Page 4 of 4

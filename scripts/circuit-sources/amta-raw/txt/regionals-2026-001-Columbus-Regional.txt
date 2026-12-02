@@ -1,0 +1,241 @@
+                AMTA Regional Tournament
+                Hosted by The Ohio State University in Columbus, OH
+                February 28 - March 1, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1032                                  Δ     v.  1338   Π     v.  1346   Π     v.  1840    Δ    v.  1339       1  -   7    - 0
+John Carroll University               L           L     L          L    W           L     L          L     CS      OCS      PD
+                                      -26       -19     -4       -18     +7       -12    -16       -5        13    55.5     -93
+1033                                  Π     v.  1224    Δ    v.  1542   Π     v.  1372    Δ    v.  1840       1  -   7    - 0
+John Carroll University               L           L     L          L     L          L     L          W     CS      OCS      PD
+                                      -18       -24    -10       -6     -11       -5       -4      +16     14.5    53.5     -62
+1154                                  Π     v.  1312    Δ    v.  1180   Π     v.  1181    Δ    v.  1291       5  -   3    - 0
+University of Tennessee,              W          W     W           W     L          L     L          W     CS      OCS      PD
+Knoxville                            +14        +9      +9       +33     -2       -9       -1      +16     19.5    68.5     +69
+1180                                  Δ     v.  1840   Π     v.  1154   Π     v.  1183    Δ    v.  1311       3  -   3    - 2
+Miami University                      W          W      L          L     T          W     T          L     CS      OCS      PD
+                                       +3       +5      -9       -33      0       +6       0       -8        18    64.5     -36
+1181                                  Π     v.  1542    Δ    v.  1688    Δ    v.  1154    Π    v.  1371       8  -   0    - 0
+Pennsylvania State University         W          W     W           W    W           W    W           W     CS      OCS      PD
+                                     +23        +16     +5       +1      +2       +9      +9       +4        16     77      +69
+1183                                  Δ     v.  1339   Π     v.  1291    Δ    v.  1180    Π    v.  1407       4  -   3    - 1
+Pennsylvania State University         W          W      L          L     T          L    W           W     CS      OCS      PD
+                                       +2       +2      -4       -1       0       -6      +8       +25       15    65.5     +26
+1224                                  Δ     v.  1033   Π     v.  1338   Π     v.  1311    Δ    v.  1346       6  -   2    - 0
+Ohio University                       W          W      L          W     L          W    W           W     CS      OCS      PD
+                                     +18        +24     -1       +8      -7       +2     +12       +12     15.5    67.5     +68
+1225                                  Δ     v.  1371   Π     v.  1339    Δ    v.  1347    Π    v.  1688       4  -   4    - 0
+Ohio University                       L          W     W           L    W           W     L          L     CS      OCS      PD
+                                      -13       +3      +1       -1     +21       +15    -11       -9      13.5     71      +6
+1291                                  Π     v.  1407    Δ    v.  1183    Δ    v.  1689    Π    v.  1154       3  -   4    - 1
+Eastern Michigan University           L           T    W           W     L          L    W           L     CS      OCS      PD
+                                       -3       0       +4       +1     -12       -26     +1       -16       20     65      -51
+1311                                  Δ     v.  1346   Π     v.  1689    Δ    v.  1224    Π    v.  1180       6  -   1    - 1
+University of Kentucky                W          W     W           W    W           L     T          W     CS      OCS      PD
+                                       +9       +15     +5       +2      +7       -2       0       +8        20    64.5     +44
+1312                                  Δ     v.  1154   Π     v.  1840    Δ    v.  1688    Π    v.  1347       4  -   4    - 0
+University of Kentucky                L           L    W           W     L          L    W           W     CS      OCS      PD
+                                      -14       -9      +8       +34    -13       -11    +13       +7      14.5    68.5     +15
+1338                                  Π     v.  1032    Δ    v.  1224    Δ    v.  1407    Π    v.  1689       4  -   4    - 0
+Carnegie Mellon University            W          W     W           L     L          W     L          L     CS      OCS      PD
+                                     +26        +19     +1       -8      -3       +5       -6      -2      17.5     59      +32
+1339                                  Π     v.  1183    Δ    v.  1225    Δ    v.  1371    Π    v.  1032       3  -   5    - 0
+Carnegie Mellon University            L           L     L          W     L          L    W           W     CS      OCS      PD
+                                       -2       -2      -1       +1     -17       -10    +16       +5      12.5     61      -10
+1346                                  Π     v.  1311    Δ    v.  1032    Δ    v.  1542    Π    v.  1224       4  -   4    - 0
+Xavier University                     L           L    W           W    W           W     L          L     CS      OCS      PD
+                                       -9       -15     +4       +18    +26       +8     -12       -12     15.5     66      +8
+1347                                  Δ     v.  1689   Π     v.  1372   Π     v.  1225    Δ    v.  1312       1  -   6    - 1
+Xavier University                     L           L    W           T     L          L     L          L     CS      OCS      PD
+                                      -31       -8      +8       0      -21       -15    -13       -7      18.5     54      -87
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1         Round 2          Round 3          Round 4            Summary
+  1371                                 Π    v.  1225    Δ    v.  1407   Π    v.  1339    Δ    v.  1181      3  -   5   - 0
+  Bellarmine University                W          L     L         L     W          W     L          L     CS     OCS     PD
+                                      +13       -3      -5       -7    +17       +10     -9       -4     19.5     57     +12
+  1372                                 Π    v.  1688    Δ    v.  1347   Δ    v.  1033   Π     v.  1542      4  -   3   - 1
+  Bellarmine University                L          L     L         T     W          W    W           W     CS     OCS     PD
+                                        -9      -14     -8       0     +11       +5     +16       +1     10.5     71     +2
+  1407                                 Δ    v.  1291   Π     v.  1371   Π    v.  1338    Δ    v.  1183      4  -   3   - 1
+  University of Guelph                 W          T    W          W     W          L     L          L     CS     OCS     PD
+                                       +3       0       +5       +7     +3       -5      -8       -25      15     72     -20
+  1542                                 Δ    v.  1181   Π     v.  1033   Π    v.  1346    Δ    v.  1372      2  -   6   - 0
+  Ohio Northern University             L          L    W          W     L          L     L          L     CS     OCS     PD
+                                       -23      -16    +10       +6     -26      -8     -16       -1     17.5    56.5    -74
+  1688                                 Δ    v.  1372   Π     v.  1181   Π    v.  1312    Δ    v.  1225      6  -   2   - 0
+  The Ohio State University            W          W     L         L     W          W    W           W     CS     OCS     PD
+                                       +9       +14     -5       -1    +13       +11    +11       +9     20.5    54.5    +61
+  1689                                 Π    v.  1347    Δ    v.  1311   Π    v.  1291    Δ    v.  1338      6  -   2   - 0
+  The Ohio State University            W          W     L         L     W          W    W           W     CS     OCS     PD
+                                      +31       +8      -5       -2    +12       +26     +6       +2     15.5     76     +78
+  1840                                 Π    v.  1180    Δ    v.  1312   Δ    v.  1032   Π     v.  1033      2  -   6   - 0
+  Eastern Michigan University          L          L     L         L     L          W    W           L     CS     OCS     PD
+                                        -3      -5      -8       -34     -7      +12     +4       -16      10     60     -57
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Dennis Kerwin
+          Megan Koehnen
+
+                                                         Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                    March 14 - 15, 2026, Hamilton, OH
+
+Team         School                                                      Record
+1181         Pennsylvania State University                               8 Wins (CS: 16, OCS: 77, PD: 69)                          0
+1311         University of Kentucky                                      6.5 Wins (CS: 20, OCS: 64.5, PD: 44)                      0
+1688         The Ohio State University                                   6 Wins (CS: 20.5, OCS: 54.5, PD: 61)                      0
+1689         The Ohio State University                                   6 Wins (CS: 15.5, OCS: 76, PD: 78)                        0
+1224         Ohio University                                             6 Wins (CS: 15.5, OCS: 67.5, PD: 68)                      0
+1154         University of Tennessee, Knoxville                          5 Wins (CS: 19.5, OCS: 68.5, PD: 69)                      0
+
+Honorable Mention
+1407         University of Guelph                                        4.5 Wins (CS: 15, OCS: 72, PD: -20)
+1183         Pennsylvania State University                               4.5 Wins (CS: 15, OCS: 65.5, PD: 26)
+1372         Bellarmine Univ ersity                                      4.5 Wins (CS: 10.5, OCS: 71, PD: 2)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1372           Bellarmine Univ ersity
+                         0                                               Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∆20                 Howard Last                                            1346      Xavier University
+  ∆20                 Sydney Gross                                           1224      Ohio University
+  ∆19                 iris mackenzie                                         1688      The Ohio State University
+  ∆19                 Caroline Akers                                         1180      Miami University
+  ∏18                 Lily Rowland                                           1312      University of Kentucky
+  ∏18                 Damien Foster                                          1339      Carnegie Mellon University
+  ∏17                 Owen Hartmann                                          1312      University of Kentucky
+  ∏16                 Nicholas Barth                                         1689      The Ohio State University
+  ∆16                 Eleanor Schneider                                      1183      Pennsylvania State University
+  ∆/∏                 Lily Rowland                                           1312      University of Kentucky
+
+Outstanding Attorneys
+Points                Name                                                 Team #      School
+  ∏20                 Caroline Boehmer                                       1371      Bellarmine Univ ersity
+  ∆20                 Livia Odoi                                             1154      University of Tennessee, Knoxville
+                                                                                                                                                    Page 3 of 4
+
+   ∆19                 Grace Fox                                             1346      Xavier University
+  ∏19                  Priscilla Agbozo                                      1312      University of Kentucky
+  ∏18                  Layla Amer                                            1407      University of Guelph
+∏18/∆18                Clarissa  Theiss                                      1181      Pennsylvania State University
+   ∆18                 Brennan Williams                                      1372      Bellarmine Univ ersity
+  ∏18                  Kailey Roberts                                        1183      Pennsylvania State University
+  ∏17                  Michael Polito                                        1689      The Ohio State University
+  ∏17                  Shelby Bennett                                        1689      The Ohio State University
+   ∆17                 Noah Kiel                                             1224      Ohio University
+   ∆17                 Ava Poling                                            1224      Ohio University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                   Page 4 of 4

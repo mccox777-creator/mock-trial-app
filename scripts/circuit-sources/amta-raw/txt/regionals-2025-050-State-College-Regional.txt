@@ -1,0 +1,237 @@
+                AMTA Regional Tournament
+                Hosted by Pennsylvania State University in State College, PA
+                February 15-16, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1054                                  Δ     v.  1517   Π     v.  1748   Π     v.  1747    Δ    v.  1397       4  -   4   -  0
+Juniata College                       L           L    W          W     W           L     L          W     CS      OCS      PD
+                                       -3       -4      +2       +10     +4       -3       -5      +11     20.5    68.5     +12
+1055                                  Π     v.  1539    Δ    v.  1164    Δ    v.  1419    Π    v.  1614       4  -   4   -  0
+Juniata College                       W          W      L          L    W           W     L          L     CS      OCS      PD
+                                     +25        +12    -10       -9      +9       +20      -3      -1      16.5     58      +43
+1088                                  Δ     v.  1747   Π     v.  1591    Δ    v.  1614    Π    v.  1276       4  -   4   -  0
+Saint Vincent College                 L           L    W          W      L          L    W           W     CS      OCS      PD
+                                      -19       -12    +29       +1      -8       -6      +9       +3        13     63      -3
+1122                                  Δ     v.  1419   Π     v.  1395   Π     v.  1397    Δ    v.  1747       5  -   2   -  1
+University of Toronto                 W          W     W           T    W           W     L          L     CS      OCS      PD
+                                       +5       +19     +3       0       +7       +4     -36       -12       18    67.5     -10
+1164                                  Δ     v.  1590   Π     v.  1055   Π     v.  1517    Δ    v.  1431       7  -   0   -  1
+Duquesne University                   W           T    W          W     W           W    W           W     CS      OCS      PD
+                                     +11        0      +10       +9     +10       +1     +10       +14       17    71.5     +65
+1165                                  Π     v.  1300    Δ    v.  1539   Π     v.  1395    Δ    v.  1517       3  -   5   -  0
+Duquesne University                   W           L    W          W      L          L     L          L     CS      OCS      PD
+                                       +4       -8     +17       +15     -2       -8       -9      -8      20.5     57      +1
+1276                                  Π     v.  1397    Δ    v.  1431   Π     v.  1748    Δ    v.  1088       1  -   7   -  0
+Kent State University                 L           L     L         W      L          L     L          L     CS      OCS      PD
+                                      -15       -8      -1       +13     -9       -19      -9      -3      16.5    58.5     -51
+1300                                  Δ     v.  1165   Π     v.  1747    Δ    v.  1538    Π    v.  1615       7  -   1   -  0
+Dickinson College                     L          W     W          W     W           W    W           W     CS      OCS      PD
+                                       -4       +8      +8       +4     +13       +18    +24       +12       13     79      +83
+1395                                  Π     v.  1431    Δ    v.  1122    Δ    v.  1165    Π    v.  1419       6  -   1   -  1
+Pennsylvania State University         W          W      L          T    W           W    W           W     CS      OCS      PD
+                                     +48        +23     -3       0       +2       +8     +32       +21     13.5    71.5     ###
+1397                                  Δ     v.  1276   Π     v.  1518    Δ    v.  1122    Π    v.  1054       4  -   3   -  1
+Pennsylvania State University         W          W      T         W      L          L    W           L     CS      OCS      PD
+                                     +15        +8       0       +5      -7       -4      +5       -11     16.5    68.5     +11
+1419                                  Π     v.  1122    Δ    v.  1985   Π     v.  1055    Δ    v.  1395       2  -   6   -  0
+Kent State University                 L           L    W          W      L          L     L          L     CS      OCS      PD
+                                       -5       -19     +4       +5      -9       -20    -32       -21       17     59      -97
+1431                                  Δ     v.  1395   Π     v.  1276    Δ    v.  1591    Π    v.  1164       3  -   5   -  0
+Washington and Jefferson College      L           L    W           L    W           W     L          L     CS      OCS      PD
+                                      -48       -23     +1       -13    +16       +5     -10       -14       16     61      -86
+1517                                  Π     v.  1054    Δ    v.  1584    Δ    v.  1164    Π    v.  1165       6  -   2   -  0
+University of Pittsburgh              W          W     W          W      L          L    W           W     CS      OCS      PD
+                                       +3       +4      +4       +15    -10       -1      +9       +8      18.5     71      +32
+1518                                  Π     v.  1615    Δ    v.  1397    Δ    v.  1590    Π    v.  1538       5  -   1   -  2
+University of Pittsburgh              W          W      T          L     T          W    W           W     CS      OCS      PD
+                                     +29        +25      0       -5       0       +15    +25       +6      13.5     75      +95
+1538                                  Δ     v.  1591   Π     v.  1614   Π     v.  1300    Δ    v.  1518       3  -   5   -  0
+Bucknell University                   L          W     W          W      L          L     L          L     CS      OCS      PD
+                                      -13       +3     +15       +3     -13       -18    -25       -6        20    52.5     -54
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3         Round 4             Summary
+  1539                                 Δ     v.  1055   Π    v.  1165    Π    v.  1584    Δ    v.  1985      1  -   7   - 0
+  Bucknell University                  L          L     L          L     L          L     L         W     CS      OCS     PD
+                                       -25       -12    -17      -15      -8      -19    -10       +4       12     61     -102
+  1584                                 Δ     v.  1748   Π    v.  1517    Δ    v.  1539   Π     v.  1591      4  -   4   - 0
+  Lehigh University                    L          L     L          L    W          W     W          W     CS      OCS     PD
+                                        -7       -2      -4      -15     +8       +19     +2       +14      13    57.5    +15
+  1590                                 Π     v.  1164   Δ    v.  1615    Π    v.  1518    Δ    v.  1748      3  -   3   - 2
+  Lafayette College                    L          T     W          W     T          L     L         W     CS      OCS     PD
+                                       -11       0     +13       +14      0       -15     -6       +12    20.5    61.5    +7
+  1591                                 Π     v.  1538   Δ    v.  1088    Π    v.  1431    Δ    v.  1584      1  -   7   - 0
+  Lafayette College                    W          L     L          L     L          L     L          L    CS      OCS     PD
+                                      +13        -3     -29      -1     -16       -5      -2       -14      14     62     -57
+  1614                                 Π     v.  1985   Δ    v.  1538    Π    v.  1088    Δ    v.  1055      6  -   2   - 0
+  Franklin & Marshall College          W          W     L          L    W          W     W          W     CS      OCS     PD
+                                      +14        +14    -15      -3      +8       +6      +3       +1       12    60.5    +28
+  1615                                 Δ     v.  1518   Π    v.  1590    Π    v.  1985    Δ    v.  1300      2  -   6   - 0
+  Franklin & Marshall College          L          L     L          L    W          W      L          L    CS      OCS     PD
+                                       -29       -25    -13      -14    +14       +4     -24       -12      18     58     -99
+  1747                                 Π     v.  1088   Δ    v.  1300    Δ    v.  1054   Π     v.  1122      5  -   3   - 0
+  New York University                  W          W     L          L     L         W     W          W     CS      OCS     PD
+                                      +19        +12     -8      -4       -4      +3     +36       +12    20.5    64.5    +66
+  1748                                 Π     v.  1584   Δ    v.  1054    Δ    v.  1276   Π     v.  1590      5  -   3   - 0
+  New York University                  W          W     L          L    W          W     W           L    CS      OCS     PD
+                                        +7       +2      -2      -10     +9       +19     +6       -12      13    70.5    +19
+  1985                                 Δ     v.  1614   Π    v.  1419    Δ    v.  1615   Π     v.  1539      1  -   7   - 0
+  Bye Buster Team                      L          L     L          L     L          L    W           L    CS      OCS     PD
+                                       -14       -14     -4      -5     -14       -4     +10       -4       11     59     -49
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Kevin Baker
+           Buchanan J.  Vines
+
+                                                         Outstanding Trial Teams
+                              Earning bids to the Opening Round Championship Series Tournament
+                                                     March 15-16, 2025, Cincinnati, OH
+
+Team          School                                                      Record
+1164          Duquesne University                                         7.5 Wins (CS: 17, OCS: 71.5, PD: 65)       0
+1300          Dickinson College                                           7 Wins (CS: 13, OCS: 79, PD: 83)           0
+1395          Pennsylvania State University                               6.5 Wins (CS: 13.5, OCS: 71.5, PD: 131)0
+1517          University of Pittsburgh                                    6 Wins (CS: 18.5, OCS: 71, PD: 32)         0
+1518          University of Pittsburgh                                    6 Wins (CS: 13.5, OCS: 75, PD: 95)         0
+1614          Franklin & Marshall College                                 6 Wins (CS: 12, OCS: 60.5, PD: 28)         0
+
+Honorable Mention
+1122          University of Toronto                                       5.5 Wins (CS: 18, OCS: 67.5, PD: -10)
+1747          New York  Univ ersity                                       5 Wins (CS: 20.5, OCS: 64.5, PD: 66)
+1748          New York  Univ ersity                                       5 Wins (CS: 13, OCS: 70.5, PD: 19)
+1397          Pennsylvania State University                               4.5 Wins (CS: 16.5, OCS: 68.5, PD: 11)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    28     1122           University of Toronto
+    27     1397           Pennsylvania State University                   Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                 Team #      School
+  ∏20                  Jonathan Bickerton                                    1164       Duquesne University
+   ∆19                 Corinne Crowley                                       1300       Dickinson College
+  ∏18                  Bry ce Garland                                        1054       Juniata College
+   ∆18                 Noah Bak er                                           1518       University of Pittsburgh
+∏18/∆17                Ashleigh Marmer                                       1538       Bucknell Univ ersity
+  ∏18                  Brady  Johnson                                        1088       Saint Vincent College
+  ∏18                  Aiden Snyder                                          1395       Pennsylvania State University
+  ∏18                  Tabitha Franzetti                                     1747       New York  Univ ersity
+   ∆18                 Caroline Hugo                                         1590       Lafayette College
+   ∆17                 Andrew Parker                                         1584       Lehigh University
+  ∏17                  Haylee Myers                                          1165       Duquesne University
+  ∏17                  Braden Weese                                          1300       Dickinson College
+
+Outstanding Attorneys
+                                                                                                                                                    Page 3 of 4
+
+Points                Name                                               Team #      School
+  ∏19                 Rebekah Bollman                                      1088      Saint Vincent College
+  ∆19                 Brenna Girard                                        1590      Lafayette College
+  ∏18                 Grace Cuevas                                         1517      University of Pittsburgh
+  ∏18                 Nolen Honik el                                       1055      Juniata College
+  ∏18                 Patrisia Baroud                                      1747      New York  Univ ersity
+  ∏17                 Emily Brossman                                       1614      Franklin & Marshall College
+  ∆17                 Emma Browning                                        1300      Dickinson College
+  ∏17                 Maria Ionno                                          1518      University of Pittsburgh
+  ∏17                 James Myers                                          1395      Pennsylvania State University
+  ∆17                 Audrey Lesser                                        1614      Franklin & Marshall College
+  ∏17                 Alex Woolsey                                         1397      Pennsylvania State University
+  ∆17                 Nick  Freilino                                       1164      Duquesne University
+  ∏17                 Neha Das                                             1747      New York  Univ ersity
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

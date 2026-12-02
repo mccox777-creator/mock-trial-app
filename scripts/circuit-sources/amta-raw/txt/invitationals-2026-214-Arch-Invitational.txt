@@ -1,0 +1,214 @@
+                 Arch Invitational
+                 Hosted by Washington University in St. Louis  in St. Louis, MO
+                 10/18/25 and 10/19/25
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3          Round 4             Summary
+1006                                   Δ    v.  1203    Π    v.  1445    Π    v.   1317   Δ     v.  1470       1 -    6   - 1
+Cornell College                        L          L    W           L     T          L     L           L     CS     OCS      PD
+                                      -21       -9      +5       -1        0       -1      -6       -12    13.5      55     -45
+1040                                   Δ    v.  1471    Π    v.  1049    Δ    v.   1117   Π     v.  1203       4 -    3   - 1
+Northwestern University                L          W     T          W     L          W     W           L     CS     OCS      PD
+                                      -11       +2       0       +10     -10       +5    +13        -11    19.5      63     -2
+1049                                  Π     v.  1470    Δ    v.  1040    Δ    v.   1203   Π     v.  1117       5 -    1   - 2
+Hillsdale College                     W           W     T          L     T          W     W           W     CS     OCS      PD
+                                       +1       +9       0       -10       0       +9      +5       +8     16.5     64.5    +22
+1085                                   Δ    v.  1117    Π    v.  1257    Π    v.   1237   Δ     v.  1547       3 -    5   - 0
+Rhodes College                         L          W     L          L     W          L     W           L     CS     OCS      PD
+                                       -1       +10      -5      -7      +4        -3      +5       -1       16      60     +2
+1117                                  Π     v.  1085    Δ    v.  1317    Π    v.   1040   Δ     v.  1049       4 -    4   - 0
+Loyola University Chicago             W           L    W           W     W          L     L           L     CS     OCS      PD
+                                       +1       -10     +7       +8     +10        -5      -5       -8       15     65.5    -2
+1146                                   Δ    v.  1780    Π    v.  1368    Π    v.   1178   Δ     v.  1439       8 -    0   - 0
+University of Michigan                W           W    W           W     W          W     W           W     CS     OCS      PD
+                                       +2       +4      +5       +11     +2        +5      +3       +6     18.5     76.5    +38
+1154                                   Δ    v.  1368    Π    v.  1780    Π    v.   1445   Δ     v.  1237       4 -    4   - 0
+University of Tennessee                L          L    W           L     L          W     W           W     CS     OCS      PD
+                                       -9       -8      +2       -9       -1       +3      +6       +4       15      64     -12
+1178                                   Δ    v.  1445    Π    v.  1203    Δ    v.   1146   Π     v.  1257       6 -    2   - 0
+Miami University                      W           W    W           W     L          L     W           W     CS     OCS      PD
+                                      +21       +23     +2       +11      -2       -5    +18        +10    20.5      63     +78
+1203                                  Π     v.  1006    Δ    v.  1178    Π    v.   1049   Δ     v.  1040       3 -    4   - 1
+Alabama University                    W           W     L          L     T          L     L           W     CS     OCS      PD
+                                      +21       +9       -2      -11       0       -9     -13       +11      18      70     +6
+1237                                   Δ    v.  1438    Π    v.  1534    Δ    v.   1085   Π     v.  1154       3 -    5   - 0
+Indiana University                     L          L    W           W     L          W     L           L     CS     OCS      PD
+                                       -7       -5     +20       +8       -4       +3      -6       -4       14      60     +5
+1257                                  Π     v.  1317    Δ    v.  1085    Π    v.   1439   Δ     v.  1178       5 -    3   - 0
+Vanderbilt University                 W           W    W           W     W          L     L           L     CS     OCS      PD
+                                       +4       +8      +5       +7      +3        -5     -18       -10      15     67.5    -6
+1316                                   Δ    v.  1439    Π    v.  1471    Π    v.   1470   Δ     v.  1445       0 -    8   - 0
+Drake University A                     L          L     L          L     L          L     L           L     CS     OCS      PD
+                                       -1       -5     -17       -5      -12       -12    -14       -17      19     54.5    -83
+1317                                   Δ    v.  1257    Π    v.  1117    Δ    v.   1006   Π     v.  1780       1 -    6   - 1
+Drake University B                     L          L     L          L     T          W     L           L     CS     OCS      PD
+                                       -4       -8       -7      -8        0       +1     -15       -11    13.5      60     -52
+1368                                  Π     v.  1154    Δ    v.  1146    Δ    v.   1438   Π     v.  1471       5 -    3   - 0
+Minnesota University                  W           W     L          L     W          W     W           L     CS     OCS      PD
+                                       +9       +8       -5      -11     +3        +1      +5       -18      22      62     -8
+1438                                  Π     v.  1237    Δ    v.  1547    Π    v.   1368   Δ     v.  1534       4 -    4   - 0
+University of Iowa A                  W           W     L          L     L          L     W           W     CS     OCS      PD
+                                       +7       +5       -1      -9       -3       -1      +9       +12      15      66     +19
+
+Arch Invitational  Tab Summary
+  Team                                     Round 1          Round 2          Round 3           Round 4             Summary
+  1439                                   Π    v.  1316    Δ    v.   1470   Δ     v.  1257    Π    v.  1146       4  -   3    - 1
+  University of Iowa B                  W           W     W          T     L          W      L          L     CS      OCS      PD
+                                         +1       +5      +2        0       -3       +5       -3      -6      17.5    64.5     +1
+  1445                                   Π    v.  1178    Δ    v.   1006   Δ     v.  1154    Π    v.  1316       4  -   4    - 0
+  University of Illinois A               L          L     L          W     W           L    W           W     CS      OCS      PD
+                                        -21       -23      -5       +1      +1       -3     +14       +17     11.5     68      -19
+  1470                                   Δ    v.  1049    Π    v.   1439   Δ     v.  1316    Π    v.  1006       4  -   3    - 1
+  WashU A                                L          L     L          T     W          W     W           W     CS      OCS      PD
+                                          -1      -9       -2       0     +12        +12     +6       +12       12    66.5     +30
+  1471                                   Π    v.  1040    Δ    v.   1316   Π     v.  1547    Δ    v.  1368       6  -   2    - 0
+  WashU B                               W           L     W          W     W          W      L          W     CS      OCS      PD
+                                        +11       -2     +17        +5    +10        +7       -5      +18     13.5    76.5     +61
+  1534                                   Π    v.  1547    Δ    v.   1237   Δ     v.  1780    Π    v.  1438       3  -   5    - 0
+  University of Arkansas                 L          W     L          L     W          W      L          L     CS      OCS      PD
+                                        -14       +2      -20       -8      +2       +5       -9      -12       14    61.5     -54
+  1547                                   Δ    v.  1534    Π    v.   1438   Δ     v.  1471    Π    v.  1085       4  -   4    - 0
+  Saint Louis University                W           L     W          W     L           L     L          W     CS      OCS      PD
+                                        +14       -2      +1        +9     -10       -7       -5      +1        16    58.5     +1
+  1780                                   Π    v.  1146    Δ    v.   1154   Π     v.  1534    Δ    v.  1317       3  -   5    - 0
+  Univeristy of Wisconsin                L          L     L          W     L           L    W           W     CS      OCS      PD
+                                          -2      -4       -2       +9      -2       -5     +15       +11     16.5     61      +20
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+  0                                           v.               v.                v.               v.             0  -   0    - 0
+  0                                                                                                           CS      OCS      PD
+                                                                                                              -         -      0
+
+Arch Invitational  Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+6th place after round 3: 4 Wins
+AMTA Representatives:
+Kate Hayner-Slattery
+Keyton Kodatt
+
+
+
+                                                                            Outstanding Trial Teams
+
+Team          School                                                                                 Record
+1146           University of Michigan                                                    8 Wins (CS: 18.5, OCS: 76.5, PD: 38)                          0
+1178           Miami University                                                              6 Wins (CS: 20.5, OCS: 63, PD: 78)                             0
+1049           Hillsdale College                                                                6 Wins (CS: 16.5, OCS: 64.5, PD: 22)                         0
+1471           WashU B                                                                            6 Wins (CS: 13.5, OCS: 76.5, PD: 61)                         0
+1368           Minnesota University              .                                                              5 Wins (CS: 22, OCS: 62, PD: -8)                                 00
+
+
+Honorable Mention
+1257           Vanderbilt University                                                       5 Wins (CS: 15, OCS: 67.5, PD: -6)
+
+
+Spirit of AMTA Award
+ Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+  30       1780              Univeristy of Wisconsin
+  29       1040              Northwestern University                               Honorable Mention
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Outstanding Witnesses
+Points               Name                                              Team #      School
+∏19/∆0               Gabe Higbie                                         1049      Hillsdale College
+∆19/∏0               Reagan Bullard                                      1471      WashU B
+∏19/∆0               Lillie Claire Sunby                                 1780      Univeristy of Wisconsin
+∏18/∆0               Shubhangi Mohan                                     1368      Minnesota University
+∆18/∏0               Chloe Noller                                        1049      Hillsdale College
+∏18/∆0               Mia Powell                                          1471      WashU B
+∏17/∆0               Akul Bhambani                                       1237      Indiana University
+∆17/∏0               Reagan Koppelmamn                                   1368      Minnesota University
+∆17/∏0               Vanessa DeMarco                                     1439      University of Iowa B
+∆16/∏0               Rowan Sanders                                       1317      Drake University B
+∏16/∆0               Hana Hyde                                           1040      Northwestern Univ ersity
+∏16/∆0               Cody Crates                                         1178      Miami University
+∆16/∏0               D'Andre Bennett                                     1257      Vanderbilt University
+
+
+
+
+
+
+
+
+
+
+
+Outstanding Attorneys
+Points               Name                                              Team #      School
+∆20/∏0               Lillie Claire Sunby                                 1780      Univeristy of Wisconsin
+∏20/∆0               D'Andre Bennett                                     1257      Vanderbilt University
+∏19/∆0               Rie Kim                                             1040      Northwestern Univ ersity
+∏19/∆0               Katherine Geerdes                                   1438      University of Iowa A
+∏19/∆0               Natalie Beldner                                     1471      WashU B
+∏19/∆0               Ruhi Kulkarni                                       1146      University of Michigan
+∆18/∏0               Via Odoi                                            1154      University of Tennessee
+∆18/∏0               Molly James                                         1471      WashU B
+∏18/∆0               Logan Juran                                         1368      Minnesota University
+∏18/∆0               Emily Kitch                                         1154      University of Tennessee
+∆18/∏0               Lindsay Brauner                                     1470      WashU A
+∏18/∆0               Jai Dixon                                           1178      Miami University
+∏17/∆0               Aaliyah Moore                                       1049      Hillsdale College
+∏17/∆0               Danielle Wang                                       1237      Indiana University
+∏17/∆0               Kylee Davis                                         1117      Loyola University Chicago

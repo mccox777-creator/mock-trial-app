@@ -1,0 +1,116 @@
+                   3rd Annual Menards Center Mock Trial Tournament
+                   Hosted by University of Wisconsin Eau Claire in Eau Claire, WI
+                   Jan 24-25, 2026
+                   Official Tabulation Summary
+
+Team                                         Round 1             Round 2            Round 3            Round 4               Summary
+1132                                       Π     v.   1167     Δ    v.   1168    Π      v.  1466     Δ     v.  1334         1  -   5   -  2
+Macalester C                               L            L     W            T      T           L      L            L     CS      OCS       PD
+                                             -4       -14       +3       0          0       -5        -6       -10       15.5     54      -36
+1153                                       Π     v.   1299     Δ    v.   1334     Δ     v.  1333     Π     v.  1369         2  -   5   -  1
+Wisconsin Eau Claire A                     W            L      L           W      T           L      L            L     CS      OCS       PD
+                                            +3        -4        -6       +2         0       -3       -19       -8        18.5     65      -35
+1167                                       Δ     v.   1132    Π     v.   1368     Δ     v.  1369     Π     v.  1299         5  -   3   -  0
+Texas Dallas A                             W            W      L           L      L           W     W            W      CS      OCS       PD
+                                            +4        +14      -16       -2        -3       +2        +6       +12         19     66      +17
+1168                                       Δ     v.   1333    Π     v.   1132     Δ     v.  1985     Π     v.  1838         3  -   4   -  1
+Texas Dallas B                             L            L      L           T     W            W     W             L     CS      OCS       PD
+                                             -3       -9        -3       0       +19        +3        +2       -4        12.5    65.5     +5
+1299                                       Δ     v.   1153    Π     v.   1370    Π      v.  1368     Δ     v.  1167         2  -   6   -  0
+St. Thomas A                               L            W     W            L      L           L      L            L     CS      OCS       PD
+                                             -3       +4        +6       -2       -15       -8        -6       -12       20.5    64.5     -36
+1316                                       Π     v.   1369     Δ    v.   1466    Π      v.  1334     Δ     v.  1368         3  -   4   -  1
+Drake A                                    L            L     W            T     W            W      L            L     CS      OCS       PD
+                                             -2       -2      +18        0         +4       +5       -10       -13         22    52.5     0
+1333                                       Π     v.   1168     Δ    v.   1369    Π      v.  1153     Δ     v.  1370         5  -   2   -  1
+Carleton A                                 W            W      L           L      T           W     W            W      CS      OCS       PD
+                                            +3        +9       -10       -7         0       +3        +8       +3          18     61      +9
+1334                                       Δ     v.   1985    Π     v.   1153     Δ     v.  1316     Π     v.  1132         4  -   4   -  0
+Carleton B                                 W            L     W            L      L           L     W            W      CS      OCS       PD
+                                            +1        -2        +6       -2        -4       -5        +6       +10         10    69.5     +10
+1368                                       Π     v.   1838     Δ    v.   1167     Δ     v.  1299     Π     v.  1316         8  -   0   -  0
+Minnesota A                                W            W     W            W     W            W     W            W      CS      OCS       PD
+                                            +8        +6      +16        +2      +15        +8       +10       +13       13.5     80      +78
+1369                                       Δ     v.   1316    Π     v.   1333    Π      v.  1167     Δ     v.  1153         7  -   1   -  0
+Minnesota B                                W            W     W            W     W            L     W            W      CS      OCS       PD
+                                            +2        +2      +10        +7        +3       -2       +19       +8        16.5    77.5     +49
+1370                                       Π     v.   1466     Δ    v.   1299     Δ     v.  1838     Π     v.  1333         5  -   3   -  0
+Minnesota C                                W            W      L           W     W            W      L            L     CS      OCS       PD
+                                            +3        +9        -6       +2      +13        +25       -8       -3        13.5    69.5     +35
+1466                                       Δ     v.   1370    Π     v.   1316     Δ     v.  1132     Π     v.  1985         2  -   4   -  2
+Minnesota Duluth A                         L            L      L           T      T           W     W             L     CS      OCS       PD
+                                             -3       -9       -18       0          0       +5        +5       -1        12.5    64.5     -21
+1838                                       Δ     v.   1368    Π     v.   1985    Π      v.  1370     Δ     v.  1168         3  -   5   -  0
+Winona A                                   L            L     W            W      L           L      L           W      CS      OCS       PD
+                                             -8       -6        +9       +2       -13       -25       -2       +4        18.5     53      -39
+1985                                       Π     v.   1334     Δ    v.   1838    Π      v.  1168     Δ     v.  1466         2  -   6   -  0
+Bye Team                                   L            W      L           L      L           L      L           W      CS      OCS       PD
+                                             -1       +2        -9       -2       -19       -3        -5       +1        13.5    53.5     -36
+
+3rd Annual Menards Center Mock Trial Tournament Tab Summary
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+AMTA Representatives
+          Allen Barr
+          Graham Henry
+                                                            Outstanding Trial Teams
+Team         School                                                         Record
+1368         Minnesota A                                                    8 Wins (CS: 13.5, OCS: 80, PD: 78)                         0
+1369         Minnesota B                                                    7 Wins (CS: 16.5, OCS: 77.5, PD: 49)                       0
+1333         Carleton A                                                     5.5 Wins (CS: 18, OCS: 61, PD: 9)                          0
+1167         Texas Dallas A                                                 5 Wins (CS: 19, OCS: 66, PD: 17)                           0
+
+Honorable Mention
+1370         Minnesota C                                                    5 Wins (CS: 13.5, OCS: 69.5, PD: 35)
+
+
+
+
+Outstanding Witnesses
+Points                 Name                                                    Team #     School
+   ∆19                 Henry Hemingsen                                          1838      Winona A
+  ∏18                  Linnea Plichta                                           1334      Carleton B
+   ∆18                 Emily Sapyta                                             1369      Minnesota B
+  ∏17                  Talia Raich                                              1333      Carleton A
+  ∏17                  Feryal Saqib                                             1167      Texas Dallas A
+  ∏17                  Jackson Barber                                           1368      Minnesota A
+   ∆16                 Darshita Pakam                                           1167      Texas Dallas A
+  ∏16                  Garrett Frazer                                           1466      Minnesota Duluth A
+  ∏16                  Aria Abhyankar                                           1167      Texas Dallas A
+
+Outstanding Attorneys
+Points                 Name                                                    Team #     School
+  ∆19.5                Caroline Holcomb-Smith                                   1466      Minnesota Duluth A
+   ∆19                 Brennen Bolopue                                          1153      Wisconsin Eau Claire A
+   ∆19                 Sylas Smith                                              1132      Macalester C
+   ∆18                 Feryal Saqib                                             1167      Texas Dallas A
+   18∆                 Caroline Holcomb-Smith                                   1985      Bye Team
+   ∆17                 Linnea Plichta                                           1334      Carleton B
+  ∏17                  Logan Juran                                              1368      Minnesota A
+  ∏16                  Hannah Koster                                            1369      Minnesota B
+  ∏16                  Lauren Kim                                               1333      Carleton A
+   ∆16                 Zev Carlson                                              1333      Carleton A
+   ∆16                 Antoine Eggers                                           1369      Minnesota B
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                     Page 2 of 2

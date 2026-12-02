@@ -1,0 +1,233 @@
+                AMTA Regional Tournament
+                Hosted by The University of South Carolina in Columbia, SC
+                February 15-16, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1012                                  Π    v.   1332   Δ     v.  1065   Π     v.  1607    Δ    v.  1758       2  -   5   -  1
+The Citadel                           W          L     L           L     L         W      L          T     CS      OCS      PD
+                                       +3       -14    -51       -17     -1       +7     -11       0         14    58.5     -84
+1064                                  Π    v.   1723   Δ     v.  1113   Π     v.  1314    Δ    v.  1789       8  -   0   -  0
+Duke University                       W          W     W          W     W          W     W           W     CS      OCS      PD
+                                     +26        +39     +2       +25    +13       +23    +13       +16       17    65.5     +157
+1065                                  Δ    v.   1739   Π     v.  1012   Π     v.  1113    Δ    v.  1314       3  -   5   -  0
+Duke University                       L          L     W          W     W           L     L          L     CS      OCS      PD
+                                      -13       -6    +51        +17     +3       -3      -5       -2      21.5    61.5     +42
+1094                                  Π    v.   1207   Δ     v.  1688   Π     v.  1758    Δ    v.  1235       5  -   3   -  0
+Furman University                     L          L     W          W     W          W      L          W     CS      OCS      PD
+                                       -2       -9      +7       +6      +4       +8      -8       +7      13.5    61.5     +13
+1111                                  Δ    v.   1235   Π     v.  1303    Δ    v.  1124   Π     v.  1723       7  -   1   -  0
+Georgia Tech                          W          L     W          W     W          W     W           W     CS      OCS      PD
+                                       +2       -6    +19        +5     +11       +10    +10       +9        15    73.5     +60
+1113                                  Δ    v.   1386   Π     v.  1064    Δ    v.  1065   Π     v.  1207       5  -   3   -  0
+Georgia Tech                          W          W     L           L     L         W     W           W     CS      OCS      PD
+                                     +16        +33     -2       -25     -3       +3     +16       +12       15     72      +50
+1124                                  Π    v.   1333   Δ     v.  1687   Π     v.  1111    Δ    v.  1788       6  -   2   -  0
+Kennesaw State University             W          W     W          W      L          L    W           W     CS      OCS      PD
+                                     +13        +1      +4       +49    -11       -10    +11       +5      14.5     65      +62
+1207                                  Δ    v.   1094   Π     v.  1313   Π     v.  1235    Δ    v.  1113       4  -   4   -  0
+University of North Carolina,         W          W     L           L    W          W      L          L     CS      OCS      PD
+Charlotte                              +2       +9     -13       -3      +2       +15    -16       -12       20     66      -16
+1235                                  Π    v.   1111   Δ     v.  1789    Δ    v.  1207   Π     v.  1094       4  -   4   -  0
+Clemson University                    L          W     W          W      L          L    W           L     CS      OCS      PD
+                                       -2       +6      +9       +2      -2       -15     +8       -7        19    63.5     -1
+1303                                  Π    v.   1789   Δ     v.  1111   Π     v.  1332    Δ    v.  1739       2  -   6   -  0
+East Tennessee State University       W          L     L           L     L         W      L          L     CS      OCS      PD
+                                       +4       -3     -19       -5      -8       +5     -16       -13       22    58.5     -55
+1313                                  Π    v.   1607   Δ     v.  1207   Π     v.  1739    Δ    v.  1613       6  -   2   -  0
+University of Tennessee,              W          W     W          W      L          L    W           W     CS      OCS      PD
+Knoxville                              +3       +42   +13        +3     -14       -19    +11       +4      18.5     64      +43
+1314                                  Δ    v.   1788   Π     v.  1613    Δ    v.  1064   Π     v.  1065       6  -   2   -  0
+University of Tennessee,              W          W     W          W      L          L    W           W     CS      OCS      PD
+Knoxville                              +2       +31   +10        +13    -13       -23     +5       +2      17.5     74      +27
+1332                                  Δ    v.   1012   Π     v.  1739    Δ    v.  1303   Π     v.  1687       4  -   4   -  0
+Davidson College                      L          W     L           L    W           L    W           W     CS      OCS      PD
+                                       -3       +14    -26       -16     +8       -5     +24       +12     13.5    67.5     +8
+1333                                  Δ    v.   1124   Π     v.  1758   Π     v.  1788    Δ    v.  1688       3  -   5   -  0
+Davidson College                      L          L     L          W      L          L    W           W     CS      OCS      PD
+                                      -13       -1      -9       +14     -9       -12     +1       +17       15    55.5     -12
+1386                                  Π    v.   1113   Δ     v.  1723   Π     v.  1688    Δ    v.  1607       0  -   8   -  0
+College of Charleston                 L          L     L           L     L          L     L          L     CS      OCS      PD
+                                      -16       -33     -8       -16    -10       -13    -16       -9      13.5     56      -121
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1607                                  Δ    v.  1313   Π    v.   1788   Δ    v.  1012    Π    v.  1386       3 -   4    - 1
+  Furman University                     L          L    L          T     W          L    W           W     CS     OCS      PD
+                                        -3       -42    -20       0      +1       -7     +16       +9       12     64.5    -46
+  1613                                 Π     v.  1688   Δ    v.   1314   Δ    v.  1723    Π    v.  1313       3 -   5    - 0
+  University of North Carolina         W          W     L          L     W          L     L          L     CS     OCS      PD
+  Wilmington                           +23       +12    -10       -13   +11       -3     -11       -4       17      65     +5
+  1687                                  Δ    v.  1758   Π    v.   1124   Π    v.  1789    Δ    v.  1332       1 -   7    - 0
+  Coastal Carolina University          W           L    L          L     L          L     L          L     CS     OCS      PD
+                                        +9       -6      -4       -49     -7      -13    -24       -12    16.5     54.5    -106
+  1688                                  Δ    v.  1613   Π    v.   1094   Δ    v.  1386    Π    v.  1333       2 -   6    - 0
+  Coastal Carolina University           L          L    L          L     W          W     L          L     CS     OCS      PD
+                                       -23       -12     -7       -6    +10       +13      -1      -17      11      59     -43
+  1723                                  Δ    v.  1064   Π    v.   1386   Π    v.  1613    Δ    v.  1111       3 -   5    - 0
+  Kennesaw State University             L          L    W          W     L          W     L          L     CS     OCS      PD
+                                       -26       -39     +8       +16    -11      +3     -10       -9       18     62.5    -68
+  1739                                 Π     v.  1065   Δ    v.   1332   Δ    v.  1313    Π    v.  1303       8 -   0    - 0
+  Emory University                     W          W     W          W     W          W    W           W     CS     OCS      PD
+                                       +13       +6    +26        +16   +14       +19    +16       +13      15     75.5    +123
+  1758                                 Π     v.  1687   Δ    v.   1333   Δ    v.  1094    Π    v.  1012       3 -   4    - 1
+  East Tennessee State University       L         W     W          L     L          L    W           T     CS     OCS      PD
+                                        -9       +6      +9       -14     -4      -8     +11       0      11.5      59     -9
+  1788                                 Π     v.  1314   Δ    v.   1607   Δ    v.  1333    Π    v.  1124       3 -   4    - 1
+  University of South Florida           L          L    W          T     W          W     L          L     CS     OCS      PD
+                                        -2       -31   +20        0      +9       +12    -11       -5     18.5      59     -8
+  1789                                  Δ    v.  1303   Π    v.   1235   Δ    v.  1687    Π    v.  1064       3 -   5    - 0
+  University of South Florida           L         W     L          L     W          W     L          L     CS     OCS      PD
+                                        -4       +3      -9       -2     +7       +13    -13       -16      15     74.5    -21
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Dennis Kerwin
+          Diane Michalak
+
+                                                       Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                     March 14-16, 2025, Greenville, SC
+
+Team        School                                                     Record
+1064        Duke University                                            8 Wins (CS: 17, OCS: 65.5, PD: 157)       0
+1739        Emory University                                           8 Wins (CS: 15, OCS: 75.5, PD: 123)       0
+1111        Georgia Tech                                               7 Wins (CS: 15, OCS: 73.5, PD: 60)        0
+1313        University of Tennessee, Knoxville                         6 Wins (CS: 18.5, OCS: 64, PD: 43)        0
+1314        University of Tennessee, Knoxville                         6 Wins (CS: 17.5, OCS: 74, PD: 27)        0
+1124        Kennesaw State University                                  6 Wins (CS: 14.5, OCS: 65, PD: 62)        0
+
+Honorable Mention
+1113        Georgia Tech                                               5 Wins (CS: 15, OCS: 72, PD: 50)
+1094        Furman University                                          5 Wins (CS: 13.5, OCS: 61.5, PD: 13)
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1613          University of North Carolina Wilmington
+   27     1313          University of Tennessee, Knoxville             Honorable Mention
+
+Outstanding Witnesses
+Points                Name                                               Team #      School
+  ∏19                 Sophie Brynes                                       1065       Duke University
+  ∆18                 Elaine Ma                                           1789       University of South Florida
+  ∏18                 Taylor Santucci                                     1314       University of Tennessee, Knoxville
+  ∆18                 Rory Manley                                         1124       Kennesaw State University
+  ∏17                 Minjee Kim                                          1064       Duke University
+  ∆17                 Jackson Morrice                                     1332       Davidson College
+  ∆17                 Alisha Tan                                          1113       Georgia Tech
+  ∏17                 Marley Lewis                                        1758       East Tennessee State University
+  ∏17                 Hannah Hansford                                     1739       Emory University
+  ∆16                 Sienna Zwizinski                                    1789       University of South Florida
+  ∏16                 Ariel Mattis                                        1124       Kennesaw State University
+  ∆16                 LillyAnne Beatty                                    1111       Georgia Tech
+  ∆16                 Parker English                                      1788       University of South Florida
+  ∆16                 Jason Dong                                          1688       Coastal Carolina University
+  ∏16                 Wyatt Smith                                         1207       University of North Carolina, Charlotte
+  ∆16                 Alexandria  Thomas                                  1064       Duke University
+  ∏16                 Gislene (Gigi) Hussain                              1613       University of North Carolina Wilmington
+  ∏16                 Kaden Liles                                         1235       Clemson University                                         Page 3 of 4
+
+Outstanding Attorneys
+Points               Name                                                Team #     School
+ ∏20                 Riya Golden                                          1314      University of Tennessee, Knoxville
+  ∆20                Evelyn Campbell                                      1094      Furman University
+ ∏19                 Timothy Kreinberg                                    1064      Duke University
+ ∏18                 Jordyn Jones                                         1723      Kennesaw State University
+ ∏18                 Cassie Thomas                                        1094      Furman University
+  ∆18                Haleigh Gartner                                      1235      Clemson University
+ ∏18                 Elise Harlow                                         1607      Furman University
+  ∆18                Minjee Kim                                           1064      Duke University
+  ∆18                Baker Tuthill                                        1313      University of Tennessee, Knoxville
+  ∆18                Jaida Kelley                                         1124      Kennesaw State University
+ ∏18                 Guyberson Pierre                                     1739      Emory University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                               Page 4 of 4

@@ -1,0 +1,241 @@
+                AMTA ORCS Tournament
+                Hosted by American University in Washington, D.C.
+                March 21 - 22, 2026
+                Official Tabulation Summary
+
+Team                                   Round 1          Round 2          Round 3          Round 4             Summary
+1009                                  Δ    v.  1614   Π     v.  1127   Δ    v.   1231   Π    v.   1486      9  -   3   - 0
+American University                  W     W    W     W     L    W     L    W     W     W     L    W     CS      OCS     PD
+                                     +23   +6  +18    +12   -8  +7      -5  +3   +1    +28   -4   +2     19.5     110    +83
+1010                                  Δ    v.  1186   Π     v.  1128   Δ    v.   1657   Π    v.   1231      5  -   6   - 1
+American University                   L    W    W     W     L    L     L    W     W     T     L    L     CS      OCS     PD
+                                      -3   +1  +2      +6   -4  -2      -5  +11  +3       0  -4   -6     26.5     97     -1
+1025                                 Π     v.  1289   Δ     v.  1241   Δ    v.   1614   Π    v.   1481      5  -   6   - 1
+Stevenson University                  T    L     L    L     L    L     W    W     W     W     L    W     CS      OCS     PD
+                                       0   -5  -2     -12   -1  -4      +4  +12  +8     +1   -5   +7       22     103    +3
+1127                                 Π     v.  1657   Δ     v.  1009   Δ    v.   1348   Π    v.   1136      6  -   5   - 1
+George Washington University         W     L    W     L    W     L     W    W     W     T     L    L     CS      OCS     PD
+                                     +20   -5  +7     -12  +8   -7      +8  +14  +13      0  -10  -7       27     88     +29
+1128                                 Π     v.  1185   Δ     v.  1010   Π    v.   1242   Δ    v.   1186      6  -   6   - 0
+George Washington University          L    L     L    L    W     W     W     L    W     L    W     W     CS      OCS     PD
+                                      -1  -16  -5      -6  +4   +2      +1  -5   +1      -3  +8   +17    25.5     102    -3
+1136                                 Π     v.  1231   Δ     v.  1263   Π    v.   1385   Δ    v.   1127      5  -   5   - 2
+University of Richmond                L    L     L    L    W     W     W     L    T     T    W     W     CS      OCS     PD
+                                      -3   -6  -5     -13  +14  +1      +5  -1   0        0 +10   +7       24     96     +9
+1185                                  Δ    v.  1128   Π     v.  1481   Π    v.   1289   Δ    v.   1241      8  -   3   - 1
+Rutgers University                   W     W    W     W    W     W     W     L    T     L    W     L     CS      OCS     PD
+                                      +1  +16  +5     +30  +5   +11     +1  -1   0      -18  +1   -16      28     102    +35
+1186                                 Π     v.  1010   Δ     v.  1231   Δ    v.   1517   Π    v.   1128      6  -   5   - 1
+Rutgers University                   W     L     L    L    W     T     W    W     W     W     L    L     CS      OCS     PD
+                                      +3   -1  -2      -6  +9   0       +7  +16  +8     +3   -8   -17    23.5     103    +12
+1231                                  Δ    v.  1136   Π     v.  1186   Π    v.   1009   Δ    v.   1010      7  -   3   - 2
+Haverford College                    W     W    W     W     L    T     W     L    L     T    W     W     CS      OCS     PD
+                                      +3   +6  +5      +6   -9  0       +5  -3   -1       0  +4   +6       27    93.5    +22
+1241                                  Δ    v.  1592   Π     v.  1025   Δ    v.   1486   Π    v.   1185     11  -   1   - 0
+Dartmouth College                    W     W    W     W    W     W     W    W     W     W     L    W     CS      OCS     PD
+                                      +7   +8  +7     +12  +1   +4      +6  +9   +8    +18   -1   +16    25.5    98.5    +95
+1242                                 Π     v.  1384   Δ     v.  1486   Δ    v.   1128   Π    v.   1348      5  -   7   - 0
+Dartmouth College                    W     L    W     L    W     L     L    W     L     W     L    L     CS      OCS     PD
+                                      +7   -3  +3      -5  +3   -2      -1  +5   -1     +1   -18  -8     23.5     102    -19
+1261                                  Δ    v.  1385   Π     v.  1348   Π    v.   1384   Δ    v.   1263     10  -   2   - 0
+University of Maryland,              W     W    W     W     L    L     W    W     W     W    W     W     CS      OCS     PD
+Baltimore County                      +8  +13  +10     +9   -5  -2      +7  +2   +2     +2   +9   +4       22     89     +59
+1263                                  Δ    v.  1481   Π     v.  1136   Δ    v.   1613   Π    v.   1261      6  -   6   - 0
+Seton Hall University                 L    W    W     W     L    L     W    W     W     L     L    L     CS      OCS     PD
+                                      -3   +5  +2     +13  -14  -1      +3  +5   +4      -2  -9   -4       20    94.5    -1
+1289                                  Δ    v.  1025   Π     v.  1517   Δ    v.   1185   Π    v.   1657      7  -   1   - 4
+Fordham University, Lincoln           T    W    W     W    W     W     L    W     T     W     T    T     CS      OCS     PD
+Center                                 0   +5  +2     +22  +3   +10     -1  +1   0     +17    0   0        24     95     +59
+1348                                 Π     v.  1613   Δ     v.  1261   Π    v.   1127   Δ    v.   1242      6  -   6   - 0
+University of Pennsylvania           W     L    W     L    W     W     L     L    L     L    W     W     CS      OCS     PD
+                                      +3   -9  +9      -9  +5   +2      -8  -14  -13     -1 +18   +8     23.5    94.5    -9
+
+AMTA ORCS Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1384                                  Δ    v.  1242   Π     v.  1592   Δ    v.  1261    Π    v.  1613       6 -    5   - 1
+  Georgetown University                 L    W     L    W     T    W     L     L    L     W    W     W     CS     OCS      PD
+                                        -7   +3  -3    +11    0   +11     -7  -2  -2     +15   +7  +8      23.5     87     +34
+  1385                                 Π     v.  1261   Δ     v.  1613   Δ    v.  1136    Π    v.  1517       3 -    8   - 1
+  Georgetown University                 L    L     L    L    W     W     L    W     T     L    L     L     CS     OCS      PD
+                                        -8  -13  -10     -6  +10  +8      -5  +1  0        -7 -18  -10       22     92     -58
+  1481                                 Π     v.  1263   Δ     v.  1185   Π    v.  1592    Δ    v.  1025       2 -   10   - 0
+  Drexel University                    W     L     L    L     L    L     L     L    L     L    W     L     CS     OCS      PD
+                                        +3   -5  -2     -30   -5  -11     -6  -14 -12      -1  +5  -7      26.5    89.5    -85
+  1486                                  Δ    v.  1517   Π     v.  1242   Π    v.  1241    Δ    v.  1009       5 -    7   - 0
+  Dickinson College                     L    W    W     W     L    W     L     L    L     L    W     L     CS     OCS      PD
+                                       -11  +13  +4      +5   -3  +2      -6  -9  -8      -28  +4  -2        29    92.5    -39
+  1517                                 Π     v.  1486   Δ     v.  1289   Π    v.  1186    Δ    v.  1385       4 -    8   - 0
+  William & Mary                       W     L     L    L     L    L     L     L    L     W    W     W     CS     OCS      PD
+                                       +11  -13  -4     -22   -3  -10     -7  -16 -8      +7  +18  +10       24    98.5    -37
+  1592                                 Π     v.  1241   Δ     v.  1384   Δ    v.  1481    Π    v.  1614       6 -    5   - 1
+  Swarthmore College                    L    L     L    L     T    L     W    W     W     W    W     W     CS     OCS      PD
+                                        -7   -8  -7     -11   0   -11    +6  +14  +12    +24   +4  +15     19.5    103     +31
+  1613                                  Δ    v.  1348   Π     v.  1385   Π    v.  1263    Δ    v.  1384       2 -   10   - 0
+  Fordham University, Rose Hill         L    W     L    W     L    L     L     L    L     L    L     L     CS     OCS      PD
+                                        -3   +9  -9      +6  -10  -8      -3  -5  -4      -15  -7  -8        22     89     -57
+  1614                                 Π     v.  1009   Δ     v.  1657   Π    v.  1025    Δ    v.  1592       0 -   12   - 0
+  Fordham University, Rose Hill         L    L     L    L     L    L     L     L    L     L    L     L     CS     OCS      PD
+                                       -23   -6  -18    -16   -5  -10     -4  -12 -8      -24  -4  -15       27     82     -145
+  1657                                  Δ    v.  1127   Π     v.  1614   Π    v.  1010    Δ    v.  1289       5 -    5   - 2
+  Columbia University                   L    W     L    W    W     W     W     L    L     L    T     T     CS     OCS      PD
+                                       -20   +5  -7    +16   +5   +10    +5   -11 -3      -17  0   0         21    105     -17
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 6 Wins
+AMTA Representatives
+           Kevin Baker
+           William Warihay
+
+                                                        Outstanding Trial Teams
+                                               Earning bids to The National Championship
+                                                    April 17-19, 2026, Washington, D.C.
+
+Team         School                                                      Record
+1241         Dartmouth College                                           11 Wins (CS: 25.5, OCS: 98.5, PD: 95)                    0
+1261         University of Maryland, Baltimore County                    10 Wins (CS: 22, OCS: 89, PD: 59)                        0
+1289         Fordham University, Lincoln Center                          9 Wins (CS: 24, OCS: 95, PD: 59)                         0
+1009         American University                                         9 Wins (CS: 19.5, OCS: 110, PD: 83)                      0
+1185         Rutgers University                                          8.5 Wins (CS: 28, OCS: 101.5, PD: 35)                    0
+1231         Haverford College                                           8 Wins (CS: 27, OCS: 93.5, PD: 22)                       0
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    28     1231          Haverford College
+    28     1486          Dickinson College                               Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                Team #      School
+∆29/∏25                E Minzer                                             1231       Haverford College
+   ∆28                 Melody Luo                                           1348       University of Pennsylvania
+   ∆27                 Nolan Condon                                         1010       American University
+∏26/∆24                Luke Zinger                                          1657       Columbia University
+   ∆26                 Ella Viti                                            1128       George Washington University
+   ∆26                 Abby Olukoya                                         1261       University of Maryland, Baltimore County
+   ∆25                 Jenna Lodge                                          1242       Dartmouth College
+  ∏25                  Jacob Purdue                                         1289       Fordham University, Lincoln Center
+  ∏24                  Kennedy Varner                                       1136       University of Richmond
+   ∆23                 Kandindu Mkpasi                                      1025       Stevenson University
+   ∆23                 Jenna Toulan                                         1127       George Washington University
+   ∆23                 Lauren Irby                                          1263       Seton Hall University
+  ∏23                  Carlo Guerrini-Maraldi                               1241       Dartmouth College
+
+Outstanding Attorneys
+Points                 Name                                                Team #      School
+   ∆28                 Fadil Adeite                                         1261       University of Maryland, Baltimore County
+  ∏28                  Kylie Owens                                          1025       Stevenson University
+  ∏28                  Colin Jung                                           1241       Dartmouth College
+   ∆27                 Maya Maltez                                          1127       George Washington University
+                                                                                                                                                  Page 3 of 4
+
+∆27/∏25               Maya Silberman                                     1289      Fordham University, Lincoln Center
+  ∏25                 Cynthia Lu                                         1384      Georgetown University
+   ∆24                Melanie Lopez                                      1025      Stevenson University
+   ∆24                Michael King                                       1384      Georgetown University
+  ∏24                 Alice Ko                                           1185      Rutgers University
+   ∆24                Adrian Duran Rey                                   1592      Swarthmore College
+  ∏24                 Phoebe Kim                                         1242      Dartmouth College
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                             Page 4 of 4

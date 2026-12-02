@@ -1,0 +1,234 @@
+                AMTA Regional Tournament
+                Hosted by Washington University in St. Louis in St. Louis, MO
+                February 1-2, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1013                                  Π     v.  1181    Δ    v.  1070    Δ    v.  1270    Π    v.   1445      7  -   1    - 0
+Loyola University Chicago             W          W     W           W    W           W     W           L     CS     OCS      PD
+                                       +7       +1     +12       +4     +18       +2     +12        -1       15     73      +55
+1014                                  Δ     v.  1159   Π     v.  1174    Δ    v.  1346    Π    v.   1070      6  -   0    - 2
+Loyola University Chicago             T           T    W           W    W           W     W          W      CS     OCS      PD
+                                        0       0       +5       +12     +8       +2      +8        +4     13.5     75      +39
+1058                                  Π     v.  1466    Δ    v.  1346    Π    v.  1069    Δ    v.   1160      5  -   2    - 1
+Cornell College                       W          W     W           L    W           L     W           T     CS     OCS      PD
+                                       +3       +34     +3       -4     +19       -6     +12        0      15.5    76.5     +61
+1059                                  Π     v.  1763    Δ    v.  1120    Δ    v.  1444    Π    v.   1270      5  -   3    - 0
+Cornell College                       W          W     W           W     L          L     W           L     CS     OCS      PD
+                                       +4       +3      +6       +23      -5      -17     +2        -12      16     71      +4
+1069                                  Π     v.  1985    Δ    v.  1408    Δ    v.  1058    Π    v.   1652      6  -   2    - 0
+Illinois State University             W          W     W           L     L          W     W          W      CS     OCS      PD
+                                     +11        +18     +6       -1     -19       +6      +8        +8     18.5     61      +37
+1070                                  Δ     v.  1445   Π     v.  1013    Π    v.  1463    Δ    v.   1014      2  -   6    - 0
+Illinois State University             W          W      L          L     L          L     L           L     CS     OCS      PD
+                                       +3       +6     -12       -4       -3      -14      -8       -4     24.5     60      -36
+1120                                  Δ     v.  1174   Π     v.  1059    Π    v.  1160    Δ    v.   1760      1  -   4    - 3
+Columbia College                      W           T     L          L     L          L     T           T     CS     OCS      PD
+                                       +4       0       -6       -23    -11       -6        0       0        13     65      -42
+1159                                  Π     v.  1014    Δ    v.  1763    Π    v.  1408    Δ    v.   1466      6  -   0    - 2
+Indiana University Bloomington        T           T    W           W    W           W     W          W      CS     OCS      PD
+                                        0       0      +13       +31    +17       +9     +11        +14      14    77.5     +95
+1160                                  Π     v.  1444    Δ    v.  1760    Δ    v.  1120    Π    v.   1058      3  -   4    - 1
+Indiana University Bloomington        L           L    W           L    W           W     L           T     CS     OCS      PD
+                                       -9       -17    +21       -1     +11       +6      -12       0      18.5    60.5     -1
+1174                                  Π     v.  1120    Δ    v.  1014    Π    v.  1760    Δ    v.   1181      1  -   6    - 1
+St. Ambrose University                L           T     L          L    W           L     L           L     CS     OCS      PD
+                                       -4       0       -5       -12     +4       -8       -3       -10    16.5     54      -38
+1181                                  Δ     v.  1013   Π     v.  1445    Δ    v.  1761    Π    v.   1174      4  -   4    - 0
+University of Kansas                  L           L     L          L    W           W     W          W      CS     OCS      PD
+                                       -7       -1      -5       -14    +28       +17     +3        +10    13.5    63.5     +31
+1270                                  Δ     v.  1553   Π     v.  1652    Π    v.  1013    Δ    v.   1059      5  -   3    - 0
+University of Missouri                W          W     W           W     L          L     L          W      CS     OCS      PD
+                                     +32        +10     +7       +2     -18       -2       -2       +12      19     55      +41
+1346                                  Δ     v.  1761   Π     v.  1058    Π    v.  1014    Δ    v.   1463      3  -   5    - 0
+DePaul University                     W          W      L          W     L          L     L           L     CS     OCS      PD
+                                     +27        +32     -3       +4       -8      -2       -6       -5       20    60.5     +39
+1408                                  Δ     v.  1425   Π     v.  1069    Δ    v.  1159    Π    v.   1444      3  -   5    - 0
+Western Kentucky University           W          W      L          W     L          L     L           L     CS     OCS      PD
+                                       +9       +29     -6       +1     -17       -9       -1       -10    23.5    57.5     -4
+1425                                  Π     v.  1408    Δ    v.  1466    Δ    v.  1763    Π    v.   1541      3  -   5    - 0
+Western Illinois University           L           L     L          L     L          W     W          W      CS     OCS      PD
+                                       -9       -29     -3       -6       -1      +9     +25        +3        7     80      -11
+
+AMTA Regional Tournament Tab Summary
+  Team                                    Round 1         Round 2          Round 3          Round 4             Summary
+  1444                                  Δ    v.  1160    Π    v.  1463   Π     v.  1059    Δ    v.  1408      7  -   0    - 1
+  University of Iowa                   W           W     T          W    W          W     W           W     CS     OCS      PD
+                                        +9       +17      0       +2      +5       +17     +1       +10      18    73.5     +61
+  1445                                  Π    v.  1070    Δ    v.  1181   Π     v.  1466    Δ    v.  1013      4  -   4    - 0
+  University of Iowa                    L          L    W           W    W           L     L          W     CS     OCS      PD
+                                         -3      -6      +5       +14     +5       -6     -12       +1       16    72.5     -2
+  1463                                  Π    v.  1760    Δ    v.  1444    Δ    v.  1070   Π     v.  1346      6  -   1    - 1
+  Washington University in St.         W           W     T          L    W          W     W           W     CS     OCS      PD
+  Louis                                 +8       +4       0       -2      +3       +14     +6       +5     15.5    76.5     +38
+  1466                                  Δ    v.  1058    Π    v.  1425    Δ    v.  1445   Π     v.  1159      3  -   5    - 0
+  IU Indianapolis                       L          L    W           W     L         W      L          L     CS     OCS      PD
+                                         -3      -34     +3       +6      -5       +6     -11       -14    19.5    52.5     -52
+  1541                                  Δ    v.  1652    Π    v.  1553   Π     v.  1985    Δ    v.  1425      0  -   8    - 0
+  Harris-Stowe State University         L          L     L          L     L          L     L          L     CS     OCS      PD
+                                       -43       -39    -20       -21     -2       -25    -25       -3       16     39      -178
+  1553                                  Π    v.  1270    Δ    v.  1541    Δ    v.  1652   Π     v.  1761      3  -   5    - 0
+  University of Southern Indiana        L          L    W           W     L          L    W           L     CS     OCS      PD
+                                       -32       -10    +20       +21    -12       -26     +1       -3       10     65      -41
+  1652                                  Π    v.  1541    Δ    v.  1270   Π     v.  1553    Δ    v.  1069      4  -   4    - 0
+  DePaul University                    W           W     L          L    W          W      L          L     CS     OCS      PD
+                                       +43       +39     -7       -2     +12       +26     -8       -8       14    63.5     +95
+  1760                                  Δ    v.  1463    Π    v.  1160    Δ    v.  1174   Π     v.  1120      2  -   4    - 2
+  Winona State University               L          L     L          W     L         W      T          T     CS     OCS      PD
+                                         -8      -4     -21       +1      -4       +8       0       0        14    63.5     -28
+  1761                                  Π    v.  1346    Δ    v.  1985   Π     v.  1181    Δ    v.  1553      1  -   7    - 0
+  Winona State University               L          L     L          L     L          L     L          W     CS     OCS      PD
+                                       -27       -32    -10       -23    -28       -17     -1       +3       16    51.5     -135
+  1763                                  Δ    v.  1059    Π    v.  1159   Π     v.  1425    Δ    v.  1985      1  -   7    - 0
+  University of Kansas                  L          L     L          L    W           L     L          L     CS     OCS      PD
+                                         -4      -3     -13       -31     +1       -9     -11       -1       21     45      -71
+  1985                                  Δ    v.  1069    Π    v.  1761    Δ    v.  1541   Π     v.  1763      6  -   2    - 0
+  Bye Buster Team                       L          L    W           W    W          W     W           W     CS     OCS      PD
+                                       -11       -18    +10       +23     +2       +25    +11       +1        8    71.5     +43
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Allen Barr
+          Jennifer LaPrade
+
+                                                         Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                          March 7-9, 2025, Geneva, IL
+
+Team         School                                                       Record
+1444         University of Iowa                                           7.5 Wins (CS: 18, OCS: 73.5, PD: 61)       0
+1013         Loyola University Chicago                                    7 Wins (CS: 15, OCS: 73, PD: 55)           0
+1159         Indiana University Bloomington                               7 Wins (CS: 14, OCS: 77.5, PD: 95)         0
+1014         Loyola University Chicago                                    7 Wins (CS: 13.5, OCS: 75, PD: 39)         0
+1463         Washington University in St. Louis                           6.5 Wins (CS: 15.5, OCS: 76.5, PD: 38)0
+1069         Illinois State University                                    6 Wins (CS: 18.5, OCS: 61, PD: 37)         0
+
+Honorable Mention
+1058         Cornell College                                              5.5 Wins (CS: 15.5, OCS: 76.5, PD: 61)
+1270         University of Missouri                                       5 Wins (CS: 19, OCS: 55, PD: 41)
+1059         Cornell College                                              5 Wins (CS: 16, OCS: 71, PD: 4)
+1445         University of Iowa                                           4 Wins (CS: 16, OCS: 72.5, PD: -2)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1761           Winona State University
+   30     1985           By e Buster Team                                 Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∆19                 Danielle Bryden                                        1463      Washington University in St. Louis
+  ∆19                 Emile  Limoges                                         1425      Western Illinois University
+  ∆19                 Maddie Bunger                                          1270      University of Missouri
+  ∆19                 Tulasi Rao                                             1159      Indiana University Bloomington
+  ∆18                 Marin Ellington                                        1013      Loyola University Chicago
+  ∏18                 Rachel Ruisch                                          1058      Cornell College
+  ∏18                 Zainab Syed                                            1159      Indiana University Bloomington
+  ∆18                 Shea Marney                                            1181      University of Kansas
+  ∏18                 Grant Jacobs                                           1174      St. Ambrose University
+  ∏18                 Romen Der Manuelian                                    1463      Washington University in St. Louis
+  ∏18                 Rook Setzer                                            1014      Loyola University Chicago
+
+
+
+                                                                                                                                                    Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                                Team #      School
+  ∏20                 Eunice Oluwafisoye                                   1014       Loyola University Chicago
+  ∏19                 Kyleigh Weir                                         1069       Illinois State University
+  ∏18                 Noah Yeager                                          1270       University of Missouri
+  ∏18                 Benson Fang                                          1059       Cornell College
+  ∏17                 Celina Schertz                                       1058       Cornell College
+  ∏17                 Nicole Casady                                        1444       University of Iowa
+  ∏17                 Rachel Winkler                                       1444       University of Iowa
+  ∆17                 Kaden Legore                                         1058       Cornell College
+  ∆17                 Noah Rantilla                                        1445       University of Iowa
+  ∆17                 Kayla Reidy                                          1159       Indiana University Bloomington
+  ∏17                 Sophia Sierra                                        1181       University of Kansas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                 Page 4 of 4

@@ -1,0 +1,63 @@
+                               ECO 2024 TAB SUMMARY
+                                      Individual Awards
+                   Attorney Awards                                                Witness Awards
+Number Awarded                           10                          Number Awarded                10
+Cutoff                                   30                          Cutoff                        27
+
+Ranks   Team    School        Side  Name                     Ranks   Team    School     Side Name
+    38    1293  OSU A           D   Robert McAnany               38    1642  UW Purple    D  Alex Gomez
+    35    1642  UW Purple       P   Angela LeDrew                36    1108  Portland A   D  Fin Arentz
+    34    1475  Oregon B        D   Margaret Grace               31    1642  UW Purple    P  Kat West
+    33    1641  UW Gold         D   Chloe Mau                    31    1039  CWU A        D  Maddie Kalde
+    32    1642  UW Purple       D   Komathi Anand                30    1039  CWU A        P  Dana Culley
+    32    1641  UW Gold         P   Sam Hasegawa                 29    1985  Bye-Buster   D  Ian Morrison
+    31    1474  Oregon A        D   Emma Todorova                28    1617  Air Force A  D  Nate Cimral
+    30    1641  UW Gold         P   Amelia Tripp                 28    1474  Oregon A   P    Riley Goldstein
+    30    1475  Oregon B        P   Margaret Grace               27    1641  UW Gold      D  Susruthi Karanam
+    30    1474  Oregon A        D   Jordan Bowers                27    1474  Oregon A   D    Riley Goldstein
+
+                                         Spirit of Seattle
+                                                    Winner
+                                                      1254
+                                                 Reed College
+                                      With 29 points, out of a possible 30
+
+                                    Tournament Winners
+                 First Place  1641   University of Washington Gold  Record    13 - 2 - 1  0  CS of 32.5
+               Second Place1474          University of Oregon A     Record    10 - 5 - 1  0  CS of 36
+                Third Place   1642  University of Washington PurpleRecord     10 - 5 - 1  0  CS of 29.5
+                                    Honorable Mentions
+                Fourth Place  1293      Oregon State University     Record    6 - 7 - 3   0  CS of 35.5
+                 Fifth Place  1617      US Air Force Academy        Record    7 - 8 - 1   0  CS of 31
+
+     Team                            Round 1                                  Round 2                                 Round 3                                  Round 4                    Summary
+1039                    Δ               v.              1293    π                v.             1474     Δ               v.              1108    π                v.              1617     4 - 11 - 1
+Central Washington       L       L      W       W                L       W       L       L                L       L       L      W                L       L       L       T               CS     PD
+University              -11     -14    +22      +4               -3     +17      -1     -16               -4     -11     -11    +10               -4      -7      -5      0              32.5    -34
+1108                    π               v.              1985    Δ                v.             1475     π               v.              1039    Δ                v.              1641       7 - 9
+University of           W        L      L       L                L       W      W       W                W       W       W       L                L       L       L       L               CS     PD
+Portland                +2      -2      -8      -1               -4     +5      +14     +6               +4     +11     +11     -10               -3      -1     -17     -10              30      -3
+1254                    Δ               v.              1617    π                v.             1293     Δ               v.              1475    π                v.              1642     6 - 8 - 2
+Reed College             L       L      W       W                L       T       L       T               W       W       W       W                L       L       L       L               CS     PD
+                        -5      -3     +11      +5               -9      0       -8      0               +30    +15      +5      +7               -7      -8     -19     -10             31.5     4
+1293                    π               v.              1039    Δ                v.             1254     π               v.              1641    Δ                v.              1474     6 - 7 - 3
+Oregon State            W       W       L       L                W       T      W        T                L       T       L      L                W       W       L       L               CS     PD
+University             +11     +14     -22      -4               +9      0      +8       0               -15      0      -21     -3              +23      +8     -10     -20             35.5    -22
+1474                    π               v.              1641    Δ                v.             1039     π               v.              1642    Δ                v.              1293     10 - 5 - 1
+University of Oregon    W        L      W       L                W       L      W       W                W       W        T      W                L       L       W      W                CS     PD
+A                       +7      -7      +2     -12               +3     -17     +1     +16               +16     +7       0      +4              -23      -8     +10     +20              36      19
+1475                    Δ               v.              1642    π                v.             1108     Δ               v.              1254    π                v.              1985      6 - 10
+University of Oregon     L      W       L       L                W       L       L       L                L       L       L      L                W       W       W      W                CS     PD
+B                       -4      +2     -11     -19               +4      -5     -14     -6               -30     -15     -5      -7              +37      +1     +5      +5              30.5    -62
+1617                    π               v.              1254    Δ                v.             1641     π               v.              1985    Δ                v.              1039     7 - 8 - 1
+US Air Force            W       W       L       L                L       L       L       L                L      W        L      W                W       W       W       T               CS     PD
+Academy                 +5      +3     -11      -5               -6      -7     -16     -3                -1     +1      -4      +5               +4      +7     +5       0               31     -23
+1641                    Δ               v.              1474    π                v.             1617     Δ               v.              1293    π                v.              1108     13 - 2 - 1
+University of            L      W       L       W                W       W      W       W                W        T      W       W                W       W       W      W                CS     PD
+Washington Gold         -7      +7      -2     +12               +6     +7      +16     +3               +15      0     +21      +3               +3      +1     +17     +10             32.5    112
+1642                    π                               1475    Δ                v.             1985     π               v.              1474    Δ                v.              1254     10 - 5 - 1
+University of           W        L      W       W                L       W      W       W                 L       L       T      L                W       W       W      W                CS     PD
+Washington Purple       +4      -2     +11     +19              -21     +32     +31    +22               -16     -7       0      -4               +7      +8     +19     +10             29.5    113
+1985                    Δ               v.              1108    π                v.             1642     Δ               v.              1617    π                v.              1475      6 - 10
+Bye Bust                 L      W       W       W                W       L       L       L               W        L      W       L                L       L       L       L               CS     PD
+                        -2      +2      +8      +1              +21     -32     -31     -22              +1      -1      +4      -5              -37      -1      -5      -5              31     -104

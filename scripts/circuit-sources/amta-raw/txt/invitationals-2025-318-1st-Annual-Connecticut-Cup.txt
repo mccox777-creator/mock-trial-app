@@ -1,0 +1,98 @@
+                               1st Annual Connecticut Cup
+                               Hosted by UConn Mock Trial Society in Hartford, CT
+                               10/19/2024
+                               Official Tabulation Summary
+
+      Team                                                         Round      1             Round      2             Round 3                   Round 4                       Summary
+      1491                                                      Δ       v.   1331        Π        v.   1114       Π        v.   1456         Δ      v.    1451            8   -     4     -   0
+      UConn                                                    W       W        W         W       L      W         L       L       L        W       W        W        CS        OCS           PD
+                                                                +3  +6       +7           +2     -1    +10         -19    -6    -23           +7   +14    +7             22        103        +7
+      1388                                                      Δ       v.   1224        Π        v.   1451       Π        v.   1330         Δ      v.    1331            9   -     3     -   0
+      Hamilton                                                  L      W        W         W       L      W        W       W        L        W       W        W        CS        OCS           PD
+                                                                 -3  +2      +5           +8     -3    +7         +23     +8    -1           +12   +10    +21          15.5      107.5        +89
+      1224                                                     Π        v.   1388         Δ       v.   1719       Π        v.   1451         Δ      v.    1114            6   -     3     -   3
+      Seton Hall A                                             W        L       L         T      W        L        T      W        T        W       W        W        CS        OCS           PD
+                                                                +3     -2    -5              0   +20   -9            0    +5    0             +6  +4      +2             21        95         +24
+      1227                                                      Δ       v.   1456        Π        v.   1331       Π        v.   1114         Δ      v.    1330            8   -     3     -   1
+      Seton Hall B                                              T       L       W        W       W       W         L       L       W        W       W        W        CS        OCS           PD
+                                                                  0    -4    +5           +24  +8      +10           -8   -4    +2            +4  +5      +7             21      107.5        +49
+      1456                                                     Π        v.   1227         Δ       v.   1330        Δ       v.   1491        Π       v.    1719          10    -     1     -   1
+      Boston College                                            T      W        L        W       W       W        W       W        W        W       W        W        CS        OCS           PD
+                                                                  0  +4      -5            +7  +5      +17        +19     +6    +23          +14   +16    +16          21.5      100.5        +122
+      1451                                                     Π        v.   1330         Δ       v.   1388        Δ       v.   1224        Π       v.    1491            2   -     7     -   3
+      Quinnipiac A                                              L      W        T         L      W        L        T       L       T         L       L       L        CS        OCS           PD
+                                                                 -5  +9      0              -8  +3     -7            0    -5    0              -7  -14    -7             27        90         -41
+      1719                                                      Δ       v.   1114        Π        v.   1224       Π        v.   1331         Δ      v.    1456            2   -     9     -   1
+      Quinnipiac B                                              L       L       L         T       L      W         L      W        L         L       L       L        CS        OCS           PD
+                                                                -13   -11    -1              0   -20   +9          -15    +4    -16          -14   -16    -16            26        97         -109
+      1330                                                      Δ       v.   1451        Π        v.   1456        Δ       v.   1388        Π       v.    1227            2   -     9     -   1
+      Clark A                                                  W        L       T         L       L       L        L       L       W         L       L       L        CS        OCS           PD
+                                                                +5     -9    0             -7    -5    -17         -23    -8    +1            -4    -5    -7           31.5        85         -79
+      1331                                                     Π        v.   1491         Δ       v.   1227        Δ       v.   1719        Π       v.    1388            2   -    10     -   0
+      Clark B                                                   L       L       L         L       L       L       W        L       W         L       L       L        CS        OCS           PD
+                                                                 -3    -6    -7           -24    -8    -10        +15     -4    +16          -12   -10    -21            28        84.5       -74
+      1114                                                     Π        v.   1719         Δ       v.   1491        Δ       v.   1227        Π       v.    1224            6   -     6     -   0
+      Utica University                                         W       W        W         L      W        L       W       W        L         L       L       L        CS        OCS           PD
+                                                               +13   +11     +1             -2  +1     -10          +8    +4    -2            -6    -4    -2           26.5        90         +12
+
+     Tabulation Room Notes:
+     Round 3 Coin Flip: Tails - left side is defense
+     A huge thank you to our tournament directors, sponsors, judges, and UCMTS volunteers!
+                                                                  Outstanding Trial Teams
+
+  Team           School                                                            Record
+  1456           Boston College                                                    10.5 Wins (CS: 21.5, OCS: 100.5, PD:
+                                                                                   122)
+  1388           Hamilton                                                          9 Wins (CS: 15.5, OCS: 107.5, PD: 89)
+  1227           Seton Hall B                                                      8.5 Wins (CS: 21, OCS: 107.5, PD: 49)
+
+  Honorable Mention
+  1491           UConn                                                             8 Wins (CS: 22, OCS: 103, PD: 7)
+  1224           Seton Hall A                                                      7.5 Wins (CS: 21, OCS: 95, PD: 24)
+  1114           Utica University                                                  6 Wins (CS: 26.5, OCS: 90, PD: 12)
+
+
+
+  Spirit of AMTA Award Winner
+  Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+  Boston College – Congratulations!
+
+  Outstanding Witnesses
+  Points                   Name                                                      Team #       School
+     ∏27                   Uddipto Nandi                                               1330       Clark A
+     ∆27                   Alexa Wolfson                                               1388       Hamilton
+     ∏26                   Gabriela Tineo                                              1227       Seton Hall B
+     ∆22                   Emma Homerick                                               1451       Quinnipiac A
+     ∆22                   Christian Lafond                                            1227       Seton Hall B
+     ∏20                   Isabella Ocava                                              1388       Hamilton
+     ∆20                   Ethan Klein                                                 1114       Utica University
+     ∏20                   Billy Reynolds                                              1451       Quinnipiac A
+     ∏20                   Sydney Glasgow                                              1491       UConn
+     ∏20                   Payton Kingwater                                            1114       Utica University
+     ∏20                   Krystal Steele                                              1224       Seton Hall A
+     ∆19                   Fatima Talpur                                               1227       Seton Hall B
+
+  Outstanding Attorneys
+  Points                   Name                                                      Team #       School
+  ∆29/∏27                  Alex Rock                                                   1227       Seton Hall B
+     ∆27                   Nicole Soares                                               1491       UConn
+     ∆26                   Isabella Callise                                            1456       Boston College
+     ∏25                   Kristina Mckay                                              1456       Boston College
+     ∏25                   AJ Manansala                                                1224       Seton Hall A
+  ∆23/∏21                  Kelly Dodge                                                 1330       Clark A
+     ∏22                   Naval Lappalainen                                           1388       Hamilton
+     ∏22                   Megan Tierney                                               1114       Utica University
+     ∆21                   Callie Walsh                                                1456       Boston College
+     ∆21                   Christian Maroulis                                          1224       Seton Hall A
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                               Page 2 of 2
