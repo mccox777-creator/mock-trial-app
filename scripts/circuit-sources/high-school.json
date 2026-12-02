@@ -519,6 +519,798 @@
     "York High School"
    ],
    "source": "https://en.wikipedia.org/wiki/ISBA_High_School_Mock_Trial_Invitational"
+  },
+  {
+   "state": "TX",
+   "name": "Texas High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 7, 2026",
+   "city": "Dallas, TX",
+   "standings": [
+    "Booker T. Washington High School",
+    "Uplift North Hills Preparatory",
+    "El Paso High School",
+    "Talkington School for Young Women Leaders"
+   ],
+   "source": "https://blog.texasbar.com/2026/03/articles/mock-trial/booker-t-washington-high-school-wins-47th-annual-state-high-school-mock-trial-competition/",
+   "note": "El Paso and Talkington tied for 3rd; listed order kept."
+  },
+  {
+   "state": "TX",
+   "name": "Texas High School Mock Trial Competition",
+   "year": 2025,
+   "dates": "March 8, 2025",
+   "city": "Dallas, TX",
+   "standings": [
+    "Frisco Career and Technical Education Center",
+    "Uplift North Hills Preparatory",
+    "Judge Barefoot Sanders Law Magnet"
+   ],
+   "source": "https://blog.texasbar.com/2025/03/articles/news/frisco-career-and-technical-education-center-wins-46th-annual-texas-high-school-mock-trial-competition/"
+  },
+  {
+   "state": "NM",
+   "name": "New Mexico High School Mock Trial State Finals",
+   "year": 2026,
+   "dates": "March 20-21, 2026",
+   "city": "Albuquerque, NM",
+   "standings": [
+    "Animas High School"
+   ],
+   "source": "https://nmcourts.gov/wp-content/uploads/2026/04/Animas-High-School-mock-trial-team-honored-for-winning-state-championship.pdf",
+   "note": "Champion only; 16-team field not published."
+  },
+  {
+   "state": "CO",
+   "name": "Colorado High School Mock Trial State Tournament",
+   "year": 2026,
+   "dates": "2026",
+   "city": "CO",
+   "standings": [
+    "Colorado Academy"
+   ],
+   "source": "https://www.cobar.org/coloradohighschoolmocktrial/About",
+   "note": "Champion only (CBA past winners list)."
+  },
+  {
+   "state": "CO",
+   "name": "Colorado High School Mock Trial State Tournament",
+   "year": 2025,
+   "dates": "2025",
+   "city": "CO",
+   "standings": [
+    "Mullen High School"
+   ],
+   "source": "https://www.cobar.org/coloradohighschoolmocktrial/About",
+   "note": "Champion only (CBA past winners list)."
+  },
+  {
+   "state": "CO",
+   "name": "Colorado High School Mock Trial State Tournament",
+   "year": 2024,
+   "dates": "2024",
+   "city": "CO",
+   "standings": [
+    "Glenwood Springs High School",
+    "Forge Christian High School"
+   ],
+   "participants": [
+    "Glenwood Springs High School",
+    "Forge Christian High School",
+    "Mullen High School",
+    "Valor Christian High School",
+    "Chatfield High School",
+    "Niwot High School"
+   ],
+   "source": "https://www.postindependent.com/news/glenwood-springs-high-school-mock-trial-team-crowned-colorado-state-champions-sets-sights-on-national-glory/",
+   "note": "Forge Christian was Glenwood's final-round opponent; other schools are those the article names, not the full field."
+  },
+  {
+   "state": "WA",
+   "name": "Washington YMCA Mock Trial State Championship",
+   "year": 2026,
+   "dates": "March 20-22, 2026",
+   "city": "Tacoma, WA",
+   "standings": [
+    "University Prep",
+    "Marysville YMCA"
+   ],
+   "participants": [
+    "University Prep",
+    "Marysville YMCA",
+    "Mukilteo YMCA"
+   ],
+   "source": "https://www.heraldnet.com/2026/03/25/the-marysville-ymca-mock-trial-team-wins-2nd-place/",
+   "note": "Final 3-2; Mukilteo placed 10th (not representable as a listed place). 28-team field not published."
+  },
+  {
+   "state": "OR",
+   "name": "Oregon High School Mock Trial State Competition",
+   "year": 2023,
+   "dates": "March 2023",
+   "city": "Portland, OR",
+   "standings": [
+    "Lincoln High School (Portland)"
+   ],
+   "source": "https://civicslearning.org/student-programs/mock-trial/oregon-mock-trial-history/",
+   "note": "Champion only."
+  },
+  {
+   "state": "OR",
+   "name": "Oregon High School Mock Trial State Competition",
+   "year": 2024,
+   "dates": "March 16-17, 2024",
+   "city": "Portland, OR",
+   "standings": [
+    "West Linn High School A",
+    "Catlin Gabel School",
+    "West Linn High School B",
+    "Village Home",
+    "Jesuit High School (Portland)"
+   ],
+   "participants": [
+    "Summit High School",
+    "Franklin High School",
+    "West Linn High School A",
+    "Village Home",
+    "Baker High School",
+    "West Linn High School B",
+    "St. Mary's School A",
+    "Catlin Gabel School",
+    "West Linn High School C",
+    "Grant High School (Portland)",
+    "Jesuit High School (Portland)",
+    "Crater High School",
+    "St. Mary's School B",
+    "West Salem High School",
+    "McNary High School",
+    "North Eugene High School"
+   ],
+   "source": "https://civicslearning.org/2024-mock-trial-regional-results/",
+   "note": "Team colors mapped to letters: West Linn Black=A, Gold=B, Green=C; St. Mary's White=A, Blue=B. Field is the 16 state qualifiers listed on the page."
+  },
+  {
+   "state": "OR",
+   "name": "Oregon High School Mock Trial State Competition",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Portland, OR",
+   "standings": [
+    "Grant High School (Portland)"
+   ],
+   "source": "https://civicslearning.org/student-programs/mock-trial/oregon-mock-trial-history/",
+   "note": "Champion only."
+  },
+  {
+   "state": "OR",
+   "name": "Oregon High School Mock Trial State Competition",
+   "year": 2026,
+   "dates": "March 2026",
+   "city": "Portland, OR",
+   "standings": [
+    "Jesuit High School (Portland)"
+   ],
+   "source": "https://civicslearning.org/student-programs/mock-trial/oregon-mock-trial-history/",
+   "note": "Champion only."
+  },
+  {
+   "state": "ND",
+   "name": "North Dakota High School Mock Trial Competition",
+   "year": 2025,
+   "dates": "March 22, 2025",
+   "city": "ND",
+   "standings": [
+    "Alexander High School",
+    "Oak Grove Lutheran School",
+    "Sheyenne High School"
+   ],
+   "participants": [
+    "Alexander High School",
+    "Oak Grove Lutheran School",
+    "Sheyenne High School A",
+    "Sheyenne High School B",
+    "Stanley High School"
+   ],
+   "source": "https://www.ndcourts.gov/news/north-dakota/legal-news/general-news/2025-state-bar-association-of-north-dakota-high-school-mock-trial-competition-winners-announced",
+   "note": "Sheyenne fielded two teams; which one placed 3rd isn't stated."
+  },
+  {
+   "state": "KS",
+   "name": "Kansas High School Mock Trial State Tournament",
+   "year": 2024,
+   "dates": "March 23, 2024",
+   "city": "Topeka, KS",
+   "standings": [
+    "Maur Hill-Mount Academy A",
+    "Piper High School",
+    "Maur Hill-Mount Academy B"
+   ],
+   "participants": [
+    "Northeast Magnet High School A",
+    "Northeast Magnet High School B",
+    "Blue Valley North High School A",
+    "Blue Valley North High School B",
+    "Maur Hill-Mount Academy A",
+    "Maur Hill-Mount Academy B",
+    "Piper High School"
+   ],
+   "source": "https://tkmagazine.com/blog/2024/4/15/kansas-bar-association-announces-winners-of-annual-kansas-high-school-mock-trial-state-tournament"
+  },
+  {
+   "state": "NC",
+   "name": "North Carolina High School Mock Trial State Finals",
+   "year": 2023,
+   "dates": "March 17-18, 2023",
+   "city": "NC",
+   "standings": [
+    "J.H. Rose High School",
+    "Carrboro High School"
+   ],
+   "participants": [
+    "Village Christian Academy",
+    "J.H. Rose High School",
+    "Covenant Day School",
+    "Gray Stone Day School",
+    "Central Carolina Homeschoolers",
+    "Raleigh Charter High School",
+    "Carrboro High School",
+    "Wake Young Women's Leadership Academy",
+    "Hendersonville High School"
+   ],
+   "source": "https://www.ncaj.com/news/9015",
+   "note": "10-team final; one team not named on the page. First day's date inferred."
+  },
+  {
+   "state": "NC",
+   "name": "North Carolina High School Mock Trial State Finals",
+   "year": 2024,
+   "dates": "March 2024",
+   "city": "Raleigh, NC",
+   "standings": [
+    "Central Carolina Homeschoolers",
+    "J.H. Rose High School"
+   ],
+   "source": "https://randolphhub.com/article/community/central-carolina-homeschoolers-win-7th-mock-trial-state-title",
+   "note": "J.H. Rose was the championship-round opponent (runner-up implied)."
+  },
+  {
+   "state": "NC",
+   "name": "North Carolina High School Mock Trial High Point Regional",
+   "year": 2024,
+   "dates": "February 3, 2024",
+   "city": "High Point, NC",
+   "standings": [
+    "Central Carolina Homeschoolers",
+    "Millennium Charter Academy"
+   ],
+   "source": "https://greensborobar.org/?p=20386",
+   "note": "Championship round only; 12-team field not published."
+  },
+  {
+   "state": "NC",
+   "name": "North Carolina High School Mock Trial High Point Regional",
+   "year": 2025,
+   "dates": "February 8, 2025",
+   "city": "High Point, NC",
+   "standings": [
+    "Ardrey Kell High School",
+    "The STEM Early College at NC A&T"
+   ],
+   "source": "https://greensborobar.org/?p=21551",
+   "note": "Championship round only; 12-team field not published."
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania Bar Association Statewide High School Mock Trial Competition",
+   "year": 2023,
+   "dates": "March 24-25, 2023",
+   "city": "Harrisburg, PA",
+   "standings": [
+    "Roman Catholic High School",
+    "Cumberland Valley High School"
+   ],
+   "participants": [
+    "Roman Catholic High School",
+    "Cumberland Valley High School",
+    "Aquinas Academy of Pittsburgh",
+    "Bensalem High School",
+    "Central Bucks South High School",
+    "Central High School (Philadelphia)",
+    "Eden Christian Academy",
+    "Greensburg Salem High School",
+    "Lower Moreland High School",
+    "Northwestern High School (PA)",
+    "Scranton Preparatory School",
+    "Seneca Valley Senior High School",
+    "State College Area High School",
+    "Wyoming Seminary College Preparatory School"
+   ],
+   "source": "https://www.pabar.org/site/News-and-Publications/News/News-Releases/2023/March/Roman-Catholic-High-School-in-Philadelphia-County-Wins-Pennsylvania-Bar-Association-Statewide-Mock-Trial-Competition"
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania Bar Association Statewide High School Mock Trial Competition",
+   "year": 2024,
+   "dates": "March 22-23, 2024",
+   "city": "Harrisburg, PA",
+   "standings": [
+    "Abington Heights High School",
+    "Spring Grove High School"
+   ],
+   "participants": [
+    "Abington Heights High School",
+    "Spring Grove High School",
+    "Aquinas Academy of Pittsburgh",
+    "Bensalem High School",
+    "Central Bucks East High School",
+    "Eden Christian Academy",
+    "Greensburg Salem High School",
+    "Henderson High School (PA)",
+    "Montoursville High School",
+    "North Penn High School",
+    "Northwestern High School (PA)",
+    "Roman Catholic High School",
+    "Mathematics, Civics and Sciences Charter School",
+    "Wyoming Seminary College Preparatory School"
+   ],
+   "source": "https://www.pabar.org/site/News-and-Publications/News/News-Releases/2024/March/Abington-Heights-High-School-in-Lackawanna-County-Wins-Pennsylvania-Bar-Association-Statewide-Mock-Trial-Competition"
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania Bar Association Statewide High School Mock Trial Competition",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Harrisburg, PA",
+   "standings": [
+    "Central High School (Philadelphia)",
+    "Lower Merion High School"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pennsylvania_Mock_Trial_Competition",
+   "note": "From Wikipedia's winners table (cites a PBA release not read)."
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania Bar Association Statewide High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 28, 2026",
+   "city": "Harrisburg, PA",
+   "standings": [
+    "Roman Catholic High School",
+    "Nazareth Area High School"
+   ],
+   "source": "https://catholicphilly.com/2026/04/news/people-and-events/roman-catholic-mock-trial-team-wins-state-championship/"
+  },
+  {
+   "state": "NY",
+   "name": "New York State High School Mock Trial Finals",
+   "year": 2023,
+   "dates": "May 22-23, 2023",
+   "city": "Albany, NY",
+   "standings": [
+    "Abraham Joshua Heschel School",
+    "The Mount Academy"
+   ],
+   "participants": [
+    "Frewsburg Central High School",
+    "Maine-Endwell High School",
+    "Augustine Classical Academy",
+    "The Mount Academy",
+    "Abraham Joshua Heschel School",
+    "Hunter College High School",
+    "W.T. Clarke High School",
+    "Huntington High School"
+   ],
+   "source": "https://www.nysba.org/NYSMockTrial/"
+  },
+  {
+   "state": "NY",
+   "name": "New York State High School Mock Trial Finals",
+   "year": 2024,
+   "dates": "May 2024",
+   "city": "Albany, NY",
+   "standings": [
+    "Augustine Classical Academy",
+    "Clarence High School"
+   ],
+   "source": "https://nysba.org/nys-mock-trial/",
+   "note": "From the page's past-results table (read via summary; field not captured)."
+  },
+  {
+   "state": "NY",
+   "name": "New York State High School Mock Trial Finals",
+   "year": 2025,
+   "dates": "May 2025",
+   "city": "Albany, NY",
+   "standings": [
+    "Nottingham High School",
+    "Hunter College High School"
+   ],
+   "source": "https://nysba.org/nottingham-high-school-wins-2025-new-york-state-bar-association-mock-trial-competition/"
+  },
+  {
+   "state": "NY",
+   "name": "New York State High School Mock Trial Finals",
+   "year": 2026,
+   "dates": "May 17-19, 2026",
+   "city": "Albany, NY",
+   "standings": [
+    "Hunter College High School",
+    "Fayetteville-Manlius High School"
+   ],
+   "participants": [
+    "Pittsford Mendon High School",
+    "Fayetteville-Manlius High School",
+    "Hudson Valley Homeschool Consortium",
+    "The Leffell School",
+    "Abraham Joshua Heschel School",
+    "Hunter College High School",
+    "Massapequa High School",
+    "Ward Melville High School"
+   ],
+   "source": "https://nysba.org/nys-mock-trial/"
+  },
+  {
+   "state": "MA",
+   "name": "Massachusetts Bar Association High School Mock Trial State Championship",
+   "year": 2023,
+   "dates": "March 28, 2023",
+   "city": "Boston, MA",
+   "standings": [
+    "Gann Academy",
+    "Pioneer Valley Performing Arts Charter Public School"
+   ],
+   "source": "https://www.massbar.org/publications/ejournal/ejournal-article/ejournal-2023-march-03-30/gann-academy-wins-mba'-s-2023-mock-trial-state-championship",
+   "note": "Runner-up is the final-round opponent."
+  },
+  {
+   "state": "MA",
+   "name": "Massachusetts Bar Association High School Mock Trial State Championship",
+   "year": 2024,
+   "dates": "March 22, 2024",
+   "city": "Boston, MA",
+   "standings": [
+    "Pioneer Valley Performing Arts Charter Public School",
+    "Gann Academy"
+   ],
+   "source": "https://www.massbar.org/publications/ejournal/ejournal-article/ejournal-2024-march-03-28/pioneer-valley-performing-arts-charter-public-school-wins-mba's-2024-mock-trial-state-championship"
+  },
+  {
+   "state": "MA",
+   "name": "Massachusetts Bar Association High School Mock Trial State Championship",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Boston, MA",
+   "standings": [
+    "The Winsor School"
+   ],
+   "source": "https://www.massbar.org/mock-trial/about-mock-trial/hall-of-champions",
+   "note": "Champion only."
+  },
+  {
+   "state": "MD",
+   "name": "Maryland Youth & the Law Mock Trial State Championship",
+   "year": 2025,
+   "dates": "March 21, 2025",
+   "city": "Annapolis, MD",
+   "standings": [
+    "Bishop Walsh School"
+   ],
+   "source": "https://catholicreview.org/bishop-walsh-wins-state-mock-trial-competition-for-second-straight-year/",
+   "note": "Champion only, from the 2026 article (defending its 2025 title)."
+  },
+  {
+   "state": "MD",
+   "name": "Maryland Youth & the Law Mock Trial State Championship",
+   "year": 2026,
+   "dates": "March 27, 2026",
+   "city": "Annapolis, MD",
+   "standings": [
+    "Bishop Walsh School",
+    "Bethesda-Chevy Chase High School"
+   ],
+   "source": "https://catholicreview.org/bishop-walsh-wins-state-mock-trial-competition-for-second-straight-year/",
+   "note": "Runner-up is the final-round opponent."
+  },
+  {
+   "state": "NJ",
+   "name": "Vincent J. Apruzzese High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 25, 2026",
+   "city": "NJ",
+   "standings": [
+    "Princeton Day School",
+    "Mendham High School",
+    "Marine Academy of Technology and Environmental Science"
+   ],
+   "source": "https://njsbf.org/school-based-programs/mock-trial/high-school-mock-trial-competition/"
+  },
+  {
+   "state": "CT",
+   "name": "Connecticut High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 19, 2026",
+   "city": "Hartford, CT",
+   "standings": [
+    "Weston High School",
+    "Hall High School (West Hartford)"
+   ],
+   "source": "https://www.ctbar.org/news/cba-news/latestnews/news-detail/2026/03/31/connecticut-bar-association-hosts-2026-high-school-mock-trial-competition",
+   "note": "Runner-up is the other finalist (William H. Hall High School, West Hartford)."
+  },
+  {
+   "state": "DE",
+   "name": "Delaware High School Mock Trial Competition",
+   "year": 2024,
+   "dates": "March 2024",
+   "city": "Wilmington, DE",
+   "standings": [
+    "Wilmington Charter School",
+    "Newark Charter School"
+   ],
+   "source": "https://courts.delaware.gov/Forms/Download.aspx?id=243928"
+  },
+  {
+   "state": "DE",
+   "name": "Delaware High School Mock Trial Competition",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Wilmington, DE",
+   "standings": [
+    "Salesianum School"
+   ],
+   "source": "https://courts.delaware.gov/forms/download.aspx?id=322208",
+   "note": "Champion only."
+  },
+  {
+   "state": "DE",
+   "name": "Delaware High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 6-7, 2026",
+   "city": "Wilmington, DE",
+   "standings": [
+    "Salesianum School",
+    "Padua Academy",
+    "Wilmington Friends School A",
+    "Archmere Academy B",
+    "Archmere Academy A",
+    "Concord High School (Wilmington)",
+    "Newark Charter School B",
+    "Tower Hill School",
+    "Wilmington Friends School B",
+    "Ursuline Academy"
+   ],
+   "source": "https://courts.delaware.gov/forms/download.aspx?id=322208",
+   "note": "Top 10 in the order printed."
+  },
+  {
+   "state": "FL",
+   "name": "Florida High School Mock Trial Competition",
+   "year": 2023,
+   "dates": "March 2023",
+   "city": "Orlando, FL",
+   "standings": [
+    "American Heritage School"
+   ],
+   "source": "https://flsouthern.edu/academic-life/academic-centers/justice-teaching/other-programs/high-school-mock-trial-competition",
+   "note": "Champion only (photo caption; campus Palm Beach)."
+  },
+  {
+   "state": "FL",
+   "name": "Florida High School Mock Trial Competition",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Orlando, FL",
+   "standings": [
+    "Fort Lauderdale High School"
+   ],
+   "source": "https://flsouthern.edu/academic-life/academic-centers/justice-teaching/other-programs/high-school-mock-trial-competition",
+   "note": "Champion only."
+  },
+  {
+   "state": "FL",
+   "name": "Florida High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 2026",
+   "city": "Orlando, FL",
+   "standings": [
+    "Lakeland Christian School"
+   ],
+   "source": "https://flsouthern.edu/academic-life/academic-centers/justice-teaching/other-programs/high-school-mock-trial-competition",
+   "note": "Champion only."
+  },
+  {
+   "state": "GA",
+   "name": "Georgia High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 2026",
+   "city": "Lawrenceville, GA",
+   "standings": [
+    "Northview High School"
+   ],
+   "source": "https://www.gabar.org/public/for-teachers---students/georgia-high-school-mock-trial-competition",
+   "note": "Champion only."
+  },
+  {
+   "state": "AL",
+   "name": "Alabama YMCA Youth in Government Mock Trial Competition",
+   "year": 2024,
+   "dates": "November 3, 2024",
+   "city": "Montgomery, AL",
+   "standings": [
+    "Spain Park High School"
+   ],
+   "source": "https://hooversun.com/schools/spain-park-high-law-academy-wins-6th-straight-state-title/",
+   "note": "Champion only (school press release)."
+  },
+  {
+   "state": "AL",
+   "name": "Alabama YMCA Youth in Government Mock Trial Competition",
+   "year": 2025,
+   "dates": "November 7-9, 2025",
+   "city": "Montgomery, AL",
+   "standings": [
+    "The Montgomery Academy",
+    "Vestavia Hills High School",
+    "Spain Park High School",
+    "Hoover High School"
+   ],
+   "participants": [
+    "Auburn High School",
+    "Bayside Academy",
+    "Booker T. Washington Magnet High School",
+    "Cherokee County High School",
+    "Hoover High School",
+    "Indian Springs School",
+    "LAMP High School",
+    "Montgomery Catholic Preparatory School",
+    "Mountain Brook High School",
+    "Providence Classical Christian School",
+    "Spain Park High School",
+    "St. James School",
+    "The Montgomery Academy",
+    "Vestavia Hills High School"
+   ],
+   "source": "https://alyig.org/2025/11/12/2025-mock-trial-competition/",
+   "note": "Major League (varsity) places. Premier League (first-year teams) left out. 38 teams from these 14 schools."
+  },
+  {
+   "state": "SC",
+   "name": "South Carolina Bar High School Mock Trial State Competition",
+   "year": 2024,
+   "dates": "March 2024",
+   "city": "Columbia, SC",
+   "standings": [
+    "Strom Thurmond High School"
+   ],
+   "source": "https://www.edgefieldadvertiser.com/?p=29421",
+   "note": "Champion only, from the school's title list."
+  },
+  {
+   "state": "SC",
+   "name": "South Carolina Bar High School Mock Trial State Competition",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Columbia, SC",
+   "standings": [
+    "Strom Thurmond High School"
+   ],
+   "source": "https://www.scbar.org/news-events/news-publications/sc-bar-news/state-champions-recognized-at-the-state-house/",
+   "note": "Champion only."
+  },
+  {
+   "state": "SC",
+   "name": "South Carolina Bar High School Mock Trial State Competition",
+   "year": 2026,
+   "dates": "March 14, 2026",
+   "city": "Columbia, SC",
+   "standings": [
+    "Strom Thurmond High School"
+   ],
+   "source": "https://www.edgefieldadvertiser.com/?p=29421",
+   "note": "Champion only."
+  },
+  {
+   "state": "MI",
+   "name": "Michigan High School Mock Trial Competition",
+   "year": 2024,
+   "dates": "March 23, 2024",
+   "city": "Lansing, MI",
+   "standings": [
+    "Community High School (Ann Arbor)",
+    "Kalamazoo Central High School"
+   ],
+   "source": "https://news.a2schools.org/?p=51761",
+   "note": "Runner-up is the final-round opponent."
+  },
+  {
+   "state": "MI",
+   "name": "Michigan High School Mock Trial Competition",
+   "year": 2026,
+   "dates": "March 2026",
+   "city": "Lansing, MI",
+   "standings": [
+    "Community High School (Ann Arbor)"
+   ],
+   "source": "https://news.a2schools.org/case-closed-community-high-mock-trial-claims-state-title/",
+   "note": "Champion only."
+  },
+  {
+   "state": "IN",
+   "name": "Indiana High School Mock Trial State Finals",
+   "year": 2024,
+   "dates": "March 2024",
+   "city": "Indianapolis, IN",
+   "standings": [
+    "Trinity School at Greenlawn"
+   ],
+   "source": "https://trinitygreenlawn.org/2025/03/the-moment-everyone-has-been-waiting-fordouble-fault-from-trinity-high-school-is-this-years-indian/",
+   "note": "Champion only; the 2025 post says Trinity won 'for the second year in a row'."
+  },
+  {
+   "state": "IN",
+   "name": "Indiana High School Mock Trial State Finals",
+   "year": 2025,
+   "dates": "March 2025",
+   "city": "Indianapolis, IN",
+   "standings": [
+    "Trinity School at Greenlawn"
+   ],
+   "source": "https://trinitygreenlawn.org/2025/03/the-moment-everyone-has-been-waiting-fordouble-fault-from-trinity-high-school-is-this-years-indian/",
+   "note": "Champion only (school's own post)."
+  },
+  {
+   "state": "WI",
+   "name": "Wisconsin High School Mock Trial Tournament",
+   "year": 2026,
+   "dates": "March 6-8, 2026",
+   "city": "Madison, WI",
+   "standings": [
+    "Brookfield Central High School",
+    "Madison West High School"
+   ],
+   "source": "https://www.wisbar.org/NewsPublications/Newsroom/Documents/Press%20Releases/Brookfield%20Central%20wins%20Wisconsin%20High%20School%20Mock%20Trial%20championship%20%28JF%29_Web.pdf"
+  },
+  {
+   "state": "MN",
+   "name": "Minnesota State Bar High School Mock Trial State Tournament",
+   "year": 2023,
+   "dates": "March 2023",
+   "city": "St. Paul, MN",
+   "standings": [
+    "Nova Classical Academy"
+   ],
+   "source": "https://www.mnbar.org/public/mock-trial/state-tournament/past-state-champions",
+   "note": "Champion only."
+  },
+  {
+   "state": "MN",
+   "name": "Minnesota State Bar High School Mock Trial State Tournament",
+   "year": 2024,
+   "dates": "March 2024",
+   "city": "St. Paul, MN",
+   "standings": [
+    "Watertown-Mayer High School"
+   ],
+   "participants": [
+    "Battle Lake High School",
+    "Bemidji High School",
+    "Morris Area High School",
+    "Northfield High School",
+    "Rochester Century High School",
+    "Watertown-Mayer High School",
+    "Nova Classical Academy",
+    "Hill-Murray School",
+    "Parnassus Preparatory School",
+    "Eastview High School",
+    "Apple Valley High School",
+    "Wayzata High School",
+    "Prior Lake High School",
+    "Eden Prairie High School",
+    "Chesterton Academy",
+    "Benilde-St. Margaret's School"
+   ],
+   "source": "https://mnbar.org/resources/publications/bench-bar/2024/04/01/congratulations-to-watertown-mayer-high!",
+   "note": "Field is the 16 regional winners listed by MSBA."
   }
  ],
  "nationals": {
