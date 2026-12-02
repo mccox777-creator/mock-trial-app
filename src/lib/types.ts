@@ -188,7 +188,7 @@ export interface Tournament {
   /** How rounds after the random draws are paired. */
   pairingMethod: 'power' | 'random';
   /** Power-match style. high_high: 1 v 2, 3 v 4. high_low: best v worst. slide: top half v bottom half. */
-  powerStyle: 'high_high' | 'high_low' | 'slide';
+  powerStyle: 'high_high' | 'high_low' | 'slide' | 'amta';
   /** Pair within groups of teams with the same record, moving one team down when a group is odd. */
   bracketed: boolean;
   /** Never pair two teams from the same school. */
