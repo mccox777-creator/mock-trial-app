@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import 'react-native-url-polyfill/auto';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { sessionStorage } from './secureStorage';
-import type { AccountRow, AdminMember, TeamMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason, SimResult } from './types';
+import type { AccountRow, VisitStats, AdminMember, TeamMember, AppData, EmailedResult, Level, Notice, NotificationPrefs, OrganizerRequest, PastEvent, Profile, Report, ReportKind, ReportReason, SimResult } from './types';
 import { Platform } from 'react-native';
 import { sampleData, DEMO_USERS } from './sampleData';
 
@@ -125,6 +125,8 @@ export interface Backend {
   removeTeamMember(teamId: string, who: { userId: string | null; email: string | null }): Promise<void>;
   /** A one-use link that opens this competition's simulator round, already signed in. Confirmed teams' members and organizers only. */
   simLaunch(tournamentId: string): Promise<string>;
+  /** Website only: counts a page view for the owner's Visitors page (worker/visits.ts). Never throws. */
+  logVisit(path: string, referrer: string): void;
   /** Organizers: the simulator rounds' scores for this competition, newest first. */
   simResults(tournamentId: string): Promise<SimResult[]>;
   /** Flag something to the platform admins. */
@@ -145,6 +147,8 @@ export interface Backend {
     removeAdmin(userId: string): Promise<void>;
     /** Owner only (admins are refused by the database): every account, newest first. */
     accounts(): Promise<AccountRow[]>;
+    /** Owner only: page visits on the app's website and courtroomdrills.com for the last `days` days. */
+    visitStats(days: number, site: string | null): Promise<VisitStats>;
     /** Results emailed to results@mocktrialcentral.com, newest first. */
     emailedResults(): Promise<EmailedResult[]>;
     /** Adds the (corrected) draft to the record, so the ratings count it. Returns the record entry's id. */
@@ -219,7 +223,39 @@ const DEMO_ADMIN: Backend['admin'] = {
   emailedFileLink: async () => {
     throw new Error('Not in the demo.');
   },
+  visitStats: async () => demoVisits(),
 };
+
+function demoVisits(): VisitStats {
+  const today = new Date();
+  const byDay = Array.from({ length: 30 }, (_, i) => {
+    const d = new Date(today.getTime() - (29 - i) * 86400000);
+    const visits = 20 + ((i * 7) % 13) + Math.round(i / 2);
+    return { day: d.toISOString().slice(0, 10), visits, views: visits * 3 };
+  });
+  const sum = (k: 'views' | 'visits') => byDay.reduce((n, d) => n + d[k], 0);
+  const ago = (m: number) => new Date(today.getTime() - m * 60000).toISOString();
+  return {
+    since: byDay[0].day,
+    sites: ['app.mocktrialcentral.com', 'courtroomdrills.com'],
+    totals: { views: sum('views'), visits: sum('visits'), signedIn: 2, todayViews: byDay[29].views, todayVisits: byDay[29].visits },
+    byDay,
+    bySite: [{ site: 'app.mocktrialcentral.com', views: Math.round(sum('views') * 0.6), visits: Math.round(sum('visits') * 0.55) }, { site: 'courtroomdrills.com', views: Math.round(sum('views') * 0.4), visits: Math.round(sum('visits') * 0.45) }],
+    pages: [
+      { site: 'courtroomdrills.com', path: '/', label: null, views: 640, visits: 410 },
+      { site: 'app.mocktrialcentral.com', path: '/ratings', label: null, views: 520, visits: 300 },
+      { site: 'app.mocktrialcentral.com', path: '/tournament/harbor', label: 'Harbor Invitational', views: 210, visits: 120 },
+    ],
+    referrers: [{ referrer: 'google.com', visits: 220 }, { referrer: 'courtroomdrills.com', visits: 90 }, { referrer: 'linkedin.com', visits: 31 }],
+    countries: [{ country: 'US', visits: 780 }, { country: 'CA', visits: 22 }],
+    devices: [{ device: 'phone', visits: 470 }, { device: 'desktop', visits: 320 }, { device: 'tablet', visits: 25 }],
+    people: [{ userId: 'demo-coach', name: 'Demo Coach', email: 'coach@example.edu', views: 41, days: 6, lastSeen: ago(12) }],
+    recent: [
+      { at: ago(3), site: 'courtroomdrills.com', path: '/', label: null, referrer: 'google.com', country: 'US', device: 'phone', name: null },
+      { at: ago(12), site: 'app.mocktrialcentral.com', path: '/ratings', label: null, referrer: null, country: 'US', device: 'desktop', name: 'Demo Coach' },
+    ],
+  };
+}
 
 function demoBackend(): Backend {
   let cache: AppData | null = null;
@@ -341,6 +377,7 @@ function demoBackend(): Backend {
     async setMyLevel() {},
     async setMyName() {},
     async report() {},
+    logVisit() {},
     async simLaunch() {
       throw new Error('The simulator is not available in demo mode.');
     },
@@ -364,6 +401,11 @@ const toSnake = (s: string) => s.replace(/[A-Z]/g, (c) => `_${c.toLowerCase()}`)
 const toCamel = (s: string) => s.replace(/_([a-z])/g, (_, c: string) => c.toUpperCase());
 const mapKeys = (o: Record<string, unknown>, f: (k: string) => string) =>
   Object.fromEntries(Object.entries(o).map(([k, v]) => [f(k), v]));
+/** snake_case keys to camelCase all the way down (for JSON a database function returns). */
+const deepCamel = (v: unknown): unknown =>
+  Array.isArray(v) ? v.map(deepCamel)
+    : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [toCamel(k), deepCamel(x)]))
+      : v;
 
 const SNAPSHOT_KEY = 'mocktrial.snapshot.v1';
 const ME_KEY = 'mocktrial.me.v1';
@@ -628,6 +670,17 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         : await sb.from('team_invites').delete().eq('team_id', teamId).eq('email', who.email ?? '');
       if (error) throw new Error(error.message);
     },
+    logVisit(path, referrer) {
+      if (Platform.OS !== 'web' || typeof fetch === 'undefined') return;
+      sb.auth.getSession()
+        .then(({ data: s }) => fetch('/api/visit', {
+          method: 'POST',
+          keepalive: true,
+          headers: { 'Content-Type': 'application/json', ...(s.session ? { Authorization: `Bearer ${s.session.access_token}` } : null) },
+          body: JSON.stringify({ path, referrer }),
+        }))
+        .catch(() => {});
+    },
     async simLaunch(tournamentId) {
       const { data: s } = await sb.auth.getSession();
       if (!s.session) throw new Error('Sign in first.');
@@ -700,6 +753,13 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         if (error && error.code === 'PGRST202') throw new Error('Run migration 0017_owner_users.sql in Supabase first.');
         if (error) throw new Error(error.message);
         return ((data ?? []) as Record<string, unknown>[]).map((r) => mapKeys(r, toCamel) as unknown as AccountRow);
+      },
+      async visitStats(days, site) {
+        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/New_York';
+        const { data, error } = await sb.rpc('owner_visit_stats', { p_days: days, p_tz: tz, p_site: site });
+        if (error && error.code === 'PGRST202') throw new Error('Run migration 0019_page_visits.sql in Supabase first.');
+        if (error) throw new Error(error.message);
+        return deepCamel(data) as VisitStats;
       },
       async emailedResults() {
         const { data, error } = await sb.from('emailed_results').select('*').order('received_at', { ascending: false }).limit(200);

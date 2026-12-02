@@ -9,6 +9,7 @@ import { BarlowCondensed_800ExtraBold } from '@expo-google-fonts/barlow-condense
 import { display, useTheme, useWide } from '../lib/theme';
 import { PrivacyBanner } from '../components/PrivacyBanner';
 import { LevelGate } from '../components/LevelGate';
+import { VisitTracker } from '../components/VisitTracker';
 import { BackButton, HomeButton, SiteHeader } from '../components/NavButtons';
 
 function Nav() {
@@ -43,6 +44,7 @@ function Nav() {
       <Stack.Screen name="notifications" options={{ title: 'Notifications' }} />
       <Stack.Screen name="admin" options={{ title: 'Admin' }} />
       <Stack.Screen name="owner" options={{ title: 'Sign-ups' }} />
+      <Stack.Screen name="visitors" options={{ title: 'Visitors' }} />
       <Stack.Screen name="emailed-results" options={{ title: 'Emailed results' }} />
       <Stack.Screen name="tournament/judge" options={{ title: 'Volunteer to judge', presentation: 'modal' }} />
       <Stack.Screen name="tournament/pair" options={{ title: 'Pair a round' }} />
@@ -75,6 +77,7 @@ export default function RootLayout() {
     <StoreProvider>
       <StatusBar style="light" />
       <PrivacyBanner />
+      <VisitTracker />
       <LevelGate>
         <Nav />
       </LevelGate>

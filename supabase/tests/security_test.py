@@ -1,6 +1,6 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0012_emailed_results.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql -f supabase/migrations/0016_dry_run_fixes.sql -f supabase/migrations/0017_owner_users.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0012_emailed_results.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql -f supabase/migrations/0016_dry_run_fixes.sql -f supabase/migrations/0017_owner_users.sql -f supabase/migrations/0018_simulator.sql -f supabase/migrations/0019_page_visits.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
 U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh','coachC','coachD','judge3','stud','later']}
@@ -479,6 +479,25 @@ blocked('an admin cannot see the account list', "select count(*) from owner_list
 blocked('an organizer cannot see the account list', "select count(*) from owner_list_users()", 'org')
 blocked('a stranger cannot see the account list', "select count(*) from owner_list_users()", 'evil')
 blocked('a signed-out visitor cannot see the account list', "select count(*) from owner_list_users()", None)
+
+print('\n-- 0019 owner-only visitor stats')
+psql("insert into page_visits (site, path, referrer, country, device, visitor, user_id) values "
+     "('app.mocktrialcentral.com', '/tournament/N2', 'google.com', 'US', 'phone', 'g1', null), "
+     "('app.mocktrialcentral.com', '/ratings', null, 'US', 'desktop', 'g1', null), "
+     "('courtroomdrills.com', '/', 'bing.com', 'CA', 'desktop', 'g2', null), "
+     "('app.mocktrialcentral.com', '/ratings', null, 'US', 'desktop', 'x', '" + U['coachB'] + "'), "
+     "('app.mocktrialcentral.com', '/ratings', null, 'US', 'desktop', 'y', '" + U['admin'] + "')", superuser=True)
+ok('the owner sees the totals (own visits left out)', "select (owner_visit_stats(30) -> 'totals' ->> 'views') || '|' || (owner_visit_stats(30) -> 'totals' ->> 'visits')", 'admin', '4|3')
+ok('the owner sees who signed in', "select owner_visit_stats(30) -> 'people' -> 0 ->> 'email'", 'admin', 'coachB@x.test')
+ok('pages get competition names', "select owner_visit_stats(30, 'UTC', 'app.mocktrialcentral.com') -> 'pages' @> '[{\"label\": \"N2\"}]'", 'admin', 't')
+ok('one site at a time', "select owner_visit_stats(30, 'Nowhere/Bad', 'courtroomdrills.com') -> 'totals' ->> 'views'", 'admin', '1')
+blocked('an admin cannot see visitor stats', "select owner_visit_stats(30)", 'newbie')
+blocked('a stranger cannot see visitor stats', "select owner_visit_stats(30)", 'evil')
+blocked('a signed-out visitor cannot see visitor stats', "select owner_visit_stats(30)", None)
+blocked('nobody signed in can read visits directly', "select count(*) from page_visits", 'admin')
+blocked('a signed-out visitor cannot read visits', "select count(*) from page_visits", None)
+blocked('a signed-out visitor cannot add visits', "insert into page_visits (site, path) values ('x', '/')", None)
+blocked('a signed-in person cannot add visits', "insert into page_visits (site, path) values ('x', '/')", 'evil')
 
 print(f'\n{fails} failing')
 sys.exit(1 if fails else 0)
