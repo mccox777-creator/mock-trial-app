@@ -2,7 +2,7 @@
 // Everything is the static web app (./dist), except /api/ratings (below), /api/sim/* (sim.ts), /api/visit + /visit.js (visits.ts) and emailed results (email.ts). /api/ratings is the public school Elo leaderboard
 // that other sites (courtroomdrills.com) show. It reads only what the app shows a signed-out visitor,
 // using the public key, so it can never reveal anything the app doesn't.
-import bundledHistory from '../src/data/history-law-school.json';
+import { shippedHistory } from '../src/data/history';
 import type { Level, PastEvent } from '../src/lib/types';
 import { allEvents, leaderboard, type LiveData } from './ratings';
 import { handleEmail, type EmailEnv, type IncomingEmail } from './email';
@@ -92,7 +92,7 @@ async function ratings(req: Request, env: Env, ctx: Ctx) {
   if (hit) return hit;
 
   const today = new Date().toISOString().slice(0, 10);
-  const shipped = level === 'law_school' ? (bundledHistory as unknown as PastEvent[]) : [];
+  const shipped = shippedHistory(level);
   let live: LiveData | null = null;
   try {
     live = await loadLive(env, level);

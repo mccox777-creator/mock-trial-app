@@ -7,7 +7,7 @@
 //    every emailed result; only then does it reach the record and the Mock Trial ELO Ratings.
 // 5. Replies to the sender saying what was received and that it's waiting for review.
 import PostalMime, { type Email } from 'postal-mime';
-import bundledHistory from '../src/data/history-law-school.json';
+import { shippedHistory } from '../src/data/history';
 import type { Level, PastEvent } from '../src/lib/types';
 import { schoolOfTeam } from '../src/lib/history';
 import { attachmentPart, htmlToText, MAX_TEXT, type Part } from './files';
@@ -45,7 +45,7 @@ const SITE = 'https://app.mocktrialcentral.com';
 
 /** Every school already in the record for this level: the record shipped with the app plus database rows. */
 function knownSchools(level: Level, fromDb: string[]): string[] {
-  const shipped = level === 'law_school' ? (bundledHistory as unknown as PastEvent[]) : [];
+  const shipped = shippedHistory(level);
   const set = new Set<string>(fromDb);
   for (const e of shipped) {
     for (const r of e.results) set.add(r.school);
