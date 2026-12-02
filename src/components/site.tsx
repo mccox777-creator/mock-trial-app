@@ -183,7 +183,7 @@ export function NextUpCard({ t, d }: { t: Tournament; d: AppData }) {
 export function useLatestScores(d: AppData | null, limit = 12) {
   return useMemo(() => {
     if (!d) return [];
-    const pub = new Map(d.tournaments.filter((t) => t.resultsPublished).map((t) => [t.id, t]));
+    const pub = new Map(d.tournaments.filter((t) => t.resultsPublished && !t.archivedAt).map((t) => [t.id, t]));
     return d.matches
       .filter((m) => pub.has(m.tournamentId))
       .map((m) => ({ m, t: pub.get(m.tournamentId)!, r: resultFor(m.id, d.ballots) }))

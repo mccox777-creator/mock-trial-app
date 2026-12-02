@@ -89,6 +89,7 @@ export default function TournamentScreen() {
             {organizer && <HeroPill text="You organize this" tone="accent" />}
             {organizer && t.status !== 'draft' && t.approved === false && !t.hidden && <HeroPill text="Unlisted until approved" tone="warn" />}
             {t.hidden && <HeroPill text="Taken down" tone="bad" />}
+            {t.archivedAt && <HeroPill text="Archived" />}
             {locked && <HeroPill text="Final and locked" />}
             {myJudging?.status === 'approved' && <HeroPill text="You're judging" tone="accent" />}
           </>
@@ -210,6 +211,7 @@ export default function TournamentScreen() {
               <Button small kind={t.hidden ? 'secondary' : 'danger'} title={t.hidden ? 'Put it back' : 'Take it down'} onPress={async () => { await backend.admin.setListing(t.id, { hidden: !t.hidden }); await refresh(); }} />
             </Card>
           )}
+          {!organizer && me?.isOwner && <ArchiveAndDelete t={t} />}
         </>
       )}
 
@@ -239,6 +241,7 @@ export default function TournamentScreen() {
               <Button title="Post a bulletin to teams" kind="secondary" onPress={() => router.push(`/bulletin/new?tournamentId=${t.id}`)} />
             </View>
           )}
+          <ArchiveAndDelete t={t} />
         </>
       )}
       {tab === 'teams' && <TeamsTab t={t} regs={regs} organizer={organizer} />}
@@ -263,6 +266,71 @@ function TabBar({ tabs, value, onChange }: { tabs: { id: Tab; label: string }[];
         );
       })}
     </ScrollView>
+  );
+}
+
+/** Organizers (and the owner) archive; only the owner deletes. The database checks both (migration 0022). */
+function ArchiveAndDelete({ t }: { t: Tournament }) {
+  const { me, backend, refresh } = useStore();
+  const c = useTheme();
+  const [confirm, setConfirm] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  const run = async (f: () => Promise<void>) => {
+    setBusy(true);
+    setErr(null);
+    try {
+      await f();
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : 'Something went wrong. Try again.');
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <Card>
+      <Label>Archive</Label>
+      <Body muted>
+        {t.archivedAt
+          ? `Archived on ${fmtDate(t.archivedAt.slice(0, 10))}. It is off the main lists and on the Archive page. Its results still count toward the ELO ratings.`
+          : 'Archiving takes it off the main lists and moves it to the Archive page. Nothing is lost: its page and results stay, and they still count toward the ELO ratings. You can bring it back any time.'}
+      </Body>
+      <Button
+        small
+        kind="secondary"
+        disabled={busy}
+        title={t.archivedAt ? 'Bring it back' : 'Archive this competition'}
+        onPress={() => run(async () => { await backend.archiveCompetition(t.id, !t.archivedAt); await refresh(); })}
+      />
+      {me?.isOwner && (
+        <>
+          <Label style={{ marginTop: space.sm }}>Delete (owner only)</Label>
+          <Body muted>
+            Deletes it for everyone, with its teams, pairings, ballots, chat and alerts. Its results come out of the ELO
+            ratings. This can't be undone in the app.
+          </Body>
+          {confirm ? (
+            <Row>
+              <Button
+                small
+                kind="danger"
+                disabled={busy}
+                title="Yes, delete it for good"
+                onPress={() => run(async () => {
+                  await backend.deleteCompetition(t.id);
+                  router.replace('/competitions');
+                  await refresh();
+                })}
+              />
+              <Button small kind="ghost" title="Keep it" onPress={() => setConfirm(false)} />
+            </Row>
+          ) : (
+            <Button small kind="danger" title="Delete this competition" onPress={() => setConfirm(true)} />
+          )}
+        </>
+      )}
+      {err && <Body style={{ color: c.bad }}>{err}</Body>}
+    </Card>
   );
 }
 

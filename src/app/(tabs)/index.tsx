@@ -22,8 +22,8 @@ export default function HomeScreen() {
   if (!d) return error ? <Screen><Body>{error}</Body></Screen> : <Loading />;
 
   const today = todayLocal();
-  // Unlisted (waiting for approval) and taken-down competitions show only to their organizers.
-  const visible = d.tournaments.filter((t) => (t.status !== 'draft' && t.approved !== false && !t.hidden) || (me && t.directorIds.includes(me.id)));
+  // Unlisted (waiting for approval) and taken-down competitions show only to their organizers. Archived ones live on the Archive page.
+  const visible = d.tournaments.filter((t) => !t.archivedAt && ((t.status !== 'draft' && t.approved !== false && !t.hidden) || (me && t.directorIds.includes(me.id))));
   const upcoming = visible.filter((t) => t.endDate >= today).sort((a, b) => a.startDate.localeCompare(b.startDate));
   const nextUp = upcoming.find((t) => t.status === 'registration_open' && t.registrationDeadline >= today && t.startDate > today) ?? upcoming.find((t) => t.startDate > today);
   const nextRelease = d.cases.filter((cs) => cs.releaseAt > nowLocal()).sort((a, b) => a.releaseAt.localeCompare(b.releaseAt))[0];

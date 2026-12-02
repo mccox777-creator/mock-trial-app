@@ -8,7 +8,7 @@ import type { BulletinKind } from '../../lib/types';
 export default function NewBulletinScreen() {
   const { tournamentId, caseId } = useLocalSearchParams<{ tournamentId?: string; caseId?: string }>();
   const { data, me, level, save } = useStore();
-  const mine = data && me ? data.tournaments.filter((t) => t.directorIds.includes(me.id)) : [];
+  const mine = data && me ? data.tournaments.filter((t) => t.directorIds.includes(me.id) && !t.archivedAt) : [];
   const [tid, setTid] = useState<string>(tournamentId ?? (caseId ? 'none' : mine[0]?.id ?? 'none'));
   const [kind, setKind] = useState<BulletinKind>(caseId ? 'case' : 'general');
   const [title, setTitle] = useState('');

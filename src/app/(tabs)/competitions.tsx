@@ -13,8 +13,9 @@ export default function CompetitionsScreen() {
   if (!d) return error ? <Screen><Body>{error}</Body></Screen> : <Loading />;
 
   const today = todayLocal();
-  // Unlisted (waiting for approval) and taken-down competitions show only to their organizers.
-  const visible = d.tournaments.filter((t) => (t.status !== 'draft' && t.approved !== false && !t.hidden) || (me && t.directorIds.includes(me.id)));
+  // Unlisted (waiting for approval) and taken-down competitions show only to their organizers. Archived ones live on the Archive page.
+  const visible = d.tournaments.filter((t) => !t.archivedAt && ((t.status !== 'draft' && t.approved !== false && !t.hidden) || (me && t.directorIds.includes(me.id))));
+  const archived = d.tournaments.filter((t) => t.archivedAt && ((t.status !== 'draft' && t.approved !== false && !t.hidden) || (me && t.directorIds.includes(me.id)))).length;
   const upcoming = visible.filter((t) => t.endDate >= today).sort((a, b) => a.startDate.localeCompare(b.startDate));
   const past = visible.filter((t) => t.endDate < today).sort((a, b) => b.startDate.localeCompare(a.startDate));
   const nextRelease = d.cases.filter((c) => c.releaseAt > nowLocal()).sort((a, b) => a.releaseAt.localeCompare(b.releaseAt))[0];
@@ -91,6 +92,12 @@ export default function CompetitionsScreen() {
       <CardGrid>
         {past.map((t) => <CompCard key={t.id} t={t} d={d} />)}
       </CardGrid>
+
+      {archived > 0 && (
+        <Row>
+          <Button kind="ghost" title={`Archive · ${archived} older competition${archived === 1 ? '' : 's'}`} onPress={() => router.push('/archive')} />
+        </Row>
+      )}
     </Screen>
   );
 }

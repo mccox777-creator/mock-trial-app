@@ -18,7 +18,9 @@ export default function AccountScreen() {
 
   const myTeams = me ? data.teams.filter((t) => me.teamIds.includes(t.id)) : [];
   const myRegs = data.registrations.filter((r) => me && (r.submittedBy === me.id || me.teamIds.includes(r.teamId)));
-  const directing = me ? data.tournaments.filter((t) => t.directorIds.includes(me.id)) : [];
+  const allDirecting = me ? data.tournaments.filter((t) => t.directorIds.includes(me.id)) : [];
+  const directing = allDirecting.filter((t) => !t.archivedAt);
+  const archivedCount = allDirecting.length - directing.length;
   const myJudging = me ? data.judgeSignups.filter((j) => j.userId === me.id) : [];
   const myTrials = me ? data.matches.filter((m) => m.judgeIds.includes(me.id)).sort((a, b) => a.startsAt.localeCompare(b.startsAt)) : [];
   const demoWho = me ? (Object.keys(DEMO_USERS) as (keyof typeof DEMO_USERS)[]).find((k) => DEMO_USERS[k].id === me.id) : undefined;
@@ -62,7 +64,7 @@ export default function AccountScreen() {
 
           <Label>Competitions you run</Label>
           <OrganizerCard />
-          {directing.length === 0 ? (
+          {allDirecting.length === 0 ? (
             <Card>
               <Body muted>Directing a tournament? Create it here and teams can sign up in the app.</Body>
               <Button title="Create a competition" onPress={() => router.push('/tournament/new')} />
@@ -82,6 +84,7 @@ export default function AccountScreen() {
               </Card>
             ))
           )}
+          {archivedCount > 0 && <Button small kind="ghost" title={`${archivedCount} archived · See the archive`} onPress={() => router.push('/archive')} />}
 
           {(myJudging.length > 0 || myTrials.length > 0) && <Label>Your judging</Label>}
           {myTrials.map((m) => {

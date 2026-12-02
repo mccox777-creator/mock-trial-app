@@ -64,6 +64,7 @@ function Nav() {
       <Stack.Screen name="support" options={{ title: 'Help' }} />
       <Stack.Screen name="terms" options={{ title: 'Terms of use' }} />
       <Stack.Screen name="news" options={{ title: 'News' }} />
+      <Stack.Screen name="archive" options={{ title: 'Archive' }} />
       <Stack.Screen name="ratings" options={{ title: 'Mock Trial ELO Ratings' }} />
       <Stack.Screen name="case/new" options={{ title: 'Release a case', presentation: 'modal' }} />
       <Stack.Screen name="bulletin/new" options={{ title: 'Post a bulletin', presentation: 'modal' }} />

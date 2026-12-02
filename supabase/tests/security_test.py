@@ -1,6 +1,6 @@
 import os, subprocess, sys, uuid
 # Attack tests for the database rules. Needs a scratch Postgres 15+ (never a real project):
-#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0012_emailed_results.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql -f supabase/migrations/0016_dry_run_fixes.sql -f supabase/migrations/0017_owner_users.sql -f supabase/migrations/0018_simulator.sql -f supabase/migrations/0019_page_visits.sql -f supabase/migrations/0020_college_high_school.sql -f supabase/migrations/0021_amta_pairing.sql
+#   createdb t && psql -d t -f supabase/tests/supabase_stub.sql -f supabase/migrations/0001_initial.sql -f supabase/migrations/0002_security.sql -f supabase/migrations/0003_scoring_and_video.sql -f supabase/migrations/0004_notifications.sql -f supabase/migrations/0005_pairing_options.sql -f supabase/migrations/0006_past_results.sql -f supabase/migrations/0007_entry_controls_and_moderation.sql -f supabase/migrations/0008_account_deletion.sql -f supabase/migrations/0009_rosters_and_awards.sql -f supabase/migrations/0010_admin_roles.sql -f supabase/migrations/0011_admin_levels.sql -f supabase/migrations/0012_emailed_results.sql -f supabase/migrations/0013_hosting.sql -f supabase/migrations/0014_admin_listings_approved.sql -f supabase/migrations/0015_ballot_release.sql -f supabase/migrations/0016_dry_run_fixes.sql -f supabase/migrations/0017_owner_users.sql -f supabase/migrations/0018_simulator.sql -f supabase/migrations/0019_page_visits.sql -f supabase/migrations/0020_college_high_school.sql -f supabase/migrations/0021_amta_pairing.sql -f supabase/migrations/0022_archive_and_delete.sql
 #   PGARGS='-h localhost -U postgres -d t' python3 supabase/tests/security_test.py
 PG = os.environ.get('PGARGS', '-d t').split()
 U = {n: str(uuid.uuid5(uuid.NAMESPACE_DNS, n)) for n in ['org','org2','judge','judge2','coachA','coachB','compA','evil','admin','newbie','fresh','coachC','coachD','judge3','stud','later']}
@@ -499,6 +499,38 @@ blocked('nobody signed in can read visits directly', "select count(*) from page_
 blocked('a signed-out visitor cannot read visits', "select count(*) from page_visits", None)
 blocked('a signed-out visitor cannot add visits', "insert into page_visits (site, path) values ('x', '/')", None)
 blocked('a signed-in person cannot add visits', "insert into page_visits (site, path) values ('x', '/')", 'evil')
+
+print('\n-- 0022 archive and delete')
+ok('an organizer archives their own competition, even locked', "select archive_competition('T1', true); select (archived_at is not null)::text || '|' || (archived_by = '" + U['org'] + "')::text from tournaments where id='T1'", 'org', 'true|true')
+ok('archived competitions stay readable', "select count(*) from tournaments where id='T1'", 'evil', 1)
+blocked('a locked competition still cannot be edited', "update tournaments set name='changed' where id='T1'", 'org')
+ok('an organizer brings it back', "select archive_competition('T1', false); select (archived_at is null)::text from tournaments where id='T1'", 'org', 'true')
+ok('an organizer archives with a plain update too', "update tournaments set archived_at = now() where id='T5' returning (archived_by = '" + U['org'] + "')::text", 'org', 'true')
+blocked('another organizer cannot archive it', "select archive_competition('T1', true)", 'org2')
+blocked('a stranger cannot archive it', "select archive_competition('T1', true)", 'evil')
+psql("insert into platform_admins (user_id, role, level) values ('" + U['judge2'] + "', 'admin', 'law_school') on conflict do nothing", superuser=True)
+ok('(a law school admin can moderate it)', "update tournaments set hidden = hidden where id='T2' returning id", 'judge2', 'T2')
+blocked('a circuit admin cannot archive it', "update tournaments set archived_at = now() where id='T2'", 'judge2')
+blocked('a signed-out visitor cannot archive it', "select archive_competition('T1', true)", None)
+ok('a new competition never starts archived', "insert into tournaments (id, level, name, start_date, end_date, registration_deadline, team_cap, status, director_ids, archived_at) values ('AR1', 'law_school', 'AR1', current_date+30, current_date+32, current_date+10, 2, 'registration_open', array['" + U['org'] + "']::uuid[], now()) returning (archived_at is null)::text", 'org', 'true')
+ok('the owner can archive anyone\'s competition', "select archive_competition('T2', true); select (archived_at is not null)::text from tournaments where id='T2'", 'admin', 'true')
+blocked('the organizer cannot delete their competition', "select delete_competition('T1')", 'org')
+blocked('a plain delete does nothing', "with x as (delete from tournaments where id='T1' returning 1) select count(*) from x", 'org', 0)
+blocked('a circuit admin cannot delete it', "select delete_competition('T1')", 'judge2')
+blocked('a stranger cannot delete it', "select delete_competition('T1')", 'evil')
+blocked('a signed-out visitor cannot delete it', "select delete_competition('T1')", None)
+psql("insert into notifications (user_id, kind, title, link) values ('" + U['judge3'] + "', 'results', 'x', '/tournament/T1'), ('" + U['judge3'] + "', 'pairing', 'x', '/match/m1'), ('" + U['judge3'] + "', 'results', 'keep', '/tournament/T2')", superuser=True)
+ok('the owner deletes a locked competition with trials and ballots', "select delete_competition('T1')", 'admin')
+good, out = psql("select (select count(*) from tournaments where id='T1') + (select count(*) from matches where tournament_id='T1') + (select count(*) from ballots where match_id in ('m1','m2')) + (select count(*) from registrations where tournament_id='T1') + (select count(*) from judge_signups where tournament_id='T1')", superuser=True)
+print(('PASS ' if out == '0' else 'FAIL ') + 'allowed: nothing of it is left' + ('' if out == '0' else f'  -> {out}')); fails += out != '0'
+good, out = psql("select count(*) from notifications where link in ('/tournament/T1', '/match/m1')", superuser=True)
+print(('PASS ' if out == '0' else 'FAIL ') + 'allowed: its alerts are gone' + ('' if out == '0' else f'  -> {out}')); fails += out != '0'
+good, out = psql("select count(*) from notifications where link = '/tournament/T2'", superuser=True)
+print(('PASS ' if out == '1' else 'FAIL ') + 'allowed: other alerts stay' + ('' if out == '1' else f'  -> {out}')); fails += out != '1'
+good, out = psql("select count(*) from change_log where table_name = 'tournaments' and row_id = 'T1' and action = 'DELETE'", superuser=True)
+print(('PASS ' if out == '1' else 'FAIL ') + 'allowed: a copy stays in the change log' + ('' if out == '1' else f'  -> {out}')); fails += out != '1'
+blocked('deleting it twice says it is gone', "select delete_competition('T1')", 'admin')
+ok('other competitions are untouched', "select count(*) from matches where tournament_id='H1'", 'admin', 2)
 
 print(f'\n{fails} failing')
 sys.exit(1 if fails else 0)
