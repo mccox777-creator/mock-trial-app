@@ -232,6 +232,12 @@ export interface Tournament {
   approved?: boolean;
   /** Set by a platform admin to take a competition down. */
   hidden?: boolean;
+  /**
+   * When an organizer (or the owner) archived it: it leaves the everyday lists but stays on the Archive page, and its
+   * results still count toward the ratings. Only archive_competition() changes it (migration 0022).
+   */
+  archivedAt?: string | null;
+  archivedBy?: string | null;
   /** Most teams one school may enter; null for no limit. */
   maxTeamsPerSchool?: number | null;
   /** Teams that break to elimination rounds after the prelims: 0 (none), 2 (a final), 4, 8 or 16. */

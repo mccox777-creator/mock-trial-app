@@ -30,7 +30,7 @@ export function MyTrials({ d }: { d: AppData }) {
   const { me } = useStore();
   if (!me) return null;
   const today = todayLocal();
-  const live = new Map(d.tournaments.filter((t) => t.endDate >= today && !t.finalizedAt).map((t) => [t.id, t]));
+  const live = new Map(d.tournaments.filter((t) => t.endDate >= today && !t.finalizedAt && !t.archivedAt).map((t) => [t.id, t]));
   const mine = d.matches
     .filter((m) => live.has(m.tournamentId) && (m.judgeIds.includes(me.id) || me.teamIds.includes(m.pTeamId) || me.teamIds.includes(m.dTeamId)))
     .sort((a, b) => a.startsAt.localeCompare(b.startsAt) || a.round - b.round);

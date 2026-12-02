@@ -132,6 +132,10 @@ export interface Backend {
   logVisit(path: string, referrer: string): void;
   /** Organizers: the simulator rounds' scores for this competition, newest first. */
   simResults(tournamentId: string): Promise<SimResult[]>;
+  /** The competition's organizers or the owner: move it to the Archive (or back). Its results still count. */
+  archiveCompetition(tournamentId: string, archived: boolean): Promise<void>;
+  /** Owner only (the database refuses everyone else): delete the competition and everything in it, for good. */
+  deleteCompetition(tournamentId: string): Promise<void>;
   /** Flag something to the platform admins. */
   report(kind: ReportKind, targetId: string, reason: ReportReason, details: string): Promise<void>;
   /** Platform admins only; the database refuses everyone else. */
@@ -301,6 +305,32 @@ function demoBackend(): Backend {
     async remove(table, id) {
       const data = await loadAll();
       cache = { ...data, [table]: (data[table] as { id: string }[]).filter((r) => r.id !== id) };
+      await save();
+    },
+    async archiveCompetition(tournamentId, archived) {
+      const data = await loadAll();
+      const by = (await AsyncStorage.getItem(DEMO_USER_KEY).catch(() => null)) ?? 'director';
+      const who = DEMO_USERS[by as keyof typeof DEMO_USERS]?.id ?? null;
+      cache = { ...data, tournaments: data.tournaments.map((t) => (t.id === tournamentId ? { ...t, archivedAt: archived ? new Date().toISOString() : null, archivedBy: archived ? who : null } : t)) };
+      await save();
+    },
+    async deleteCompetition(tournamentId) {
+      const data = await loadAll();
+      const matchIds = new Set(data.matches.filter((m) => m.tournamentId === tournamentId).map((m) => m.id));
+      const mine = <T extends { tournamentId?: string | null }>(rows: T[]) => rows.filter((r) => r.tournamentId !== tournamentId);
+      cache = {
+        ...data,
+        tournaments: data.tournaments.filter((t) => t.id !== tournamentId),
+        registrations: mine(data.registrations),
+        judgeSignups: mine(data.judgeSignups),
+        matches: mine(data.matches),
+        ballots: data.ballots.filter((b) => !matchIds.has(b.matchId)),
+        recordings: data.recordings.filter((r) => !matchIds.has(r.matchId)),
+        bulletins: mine(data.bulletins),
+        messages: mine(data.messages),
+        rosterEntries: mine(data.rosterEntries),
+        awards: mine(data.awards),
+      };
       await save();
     },
     subscribe(fn) {
@@ -510,6 +540,11 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       // that already exist, so an organizer confirming a coach's registration (or a judge's sign-up) was refused
       // even though the UPDATE rule allows it.
       const rec = mapKeys(row as unknown as Record<string, unknown>, toSnake);
+      // Archiving goes only through archive_competition(), so saving a stale copy can't undo it.
+      if (table === 'tournaments') {
+        delete rec.archived_at;
+        delete rec.archived_by;
+      }
       const upd = await sb.from(TABLES[table]).update(rec).eq('id', rec.id as string).select('id');
       if (upd.error) throw asError(upd.error);
       if (upd.data && upd.data.length > 0) return;
@@ -708,6 +743,16 @@ function supabaseBackend(url: string, anonKey: string): Backend {
         const m = mapKeys(r, toCamel) as unknown as SimResult & { team?: string | null };
         return { ...m, who: m.team ? `${m.who} (${m.team})` : m.who, score: m.score == null ? null : Number(m.score) };
       });
+    },
+    async archiveCompetition(tournamentId, archived) {
+      const { error } = await sb.rpc('archive_competition', { p_id: tournamentId, p_archive: archived });
+      if (error && (error.code === 'PGRST202' || /function .* does not exist/i.test(error.message))) throw new Error('Run migration 0022_archive_and_delete.sql in Supabase first.');
+      if (error) throw asError(error);
+    },
+    async deleteCompetition(tournamentId) {
+      const { error } = await sb.rpc('delete_competition', { p_id: tournamentId });
+      if (error && (error.code === 'PGRST202' || /function .* does not exist/i.test(error.message))) throw new Error('Run migration 0022_archive_and_delete.sql in Supabase first.');
+      if (error) throw asError(error);
     },
     async report(kind, targetId, reason, details) {
       const { error } = await sb.from('reports').insert({ kind, target_id: targetId, reason, details: details.trim() });
