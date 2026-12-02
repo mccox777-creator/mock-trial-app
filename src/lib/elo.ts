@@ -23,8 +23,11 @@ export function kFactor(rating: number, eventsPlayed: number) {
   if (eventsPlayed < 5) return 40;
   return rating >= 2400 + SCALE_SHIFT ? 10 : 20;
 }
-/** Under this many competitions a rating is provisional, as in chess. */
+/** Under this many competitions a rating is provisional, as in chess. Law school and collegiate. */
 export const PROVISIONAL_UNDER = 5;
+/** Per circuit. High school ranks after 3 (Chris, 2026-12-02): its record is thinner, and 5 left almost every school unranked. */
+export const PROVISIONAL_BY_LEVEL: Record<PastEvent['level'], number> = { law_school: PROVISIONAL_UNDER, collegiate: PROVISIONAL_UNDER, high_school: 3 };
+export const provisionalUnder = (level: PastEvent['level']) => PROVISIONAL_BY_LEVEL[level] ?? PROVISIONAL_UNDER;
 
 /** Tiers inside a size division (Chris, 2026-11-28): divisions differ in size, so each tier covers a share of the group:
  * top 5% Tier 1, through 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5 (cutoffs rounded up). */
@@ -186,7 +189,9 @@ export function computeElo(events: PastEvent[]): Map<string, EloRow> {
       me.history.push({ eventId: e.id, before, after, ahead, behind, k, weight, expected: exp, teams: mine.length, tier: Math.min(...mine.map((t) => t.tier)) });
     }
   }
-  for (const r of rows.values()) r.provisional = r.events < PROVISIONAL_UNDER;
+  // Every event in one list is from the same circuit.
+  const min = events.length ? provisionalUnder(events[0].level) : PROVISIONAL_UNDER;
+  for (const r of rows.values()) r.provisional = r.events < min;
   return rows;
 }
 

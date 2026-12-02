@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { Linking, Platform } from 'react-native';
 import { router } from 'expo-router';
 import { Body, Button, Card, H1, H2, Label, Loading, Screen } from '../components/ui';
-import { chronological, eloFor, GAMES_PER_EVENT, PROVISIONAL_UNDER, SCALE_SHIFT, START } from '../lib/elo';
+import { chronological, eloFor, GAMES_PER_EVENT, PROVISIONAL_UNDER, provisionalUnder, SCALE_SHIFT, START } from '../lib/elo';
 import { DIVISIONS_TEXT } from '../lib/divisions';
 import { useHistory, useStore } from '../lib/store';
 import { isAdminFor } from '../lib/types';
@@ -106,7 +106,7 @@ function RatingsMath() {
     ? STEPS
     : STEPS.map((s) =>
         s.title === '6. Classes'
-          ? { title: '6. Classes and groups', body: [`Under ${PROVISIONAL_UNDER} competitions a rating is provisional: the school is listed separately, without a rank, until it has ${PROVISIONAL_UNDER}. Schools are grouped by state (from the school's listing in the app, or else the state where it competed most in the record). Groups are display only; places in a state count ranked schools only.`] }
+          ? { title: '6. Classes and groups', body: [`Under ${provisionalUnder(level)} competitions a rating is provisional: the school is listed separately, without a rank, until it has ${provisionalUnder(level)}. Schools are grouped by state (from the school's listing in the app, or else the state where it competed most in the record). Groups are display only; places in a state count ranked schools only.`] }
           : s.title.startsWith('1.')
             ? { ...s, body: [`A school gets a rating of ${START} at its first competition in the record.`, ...s.body.slice(1)] }
             : s,

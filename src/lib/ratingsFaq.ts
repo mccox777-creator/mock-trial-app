@@ -1,7 +1,7 @@
 // The public Mock Trial ELO Ratings FAQ (Chris, 2026-11-30): everyone except admins sees this instead of the math.
 // The full method stays on the admin page; anyone who wants it can ask. Keep every answer true to src/lib/elo.ts,
 // src/lib/closedCompetitions.ts and src/lib/elims.ts.
-import { PROVISIONAL_UNDER, START } from './elo';
+import { PROVISIONAL_UNDER, START, provisionalUnder } from './elo';
 import { DIVISIONS_TEXT } from './divisions';
 import type { Level } from './types';
 
@@ -155,7 +155,12 @@ const STATE_QS: Record<Exclude<Level, 'law_school'>, { q: string; a: string }[]>
 export function ratingsFaq(level: Level): { q: string; a: string }[] {
   if (level === 'law_school') return RATINGS_FAQ;
   const over = OTHER[level];
-  const out = RATINGS_FAQ.filter((f) => !LAW_ONLY.has(f.q)).map((f) => ({ q: f.q, a: over[f.q] ?? f.a }));
+  const min = provisionalUnder(level);
+  const out = RATINGS_FAQ.filter((f) => !LAW_ONLY.has(f.q)).map((f) => ({
+    q: f.q,
+    // High school ranks after fewer competitions than law school and college.
+    a: (over[f.q] ?? f.a).replaceAll(`${PROVISIONAL_UNDER} competitions`, `${min} competitions`).replaceAll(`has ${PROVISIONAL_UNDER}`, `has ${min}`),
+  }));
   // Put the state questions after the provisional one.
   const at = out.findIndex((f) => f.q === 'Why are some schools listed as provisional?') + 1;
   out.splice(at, 0, ...STATE_QS[level]);

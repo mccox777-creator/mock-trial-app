@@ -6,7 +6,7 @@ import { PastEventCard } from '../../components/CircuitHistory';
 import { useHistory, useStore } from '../../lib/store';
 import { isAdminFor } from '../../lib/types';
 import { circuitPoints, finishText, schoolHistory, seasonsOf } from '../../lib/history';
-import { PROVISIONAL_UNDER, START, eloFor, fmtChange, tierInGroup } from '../../lib/elo';
+import { provisionalUnder, START, eloFor, fmtChange, tierInGroup } from '../../lib/elo';
 import { useGrouper } from '../../lib/groups';
 import { ENROLLMENT_SOURCE, divisionTiers, enrollmentOf } from '../../lib/divisions';
 import { space } from '../../lib/theme';
@@ -47,7 +47,7 @@ export default function SchoolHistoryScreen() {
           <Label>Mock Trial ELO Rating</Label>
           <Row style={{ alignItems: 'baseline' }}>
             <H1>{String(Math.round(mine.rating))}</H1>
-            <Body muted>{mine.provisional ? `Provisional · ranked after ${PROVISIONAL_UNDER} competitions` : `#${rank} of ${elo!.ranked.length}`}</Body>
+            <Body muted>{mine.provisional ? `Provisional · ranked after ${provisionalUnder(level)} competitions` : `#${rank} of ${elo!.ranked.length}`}</Body>
           </Row>
           <Body muted>{`Peak ${Math.round(mine.peak)} · started at ${START} · ${mine.events} competitions rated`}</Body>
           {stateLine && <Body muted>{stateLine}</Body>}

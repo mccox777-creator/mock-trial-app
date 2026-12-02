@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { router } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Body, Button, Card, Label, Segmented } from './ui';
-import { PROVISIONAL_UNDER, START, eloFor, recentElo, termLabel } from '../lib/elo';
+import { provisionalUnder, START, eloFor, recentElo, termLabel } from '../lib/elo';
 import type { PastEvent } from '../lib/types';
 import { ENROLLMENT_SOURCE } from '../lib/divisions';
 import { useGrouper } from '../lib/groups';
@@ -18,6 +18,7 @@ export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings,
   const c = useTheme();
   const { level } = useStore();
   const circuit = circuitOf(level);
+  const PROVISIONAL_UNDER = provisionalUnder(level);
   const [span, setSpan] = useState<'all' | 'recent'>('all');
   const today = new Date().toISOString().slice(0, 10);
   const allTime = useMemo(() => eloFor(events), [events]);
