@@ -1,0 +1,250 @@
+                  AMTA Regional Tournament
+                  Hosted by Seton Hall University in South Orange, NJ
+                  February 28 - March 1, 2026
+                  Official Tabulation Summary
+
+Team                                        Round 1           Round 2            Round 3           Round 4               Summary
+1185                                     Δ     v.  1348     Π     v.  1546    Δ     v.  1613     Π     v.  1694        8  -   0    - 0
+Rutgers University                       W           W      W           W     W           W      W           W      CS     OCS       PD
+                                         +14       +2      +48        +64     +31       +12      +1        +1       16.5      72     +173
+1186                                     Π     v.  1264     Δ     v.  1593    Π     v.  1784     Δ     v.  1265        7  -   1    - 0
+Rutgers University                       W            L     W           W     W           W      W           W      CS     OCS       PD
+                                          +8       -9      +25        +19      +7       +5      +12        +6         13     76.5    +73
+1264                                     Δ     v.  1186     Π     v.  1290    Π     v.  1562     Δ     v.  1348        3  -   5    - 0
+Seton Hall University                    L           W      L           L     W           W      L           L      CS     OCS       PD
+                                           -8      +9       -13       -9      +32       +26      -10       -7         21      57     +20
+1265                                     Π     v.  1593     Δ     v.  1613    Δ     v.  1546     Π     v.  1186        3  -   5    - 0
+Seton Hall University                    W            L     L           L     W           W      L           L      CS     OCS       PD
+                                          +6       -15       -4       -14     +24       +28      -12       -6         18     68.5    +7
+1290                                     Π     v.  1613     Δ     v.  1264    Δ     v.  1349     Π     v.  1734        5  -   3    - 0
+Fordham University, Lincoln Center       L            L     W           W     W           W      W           L      CS     OCS       PD
+                                           -9      -3      +13        +9      +14       +4       +1        -1       17.5      70     +28
+1348                                     Π     v.  1185     Δ     v.  1443    Δ     v.  1412     Π     v.  1264        6  -   2    - 0
+University of Pennsylvania               L            L     W           W     W           W      W           W      CS     OCS       PD
+                                         -14       -2      +32        +29     +14       +18     +10        +7         16      67     +94
+1349                                     Δ     v.  1735     Π     v.  1784    Π     v.  1290     Δ     v.  1785        3  -   4    - 1
+University of Pennsylvania               W           W      L           L     L            L     T           W      CS     OCS       PD
+                                          +6       +13      -14       -8      -14       -4         0       +4         15     70.5    -17
+1365                                     Δ     v.  1592     Π     v.  1694    Π     v.  1985     Δ     v.  1443        2  -   6    - 0
+Yeshiva University                       L            L     L           L     L            L     W           W      CS     OCS       PD
+                                         -55       -27       -6       -4        -8      -12      +7        +3       17.5      54     -102
+1412                                     Δ     v.  1694     Π     v.  1614    Π     v.  1348     Δ     v.  1725        4  -   4    - 0
+University of Connecticut                W           W      L           L     L            L     W           W      CS     OCS       PD
+                                         +13       +14      -12       -7      -14       -18      +6        +8       16.5      62     -10
+1443                                     Δ     v.  1546     Π     v.  1348    Δ     v.  1593     Π     v.  1365        1  -   7    - 0
+Washington Adventist University          L           W      L           L     L            L     L           L      CS     OCS       PD
+                                           -2      +2       -32       -29     -24       -49       -7       -3         13     69.5    -144
+1546                                     Π     v.  1443     Δ     v.  1185    Π     v.  1265     Δ     v.  1985        2  -   6    - 0
+SUNY Stony Brook University              W            L     L           L     L            L     L           W      CS     OCS       PD
+                                          +2       -2       -48       -64     -24       -28       -2       +5         19      54     -161
+1562                                     Δ     v.  1784     Π     v.  1735    Δ     v.  1264     Π     v.  1747        3  -   5    - 0
+Monmouth University                      L           W      L           L     L            L     W           W      CS     OCS       PD
+                                           -9      +4       -25       -16     -32       -26     +14        +6       10.5     73.5    -84
+1592                                     Π     v.  1365     Δ     v.  1734    Π     v.  1614     Δ     v.  1784        7  -   1    - 0
+Swarthmore College                       W           W      W           W     W           W      L           W      CS     OCS       PD
+                                         +55       +27     +10        +16     +14       +13      -13       +21        17     68.5    +143
+1593                                     Δ     v.  1265     Π     v.  1186    Π     v.  1443     Δ     v.  1614        3  -   5    - 0
+Swarthmore College                       L           W      L           L     W           W      L           L      CS     OCS       PD
+                                           -6      +15      -25       -19     +24       +49       -2       -6         17      60     +30
+1613                                     Δ     v.  1290     Π     v.  1265    Π     v.  1185     Δ     v.  1735        6  -   2    - 0
+Fordham University, Rose Hill            W           W      W           W     L            L     W           W      CS     OCS       PD
+                                          +9       +3       +4        +14     -31       -12      +4        +7       19.5      67     -2
+
+AMTA Regional Tournament Tab Summary
+  Team                                       Round 1           Round 2           Round 3           Round 4              Summary
+  1614                                    Π     v.  1725     Δ    v.   1412    Δ     v.  1592    Π     v.  1593        6 -    2   -  0
+  Fordham University, Rose Hill           W           W     W           W      L           L     W           W     CS      OCS       PD
+                                          +20       +12     +12        +7      -14       -13      +2       +6        16      63      +32
+  1694                                    Π     v.  1412     Δ    v.   1365    Π     v.  1735    Δ     v.  1185        2 -    5   -  1
+  Manhattan University                     L           L    W           W      L           T     L           L     CS      OCS       PD
+                                           -13      -14      +6        +4      -17       0        -1       -1       17.5    65.5     -36
+  1725                                     Δ    v.  1614     Π    v.   1785    Δ     v.  1747    Π     v.  1412        2 -    6   -  0
+  Connecticut College                      L           L     L           L     W           W     L           L     CS      OCS       PD
+                                           -20      -12       -6       -7      +7        +12      -6       -8       12.5     67      -40
+  1734                                     Δ    v.  1747     Π    v.   1592    Π     v.  1785    Δ     v.  1290        5 -    3   -  0
+  Vassar College                          W           W      L           L     W           W     L           W     CS      OCS       PD
+                                          +56       +33      -10       -16    +20        +2       -1       +1       14.5     69      +85
+  1735                                    Π     v.  1349     Δ    v.   1562    Δ     v.  1694    Π     v.  1613        3 -    4   -  1
+  Vassar College                           L           L    W           W      W           T     L           L     CS      OCS       PD
+                                            -6      -13     +25        +16    +17        0        -4       -7        15     62.5     +28
+  1747                                    Π     v.  1734     Δ    v.   1985    Π     v.  1725    Δ     v.  1562        0 -    8   -  0
+  Stevens Institute of Technology          L           L     L           L     L           L     L           L     CS      OCS       PD
+                                           -56      -33      -31       -16      -7       -12     -14       -6        17      44      -175
+  1784                                    Π     v.  1562     Δ    v.   1349    Δ     v.  1186    Π     v.  1592        4 -    4   -  0
+  New York University                     W            L    W           W      L           L     W           L     CS      OCS       PD
+                                           +9       -4      +14        +8       -7       -5     +13        -21      20.5    55.5     +7
+  1785                                    Π     v.  1985     Δ    v.   1725    Δ     v.  1734    Π     v.  1349        2 -    5   -  1
+  New York University                      L           L    W           W      L           L     T           L     CS      OCS       PD
+                                           -10      -16      +6        +7      -20       -2        0       -4       17.5    48.5     -39
+  1985                                     Δ    v.  1785     Π    v.   1747    Δ     v.  1365    Π     v.  1546        7 -    1   -  0
+  Bye Buster Team                         W           W     W           W      W           W     W           L     CS      OCS       PD
+                                          +10       +16     +31        +16     +8        +12      +2       -5        6.5     71      +90
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                               Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Michael Gelfand
+          Kevin Solove
+
+                                                           Outstanding Trial Teams
+                                Earning bids to the Opening Round Championship Series Tournament
+                                                     March 21 - 22, 2026, Washington, D.C.
+
+Team         School                                                       Record
+1185         Rutgers University                                           8 Wins (CS: 16.5, OCS: 72, PD: 173)                        0
+1592         Swarthmore College                                           7 Wins (CS: 17, OCS: 68.5, PD: 143)                        0
+1186         Rutgers University                                           7 Wins (CS: 13, OCS: 76.5, PD: 73)                         0
+1613         Fordham University, Rose Hill                                6 Wins (CS: 19.5, OCS: 67, PD: -2)                         0
+1348         University of Pennsylvania                                   6 Wins (CS: 16, OCS: 67, PD: 94)                           0
+1614         Fordham University, Rose Hill                                6 Wins (CS: 16, OCS: 63, PD: 32)                           0
+
+Honorable Mention
+1290         Fordham University, Lincoln Center                           5 Wins (CS: 17.5, OCS: 70, PD: 28)
+1734         Vassar College                                               5 Wins (CS: 14.5, OCS: 69, PD: 85)
+1784         New York University                                          4 Wins (CS: 20.5, OCS: 55.5, PD: 7)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27     1349           University of Pennsylvania
+   26     1985           Bye Buster Team                                  Honorable Mention
+
+
+Outstanding Witnesses
+Points                Name                                                   Team #      School
+  ∏20                 Khylan Stubblefield                                     1592       Swarthmore College
+  ∆19                 Angelina Alias                                          1290       Fordham University, Lincoln Center
+  ∏19                 Alejandro Padilla                                       1785       New York University
+  ∏18                 Katherine O'Connor                                      1185       Rutgers University
+  ∏18                 Ayush Nimak                                             1185       Rutgers University
+  ∆17                 Eliot Watson                                            1735       Vassar College
+  ∆17                 Ella Manhardt                                           1735       Vassar College
+  ∆17                 Melody Luo                                              1348       University of Pennsylvania
+  ∏17                 Sarah Currie                                            1348       University of Pennsylvania
+  ∆17                 SHAYAN CHAUDHURY                                        1186       Rutgers University
+
+Outstanding Attorneys
+Points                Name                                                   Team #      School
+  ∆20                 Graham Bailey                                           1735       Vassar College
+  ∏20                 Alice Ko                                                1185       Rutgers University
+  ∆20                 Emma Brown                                              1734       Vassar College
+  ∏19                 Maxwell Chosed                                          1592       Swarthmore College
+  ∆19                 Adrian  Duran Rey                                       1592       Swarthmore College
+
+                                                                                                                                                  Page 3 of 4
+
+∆19                 Zachary  Epstein                                         1186       Rutgers University
+∏19                 Arwen Zhang                                              1348       University of Pennsylvania
+∆19                 Katie Scott                                              1613       Fordham University, Rose Hill
+∆18                 Ainai Habtom                                             1348       University of Pennsylvania
+∆18                 Ayush Nimak                                              1185       Rutgers University
+∆18                 Nicole Soares                                            1412       University of Connecticut
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

@@ -1,0 +1,102 @@
+                        Hooter Invitational Tabulation Summary
+                        Hosted by Temple University Mock Trial in Philadelphia, PA
+                        December 7-8, 2024
+
+
+Team                                         Round 1          Round 2          Round 3         Round 4              Summary
+                 1056                      Δ     v.  1590   𝚷     v. 1338    𝚷    v.  1634    Δ    v.  1072      5  -   2    -     1
+                                           L          W    W           W     L          T   W           W     CS      OCS      PD
+           Rider University                 -5       +3    +12        +4      -8         0    +8        +2    15.5     70.5     +16
+                  1071                     Δ     v.  1147   𝚷     v. 1584    Δ    v.  1633   𝚷     v.  1366      6  -   2    -     0
+                                           W          W    W           W    W           L   L           W     CS      OCS      PD
+          Drexel Unviersity A              +8        +9    +19        +11    +5        -5     -8        +12     20       61     51
+                 1072                      Δ     v.  1633   𝚷     v.  1147   Δ    v.  1440   𝚷     v.  1056      3  -   5    -     0
+                                           L          L    L           W    W           W   L            L    CS      OCS      PD
+          Drexel University B               -2       -12     -7       +2     +2        +6     -8        -2    17.5     60.5      -21
+                  1147                     𝚷     v.  1071   Δ     v. 1072    Δ    v.  1338   𝚷     v.  1633      5  -   3    -     0
+                                           L          L     W          L    W           W    W          W     CS      OCS      PD
+            Pace University                 -8       -9     +7        -2    +12        +5    +11        +3    15.5     69.5     19
+                 1338                      𝚷     v.  1438   Δ     v. 1056    𝚷    v.  1147    Δ    v.  1584      1  -   6    -     1
+                                           L          W    L           L     L          L   T            L    CS      OCS      PD
+         LaSalle University A               -2       +3     -12       -4     -12       -5      0        -8      16     62.5     -40
+                 1339                      Δ     v.  1985   𝚷     v. 1633    Δ    v.  1366   𝚷     v.  1440      2  -   6    -     0
+                                           W          W     L          L    L           L     L          L    CS      OCS      PD
+         LaSalle University B               +7       +6     -41       -18   -25        -16    -13       -1    16.5     54.5    -101
+                 1366                      𝚷     v.  1634   Δ     v. 1438    𝚷    v.  1339    Δ    v.  1071      5  -   2    -     1
+                                           T          L     W          W    W           W    W           L    CS      OCS      PD
+      University of Notre Dame               0       -10   +19        +12   +25        +16    +8        -12     16     70.5     58
+                 1438                      Δ     v.  1338   𝚷     v. 1366    𝚷    v.  1985    Δ    v.  1634      1  -   7    -     0
+                                           W          L     L          L     L          L     L          L    CS      OCS      PD
+         Brandeis University A             +2        -3     -19       -12     -7       -7     -8        -8      18       57     -62
+                 1440                      Δ     v.  1584   𝚷     v. 1985    𝚷    v.  1072    Δ    v.  1339      2  -   6    -     0
+                                           L          L     L          L     L          L    W          W     CS      OCS      PD
+         Brandeis University B             -23       -14    -11       -2      -2       -6    +13        +1    13.5     56.5     -44
+                 1584                      𝚷     v.  1440   Δ     v.  1071   Δ    v.  1590   𝚷     v.  1338      4  -   3    -     1
+                                           W          W    L           L     L          W   T           W     CS      OCS      PD
+          Lehigh University               +23        +14    -19       -11     -7       +3      0        +8    13.5     70.5     +11
+                 1590                      𝚷     v.  1056   Δ     v. 1634    𝚷    v.  1584    Δ    v.  1985      4  -   4    -     0
+                                           W          L     L          L    W           L    W          W     CS      OCS      PD
+          Lafayette College A              +5        -3    -20        -4     +7        -3    +25        +25     21       54     32
+                 1633                      𝚷     v.  1072   Δ     v. 1339    𝚷    v.  1071    Δ    v.  1147      5  -   3    -     0
+                                           W          W    W           W     L          W   L            L    CS      OCS      PD
+     University of Pennsylvania A          +2        +12   +41        +18     -5       +5     -11       -3      16     69.5     +59
+                 1634                      Δ     v.  1366   𝚷     v. 1590    Δ    v.  1056   𝚷     v.  1438      6  -   0    -     2
+                                           T          W     W          W    W           T    W          W     CS      OCS      PD
+     University of Pennsylvania B            0       +10   +20        +4     +8          0    +8        +8      16     70.5     58
+
+                   1985                       𝚷     v.  1339    Δ     v.   1440    Δ     v.  1438   𝚷      v.  1590       4 -    4    -     0
+                                               L          L    W            W     W           W    L             L     CS      OCS      PD
+               Bye-Buster                      -7        -6     +11        +2      +7        +7     -25        -25        9       69      -36
+
+
+Tabulation Room Notes
+Opening Coin Flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+
+
+
+Outstanding Trial Teams
+Team         School                                                  Record
+1634         University of Pennsylvania                              7 Wins (CS: 16, OCS: 70.5, PD: 58)
+1071         Drexel University                                       6 Wins (CS: 20, OCS: 61, PD: 51)
+1366         University of Notre Dame                                5.5 Wins (CS: 16, OCS: 70.5, PD: 58)
+
+
+Honorable Mention
+1056         Rider University                                        5.5 Wins (CS: 15.5, OCS: 70.5, PD: 16)
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+
+  Ranks       Team #     School Name
+         23     1056     Rider University
+
+
+Outstanding Attorneys
+
+
+
+Ranks/Side   Name                                        Team #      School
+    Δ19      Allison Lord                                1071        Drexel University
+    Δ19      Wren Shweiki                                1147        Pace University
+    Δ18      Tom Monahon                                 1985        Bye-Buster
+   𝚷18       Maggie Woods                                1071        Drexel University
+   𝚷18       Jackson Kramp                               1584        Lehigh University
+ Δ17/𝚷17     Amanda Steele                               1056        Rider University
+   𝚷17       Marlene Thomas                              1147        Pace University
+   𝚷17       Victor Kaminski                             1366        University of Notre Dame
+
+
+Outstanding Witnesses
+
+Ranks/Side   Name                                        Team #      School
+    Δ19      Christine Michael                           1985        Bye-Buster
+   𝚷19       Rebecca Lazar                               1590        Lafayette College
+   𝚷19       Jasleen Sidhu                               1634        University of Pennsylvania
+    Δ17      Andrew Parker                               1584        Lehigh University
+    Δ17      Jack Deweese                                1056        Rider University
+   𝚷17       Finn Alexander                              1056        Rider University
+   𝚷17       Muhtasim Sagiv                              1985        Bye-Buster
+    Δ16      Marlene Thomas                              1147        Pace University

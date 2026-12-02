@@ -1,0 +1,235 @@
+                 AMTA Regional Tournament
+                 Hosted by University of Notre Dame in South Bend, IN
+                 February 3-4, 2024
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3           Round 4             Summary
+1040                                  Π     v.  1105    Δ    v.   1061   Δ     v.  1244   Π     v.  1373       3  -   4    - 1
+Hillsdale College                     W           W     L          W     L           L     L          T     CS      OCS      PD
+                                      +14       +17      -7       +4      -8       -3      -1       0       17.5    67.5     +16
+1060                                  Π     v.  1209    Δ    v.   1167   Π     v.  1322    Δ    v.  1246       8  -   0    - 0
+University of Notre Dame              W           W     W          W     W          W     W           W     CS      OCS      PD
+                                      +14       +5     +25        +13   +17        +3     +22       +14       11    78.5     +113
+1061                                   Δ    v.  1155    Π    v.   1040   Π     v.  1597    Δ    v.  1183       3  -   5    - 0
+University of Notre Dame              W           W     W          L     L           L     L          L     CS      OCS      PD
+                                      +29       +1      +7        -4      -4       -6      -3       -2      18.5     68      +18
+1105                                   Δ    v.  1040    Π    v.   1325   Π     v.  1985    Δ    v.  1262       0  -   8    - 0
+Lipscomb University                    L          L     L          L     L           L     L          L     CS      OCS      PD
+                                      -14       -17     -17       -3     -16       -25    -12       -3      18.5     47      -107
+1143                                  Π     v.  1154    Δ    v.   1985   Π     v.  1167    Δ    v.  1339       0  -   8    - 0
+St. Ambrose University                 L          L     L          L     L           L     L          L     CS      OCS      PD
+                                      -21       -18      -9       -12    -23       -8     -16       -9      17.5    49.5     -116
+1154                                   Δ    v.  1143    Π    v.   1373   Π     v.  1208    Δ    v.  1509       3  -   4    - 1
+Northern Illinois University          W           W     L          L     L           L    W           T     CS      OCS      PD
+                                      +21       +18     -18       -14     -6       -1      +9       0       14.5    68.5     +9
+1155                                  Π     v.  1061    Δ    v.   1509   Π     v.  1339    Δ    v.  1167       2  -   6    - 0
+Northern Illinois University           L          L     L          W     W           L     L          L     CS      OCS      PD
+                                      -29       -1       -3       +7      +3       -4     -18       -5      13.5     64      -50
+1167                                   Δ    v.  1244    Π    v.   1060   Δ     v.  1143   Π     v.  1155       4  -   4    - 0
+Indiana University Purdue              L          L     L          L     W          W     W           W     CS      OCS      PD
+University Indianapolis  (IUPUI)      -13       -6      -25       -13   +23        +8     +18       +5        17     57      -3
+1183                                  Π     v.  1985    Δ    v.   1262   Δ     v.  1373   Π     v.  1061       6  -   2    - 0
+Indiana University Bloomington        W           W     W          W     L           L    W           W     CS      OCS      PD
+                                      +12       +8     +16        +7      -9       -6      +3       +2      20.5     49      +33
+1208                                   Δ    v.  1325    Π    v.   1597   Δ     v.  1154   Π     v.  1611       4  -   3    - 1
+Purdue University                      L          W     L          W     W          W      L          T     CS      OCS      PD
+                                       -2       +3       -6       +6      +6       +1      -2       0         19    63.5     +6
+1209                                   Δ    v.  1060    Π    v.   1322   Π     v.  1262    Δ    v.  1985       0  -   8    - 0
+Purdue University                      L          L     L          L     L           L     L          L     CS      OCS      PD
+                                      -14       -5      -14       -5     -10       -9     -14       -11       22    44.5     -82
+1244                                  Π     v.  1167    Δ    v.   1611   Π     v.  1040    Δ    v.  1322       7  -   1    - 0
+Michigan State University             W           W     W          L     W          W     W           W     CS      OCS      PD
+                                      +13       +6      +2        -3      +8       +3      +2       +6        15     71      +37
+1246                                  Π     v.  1262    Δ    v.   1339   Δ     v.  1325   Π     v.  1060       3  -   5    - 0
+Michigan State University             W           W     W          L     L           L     L          L     CS      OCS      PD
+                                       +4       +4      +8        -4     -12       -5     -22       -14       21    46.5     -41
+1262                                   Δ    v.  1246    Π    v.   1183   Δ     v.  1209   Π     v.  1105       4  -   4    - 0
+DePaul University                      L          L     L          L     W          W     W           W     CS      OCS      PD
+                                       -4       -4      -16       -7    +10        +9     +12       +3         9     82      +3
+1322                                  Π     v.  1611    Δ    v.   1209   Δ     v.  1060   Π     v.  1244       4  -   4    - 0
+University of Illinois, Urbana-       W           W     W          W     L           L     L          L     CS      OCS      PD
+Champaign                             +13       +3     +14        +5     -17       -3      -2       -6      18.5     66      +7
+
+AMTA Regional Tournament Tab Summary
+  Team                                  Round 1          Round 2         Round 3          Round 4            Summary
+  1325                                 Π    v.  1208   Δ    v.  1105   Π     v.  1246   Δ    v.  1597      5  -   3   -  0
+  University of Illinois, Urbana-     W           L    W          W    W          W     L          L     CS     OCS      PD
+  Champaign                            +2       -3    +17       +3     +12       +5     -16      -9     14.5     75      +11
+  1339                                 Δ    v.  1597   Π    v.  1246    Δ    v.  1155   Π    v.  1143      4  -   4   -  0
+  Western Michigan University          L          L    L          W     L         W     W          W     CS     OCS      PD
+                                      -23       -7      -8      +4      -3       +4    +16       +9       12    68.5     -8
+  1373                                 Π    v.  1509   Δ    v.  1154   Π     v.  1183   Δ    v.  1040      7  -   0   -  1
+  Washington University in St.        W          W     W          W    W          W     W          T     CS     OCS      PD
+  Louis                               +22       +41   +18       +14     +9       +6     +1       0      15.5     69      +111
+  1509                                 Δ    v.  1373   Π    v.  1155    Δ    v.  1611   Π    v.  1154      2  -   5   -  1
+  DePaul University                    L          L    W          L     L         W     L          T     CS     OCS      PD
+                                      -22       -41     +3      -7      -3       +7      -9      0      16.5    61.5     -72
+  1597                                 Π    v.  1339   Δ    v.  1208    Δ    v.  1061   Π    v.  1325      7  -   1   -  0
+  Case Western Reserve University     W          W     W          L    W          W     W          W     CS     OCS      PD
+                                      +23       +7      +6      -6      +4       +6    +16       +9     16.5     64      +65
+  1611                                 Δ    v.  1322   Π    v.  1244   Π     v.  1509   Δ    v.  1208      3  -   4   -  1
+  Case Western Reserve University      L          L    L          W    W          L     W          T     CS     OCS      PD
+                                      -13       -3      -2      +3      +3       -7     +2       0        18     69      -17
+  1985                                 Δ    v.  1183   Π    v.  1143    Δ    v.  1105   Π    v.  1209      6  -   2   -  0
+  Bye Buster Team                      L          L    W          W    W          W     W          W     CS     OCS      PD
+                                      -12       -8      +9      +12    +16       +25   +14       +11       6    78.5     +67
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Mike Walsh
+           Ryan Nolte
+
+                                                          Outstanding Trial Teams
+                                                       Earning bids to Geneva, IL ORCS
+                                                          March 8-10, 2024, Geneva, IL
+
+Team          School                                                      Record
+1060          University of Notre Dame                                    8 Wins (CS: 11, OCS: 78.5, PD: 113)        0
+1373          Washington University in St. Louis                          7.5 Wins (CS: 15.5, OCS: 69, PD: 111)0
+1597          Case Western Reserve University                             7 Wins (CS: 16.5, OCS: 64, PD: 65)         0
+1244          Michigan State University                                   7 Wins (CS: 15, OCS: 71, PD: 37)           0
+1183          Indiana University Bloomington                              6 Wins (CS: 20.5, OCS: 49, PD: 33)         0
+1325          University of Illinois, Urbana-Champaign                    5 Wins (CS: 14.5, OCS: 75, PD: 11)         0
+
+Honorable Mention
+1208          Purdue University                                           4.5 Wins (CS: 19, OCS: 63.5, PD: 6)
+1322          University of Illinois, Urbana-Champaign                    4 Wins (CS: 18.5, OCS: 66, PD: 7)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    28     1105           Lipscomb University
+    27     1143           St. Ambrose University                          Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                 Team #      School
+  ∏19                  Gavin Cohen                                           1373       Washington University in St. Louis
+   ∆18                 Marley Mack                                           1208       Purdue University
+   ∆18                 Taliah Blom                                           1985       By e Buster Team
+  ∏18                  Jay Siva                                              1597       Case Western Reserve University
+  ∏18                  Zack Azmy                                             1509       DePaul University
+∏17/∆17                Lydia Bielski                                         1183       Indiana University Bloomington
+   ∆17                 Sean Kelly II                                         1244       Michigan State University
+∆17/∏16                MacKenzie Stewart                                     1060       University of Notre Dame
+   ∆17                 Caroline Kuja                                         1154       Northern I llinois Univ ersity
+  ∏16                  Joseph Filpi                                          1155       Northern I llinois Univ ersity
+  ∏16                  Anika Tiku                                            1325       University of Illinois, Urbana-Champaign
+  ∏16                  Jordan Meriweather                                    1246       Michigan State University
+  ∏16                  Meera MacMullen                                       1597       Case Western Reserve University
+
+
+
+                                                                                                                                                     Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                               Team #      School
+   ∆20                 William Choi                                         1985      By e Buster Team
+   ∆20                 Elijah Wiesman                                       1373      Washington University in St. Louis
+∆20/∏17                Ben Scherer                                          1154      Northern I llinois Univ ersity
+∏19/∆16                Mark Uminn                                           1339      Western Michigan University
+   ∆19                 James Loudenslager                                   1060      University of Notre Dame
+   ∆18                 Somara Kirkpatrick                                   1611      Case Western Reserve University
+   ∆17                 Bridget Janney                                       1167      Indiana University Purdue University Indianapolis  (IUPUI)
+  ∏17                  Ella McKanna                                         1244      Michigan State University
+  ∏17                  Maggie Schwartz                                      1262      DePaul University
+  ∏16                  Tiara Takyi                                          1061      University of Notre Dame
+   ∆16                 Charles Stock                                        1060      University of Notre Dame
+  ∏16                  Aashka Gupta                                         1597      Case Western Reserve University
+  ∏16                  Sydra Shapiro                                        1373      Washington University in St. Louis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

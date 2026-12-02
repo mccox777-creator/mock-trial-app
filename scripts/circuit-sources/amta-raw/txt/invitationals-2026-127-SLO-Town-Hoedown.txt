@@ -1,0 +1,250 @@
+                 SLO-Town Hoedown IV
+                 Hosted by Cal Poly San Luis Obispo in San Luis Obispo
+                 January 24th-25th
+                 Official Tabulation Summary
+
+Team                                      Round 1            Round 2           Round 3           Round 4              Summary
+1059                                    Π     v.  1273     Δ    v.  1301     Δ    v.  1274     Π    v.   1474       6  -   2    - 0
+UC Riverside A                          W           L     W           W     W            L    W            W     CS      OCS      PD
+                                         +6       -11     +14       +7      +10       -1      +12        +9      21.5      64     +46
+1060                                    Δ     v.  1342    Π     v.  1414     Π    v.  1275     Δ    v.   1566       4  -   4    - 0
+UC Riverside B                          W           W     W           W      L           L     L           L     CS      OCS      PD
+                                         +4       +4      +22       +24       -8      -4       -10       -5        21     54.5    +27
+1273                                    Δ     v.  1059    Π     v.  1566     Π    v.  1475     Δ    v.   1342       6  -   2    - 0
+UC Irvine A                             L           W     W            L    W           W     W            W     CS      OCS      PD
+                                          -6      +11      +3       -4       +9       +11      +7        +8        18      72     +39
+1274                                    Π     v.  1671     Δ    v.  1474     Π    v.  1059     Δ    v.   1567       7  -   1    - 0
+UC Irvine B                             W           W     W           W      L          W     W            W     CS      OCS      PD
+                                        +17       +12      +7       +13      -10      +1       +7        +5        14      79     +52
+1275                                    Π     v.  1475     Δ    v.  1415     Δ    v.  1060     Π    v.   1453       8  -   0    - 0
+UC Irvine C                             W           W     W           W     W           W     W            W     CS      OCS      PD
+                                         +6       +4      +28       +19      +8       +4      +19        +17       11     78.5    +105
+1301                                    Δ     v.  1567    Π     v.  1059     Π    v.  1671     Δ    v.   1475       4  -   3    - 1
+UC Santa Barbara A                      L           W      L           L    W            T    W            W     CS      OCS      PD
+                                          -4      +3      -14       -7      +10       0        +7        +7        12     79.5    +2
+1341                                    Π     v.  1474     Δ    v.  1671     Δ    v.  1453     Π    v.   1672       4  -   3    - 1
+Pomona College A                        L           L     W           W      L           T    W            W     CS      OCS      PD
+                                          -8      -9      +16       +8        -7      0       +21        +4      10.5     70.5    +25
+1342                                    Π     v.  1060     Δ    v.  1454     Δ    v.  1415     Π    v.   1273       4  -   4    - 0
+Pomona College B                        L           L     W           W     W           W      L           L     CS      OCS      PD
+                                          -4      -4       +4       +1       +4       +12       -7       -8        14      66     -2
+1414                                    Π     v.  1454     Δ    v.  1060     Π    v.  1566     Δ    v.   1671       3  -   5    - 0
+San Diego State University B            W           W      L           L     L           L     L           W     CS      OCS      PD
+                                         +4       +3      -22       -24      -23      -13       -6       +11     13.5      67     -70
+1415                                    Δ     v.  1672    Π     v.  1275     Π    v.  1342     Δ    v.   1454       2  -   6    - 0
+San Diego State University C            W           W      L           L     L           L     L           L     CS      OCS      PD
+                                         +5       +4      -28       -19       -4      -12       -2       -9        16     46.5    -65
+1453                                    Δ     v.  1566    Π     v.  1567     Π    v.  1341     Δ    v.   1275       2  -   4    - 2
+Cal Poly SLO D                          L           W      L           T    W            T     L           L     CS      OCS      PD
+                                        -20       +1        -5      0        +7       0        -19       -17       21      56     -53
+1454                                    Δ     v.  1414    Π     v.  1342     Δ    v.  1672     Π    v.   1415       2  -   6    - 0
+Cal Poly SLO E                          L           L      L           L     L           L    W            W     CS      OCS      PD
+                                          -4      -3        -4      -1        -3      -3       +2        +9        11      54     -7
+1474                                    Δ     v.  1341    Π     v.  1274     Π    v.  1567     Δ    v.   1059       4  -   4    - 0
+UC San Diego A                          W           W      L           L    W           W      L           L     CS      OCS      PD
+                                         +8       +9        -7      -13      +8       +3       -12       -9        20     64.5    -13
+1475                                    Δ     v.  1275    Π     v.  1672     Δ    v.  1273     Π    v.   1301       2  -   6    - 0
+UC San Diego B                          L           L     W           W      L           L     L           L     CS      OCS      PD
+                                          -6      -4       +9       +6        -9      -11       -7       -7      20.5     51.5    -29
+1566                                    Π     v.  1453     Δ    v.  1273     Δ    v.  1414     Π    v.   1060       6  -   2    - 0
+University of Arizona A                 W           L      L          W     W           W     W            W     CS      OCS      PD
+                                        +20       -1        -3      +4      +23       +13     +10        +5        16     73.5    +71
+
+SLO-Town Hoedown IV Tab Summary
+  Team                                     Round 1          Round 2           Round 3          Round 4             Summary
+  1567                                   Π    v.  1301    Δ     v.  1453    Δ    v.  1474    Π    v.  1274        2 -    5   - 1
+  University of Arizona B                W          L     W           T     L          L     L           L     CS     OCS      PD
+                                         +4       -3       +5       0        -8      -3       -7      -5       18.5     67     -17
+  1671                                   Δ    v.  1274    Π     v.  1341    Δ    v.  1301    Π    v.  1414        1 -    6   - 1
+  Fresno State A                         L          L     L           L     L          T     W           L     CS     OCS      PD
+                                         -17      -12     -16       -8      -10      0        +6      -11        19     50     -68
+  1672                                   Π    v.  1415    Δ     v.  1475    Π    v.  1454    Δ    v.  1341        2 -    6   - 0
+  Fresno State B                         L          L     L           L    W           W     L           L     CS     OCS      PD
+                                          -5      -4       -9       -6      +3       +3      -21      -4       10.5     58     -43
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                               Outstanding Trial Teams
+Team          School                                                            Record
+1275          UC Irvine C                                                       8 Wins (CS: 11, OCS: 78.5, PD: 105)                             0
+1274          UC Irvine B                                                       7 Wins (CS: 14, OCS: 79, PD: 52)                                0
+1059          UC Riverside A                                                    6 Wins (CS: 21.5, OCS: 64, PD: 46)                              0
+1273          UC Irvine A                                                       6 Wins (CS: 18, OCS: 72, PD: 39)                                0
+1566          University of Arizona A                                           6 Wins (CS: 16, OCS: 73.5, PD: 71)                              0
+
+Honorable Mention
+1301          UC Santa Barbara A                                                4.5 Wins (CS: 12, OCS: 79.5, PD: 2)
+1341          Pomona College A                                                  4.5 Wins (CS: 10.5, OCS: 70.5, PD: 25)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29      1567            University of Arizona B
+   28      1341            Pomona College A                                     Honorable Mention
+
+
+Outstanding Witnesses
+Points                  Name                                                       Team #       School
+   ∆20                  Nitile Nunes                                                 1454       Cal Poly SLO E
+   ∆19                  Erin Massa                                                   1415       San Diego State University C
+∏18/∆17                 Keaton Bunker                                                1059       UC Riverside A
+  ∏18                   Claire Cover                                                 1474       UC San Diego A
+  ∏18                   Cora Reyes-Castelloe                                         1273       UC Irvine A
+  ∏18                   Gayathri Viswanath                                           1275       UC Irvine C
+   ∆18                  Hunter King                                                  1273       UC Irvine A
+   ∆17                  Lee Cunningham                                               1275       UC Irvine C
+  ∏17                   Korey Wells                                                  1341       Pomona Colleg   e A
+  ∏16                   Hannah Goudz                                                 1453       Cal Poly SLO D
+   ∆16                  Maddix Mirand                                                1566       University of Arizon a A
+   ∆16                  Bridget Brodie                                               1342       Pomona Colleg   e B
+   ∆16                  Ruthvi Malpani                                               1060       UC Riverside B
+   ∆16                  Brady Cobb                                                   1274       UC Irvine B
+
+
+
+Outstanding Attorneys
+Points                  Name                                                       Team #       School
+∆20                     Olivier Rizvi                                                1342       Pomona Colleg   e B
+∏19                     Lara Habib                                                   1672       Fresno State B
+∆19                     Tyrah Davis                                                  1567       University of Arizon a B
+∆19                     Cora Reyes-Castelloe                                         1273       UC Irvine A
+∆18                     Cordelia Ellsworth                                           1566       University of Arizon a A
+∏18                     Rosie Kline                                                  1275       UC Irvine C
+∆18                     Marina Juan                                                  1060       UC Riverside B
+∏18                     Natalie Teglia                                               1059       UC Riverside A
+∏18                     Jai Rajput                                                   1475       UC San Diego B
+
+                                                                                                                                                             Page 3 of 4
+
+∆18                    Benny Tsabba                                                1274      UC Irvine B
+∆18                    Zoe Sizemore                                                1274      UC Irvine B
+∏17                    Gordan Can                                                  1274      UC Irvine B
+∆17                    Katelyn Eugenio                                             1275      UC Irvine C
+∆17                    Gayathri Viswanath                                          1275      UC Irvine C
+∏17                    Neha Mahesh                                                 1275      UC Irvine C
+∏17                    Erika Ghassemi                                              1566      University of Arizona A
+∆16                    Somya Singh                                                 1341      Pomona Colleg   e A
+∏16                    Ruthvi Malpani                                              1060      UC Riverside B
+∏16                    Hunter King                                                 1273      UC Irvine A
+∏16                    Simrit Dhillon                                              1671      Fresno State A
+∆16                    Vivian Keery                                                1301      UC Santa Barbara A
+∏16                    Ella Moreno                                                 1567      University of Arizona B
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                         Page 4 of 4

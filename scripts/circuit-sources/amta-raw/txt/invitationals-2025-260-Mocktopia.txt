@@ -1,0 +1,197 @@
+                             Mocktopia IX
+                             Hosted by UCSB Mock Trial in HSSB (Humanities and Social Sciences Building)
+                             November 23-24th, 2024
+                             Official Tabulation Summary
+
+Team                                                              Round 1                    Round 2                   Round 3                    Round 4                           Summary
+1075                                                           Δ       v.    1643        Π        v.    1649        Π       v.    1500         Δ       v.    1264                5   -       3       -   0
+UC Irvine A                                                    W                W       W                 L        L                 L       W                 W         CS         OCS           PD
+                                                                +4           +7           +4            -5            -4          -3          +20            +15         11.00            51.50         +38
+1076                                                           Δ       v.    1190        Π        v.    1738        Π       v.    1514         Δ       v.    1649                5   -       2       -   1
+UC Irvine B                                                    L                 L       W                W       T                 W       W                 W         CS         OCS           PD
+                                                                 -3          -9           +5            +1             0          +14          +7            +15         12.50            68.00         +30
+1190                                                           Π       v.    1076         Δ       v.    1514        Δ       v.    1707         Π       v.    1706                7   -       1       -   0
+Stanford A                                                     W                W       W                W       W                W       W                 L         CS         OCS           PD
+                                                                +3           +9          +18            +17          +8           +10          +6            -3          19.00            70.50         +68
+1191                                                           Δ       v.    1707        Π        v.    1645        Δ       v.    1706         Π       v.    1263                5   -       3       -   0
+Stanford B                                                     L                 W       W                W       L                 L       W                 W         CS         OCS           PD
+                                                                 -4          +2          +13            +6            -7          -6           +6            +16         16.00            62.50         +26
+1243                                                           Δ       v.    1721        Π        v.    1648        Π       v.    1649         Δ       v.    1500                4   -       3       -   1
+Pomona College                                                 T                 W       W                 L       W                W       L                  L         CS         OCS           PD
+                                                                  0          +9           +7            -5           +3           +5           -13           -1          17.50            66.00         +5
+1263                                                           Δ       v.    1649        Π        v.    1721        Π       v.    1513         Δ       v.    1931                4   -       4       -   0
+Fresno State A                                                 W                 L       W                 L       W                W       L                  L         CS         OCS           PD
+                                                                +2           -4           +1            -5           +9           +8            -6           -16           9.50           49.00         -11
+1264                                                           Π       v.    1513         Δ       v.    1500        Δ       v.    1738         Π       v.    1075                2   -       6       -   0
+Fresno State B                                                 L                 L        L                 L       W                W       L                  L         CS         OCS           PD
+                                                                 -9          -8          -17            -23          +3           +3           -15           -20         15.00            56.50         -86
+1500                                                           Δ       v.    1706        Π        v.    1264        Δ       v.    1075         Π       v.    1243                7   -       1       -   0
+UC Berkeley                                                    W                 L       W                W       W                W       W                 W         CS         OCS           PD
+                                                                +7           -12         +17            +23          +4           +3          +13            +1          17.50            65.50         +56
+1512                                                           Δ       v.    1645        Π        v.    1707        Δ       v.    1721         Π       v.    1648                3   -       5       -   0
+Cal Poly SLO A                                                 W                W       L                 L        L                 L        L                 W         CS         OCS           PD
+                                                                +9           +7          -15            -22           -8          -6            -8           +3          14.50            60.50         -40
+1513                                                           Δ       v.    1264        Π        v.    1706        Δ       v.    1263         Π       v.    1513                3   -       5       -   0
+Cal Poly SLO B                                                 W                W       L                 L        L                 L       W                 L         CS         OCS           PD
+                                                                +9           +8            -3           -3            -9          -8           +1            -19         15.00            61.50         -24
+1514                                                           Δ       v.    1738        Π        v.    1190        Δ       v.    1076         Π       v.    1721                3   -       4       -   1
+Cal Poly SLO C                                                 W                W       L                 L        T                 L       W                 L         CS         OCS           PD
+                                                              +10            +20         -18            -17            0          -14          +2            -4          17.00            59.50         -21
+1645                                                           Π       v.    1512         Δ       v.    1191        Δ       v.    1648         Π       v.    1738                2   -       6       -   0
+Claremont McKenna College                                      L                 L        L                 L        L                 L       W                 W         CS         OCS           PD
+                                                                 -9          -7          -13            -6            -8          -10          +1            +7          12.00            58.00         -45
+1648                                                           Π       v.    1075         Δ       v.    1243        Π       v.    1645         Δ       v.    1512                4   -       4       -   0
+University of Arizona A                                        L                 L       W                 L       W                W       W                 L         CS         OCS           PD
+                                                                 -4          -7           +5            -7           +8           +10          +8            -3          14.50            55.00         +10
+1649                                                           Π       v.    1263         Δ       v.    1075        Δ       v.    1243         Π       v.    1076                2   -       6       -   0
+University of Arizona B                                        L                 W       W                 L        L                 L        L                  L         CS         OCS           PD
+                                                                 -2          +4           +5            -4            -3          -5           -15           -7          19.00            50.50         -27
+1706                                                           Π       v.    1500         Δ       v.    1513        Π       v.    1191         Δ       v.    1190                6   -       2       -   0
+UC Los Angeles A                                               L                 W       W                W       W                W       W                 L         CS         OCS           PD
+                                                                 -7          +12          +3            +3           +7           +6           +3            -6          22.00            67.50         +21
+Mocktopia IX Tab Summary
+Team                                                              Round 1                    Round 2                   Round 3                    Round 4                           Summary
+1707                                                           Π       v.    1191         Δ       v.    1512        Π       v.    1190         Δ       v.    1707                4   -       4       -   0
+UC Los Angeles B                                               W                 L       W                W       L                 L        L                 W         CS         OCS           PD
+
+
+                                                                                                                                                                                                  Page 1 of
+
+                                                      +4          -2       +15          +22         -8         -10         -1         +19       19.00          68.50      +39
+1721                                                  Π      v.    1243     Δ      v.    1263      Π      v.    1512      Δ      v.    1514           4   -       3       -   1
+Cal Poly Pomona                                       T                 L       W                 L       W                W       W                 L         CS         OCS           PD
+                                                        0         -9         +5         -1          +8         +6         +4          -2        15.00          58.50      +11
+1738                                                  Π      v.    1514     Δ      v.    1076      Π      v.    1264      Δ      v.    1645           0   -       8       -   0
+Bye Bust                                              L                 L        L                 L        L                 L        L                  L         CS         OCS           PD
+                                                      -10         -20         -5        -1          -3         -3          -1         -7        13.00          56.50      -50
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+6th place after round 3: 3.5 Wins
+
+                                                                   Outstanding Trial Teams
+
+                                                                                        ,
+
+Team       School                                                                Record
+1190       Stanford A                                                            7 Wins (CS: 19, OCS: 70.5, PD: 68)           0
+1500       UC Berkeley A                                                         7 Wins (CS: 17.5, OCS: 65.5, PD: 56)         0
+1706       UCLA A                                                                6 Wins (CS: 22, OCS: 67.5, PD: 21)           0
+1076       UC Irvine B                                                           5.5 Wins (CS: 12.5, OCS: 68, PD: 30)         0
+1075       Stanford B                                                            5 Wins (CS: 16, OCS: 62.5, PD: 26)           0
+
+Honorable Mention
+1075       UC Irvine A                                                           5 Wins (CS: 11, OCS: 51.5, PD: 38)
+1243       Pomona College A                                                      4.5 Wins (CS: 17.5, OCS: 66, PD: 5)
+1721       Cal Poly Pomona A                                                     4.5 Wins (CS: 15, OCS: 58.5, PD: 11)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+           1075          UC Irvine A
+
+
+Outstanding Witnesses
+Points                   Name                                                       Team #       School
+   ∆19                   Josh Hizon                                                  1500        UC Berkeley A
+  ∏19                    Olivier Rizvi                                               1243        Pomona College A
+   ∆18                   Amelia Flint                                                1513        Cal Poly SLO B
+  ∏18                    Max Newsom                                                  1191        Stanford B
+  ∏18                    Korey Wells                                                 1243        Pomona College A
+   ∆17                   Emilee Acosta                                               1721        Cal Poly Pomona A
+  ∏17                    Gabriel Frank Mc-Pheter                                     1190        Stanford A
+   ∆17                   Lee Rosenthal                                               1190        Stanford A
+   ∆16                   Brian Migliaccio                                            1075        UC Irvine A
+  ∏16                    Bryce Dahlberg                                              1513        Cal Poly SLO B
+
+Outstanding Attorneys
+Points                   Name                                                       Team #       School
+   ∆20                   Greta Wedez                                                 1648        University of Arizona A
+  ∏19                    Lee Rosenthal                                               1190        Stanford A
+   ∆19                   Michael Machhor                                             1076        UC Irvine B
+   ∆19                   Trinity Pope                                                1707        UCLA B
+  ∏19                    Jasin Ojoye                                                 1648        University of Arizona A
+   ∆18                   Abygale Kim                                                 1706        UCLA A
+
+                                                                                                                                                                     Page 2 of
+
+∏18                 Radoha                                                 1649      University of Arizona B
+∆18                 Tania Padilla                                          1514      Cal Poly SLO C
+∏18                 Khushi Patel                                           1075      UC Irvine A
+∆18                 Max Newsom                                             1191      Stanford B
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                    Page 3 of

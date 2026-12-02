@@ -23,13 +23,20 @@ its `source` URL and, where something was inferred or partial, a `note` (those e
 
 ## What's in it (built 2026-12-02)
 
-**Collegiate (15 events, 2022-23 to 2025-26):**
+**Collegiate (338 events, 2022-23 to 2025-26):**
+- AMTA's own tab summaries (added 2026-12-02): every regional and ORCS site for 2024, 2025 and 2026, and every
+  invitational in the 2024-25 and 2025-26 seasons, 333 PDFs in all, downloaded from AMTA's results tables and read on
+  Chris's Mac. Raw data in `scripts/circuit-sources/amta-raw/` (JSON plus one text file per PDF).
+  - Places are the printed award order: Outstanding Trial Teams (bid earners at regionals and ORCS), then Honorable
+    Mention. Tab summaries don't print a full ranking. Where a PDF printed no award list, the top 8 are ordered from its
+    results grid by wins, then CS, then OCS, then PD.
+  - School names: hosts spell schools many ways, so names are joined by a normalized key, an alias list, and AMTA team
+    numbers (two spellings with the same team number in the same season at two or more events are one school).
+    Bye-buster teams are dropped.
 - AMTA National Championship Tournament 2023, 2024, 2025, 2026: full field from AMTA's division draws, champion and
   runner-up from AMTA's national champions list. 2026's two finalists are matched to their division teams
   (Georgia A, Texas B) because each was its school's only team in its division.
-- AMTA Opening Round Championship Series: St. Paul 2023 and 2025, Geneva 2024, Cincinnati 2024 (top 6 each).
-- AMTA Regional: Colorado Springs 2025 (top 6).
-- Invitationals: Cardinal Rumble 2024 and 2025, Cornshucker 2024 and 2025, MockFrog 2024, Denver Duels 2025 (top 3-5).
+- From before AMTA's tables start: St. Paul ORCS 2023 (top 6).
 
 **High school (26 events, 2022-23 to 2025-26):**
 - National High School Mock Trial Championship 2023-2026: champion and runner-up (Wikipedia), plus places published by
@@ -40,11 +47,11 @@ its `source` URL and, where something was inferred or partial, a `note` (those e
 
 ## Gaps
 
-- **AMTA regionals, ORCS and invitationals are mostly missing.** AMTA posts every tab summary as a PDF on
-  collegemocktrial.org, but that site refused automated downloads, so only PDFs mirrored elsewhere (mostly Colorado
-  College's results pages) were read. About 30 regionals and 8 ORCS sites a year, and about 90 invitationals a year, have
-  dates and hosts but no results here. Downloading those PDFs from a normal browser and adding them would fill most of
-  the college record.
+- AMTA's invitational table has no 2023-24 season (it jumps from January 2023 to October 2024), and regionals and ORCS
+  before 2024 weren't pulled. 29 tab summaries parsed only partly (host-made layouts) and 5 are scanned images with no
+  text; those events carry a note and are marked `needsReview` where results are missing.
+- Event locations: invitationals often print a building rather than a city. Where no city or state could be read, `region`
+  is empty and the school's own listing places it.
 - NCT division places beyond the winner aren't published in text (the final rankings are images), so the other teams in
   each NCT field are unplaced. 2023 NCT host city wasn't found.
 - Some tab summaries' team lists were scrambled in PDF text; only teams whose names were confirmed are listed (these
@@ -56,7 +63,7 @@ its `source` URL and, where something was inferred or partial, a `note` (those e
 
 ## Sources
 
-- AMTA: collegemocktrial.org results pages, NCT division draws (`/wp-content/uploads/2026/01/NCT Divisions (2023|2024|2025).pdf`,
+- AMTA: collegemocktrial.org results tables (Airtable; each row's tab summary PDF), results pages, NCT division draws (`/wp-content/uploads/2026/01/NCT Divisions (2023|2024|2025).pdf`,
   `/wp-content/uploads/2026/07/NCT Divisions (2026).pdf`), national champions list (`/community/awards/national-champs`),
   2026 nationals page (`/nationals/`)
 - Tab summaries: coloradocollege.edu/other/mock-trial/past-results, ucmocktrial.com (Cincinnati ORCS 2024)

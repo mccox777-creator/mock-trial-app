@@ -1,0 +1,240 @@
+                AMTA Regional Tournament
+                Hosted by University of Virginia in Norfolk, VA
+                February 14 - 15, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1079                                  Δ     v.  1161   Π     v.  1138    Δ    v.  1193    Π    v.  1177       6  -   2   -  0
+Furman University                     W          W     W           L     L          W    W           W     CS      OCS      PD
+                                       +7       +18     +4       -3      -9       +5     +22       +14       16    67.5     +58
+1080                                  Π     v.  1177   Δ     v.  1129    Δ    v.  1296    Π    v.  1484       3  -   5   -  0
+Furman University                     L           L    L           L    W           W    W           L     CS      OCS      PD
+                                       -2       -4     -11       -17     +7       +14     +1       -12     11.5    63.5     -24
+1129                                  Δ     v.  1255   Π     v.  1080   Π     v.  1176    Δ    v.  1516       4  -   4   -  0
+George Washington University          L          W     W          W     W           L     L          L     CS      OCS      PD
+                                       -2       +13   +11        +17     +2       -2     -12       -17       18    52.5     +10
+1138                                  Π     v.  1193   Δ     v.  1079   Π     v.  1194    Δ    v.  1161       3  -   5   -  0
+University of Richmond                W           L    L          W      L          L     L          W     CS      OCS      PD
+                                       +6       -4      -4       +3      -7       -15      -1      +10       20    64.5     -12
+1161                                  Π     v.  1079   Δ     v.  1193    Δ    v.  1709    Π    v.  1138       3  -   5   -  0
+University of North Carolina          L           L    L           L    W           W    W           L     CS      OCS      PD
+Wilmington                             -7       -18     -2       -5     +21       +15     +1       -10       16     64      -5
+1176                                  Δ     v.  1305   Π     v.  1296    Δ    v.  1129    Π    v.  1295       5  -   2   -  1
+Liberty University                    L           T    W          W      L          W    W           W     CS      OCS      PD
+                                       -1       0       +2       +6      -2       +2      +9       +19       13     69      +35
+1177                                  Δ     v.  1080   Π     v.  1194   Π     v.  1255    Δ    v.  1079       4  -   4   -  0
+Liberty University                    W          W     L           L    W           W     L          L     CS      OCS      PD
+                                       +2       +4      -9       -15     +4       +10    -22       -14     16.5    59.5     -40
+1193                                  Δ     v.  1138   Π     v.  1161   Π     v.  1079    Δ    v.  1430       6  -   2   -  0
+Washington and Lee University         L          W     W          W     W           L    W           W     CS      OCS      PD
+                                       -6       +4      +2       +5      +9       -5     +17       +28       15     70      +54
+1194                                  Π     v.  1457   Δ     v.  1177    Δ    v.  1138    Π    v.  1305       5  -   3   -  0
+Washington and Lee University         L           L    W          W     W           W    W           L     CS      OCS      PD
+                                       -3       -6      +9       +15     +7       +15     +4       -5      17.5    75.5     +36
+1255                                  Π     v.  1129   Δ     v.  1457    Δ    v.  1177    Π    v.  1296       2  -   5   -  1
+North Carolina State University       W           L    L           L     L          L    W           T     CS      OCS      PD
+                                       +2       -13    -23       -3      -4       -10     +2       0       14.5     67      -49
+1295                                  Δ     v.  1458   Π     v.  1490   Π     v.  1483    Δ    v.  1176       4  -   4   -  0
+Regent University                     L          W     W           L    W           W     L          L     CS      OCS      PD
+                                       -6       +7      +1       -3      +4       +20      -9      -19     14.5     65      -5
+1296                                  Π     v.  1483   Δ     v.  1176   Π     v.  1080    Δ    v.  1255       0  -   7   -  1
+Regent University                     L           L    L           L     L          L     L          T     CS      OCS      PD
+                                       -5       -25     -2       -6      -7       -14      -2      0         15     49      -61
+1304                                  Δ     v.  1484   Π     v.  1430    Δ    v.  1457    Π    v.  1458       8  -   0   -  0
+University of Virginia                W          W     W          W     W           W    W           W     CS      OCS      PD
+                                     +22        +16   +18        +26     +4       +16    +10       +6        15    71.5     ###
+1305                                  Π     v.  1176   Δ     v.  1483   Π     v.  1516    Δ    v.  1194       4  -   3   -  1
+University of Virginia                W           T    W          W      L          L     L          W     CS      OCS      PD
+                                       +1       0     +14        +12     -4       -6       -4      +5      21.5     54      +18
+1430                                  Π     v.  1709   Δ     v.  1304    Δ    v.  1458    Π    v.  1193       3  -   5   -  0
+Duke University                       W          W     L           L     L          W     L          L     CS      OCS      PD
+                                     +18        +6     -18       -26     -1       +1     -17       -28       18     65      -65
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4            Summary
+  1457                                 Δ    v.  1194    Π    v.  1255   Π    v.   1304   Δ    v.  1490       6 -   2    - 0
+  University of North Carolina at      W          W    W          W     L          L     W          W     CS     OCS      PD
+  Chapel Hill                          +3       +6     +23       +3      -4       -16   +12       +11    17.5      67     +38
+  1458                                 Π    v.  1295    Δ    v.  1516   Π    v.   1430   Δ    v.  1304       3 -   5    - 0
+  University of North Carolina at      W          L     L         W     W          L     L          L     CS     OCS      PD
+  Chapel Hill                          +6       -7       -6      +1      +1       -1     -10      -6       22      61     -22
+  1483                                 Δ    v.  1296    Π    v.  1305   Δ    v.   1295   Π    v.  1709       4 -   4    - 0
+  Drexel University                    W          W     L          L    L          L     W          W     CS     OCS      PD
+                                       +5       +25    -14       -12     -4       -20   +28       +2       10      64     +10
+  1484                                 Π    v.  1304    Δ    v.  1709   Π    v.   1490   Δ    v.  1080       3 -   5    - 0
+  Drexel University                    L          L    W           L    W          L     L          W     CS     OCS      PD
+                                       -22      -16    +13       -1      +1       -51     -1      +12      14     59.5    -65
+  1490                                 Π    v.  1516    Δ    v.  1295   Δ    v.   1484   Π    v.  1457       2 -   6    - 0
+  University of Delaware               L          L     L         W     L          W     L          L     CS     OCS      PD
+                                        -4      -18      -1      +3      -1       +51    -12      -11      20     59.5    +7
+  1516                                 Δ    v.  1490    Π    v.  1458   Δ    v.   1305   Π    v.  1129       7 -   1    - 0
+  William & Mary                       W          W    W           L    W          W     W          W     CS     OCS      PD
+                                       +4       +18     +6       -1      +4       +6    +12       +17    13.5     81.5    +66
+  1709                                 Δ    v.  1430    Π    v.  1484   Π    v.   1161   Δ    v.  1483       1 -   7    - 0
+  Salisbury University                 L          L     L         W     L          L     L          L     CS     OCS      PD
+                                       -18      -6     -13       +1     -21       -15    -28      -2       13      58     -102
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Jaclyn Emm
+          Buchanan J.  Vines
+
+                                                        Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                    March 14 - 15, 2026, Greenville, SC
+
+Team         School                                                      Record
+1304         University of Virginia                                      8 Wins (CS: 15, OCS: 71.5, PD: 118)                      0
+1516         William & Mary                                              7 Wins (CS: 13.5, OCS: 81.5, PD: 66)                     0
+1457         University of North Carolina at Chapel Hill                 6 Wins (CS: 17.5, OCS: 67, PD: 38)                       0
+1079         Furman University                                           6 Wins (CS: 16, OCS: 67.5, PD: 58)                       0
+1193         Washington and Lee University                               6 Wins (CS: 15, OCS: 70, PD: 54)                         0
+1176         Liberty University                                          5.5 Wins (CS: 13, OCS: 69, PD: 35)                       0
+
+Honorable Mention
+1194         Washington and Lee University                               5 Wins (CS: 17.5, OCS: 75.5, PD: 36)
+1305         University of Virginia                                      4.5 Wins (CS: 21.5, OCS: 54, PD: 18)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27     1430           Duke University
+   26     1296           Regent University                               Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∆19                 Kate Callahan                                         1161       University of North Carolina Wilmington
+  ∏19                 William Lasky                                         1129       George Washington University
+  ∆18                 Aaliyah Weber                                         1194       Washington and Lee University
+  ∆18                 Carter Gleason                                        1193       Washington and Lee University
+  ∆17                 Jana Rhodes                                           1194       Washington and Lee University
+  ∆17                 Hovsep Seferian                                       1304       University of Virginia
+  ∏17                 Nathaniel Olson                                       1295       Regent University
+  ∏17                 Lauren Creed                                          1516       William & Mary
+  ∏16                 Rushikesh Kulkarni                                    1458       University of North Carolina at Chapel Hill
+  ∆16                 Evangelia Karoussos                                   1304       University of Virginia
+  ∏16                 Audrey Foss                                           1194       Washington and Lee University
+
+Outstanding Attorneys
+Points                Name                                                 Team #      School
+  ∆20                 Bry anna Morales                                      1305       University of Virginia
+  ∆20                 Lucas Watts                                           1138       University of Richmond
+                                                                                                                                                   Page 3 of 4
+
+∆19                 Halee Morrissey                                      1483       Drexel University
+∏19                 Claire Quintenz                                      1304       University of Virginia
+∆18                 Kerwin Miller                                        1194       Washington and Lee University
+∆18                 Michael DeVeaux                                      1304       University of Virginia
+∏18                 Becca Ahern                                          1079       Furman University
+∏17                 Claire Manning                                       1193       Washington and Lee University
+∏17                 Lilly Risch Bakhit                                   1129       George Washington University
+∏17                 Fairouz Bsharat                                      1138       University of Richmond
+∏17                 Jacob Sokalski                                       1176       Liberty University
+∏17                 Catherine  Key                                       1255       North Carolina State Univ ersity
+∏17                 Thomas Buxton                                        1080       Furman University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                Page 4 of 4

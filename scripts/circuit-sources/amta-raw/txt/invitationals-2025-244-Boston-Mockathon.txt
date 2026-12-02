@@ -1,0 +1,181 @@
+                  Boston Mockathon Invitational
+                  Hosted by Boston College in Chestnut Hill, Massachusetts
+                  11/23/24 - 11/24/24
+                  Official Tabulation Summary
+
+Team                                       Round 1            Round 2           Round 3            Round 4              Summary
+1029                                     Π     v.  1055     Δ    v.  1169     Π     v.  1036    Δ     v.  1261        5  -   3    - 0
+Iona University                          W           W     W            L     L           W     L           W      CS      OCS      PD
+                                          +7       +8       +3       -10      -20       +2       -2       +6         15      64     -6
+1035                                     Π     v.  1296     Δ    v.  1492     Π     v.  1290    Δ     v.  1054        5  -   3    - 0
+Northeastern University A                W           W     W           W      L           L     L           W      CS      OCS      PD
+                                        +14        +9       +3       +2       -11       -4       -5       +4         18      65     +12
+1036                                     Δ     v.  1609    Π     v.  1300     Δ     v.  1029    Π     v.  1145        4  -   4    - 0
+Northeastern University B                W           W      L          W      W           L     L            L     CS      OCS      PD
+                                          +5       +10     -17       +3      +20        -2       -9       -26        17      66     -16
+1054                                     Π     v.  1169     Δ    v.  1489     Δ     v.  1300    Π     v.  1035        6  -   2    - 0
+Juniata College A                        W           W     W           W      W           L     W            L     CS      OCS      PD
+                                          +2       +9       +3       +1      +10        -7       +5       -4         16      75     +19
+1055                                     Δ     v.  1029    Π     v.  1261     Π     v.  1489    Δ     v.  1492        3  -   5    - 0
+Juniata College B                        L           L     W            L     L           W     W            L     CS      OCS      PD
+                                          -7       -8       +1       -16      -15       +2       +5       -3         16      65     -41
+1145                                     Δ     v.  1300    Π     v.  1609     Π     v.  1492    Δ     v.  1036        6  -   2    - 0
+Binghamton University A                  L           L     W           W      W           W     W           W      CS      OCS      PD
+                                         -11       -13      +5       +4      +12        +7       +9       +26        13      74     +39
+1146                                     Π     v.  1492     Δ    v.  1296     Δ     v.  1169    Π     v.  1488        5  -   3    - 0
+Binghamton University B                  L           L     W           W      W           W     W            L     CS      OCS      PD
+                                         -14       -11     +15       +3       +2        +4      +10       -2         11      68     +7
+1169                                     Δ     v.  1054    Π     v.  1029     Π     v.  1146    Δ     v.  1609        3  -   5    - 0
+MIT                                      L           L      L          W      L           L     W           W      CS      OCS      PD
+                                          -2       -9        -3      +10       -2       -4      +11       +6         17      57     +7
+1261                                     Π     v.  1489     Δ    v.  1055     Δ     v.  1295    Π     v.  1029        5  -   3    - 0
+Amherst College                          W           L      L          W      W           W     W            L     CS      OCS      PD
+                                          +2       -2        -1      +16     +11        +2       +2       -6         14      62     +24
+1290                                     Π     v.  1455     Δ    v.  1488     Δ     v.  1035    Π     v.  1300        7  -   1    - 0
+Rutgers University                       W           W     W           W      W           W     L           W      CS      OCS      PD
+                                          +9       +8      +15       +3      +11        +4       -5       +2         16      74     +47
+1295                                     Π     v.  1488     Δ    v.  1455     Π     v.  1261    Δ     v.  1489        3  -   5    - 0
+Wellesley College B                      W           L      L          W      L           L     L           W      CS      OCS      PD
+                                          +1       -3        -2      +6       -11       -2       -9       +5         14      64     -15
+1296                                     Δ     v.  1035    Π     v.  1146     Π     v.  1609    Δ     v.  1455        2  -   6    - 0
+Wellesley College A                      L           L      L           L     W           L     W            L     CS      OCS      PD
+                                         -14       -9      -15       -3       +1        -17      +1       -6         14      59     -62
+1300                                     Π     v.  1145     Δ    v.  1036     Π     v.  1054    Δ     v.  1290        5  -   3    - 0
+Dickinson College                        W           W     W            L     L           W     W            L     CS      OCS      PD
+                                        +11        +13     +17       -3       -10       +7       +5       -2         23      62     +38
+1455                                     Δ     v.  1290    Π     v.  1295     Δ     v.  1488    Π     v.  1296        3  -   5    - 0
+Boston College                           L           L     W            L     L           W     L           W      CS      OCS      PD
+                                          -9       -8       +2       -6        -1       +7       -1       +6         15      62     -10
+1488                                     Δ     v.  1295    Π     v.  1290     Π     v.  1455    Δ     v.  1146        3  -   5    - 0
+Swarthmore College A                     L           W      L           L     W           L     L           W      CS      OCS      PD
+                                          -1       +3      -15       -3       +1        -7      -10       +2         18      56     -30
+
+Boston Mockathon Invitational Tab Summary
+  Team                                      Round 1           Round 2          Round 3           Round 4              Summary
+  1489                                    Δ    v.  1261    Π     v.  1054    Δ     v.  1055    Π     v.  1295       3  -   5   -  0
+  Swarthmore College B                    L          W      L          L     W           L     W           L     CS      OCS      PD
+                                           -2      +2        -3      -1      +15       -2       +9       -5        17     60      +13
+  1492                                    Δ    v.  1146    Π     v.  1035    Δ     v.  1145    Π     v.  1055       3  -   5   -  0
+  University of Connecticut              W           W      L          L     L           L     L           W     CS      OCS      PD
+                                         +14       +11       -3      -2      -12       -7       -5       +3        19     58      -1
+  1609                                    Π    v.  1036     Δ    v.  1145    Δ     v.  1296    Π     v.  1169       1  -   7   -  0
+  University at Buffalo                   L          L      L          L     L           W     L           L     CS      OCS      PD
+                                           -5      -10       -5      -4       -1       +17     -11       -6        15     61      -25
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                             Page 2 of 3
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+4th place after round 3: 4 Wins
+
+                                                            Outstanding Trial Teams
+                                  Earning bids to the Opening Round Championship Series Tournament
+                                                                                ,
+
+Team         School                                                         Record
+1290         Rutgers University                                             7 Wins (CS: 16, OCS: 74, PD: 47)             0
+1054         Juniata College A                                              6 Wins (CS: 16, OCS: 75, PD: 19)             0
+1145         Binghamton University A                                        6 Wins (CS: 13, OCS: 74, PD: 39)             0
+
+Honorable Mention
+1300         Dickinson College                                              5 Wins (CS: 23, OCS: 62, PD: 38)
+1035         Northeastern University A                                      5 Wins (CS: 18, OCS: 65, PD: 12)
+1029         Iona University                                                5 Wins (CS: 15, OCS: 64, PD: -6)
+1261         Amherst College                                                5 Wins (CS: 14, OCS: 62, PD: 24)
+1146         Binghamton University B                                        5 Wins (CS: 11, OCS: 68, PD: 7)
+
+
+
+
+Outstanding Witnesses
+Points                 Name                                                    Team #     School
+  ∆19                  Corinne Crowley                                          1300      Dickinson College
+  ∆18                  Victoria Wei                                             1290      Rutgers University
+  ∆17                  Oz Santa Lucia                                           1492      University of Connecticut
+  ∆17                  Kaedyn Murphy                                            1035      Northeastern University A
+  ∆16                  Ayush Nimak                                              1290      Rutgers University
+  ∆16                  Rose West                                                1489      Swarthmore College B
+  ∆16                  Isabel Bonifasi                                          1455      Boston College
+  ∏16                  Samantha Manoloff                                        1296      Wellesley College A
+
+Outstanding Attorneys
+Points                 Name                                                    Team #     School
+  ∏20                  Isaiah Bañuelos                                          1300      Dickinson College
+  ∏19                  Shea Langille                                            1054      Juniata College A
+  ∆18                  Jonathan Shanahan                                        1290      Rutgers University
+  ∏18                  Emma Lowman                                              1145      Binghamton University A
+  ∆18                  Naomi McKenna                                            1261      Amherst College
+  ∆18                  Daniel Sandoval                                          1609      University at Buffalo
+  ∆18                  Adrian Duran Rey                                         1488      Swarthmore College A
+  ∏18                  Olivia Karanxha                                          1290      Rutgers University
+  ∆17                  Jonah Blanchard                                          1492      University of Connecticut
+  ∆17                  Guy Sanchez                                              1169      MIT
+
+
+
+
+
+
+
+
+
+                                                                                                                                                     Page 3 of 3

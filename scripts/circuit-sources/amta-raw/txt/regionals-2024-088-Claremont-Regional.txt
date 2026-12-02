@@ -1,0 +1,238 @@
+                 0
+                 Hosted by  in
+                 0
+                 Official Tabulation Summary
+
+Team                                     Round 1          Round 2           Round 3          Round 4             Summary
+1142                                   Δ    v.   1614   Π     v.  1217    Δ    v.  1446    Π    v.   1607       3 -    4   -  1
+Pomona College                         L          W     L           T     L          L     W           W     CS     OCS       PD
+                                        -6       +13     -3       0        -4      -12     +7        +24    16.5     59.5     +19
+1200                                   Δ    v.   1663   Π     v.  1437    Π    v.  1613    Δ    v.   1436       3 -    5   -  0
+Northern Arizona University            L          L     W          W      L          L     L           W     CS     OCS       PD
+                                      -15        -7    +18        +5     -13       -10     -29       +8       17     51.5     -43
+1217                                   Π    v.   1485   Δ     v.  1142    Π    v.  1436    Δ    v.   1664       5 -    2   -  1
+Claremont McKenna College              L          L     W           T    W           W     W           W     CS     OCS       PD
+                                        -2       -3      +3       0       +8       +11     +8        +10    13.5      68      +35
+1218                                   Π    v.   1985   Δ     v.  1745    Π    v.  1663    Δ    v.   1645       4 -    3   -  1
+Claremont McKenna College             W           W     W          W      L          L     L           T     CS     OCS       PD
+                                       +7        +5      +9       +1       -7      -4       -7       0      21.5     60.5     +4
+1436                                   Π    v.   1745   Δ     v.  1533    Δ    v.  1217    Π    v.   1200       3 -    5   -  0
+Scripps College                        L          L     W          W      L          L     W           L     CS     OCS       PD
+                                        -7       -1    +25        +25      -8      -11    +29        -8     12.5      63      +44
+1437                                   Π    v.   1441   Δ     v.  1200    Π    v.  1614    Δ    v.   1533       2 -    6   -  0
+Scripps College                        L          L     L           L     L          L     W           W     CS     OCS       PD
+                                        -5       -7     -18       -5       -6      -1      +4        +16      11     66.5     -22
+1441                                   Δ    v.   1437   Π     v.  1613    Π    v.  1664    Δ    v.   1681       5 -    3   -  0
+University of California, Davis       W           W     W          W     W           L     L           L     CS     OCS       PD
+                                       +5        +7    +12        +7      +2       -3       -2       -14      16     61.5     +14
+1444                                   Π    v.   1593   Δ     v.  1642    Π    v.  1645    Δ    v.   1613       5 -    3   -  0
+Arizona State University              W           W     L          W     W           L     L           W     CS     OCS       PD
+                                      +18        +13     -2       +2     +11       -4       -5       +4     16.5     69.5     +37
+1446                                   Π    v.   1645   Δ     v.  1593    Π    v.  1142    Δ    v.   1745       6 -    2   -  0
+Arizona State University               L          L     W          W     W           W     W           W     CS     OCS       PD
+                                        -7       -7    +12        +21     +4       +12     +4        +12      12     74.5     +51
+1485                                   Δ    v.   1217   Π     v.  1664    Π    v.  1745    Δ    v.   1663       3 -    5   -  0
+University of Arizona                 W           W     L           L     L          L     L           W     CS     OCS       PD
+                                       +2        +3      -3       -9     -12       -5       -1       +2     20.5     63.5     -23
+1533                                   Δ    v.   1613   Π     v.  1436    Δ    v.  1985    Π    v.   1437       0 -    8   -  0
+Pepperdine University                  L          L     L           L     L          L     L           L     CS     OCS       PD
+                                        -7       -11    -25       -25    -11       -23      -4       -16      16      43      -122
+1593                                   Δ    v.   1444   Π     v.  1446    Δ    v.  1607    Π    v.   1985       0 -    8   -  0
+Occidental College                     L          L     L           L     L          L     L           L     CS     OCS       PD
+                                      -18        -13    -12       -21    -10       -6       -6       -20      19     51.5     -106
+1607                                   Π    v.   1642   Δ     v.  1985    Π    v.  1593    Δ    v.   1142       2 -    6   -  0
+University of California, Santa        L          L     L           L    W           W     L           L     CS     OCS       PD
+Cruz                                  -11        -10     -8       -9     +10       +6       -7       -24    16.5      57      -53
+1613                                   Π    v.   1533   Δ     v.  1441    Δ    v.  1200    Π    v.   1444       5 -    3   -  0
+University of California, San         W           W     L           L    W           W     W           L     CS     OCS       PD
+Diego                                  +7        +11    -12       -7     +13       +10     +5        -4       13     65.5     +23
+1614                                   Π    v.   1142   Δ     v.  1681    Δ    v.  1437    Π    v.   1642       3 -    5   -  0
+University of California, San         W           L     L           L    W           W     L           L     CS     OCS       PD
+Diego                                  +6        -13    -10       -2      +6       +1       -7       -8     17.5     61.5     -27
+
+ Tab Summary
+  Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+  1642                                  Δ    v.   1607   Π    v.   1444   Π    v.   1681   Δ    v.   1614      7  -   1    - 0
+  University of Southern California     W          W     W          L     W          W     W          W      CS     OCS      PD
+                                       +11        +10    +2        -2    +13        +10     +7       +8       15    69.5     +59
+  1645                                  Δ    v.   1446   Π    v.   1663   Δ    v.   1444   Π    v.   1218      4  -   3    - 1
+  University of Southern California     W          W     L          L     L          W     W           T     CS     OCS      PD
+                                        +7        +7      -1       -4     -11       +4      +7       0      22.5     65      +9
+  1663                                  Π    v.   1200   Δ    v.   1645   Δ    v.   1218   Π    v.   1485      7  -   1    - 0
+  University of California, Santa       W          W     W          W     W          W     W           L     CS     OCS      PD
+  Barbara                              +15        +7     +1        +4     +7        +4      +1       -2       15    81.5     +37
+  1664                                  Π    v.   1681   Δ    v.   1485   Δ    v.   1441   Π    v.   1217      4  -   4    - 0
+  University of California, Santa       W          L     W          W     L          W     L           L     CS     OCS      PD
+  Barbara                               +1        -7     +3        +9      -2       +3      -8       -10    18.5     69      -11
+  1681                                  Δ    v.   1664   Π    v.   1614   Δ    v.   1642   Π    v.   1441      5  -   3    - 0
+  University of California, Los         L          W     W          W     L          L     W          W      CS     OCS      PD
+  Angeles                                -1       +7    +10        +2     -13       -10     +2       +14      19     67      +11
+  1745                                  Δ    v.   1436   Π    v.   1218   Δ    v.   1485   Π    v.   1446      4  -   4    - 0
+  Cal Poly Pomona                       W          W     L          L     W          W     L           L     CS     OCS      PD
+                                        +7        +1      -9       -1    +12        +5      -4       -12    16.5    66.5     -1
+  1985                                  Δ    v.   1218   Π    v.   1607   Π    v.   1533   Δ    v.   1593      6  -   2    - 0
+  Bye Buster Team                       L          L     W          W     W          W     W          W      CS     OCS      PD
+                                         -7       -5     +8        +9    +11        +23     +6       +20     6.5     73      +65
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                           Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+                                                          Outstanding Trial Teams
+Team         School                                                         Record
+1663         University of California, Santa Barbara                        7 Wins (CS: 15, OCS: 81.5, PD: 37)           0
+1642         University of Southern California                              7 Wins (CS: 15, OCS: 69.5, PD: 59)           0
+1446         Arizona State University                                       6 Wins (CS: 12, OCS: 74.5, PD: 51)           0
+1217         Claremont McKenna College                                      5.5 Wins (CS: 13.5, OCS: 68, PD: 35)         0
+1681         University of California, Los Angeles                          5 Wins (CS: 19, OCS: 67, PD: 11)             0
+1444         Arizona State University                                       5 Wins (CS: 16.5, OCS: 69.5, PD: 37)         0
+
+Honorable Mention
+1441         University of California, Davis                                5 Wins (CS: 16, OCS: 61.5, PD: 14)
+1613         University of California, San Diego                            5 Wins (CS: 13, OCS: 65.5, PD: 23)
+1645         University of Southern California                              4.5 Wins (CS: 22.5, OCS: 65, PD: 9)
+1218         Claremont McKenna College                                      4.5 Wins (CS: 21.5, OCS: 60.5, PD: 4)
+1664         University of California, Santa Barbara                        4 Wins (CS: 18.5, OCS: 69, PD: -11)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   30     1593            Occidental College
+   29     1985            By e Buster Team                                  Honorable Mention
+   29     1607            University of California, Santa Cruz              Honorable Mention
+
+Outstanding Witnesses
+Points                 Name                                                   Team #      School
+  ∏20                  Alexi Melki                                             1681       University of California, Los Angeles
+  ∆19                  Paulina Dsouza                                          1663       University of California, Santa Barbara
+  ∆18                  Jennifer Pei                                            1614       University of California, San Diego
+  ∆18                  Srishti Rajeev                                          1485       University of Arizona
+  ∆17                  Katrina Resultay                                        1745       Cal Poly Pomona
+  ∆17                  Anusha Rahman                                           1446       Arizona State University
+  ∏17                  Nik hil  Raisinghani                                    1441       University of California, Davis
+  ∏17                  Gabriella Marquez                                       1642       University of Southern California
+  ∆16                  Nathan Rock                                             1681       University of California, Los Angeles
+  ∏16                  Meeah Rhodes                                            1200       Northern Arizona Univ ersity
+  ∆16                  Basil  Lloy d-Moffett                                   1217       Claremont McKenna College
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                         Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                                 Team #      School
+  ∏20                 Hannah Thomas                                          1200      Northern Arizona Univ ersity
+  ∆20                 Linus Ros                                              1444      Arizona State University
+  ∏19                 Heidy Cho                                              1645      University of Southern California
+  ∏18                 Eva Pruitt                                             1217      Claremont McKenna College
+  ∆18                 Hannah Croulet                                         1645      University of Southern California
+  ∆18                 YungLing Liu                                           1446      Arizona State University
+  ∆17                 Jaxson Sharpe                                          1217      Claremont McKenna College
+  ∏16                 Serena Mody                                            1441      University of California, Davis
+  ∏16                 Basil  Lloy d-Moffett                                  1217      Claremont McKenna College
+  ∆16                 Jude Rafter                                            1664      University of California, Santa Barbara
+  ∆16                 Analisa  Anderson                                      1614      University of California, San Diego
+  ∏16                 Shreya Seshadri                                        1607      University of California, Santa Cruz
+  ∏16                 Mujeebat Gbolahan                                      1142      Pomona College
+  ∏16                 Ashley Beers                                           1642      University of Southern California
+  ∏16                 Alyse Saucedo                                          1642      University of Southern California
+  ∆16                 Tanika Anbu                                            1441      University of California, Davis
+  ∏16                 Katie Zheng                                            1664      University of California, Santa Barbara
+  ∏16                 Luke Morales                                           1663      University of California, Santa Barbara
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                    Page 4 of 4

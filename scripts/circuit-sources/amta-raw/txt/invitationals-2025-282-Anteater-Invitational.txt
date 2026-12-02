@@ -1,0 +1,145 @@
+                            Anteater Tab Summary
+                            Nov. 9th and 10th of 2024
+
+
+                            Hosted by UC Irvine
+
+
+ Team                           Round 1                    Round 2                    Round 3                  Round 4                W        PD
+ 1075 – UCI A                   P v 1564                   D v 1306                   P v 1307                 D v 1238               4        +33
+                                W +4                       W +2                       W +26                    W +1
+ 1076 – UCI B                   P v 1238                   D v 1308                   P v 1244                 D v 1579               2        +2
+                                L -3                       W +1                       W +5                     L -1
+ 1077 – UCI C                   P v 1579                   D v 1305                   D v 1263                 P v 1514               2.5      +14
+                                L -7                       T 0                        W +14                    W +7
+ 1078 – UCI D                   P v 1305                   D v 1579                   D v 1578                 P v 1512               3        +24
+                                W +12                      L -3                       W +5                     W +10
+ 1172 – Pepperdine A            D v 1512                   P v 1706                   P v 1513                 D v 1308               1        -19
+                                L -17                      L -2                       W +5                     L -5
+ 1173 – Pepperdine B            P v 1471                   D v 1264                   P v 1308                 D v 1513               0        -75
+                                L -12                      L -12                      L -32                    L -19
+ 1238 – UC Riverside A          D v 1076                   P v 1514                   D v 1243                 P v 1075               3        +11
+                                W +3                       W +6                       W +3                     L -1
+ 1239 – UC Riverside B          P v 1306                   D v 1564                   D v 1580                 P v 1349               2        +7
+                                W +5                       W +7                       L -1                     L -4
+ 1243 – Pomona A                P v 1264                   D v 1471                   P v 1238                 D v 1351               3        +43
+                                W +25                      W +15                      L -3                     W +6
+ 1244 – Pomona B                P v 1308                   D v 1351                   D v 1076                 P v 1578               2        +21
+                                W +10                      L -3                       L -5                     W +19
+ 1263 – Fresno A                D v 1514                   P v 1707                   P v 1077                 D v 1645               1        -31
+                                L -11                      W +3                       L -14                    L -9
+
+1264 – Fresno B                   D v 1243                    P v 1173                      D v 1471                    P v 1706                1         -42
+                                  L -25                       W +12                         L -7                        L -22
+1305 – UC San Diego A             D v 1078                    P v 1077                      P v 1645                    D v 1738                2.5       +1
+                                  L -12                       T 0                           W +7                        W +6
+1306 – UC San Diego B             D v 1239                    P v 1075                      P v 1472                    D v 1564                2         +3
+                                  L-5                         L -2                          W +5                        W +5
+1307 – UC San Diego C             P v 1645                    D v 1472                      D v 1075                    P v 1471                3         -6
+                                  W +1                        W +2                          L -26                       W +17
+1308 – UC San Diego D             D v 1244                    P v 1076                      D v 1173                    P v 1172                2         +26
+                                  L -10                       L -1                          W +32                       W +5
+1349 – UCSB A                     P v 1513                    D v 1578                      P v 1579                    D v 1239                4         +38
+                                  W +20                       W +9                          W +5                        W +4
+1350 – UCSB B                     D v 1738                    P v 1512                      D v 1514                    P v 1580                2         +1
+                                  W +10                       L -2                          W +6                        L -13
+1351 – UCSB C                     D v 1707                    P v 1244                      D v 1512                    P v 1243                3         +4
+                                  W +3                        W +3                          W +4                        L -6
+1471 – Loyola Mary. A             D v 1173                    P v 1243                      P v 1264                    D v 1307                2         -13
+                                  W +12                       L -15                         W +7                        L -17
+1472 – Loyola Mary. B             D v 1580                    P v 1307                      D v 1306                    P v 1707                0         -28
+                                  L -6                        L -2                          L -5                        L -15
+1512 – Cal Poly SLO A             P v 1172                    D v 1350                      P v 1351                    D v 1078                2         +5
+                                  W +17                       W +2                          L -4                        L -10
+1513 – Cal Poly SLO B             D v 1349                    P v 1738                      D v 1172                    P v 1173                1         -24
+                                  L -20                       L -18                         L -5                        W +19
+1514 – Cal Poly SLO C             P v 1263                    D v 1238                      P v 1350                    D v 1077                1         -8
+                                  W +11                       L -6                          L -6                        L -7
+1564 – Santa Clara                D v 1075                    P v 1239                      D v 1707                    P v 1306                1         -15
+                                  L -4                        L -7                          W +1                        L -5
+1578 – ASU A                      D v 1706                    P v 1349                      P v 1078                    D v 1244                1         -25
+                                  W +8                        L -9                          L -5                        L -19
+
+
+ 1579 – ASU B                   D v 1077                  P v 1078                   D v 1349                P v 1076              3         +6
+                                W +7                      W +3                       L -5                    W +1
+ 1580 – ASU C                   P v 1472                  D v 1645                   P v 1239                D v 1350              4         +24
+                                W +6                      W +4                       W +1                    W +24
+ 1645 – CMC                     D v 1307                  P v 1580                   D v 1305                P v 1263              1         -3
+                                L -1                      L -4                       L -7                    W +9
+ 1706 – UCLA A                  P v 1578                  D v 1172                   P v 1738                D v 1264              2         -2
+                                L -8                      W +2                       L -18                   W +22
+ 1707 – UCLA B                  P v 1351                  D v 1263                   P v 1564                D v 1472              1         +8
+                                L -3                      L -3                       L -1                    W +15
+ “1738” – UCI E                 P v 1350                  D v 1513                   D v 1706                P v 1305              2         +20
+                                L -10                     W +18                      W +18                   L -6
+
+TOP TEAMS
+ 1st Place: 1075 UCI A                                        4 Wins, CS 9, PD +33
+
+ 2nd Place: 1349 UC Santa Barbara A                           4 Wins, CS 7, PD +38
+
+ 3rd Place: 1580 ASU C                                        4 Wins, CS 5, PD +24
+
+ 4th Place: 1579 ASU B                                        3 Wins, CS 11.5, PD +6
+
+ 5th Place: 1238 Riverside A                                  3 Wins, CS 10, PD +11
+
+ 6th Place: 1243 Pomona A                                     3 Wins, CS 9, PD +43
+
+ 7th Place: 1078 UCI D                                        3 Wins, CS 8.5, PD +24
+
+ 8th Place: 1351 UC Santa Barbara C                3 Wins, CS 8, PD +4
+
+ 9th Place: 1307 UC San Diego C                    3 Wins, CS 7, PD -6
+
+
+TOP ATTORNEYS (10 ranks each)
+P – 1514 Cal Poly SLO C – Jordan Schleifer
+D – 1238 Riverside A – Erin Forgett
+D – 1077 UCI C – Stephanie Stahovich
+D – 1706 UCLA A – Chima Oluo
+P – 1307 UC San Diego C – Taylor Ireland
+P – 1579 ASU B – Sultan Stipho
+P – 1078 UCI D – Khushi Patel
+
+TOP WITNESSES (10 ranks each)
+P/D – 1514 Cal Poly SLO C – Amanda Shea
+D – 1472 Loyola Marymount B – Elizabeth Leka
+D – 1078 UCI D – Jenna Josserand
+D – 1579 ASU B – Sam Luba
+D – 1239 Riverside B – Matthew Oliver
+P – 1351 UC Santa Barbara C – Mataya George
+P – 1239 Riverside B – Tejal Prabhu
+P – 1244 Pomona B – Olivier Rizvi
+P – 1308 UC San Diego D – Aarav Rajpura
+
+                              SPAMTA Winner
+
+                      1078 UC Irvine D (30 Ranks)
+
+
+
+                        SPAMTA Honorable Mentions
+
+                          1243 Pomona A (29 Ranks)
+
+                    1350 UC Santa Barbara B (29 Ranks)
+
+                        1514 Cal Poly SLO C (29 Ranks)
+
+
+                             Best Judge Award
+                              Presented by MG+M Law
+
+                              Winner: Josiah Jones
+
+
+
+
+
+
+                          Spirit of Service Award
+                         Presented by Wesierski & Zurek, L.L.P.
+
+                           Winner: The Coaches of ASU

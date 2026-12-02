@@ -1,0 +1,256 @@
+                  The Fifth Annual Boston Tea Party
+                  Hosted by the Harvard Undergraduate Mock Trial Association at Harvard University in Cambridge, MA
+                  November 8-9, 2025
+                  Official Tabulation Summary
+
+Team                                        Round 1            Round 2           Round 3            Round 4               Summary
+1013                                      Δ    v.   1178    Π     v.  1101     Π     v.  1220     Δ    v.   1521        6  -   2    - 0
+University of Texas                       L           W     W            L     W           W     W            W     CS      OCS       PD
+                                           -2       +1       +7       -10      +3        +4       +1        +2        13      71      +6
+1022                                      Π    v.   1789    Δ     v.  1522     Π     v.  1521     Δ    v.   1213        7  -   1    - 0
+Princeton University                     W            W     W           W      W           W      L           W     CS      OCS       PD
+                                          +2        +2       +9       +6       +5        +1        -7       +3       18.5     70      +21
+1101                                      Π    v.   1185    Δ     v.  1013     Δ     v.  1417    Π     v.   1270        2  -   6    - 0
+University of Toronto                     L           L     L           W      L           L     W            L     CS      OCS       PD
+                                          -10       -5       -7       +10       -3       -12      +3        -9       17.5    61.5     -33
+1146                                      Δ    v.   1270    Π     v.  1237     Δ     v.  1462    Π     v.   1417        5  -   3    - 0
+University of Michigan                   W            W     L            L     W           W     W            L     CS      OCS       PD
+                                          +7        +2       -9       -5      +15        +5       +9        -3        13     68.5     +21
+1173                                      Π    v.   1522    Δ     v.  1450     Π     v.  1625     Δ    v.   1789        2  -   6    - 0
+Wellesley College                         L           L     W           W      L           L      L           L     CS      OCS       PD
+                                          -23       -10      +7       +7        -5       -1        -5       -3        14      61      -33
+1178                                      Π    v.   1013    Δ     v.  1462     Δ     v.  1185    Π     v.   1237        4  -   4    - 0
+Miami University                         W            L     W           W      L           W      L           L     CS      OCS       PD
+                                          +2        -1       +8       +10       -2       +4        -2       -3       19.5     62      +16
+1185                                      Δ    v.   1101    Π     v.  1417     Π     v.  1178     Δ    v.   1625        6  -   2    - 0
+Rutgers University                       W            W     W            L     W           L     W            W     CS      OCS       PD
+                                         +10        +5       +2       -2       +2        -4      +14        +10      14.5    70.5     +37
+1213                                      Δ    v.   1417    Π     v.  1289     Δ     v.  1418    Π     v.   1022        5  -   2    - 1
+Yale University                           T           W     W           W      L           W     W            L     CS      OCS       PD
+                                            0       +1      +14       +8        -2       +8       +7        -3        20     63.5     +33
+1220                                      Δ    v.   1625    Π     v.  1521     Δ     v.  1013    Π     v.   1462        3  -   5    - 0
+Northwood University                     W            W     L            L     L           L     W            L     CS      OCS       PD
+                                         +12        +6       -5       -6        -3       -4       +8        -10       17      60      -2
+1237                                      Π    v.   1418    Δ     v.  1146     Π     v.  1522     Δ    v.   1178        4  -   3    - 1
+Indiana University                        T           L     W           W      L           L     W            W     CS      OCS       PD
+                                            0       -5       +9       +5        -4       -5       +2        +3       19.5    67.5     +5
+1270                                      Π    v.   1146    Δ     v.  1418     Π     v.  1289     Δ    v.   1101        1  -   7    - 0
+Boston University                         L           L     L            L     L           L      L           W     CS      OCS       PD
+                                           -7       -2       -3       -4        -4       -1        -3       +9       15.5     57      -15
+1289                                      Π    v.   1462    Δ     v.  1213     Δ     v.  1270    Π     v.   1450        3  -   5    - 0
+Fordham University, Lincoln Center        L           L     L            L     W           W     W            L     CS      OCS       PD
+                                           -6       -9      -14       -8       +4        +1       +5        -10      10.5    63.5     -37
+1417                                      Π    v.   1213    Δ     v.  1185     Π     v.  1101     Δ    v.   1146        4  -   3    - 1
+Harvard University                        T           L     L           W      W           W      L           W     CS      OCS       PD
+                                            0       -1       -2       +2       +3        +12       -9       +3       18.5     65      +8
+1418                                      Δ    v.   1237    Π     v.  1270     Π     v.  1213     Δ    v.   1522        5  -   2    - 1
+Harvard University                        T           W     W           W      W           L      L           W     CS      OCS       PD
+                                            0       +5       +3       +4       +2        -8        -1       +11       16      74      +16
+1450                                      Δ    v.   1521    Π     v.  1173     Π     v.  1789     Δ    v.   1289        1  -   7    - 0
+Cal Poly, San Luis Obispo                 L           L     L            L     L           L      L           W     CS      OCS       PD
+                                           -6       -4       -7       -7        -9       -7        -5       +10       13     55.5     -35
+
+The Fifth Annual Boston Tea Party Tab Summary
+  Team                                      Round 1           Round 2           Round 3           Round 4              Summary
+  1462                                    Δ     v.  1289    Π    v.  1178     Π    v.  1146     Δ    v.  1220        3  -   5   - 0
+  Brown University                        W          W      L           L     L          L      L          W      CS     OCS      PD
+                                           +6       +9       -8      -10      -15      -5        -8      +10        15     60     -21
+  1521                                    Π     v.  1450    Δ    v.  1220     Δ    v.  1022    Π     v.  1013        4  -   4   - 0
+  Tufts University                        W          W      W          W      L          L      L           L     CS     OCS      PD
+                                           +6       +4      +5       +6        -5      -1        -1      -2         17    61.5    +12
+  1522                                    Δ     v.  1173    Π    v.  1022     Δ    v.  1237    Π     v.  1418        5  -   3   - 0
+  Tufts University                        W          W      L           L    W           W     W            L     CS     OCS      PD
+                                         +23        +10      -9      -6       +4       +5       +1       -11        19     68     +17
+  1625                                    Π     v.  1220    Δ    v.  1789     Δ    v.  1173    Π     v.  1185        4  -   4   - 0
+  Massachusetts Institute of              L           L     W          W     W           W      L           L     CS     OCS      PD
+  Technology                              -12       -6      +2       +2       +5       +1      -14       -10        15    59.5    -32
+  1789                                    Δ     v.  1022    Π    v.  1625     Δ    v.  1450    Π     v.  1173        4  -   4   - 0
+  University of Maryland                  L           L     L           L    W           W     W           W      CS     OCS      PD
+                                           -2       -2       -2      -2       +9       +7       +5       +3         14    60.5    +16
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                              Page 2 of 4
+
+The Fifth Annual Boston Tea Party Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+
+Tournament Directors         Tabulation Directors              Tabulation Room Volunteers
+Sabra Ahmed                             Michael D'Ippolito       Ashley Adirika, Dariana Almonte,
+Kyle Davis                           Anant Rajan               Aditi Ambravan, Alif Sheik,
+                                                               Emelia Yang
+
+Special thanks to:      Jessica Alexander, Halyna Bowley, Travis Harper, Brooke Jones,
+                        Brian Olson, Kyle Thomason, Dhriti Vadlakonda, Jacob Winter
+
+                                                              Outstanding Trial Teams
+Team         School                                                           Record
+1022         Princeton University                                             7 Wins (CS: 18.5, OCS: 70, PD: 21)                            0
+1185         Rutgers University                                               6 Wins (CS: 14.5, OCS: 70.5, PD: 37)                          0
+1013         University of Texas                                              6 Wins (CS: 13, OCS: 71, PD: 6)                               0
+1213         Yale University                                                  5.5 Wins (CS: 20, OCS: 63.5, PD: 33)                          0
+1418         Harvard University                                               5.5 Wins (CS: 16, OCS: 74, PD: 16)                            0
+
+Honorable Mention
+1522         Tufts University                                                 5 Wins (CS: 19, OCS: 68, PD: 17)
+1146         University of Michigan                                           5 Wins (CS: 13, OCS: 68.5, PD: 21)
+
+SPBTP Award - The Sweet Tea
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29      1220           Northwood University
+   27      1237           Indiana University                                  Honorable Mention
+
+
+Outstanding Witnesses
+Points                  Name                                                     Team #      School
+  ∆19                   Alex Gross                                                1213       Yale University
+  ∏19                   Halyna Bowley                                             1417       Harvard University
+  ∆19                   Alice Ko                                                  1185       Rutgers University
+  ∆18                   Jai Dixon                                                 1178       Miami University
+  ∆18                   Tevan Solomon                                             1521       Tufts University
+  ∆17                   Ian Earl                                                  1146       University of Michigan
+  ∆17                   Aaron Harvey                                              1220       Northwood University
+  ∏17                   Ainsley Chisman                                           1270       Boston University
+  ∆17                   Ben Lammers                                               1625       Massachusetts Institute of Technology
+  ∏17                   Mika Wellington                                           1521       Tufts University
+
+
+
+Outstanding Attorneys
+Points                  Name                                                     Team #      School
+  ∆20                   Iva Goel                                                  1625       Massachusetts Institute of Technology
+  ∏19                   Amanda Shea                                               1450       Cal Poly, San Luis Obispo
+  ∏18                   Hannah Moore                                              1237       Indiana University
+  ∏18                   Ben Raihane                                               1418       Harvard University
+  ∆18                   Frances Martin                                            1173       Wellesley College
+
+                                                                                                                                                         Page 3 of 4
+
+∆18                  Aditi Ambravan                                           1418      Harvard University
+∏18                  Barrett Tefft                                            1220      Northwood University
+∏17                  Kaden Carr                                               1013      University of Texas
+∏17                  Riya Koh                                                 1173      Wellesley College
+∆17                  Ashuta Date                                              1289      Fordham University, Lincoln Center
+∆17                  Nia Oparaji                                              1522      Tufts University
+∆17                  Maulikaa Manikantan                                      1185      Rutgers University
+∆17                  Tania Padilla                                            1450      Cal Poly, San Luis Obispo
+∆17                  Halyna Bowley                                            1417      Harvard University
+∏17                  Kaylee Pierre                                            1213      Yale University
+∏17                  Aidan Connors                                            1521      Tufts University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                    Page 4 of 4

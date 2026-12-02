@@ -1,0 +1,238 @@
+                 AMTA ORCS Tournament
+                 Hosted by Arizona State University in Phoenix, AZ
+                 March 21 - 22, 2026
+                 Official Tabulation Summary
+
+Team                                     Round 1          Round 2           Round 3           Round 4             Summary
+1052                                   Δ    v.   1566   Π     v.  1475    Π     v.  1273    Δ    v.  1663       8  -   0    - 0
+University of California, Berkeley     W          W     W           W     W          W     W           W      CS     OCS      PD
+                                      +11        +7     +14       +3     +13        +8      +2       +10       15      72     +68
+1053                                   Δ    v.   1059   Π     v.  1328    Δ     v.  1450    Π    v.  1715       7  -   1    - 0
+University of California, Berkeley     W          W     W           W     W          W     W           L      CS     OCS      PD
+                                       +5        +1     +18       +19     +7        +9      +1       -2      10.5      71     +58
+1059                                   Π    v.   1053    Δ    v.  1663    Π     v.  1061    Δ    v.  1274       0  -   8    - 0
+University of California,              L           L     L          L     L           L     L          L      CS     OCS      PD
+Riverside                               -5       -1      -1       -13      -2       -11      -5      -3        19     54.5    -41
+1061                                   Π    v.   1273    Δ    v.  1715    Δ     v.  1059    Π    v.  1567       3  -   4    - 1
+University of California, Davis        L           L     L          L     W          W     W           T      CS     OCS      PD
+                                        -2       -9     -10       -11     +2        +11     +9       0       15.5     72.5    -10
+1071                                   Π    v.   1450    Δ    v.  1641    Δ     v.  1341    Π    v.  1142       1  -   7    - 0
+Northern Arizona University            L           L     L          L     L           L    W           L      CS     OCS      PD
+                                        -1       -13    -26       -22     -10       -11    +13       -13       15     58.5    -83
+1142                                   Π    v.   1715    Δ    v.  1273    Π     v.  1328    Δ    v.  1071       1  -   6    - 1
+Central Washington University          L           L     L          L     L           T     L          W      CS     OCS      PD
+                                        -6       -20    -20       -10      -1       0      -13       +13       13      69     -57
+1273                                   Δ    v.   1061   Π     v.  1142    Δ     v.  1052    Π    v.  1641       4  -   3    - 1
+University of California, Irvine       W          W     W           W     L           L     L          T      CS     OCS      PD
+                                       +2        +9     +20       +10     -13       -8       -4      0       19.5     59.5    +16
+1274                                   Π    v.   1641    Δ    v.  1450    Δ     v.  1475    Π    v.  1059       3  -   4    - 1
+University of California, Irvine       L           L     L          W     L           T    W           W      CS     OCS      PD
+                                       -11       -2      -4       +4       -3       0       +5       +3        13     70.5    -8
+1301                                   Δ    v.   1475   Π     v.  1566    Π     v.  1570    Δ    v.  1474       4  -   3    - 1
+University of California, Santa        L          W     W           L     W           L    W           T      CS     OCS      PD
+Barbara                                 -2       +9      +8       -6      +1        -4      +6       0         14     68.5    +12
+1328                                   Π    v.   1663    Δ    v.  1053    Δ     v.  1142    Π    v.  1341       1  -   6    - 1
+Occidental College                     L           L     L          L     W           T     L          L      CS     OCS      PD
+                                        -8       -29    -18       -19     +1        0        -8      -4      17.5      51     -85
+1341                                   Π    v.   1664    Δ    v.  1570    Π     v.  1071    Δ    v.  1328       4  -   4    - 0
+Pomona College                         L           L     L          L     W          W     W           W      CS     OCS      PD
+                                       -18       -5      -2       -6     +10        +11     +8       +4        12     67.5    +2
+1450                                   Δ    v.   1071   Π     v.  1274    Π     v.  1053    Δ    v.  1570       3  -   5    - 0
+Cal Poly, San Luis Obispo              W          W     W           L     L           L     L          L      CS     OCS      PD
+                                       +1        +13     +4       -4       -7       -9       -7      -8      17.5      55     -17
+1474                                   Δ    v.   1691   Π     v.  1574    Δ     v.  1664    Π    v.  1301       2  -   5    - 1
+University of California, San          W           L     L          L     L          W      L          T      CS     OCS      PD
+Diego                                  +8        -3      -6       -2       -9       +1       -6      0         15     65.5    -17
+1475                                   Π    v.   1301    Δ    v.  1052    Π     v.  1274    Δ    v.  1566       3  -   4    - 1
+University of California, San          W           L     L          L     W           T     L          W      CS     OCS      PD
+Diego                                  +2        -9     -14       -3      +3        0        -1      +1        18      61     -21
+1566                                   Π    v.   1052    Δ    v.  1301    Δ     v.  1691    Π    v.  1475       2  -   6    - 0
+University of Arizona                  L           L     L          W     L           L    W           L      CS     OCS      PD
+                                       -11       -7      -8       +6       -5       -7      +1       -1        19     62.5    -32
+
+AMTA ORCS Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1567                                 Π     v.  1570   Δ     v.  1664   Π    v.  1574    Δ    v.  1061       4 -   2    - 2
+  University of Arizona                W           L    T          W     W          W     L          T     CS     OCS      PD
+                                        +1       -2       0       +2     +2       +3       -9      0        17      68     -3
+  1570                                  Δ    v.  1567   Π     v.  1341   Δ    v.  1301    Π    v.  1450       6 -   2    - 0
+  University of Southern California     L         W     W          W     L          W    W           W     CS     OCS      PD
+                                        -1       +2      +2       +6      -1      +4      +7       +8      16.5    60.5    +27
+  1574                                 Π     v.  1716   Δ     v.  1474   Δ    v.  1567    Π    v.  1691       4 -   4    - 0
+  University of California, Santa       L          L    W          W     L          L    W           W     CS     OCS      PD
+  Cruz                                 -29       -7      +6       +2      -2      -3      +1       +1      17.5    64.5    -31
+  1641                                  Δ    v.  1274   Π     v.  1071   Π    v.  1716    Δ    v.  1273       6 -   1    - 1
+  Stanford University                  W          W     W          W     W          L    W           T     CS     OCS      PD
+                                       +11       +2    +26        +22   +10       -6      +4       0        16     64.5    +69
+  1663                                  Δ    v.  1328   Π     v.  1059   Δ    v.  1715    Π    v.  1052       5 -   3    - 0
+  Arizona State University             W          W     W          W     L          W     L          L     CS     OCS      PD
+                                        +8       +29     +1       +13     -8      +7       -2      -10     15.5    68.5    +38
+  1664                                  Δ    v.  1341   Π     v.  1567   Π    v.  1474    Δ    v.  1716       3 -   4    - 1
+  Arizona State University             W          W     T          L     W          L     L          L     CS     OCS      PD
+                                       +18       +5       0       -2     +9       -1       -2      -3      18.5     61     +24
+  1691                                 Π     v.  1474   Δ     v.  1716   Π    v.  1566    Δ    v.  1574       3 -   5    - 0
+  Claremont McKenna College             L         W     L          L     W          W     L          L     CS     OCS      PD
+                                        -8       +3     -10       -13    +5       +7       -1      -1      15.5    68.5    -18
+  1715                                  Δ    v.  1142   Π     v.  1061   Π    v.  1663    Δ    v.  1053       6 -   2    - 0
+  University of California, Los        W          W     W          W     W          L     L          W     CS     OCS      PD
+  Angeles                               +6       +20   +10        +11    +8       -7       -1      +2       17     54.5    +49
+  1716                                  Δ    v.  1574   Π     v.  1691   Δ    v.  1641    Π    v.  1664       7 -   1    - 0
+  University of California, Los        W          W     W          W     L          W    W           W     CS     OCS      PD
+  Angeles                              +29       +7    +10        +13    -10      +6      +2       +3       17     67.5    +60
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4.5 Wins
+AMTA Representatives
+           Ryne Cannon
+           Diane Michalak
+
+                                                           Outstanding Trial Teams
+                                                 Earning bids to The National Championship
+                                                      April 17-19, 2026, Washington, D.C.
+
+Team          School                                                        Record
+1052          University of California, Berkeley                            8 Wins (CS: 15, OCS: 72, PD: 68)                           0
+1716          University of California, Los Angeles                         7 Wins (CS: 17, OCS: 67.5, PD: 60)                         0
+1053          University of California, Berkeley                            7 Wins (CS: 10.5, OCS: 71, PD: 58)                         0
+1641          Stanford University                                           6.5 Wins (CS: 16, OCS: 64.5, PD: 69)                       0
+1715          University of California, Los Angeles                         6 Wins (CS: 17, OCS: 54.5, PD: 49)                         0
+1570          University of Southern California                             6 Wins (CS: 16.5, OCS: 60.5, PD: 27)                       0
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    29     1274           University of California, Irvine
+
+
+
+Outstanding Witnesses
+Points                  Name                                                 Team #       School
+   ∆20                  Kaia Savage                                            1052       University of California, Berkeley
+   ∆18                  Connor Pratt                                           1574       University of California, Santa Cruz
+   ∆17                  Kate Nidome                                            1716       University of California, Los Angeles
+   ∏17                  Roberto De Leon                                        1450       Cal Poly, San Luis Obispo
+   ∏17                  Jaidan Bhakta                                          1663       Arizona State University
+   ∆17                  Max Blackwell                                          1641       Stanford University
+   ∏16                  Eliza Gunter                                           1691       Claremont McKenna College
+   ∏16                  Jeannine Briggs                                        1715       University of California, Los Angeles
+   ∏16                  Casey Ippolito                                         1341       Pomona College
+   ∏16                  Peter Cipra                                            1664       Arizona State University
+   ∆16                  Ellie Wang                                             1474       University of California, San Diego
+   ∏16                  Brian Migliaccio                                       1273       University of California, Irvine
+   ∆16                  Sonika Harish                                          1641       Stanford University
+   ∏16                  Stella Lopresti-Busick                                 1474       University of California, San Diego
+   ∏16                  Greta Donnelly                                         1570       University of Southern California
+
+Outstanding Attorneys
+Points                  Name                                                 Team #       School
+ ∏19.5                  Kaia Savage                                            1052       University of California, Berkeley
+∏18/∆18                 Max Newsom                                             1641       Stanford University
+   ∆18                  Abygale Kim                                            1716       University of California, Los Angeles
+                                                                                                                                                        Page 3 of 4
+
+∏18/∆16                Mia Wercinski                                          1301       University of California, Santa Barbara
+  ∏17                  Emma Wymore                                            1664       Arizona State University
+  ∏17                  Scott Jacoby                                           1053       University of California, Berkeley
+  ∏17                  Khushi Patel                                           1273       University of California, Irvine
+   ∆17                 Katharine  Turcke                                      1341       Pomona College
+   ∆17                 Tania Padilla                                          1450       Cal Poly, San Luis Obispo
+ ∏16.5                 Natalie Teglia                                         1059       University of California, Riverside
+  ∏16                  Kyrsten Su                                             1691       Claremont McKenna College
+   ∆16                 Jason Ojoye                                            1566       University of Arizona
+  ∏16                  Greta Wedel                                            1567       University of Arizona
+  ∏16                  Lexi Duffy                                             1341       Pomona College
+   ∆16                 Santiago Larson                                        1474       University of California, San Diego
+   ∆16                 Melinda Lu                                             1052       University of California, Berkeley
+  ∏16                  Charlotte Leddy                                        1053       University of California, Berkeley
+  ∏16                  Emily Michie                                           1716       University of California, Los Angeles
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                      Page 4 of 4

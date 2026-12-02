@@ -1,0 +1,237 @@
+                AMTA Regional Tournament
+                Hosted by American University in Washington D.C.
+                February 16-18, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+1004                                  Π    v.  1495    Δ    v.  1173    Π    v.  1041    Δ    v.  1036       6  -   2   -  0
+American University                   W          W     W          W     L          L     W          W     CS      OCS      PD
+                                     +10       +37     +2       +6       -3      -4     +11       +23       18     64      +82
+1006                                  Δ    v.  1471    Π    v.  1602    Δ    v.  1290    Π    v.  1283       7  -   1   -  0
+American University                   W          W     W          L     W          W     W          W     CS      OCS      PD
+                                      +6       +8     +33       -14     +6       +9     +15       +10     17.5     64      +73
+1036                                  Π    v.  1705    Δ    v.  1671    Δ    v.  1471    Π    v.  1004       1  -   7   -  0
+Alvernia University                   W          L     L          L     L          L     L          L     CS      OCS      PD
+                                      +2       -26     -13      -11     -11      -23     -11      -23       14     64      -116
+1041                                  Δ    v.  1088    Π    v.  1321    Δ    v.  1004    Π    v.  1470       8  -   0   -  0
+Yale University                       W          W     W          W     W          W     W          W     CS      OCS      PD
+                                     +10       +10     +8       +12     +3       +4     +14       +18     16.5    67.5     +79
+1042                                  Δ    v.  1470    Π    v.  1089    Π    v.  1172    Δ    v.  1109       6  -   2   -  0
+Yale University                       W          W     W          W     L          L     W          W     CS      OCS      PD
+                                     +15       +5      +7       +12      -8      -7     +23       +29     17.5     67      +76
+1088                                  Π    v.  1041    Δ    v.  1453    Π    v.  1452    Δ    v.  1705       4  -   3   -  1
+Fordham University, Lincoln           L          L     W          T     W          L     W          W     CS      OCS      PD
+Center                                -10      -10    +17       0       +2       -5     +24       +30       16     62      +48
+1089                                  Π    v.  1453    Δ    v.  1042    Δ    v.  1108    Π    v.  1471       5  -   2   -  1
+Fordham University, Lincoln           W          W     L          L     T          W     W          W     CS      OCS      PD
+Center                               +22       +3       -7      -12       0      +14    +20       +30       18     57      +70
+1108                                  Π    v.  1671    Δ    v.  1452    Π    v.  1089    Δ    v.  1493       4  -   3   -  1
+Virginia Tech                         W          L     L          W     T          L     W          W     CS      OCS      PD
+                                      +7       -2       -5      +6        0      -14    +15       +16       12     69      +23
+1109                                  Δ    v.  1172    Π    v.  1496    Δ    v.  1495    Π    v.  1042       1  -   7   -  0
+Virginia Tech                         L          L     W          L     L          L     L          L     CS      OCS      PD
+                                      -20      -29     +2       -4      -10      -14     -23      -29       18     62      -127
+1172                                  Π    v.  1109    Δ    v.  1291    Δ    v.  1042    Π    v.  1495       8  -   0   -  0
+Rutgers University                    W          W     W          W     W          W     W          W     CS      OCS      PD
+                                     +20       +29    +29       +17     +8       +7     +16       +17       14    72.5     +143
+1173                                  Δ    v.  1524    Π    v.  1004    Π    v.  1291    Δ    v.  1452       6  -   2   -  0
+Rutgers University                    W          W     L          L     W          W     W          W     CS      OCS      PD
+                                     +18       +10      -2      -6     +22       +13    +10       +6      15.5    73.5     +71
+1283                                  Δ    v.  1602    Π    v.  1471    Π    v.  1705    Δ    v.  1006       3  -   5   -  0
+The Catholic University of            L          L     W          L     W          W     L          L     CS      OCS      PD
+America                                -4      -8     +17       -1      +8       +11     -15      -10       17     65      -2
+1290                                  Π    v.  1452    Δ    v.  1705    Π    v.  1006    Δ    v.  1321       5  -   2   -  1
+Villanova University                  W          T     W          W     L          L     W          W     CS      OCS      PD
+                                      +7       0      +47       +27      -6      -9      +1       +3      13.5    68.5     +70
+1291                                  Δ    v.  1496    Π    v.  1172    Δ    v.  1173    Π    v.  1671       4  -   4   -  0
+Villanova University                  W          W     L          L     L          L     W          W     CS      OCS      PD
+                                     +14       +9      -29      -17     -22      -13    +15       +10       19    57.5     -33
+1321                                  Π    v.  1493    Δ    v.  1041    Δ    v.  1470    Π    v.  1290       3  -   5   -  0
+Howard University                     W          W     L          L     L          W     L          L     CS      OCS      PD
+                                     +16       +23      -8      -12      -5      +3       -1      -3      16.5     62      +13
+
+AMTA Regional Tournament Tab Summary
+  Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+  1452                                  Δ    v.  1290    Π    v.  1108    Δ    v.  1088    Π    v.  1173       2 -    5   - 1
+  University of Scranton                L          T    W           L     L          W     L          L     CS     OCS      PD
+                                         -7      0       +5       -6       -2      +5     -10       -6     20.5      57     -21
+  1453                                  Δ    v.  1089    Π    v.  1088    Π    v.  1493    Δ    v.  1496       4 -    3   - 1
+  University of Scranton                L          L     L          T    W           W    W           W     CS     OCS      PD
+                                        -22      -3     -17       0       +6       +14     +1       +3       11     61.5    -18
+  1470                                  Π    v.  1042    Δ    v.  1493    Π    v.  1321    Δ    v.  1041       3 -    5   - 0
+  Swarthmore College                    L          L    W           W    W           L     L          L     CS     OCS      PD
+                                        -15      -5     +16       +32     +5       -3     -14       -18      17     65.5    -2
+  1471                                  Π    v.  1006    Δ    v.  1283    Π    v.  1036    Δ    v.  1089       3 -    5   - 0
+  Swarthmore College                    L          L     L          W    W           W     L          L     CS     OCS      PD
+                                         -6      -8     -17       +1     +11       +23    -20       -30    16.5     66.5    -46
+  1493                                  Δ    v.  1321    Π    v.  1470    Δ    v.  1453    Π    v.  1108       0 -    8   - 0
+  Washington Adventist University       L          L     L          L     L          L     L          L     CS     OCS      PD
+                                        -16      -23    -16       -32      -6      -14    -15       -16      15     56.5    -138
+  1495                                  Δ    v.  1004    Π    v.  1524    Π    v.  1109    Δ    v.  1172       3 -    5   - 0
+  Lafayette College                     L          L    W           L    W           W     L          L     CS     OCS      PD
+                                        -10      -37     +9       -8     +10       +14    -16       -17      18      66     -55
+  1496                                  Π    v.  1291    Δ    v.  1109    Δ    v.  1524    Π    v.  1453       1 -    7   - 0
+  Lafayette College                     L          L     L          W     L          L     L          L     CS     OCS      PD
+                                        -14      -9       -2      +4       -3      -6       -1      -3     12.5      64     -34
+  1524                                  Π    v.  1173    Δ    v.  1495    Π    v.  1496    Δ    v.  1602       3 -    5   - 0
+  Fordham University, Rose Hill         L          L     L          W    W           W     L          L     CS     OCS      PD
+                                        -18      -10      -9      +8      +3       +6       -3      -8       16      63     -31
+  1602                                  Π    v.  1283    Δ    v.  1006    Δ    v.  1671    Π    v.  1524       6 -    2   - 0
+  Lehigh University                     W          W     L          W     L          W    W           W     CS     OCS      PD
+                                        +4       +8     -33       +14    -10       +13     +3       +8       17      66     +7
+  1671                                  Δ    v.  1108    Π    v.  1036    Π    v.  1602    Δ    v.  1291       4 -    4   - 0
+  The Catholic University of            L          W    W           W    W           L     L          L     CS     OCS      PD
+  America                                -7      +2     +13       +11    +10       -13    -15       -10    15.5      62     -9
+  1705                                  Δ    v.  1036    Π    v.  1290    Δ    v.  1283    Π    v.  1088       1 -    7   - 0
+  George Mason University               L          W     L          L     L          L     L          L     CS     OCS      PD
+                                         -2      +26    -47       -27      -8      -11    -24       -30      14     60.5    -123
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                           Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Maggy Randels Schuette
+          Ben Garmoe
+
+                                                        Outstanding Trial Teams
+                                 Earning bids to the Opening Round Championship Series (ORCS)
+                                                     March 9-10, 2024, Washington D.C.
+
+Team         School                                                      Record
+1041         Yale University                                             8 Wins (CS: 16.5, OCS: 67.5, PD: 79)       0
+1172         Rutgers University                                          8 Wins (CS: 14, OCS: 72.5, PD: 143)        0
+1006         American University                                         7 Wins (CS: 17.5, OCS: 64, PD: 73)         0
+1004         American University                                         6 Wins (CS: 18, OCS: 64, PD: 82)           0
+1042         Yale University                                             6 Wins (CS: 17.5, OCS: 67, PD: 76)         0
+1602         Lehigh University                                           6 Wins (CS: 17, OCS: 66, PD: 7)            0
+
+Honorable Mention
+1173         Rutgers University                                          6 Wins (CS: 15.5, OCS: 73.5, PD: 71)
+1089         Fordham University, Lincoln Center                          5.5 Wins (CS: 18, OCS: 57, PD: 70)
+1290         Villanova University                                        5.5 Wins (CS: 13.5, OCS: 68.5, PD: 70)
+1088         Fordham University, Lincoln Center                          4.5 Wins (CS: 16, OCS: 62, PD: 48)
+1108         Virginia Tech                                               4.5 Wins (CS: 12, OCS: 69, PD: 23)
+1453         University of Scranton                                      4.5 Wins (CS: 11, OCS: 61.5, PD: -18)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27     1283           The Catholic University of America
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∏20                 Aiden McPhillips                                      1006       American University
+  ∏19                 Emilia Tobey                                          1453       University of Scranton
+  ∆19                 Amanda Karpiak                                        1452       University of Scranton
+  ∆19                 Victoria Wei                                          1173       Rutgers University
+  ∏18                 Nathanael Brown                                       1471       Swarthmore College
+  ∆18                 Jenesis Nwainokpor                                    1042       Yale University
+  ∆17                 Olivia Iannaccone                                     1088       Fordham University, Lincoln Center
+  ∏17                 Jonathan Shanahan                                     1172       Rutgers University
+  ∏16                 Jessica Ball                                          1088       Fordham University, Lincoln Center
+  ∏16                 Lauren Moore                                          1042       Yale University
+  ∆16                 Parker Wise                                           1089       Fordham University, Lincoln Center
+  ∆16                 Anna DuVall                                           1108       Virginia Tech
+  ∆16                 Brooke Morales                                        1108       Virginia Tech
+  ∏16                 José Sarmiento                                        1041       Yale University
+  ∏16                 Greer Marvel                                          1496       Lafayette College
+  ∆16                 Liana  Wijetunga                                      1495       Lafayette College
+                                                                                                                                                    Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                               Team #      School
+  ∆20                 Faith Dixon                                          1705      George Mason University
+  ∏19                 Zachary Sussman                                      1495      Lafayette College
+  ∏18                 Carmela  Valdez                                      1671      The Catholic University of America
+  ∏18                 Scott Janes                                          1524      Fordham University, Rose Hill
+  ∆18                 Jonathan Shanahan                                    1172      Rutgers University
+  ∆18                 Nick  Penn                                           1088      Fordham University, Lincoln Center
+  ∆18                 Nicholas Wesley                                      1088      Fordham University, Lincoln Center
+  ∆18                 Will Mueller                                         1004      American University
+  ∆18                 Grace Monteith                                       1524      Fordham University, Rose Hill
+  ∏18                 Madeline Levin                                       1041      Yale University
+  ∏18                 Olivia Karanxha                                      1172      Rutgers University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                 Page 4 of 4

@@ -1,0 +1,181 @@
+                    2026 Hoosier Hoedown
+                   Hosted by Indiana University in Zoom
+                   January 24-25, 2026
+                   Official Tabulation Summary
+
+Team                                            Round 1              Round 2             Round 3              Round 4                Summary
+1044                                          Δ     v.  1239   Π        v.  1050   Π         v.  1376   Δ        v.    1237        6   -      2      -   0
+Case Western Reserve University A            W             W      W            W      W             L      L            W       CS      OCS        PD
+                                             +11         +9      +18         +4        +2         -4       -12        +2          19       69      +30
+1045                                         Π      v.  1445   Δ        v.  1237   Δ         v.  1985   Π        v.    1438        4   -      4      -   0
+Case Western Reserve University B             L            L      L             L     W             W      W            W       CS      OCS        PD
+                                               -1        -2       -10        -10      +10         +13       +9        +8        13.5       66      +17
+1049                                         Π      v.  1237   Δ        v.  1445   Δ         v.  1179   Π        v.    1780        4   -      3      -   1
+Hillsdale College A                           L            L      W            W      W             W      L             T      CS      OCS        PD
+                                               -3        -3        +7        +7        +6         +8        -3        0           20     72.5      +19
+1050                                         Π      v.  1180   Δ        v.  1044   Π         v.  1239   Δ        v.    1148        2   -      5      -   1
+Hillsdale College B                          W             W      L             L      T            L      L             L      CS      OCS        PD
+                                              +7         +16      -18        -4          0        -14       -8        -2        16.5       54      -23
+1122                                         Π      v.  1690   Δ        v.  1148   Π         v.  1180   Δ        v.    1154        3   -      5      -   0
+Notre Dame A                                  L            L      L            W      W             W      L             L      CS      OCS        PD
+                                               -8        -5        -8        +6       +11         +20       -2        -8          18       55      +6
+1123                                          Δ     v.  1238   Π        v.  1513   Π         v.  1148   Δ        v.    1445        1   -      6      -   1
+Notre Dame B                                 W             L      L             T      L            L      L             L      CS      OCS        PD
+                                              +7         -7        -8        0          -7        -5        -6        -5        18.5       51      -31
+1148                                          Δ     v.  1376   Π        v.  1122   Δ         v.  1123   Π        v.    1050        5   -      3      -   0
+University of Michigan                        L            L      W             L     W             W      W            W       CS      OCS        PD
+                                               -8        -9        +8        -6        +7         +5        +8        +2        13.5     71.5      +7
+1154                                          Δ     v.  1438   Π        v.  1780   Δ         v.  1690   Π        v.    1122        6   -      1      -   1
+University of Tenessee-Knoxville             W             W      L             T     W             W      W            W       CS      OCS        PD
+                                             +20         +3        -1        0         +7         +9        +2        +8          14       73      +48
+1179                                          Δ     v.  1513   Π        v.  1376   Π         v.  1049   Δ        v.    1238        3   -      5      -   0
+Miami University A                           W             W      L             L      L            L      L            W       CS      OCS        PD
+                                              +4         +13      -10        -7         -6        -8        -3        +6        19.5     61.5      -11
+1180                                          Δ     v.  1050   Π        v.  1438   Δ         v.  1122   Π        v.    1985        2   -      6      -   0
+Miami University B                            L            L      W             L      L            L      L            W       CS      OCS        PD
+                                               -7        -16       +6        -5       -11         -20       -4        +1         7.5       66      -56
+1237                                          Δ     v.  1049   Π        v.  1045   Δ         v.  1780   Π        v.    1044        6   -      1      -   1
+Indiana University A                         W             W      W            W      W             T      W             L      CS      OCS        PD
+                                              +3         +3      +10         +10       +3         0       +12         -2          20       71      +39
+1238                                         Π      v.  1123   Δ        v.  1690   Δ         v.  1438   Π        v.    1179        4   -      4      -   0
+Indiana University B                          L            W      L             L     W             W      W             L      CS      OCS        PD
+                                               -7        +7        -3        -3       +12         +9        +3        -6          10     74.5      +12
+1239                                         Π      v.  1044   Δ        v.  1985   Δ         v.  1050   Π        v.    1513        3   -      4      -   1
+Indiana University C                          L            L      W            W       T            W      L             L      CS      OCS        PD
+                                              -11        -9      +10         +20         0        +14       -7        -7          14     63.5      +10
+1376                                         Π      v.  1148   Δ        v.  1179   Δ         v.  1044   Π        v.    1690        6   -      1      -   1
+Emory University                             W             W      W            W       L            W      W             T      CS      OCS        PD
+                                              +8         +9      +10         +7         -2        +4      +10         0         18.5       72      +46
+1438                                         Π      v.  1154   Δ        v.  1180   Π         v.  1238   Δ        v.    1045        1   -      7      -   0
+University of Iowa A                          L            L      L            W       L            L      L             L      CS      OCS        PD
+                                              -20        -3        -6        +5       -12         -9        -9        -8        16.5       45      -62
+
+2026 Hoosier Hoedown Tab Summary
+  Team                                           Round 1             Round 2            Round 3              Round 4                Summary
+  1985                                         Δ     v.  1780   Π       v.  1239   Π        v.  1045   Δ        v.    1180       1   -      7      -   0
+  Bye Buster                                  L             L     L            L      L            L      W            L      CS      OCS        PD
+                                              -23        -10      -10        -20      -10        -13       +4        -1         15      53.5     -83
+  1445                                         Δ     v.  1045   Π       v.  1049   Δ        v.  1513   Π        v.    1123       5   -      3      -   0
+  University of Illinois Urbana-              W            W      L            L      L            W      W            W      CS      OCS        PD
+  Champaign                                    +1        +2         -7       -7        -1        +3        +6        +5       14.5       65      +2
+  1513                                        Π      v.  1179   Δ       v.  1123   Π        v.  1445   Δ        v.    1239       4   -      3      -   1
+  Michigan State University                   L             L     W            T      W            L      W            W      CS      OCS        PD
+                                                -4       -13       +8        0         +1        -3        +7        +7         13      66.5     +3
+  1690                                         Δ     v.  1122   Π       v.  1238   Π        v.  1154   Δ        v.    1376       4   -      3      -   1
+  Ohio State University                       W            W      W            W      L            L      L            T      CS      OCS        PD
+                                               +8        +5        +3        +3        -7        -9       -10        0          20      60.5     -7
+  1780                                        Π      v.  1985   Δ       v.  1154   Π        v.  1237   Δ        v.    1049       4   -      1      -   3
+  University of Wisconsin-Madison             W            W      W            T      L            T      W            T      CS      OCS        PD
+                                              +23        +10       +1        0         -3        0         +3        0        18.5       69      +34
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                           Page 2 of 3
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                              Outstanding Trial Teams
+Team          School                                                          Record
+1237          Indiana University A                                            6.5 Wins (CS: 20, OCS: 71, PD: 39)                           0
+1376          Emory University                                                6.5 Wins (CS: 18.5, OCS: 72, PD: 46)                         0
+1154          University of Tenessee-Knoxville                                6.5 Wins (CS: 14, OCS: 73, PD: 48)                           0
+1044          Case Western Reserve University A                               6 Wins (CS: 19, OCS: 69, PD: 30)                             0
+1780          University of Wisconsin-Madison                                 5.5 Wins (CS: 18.5, OCS: 69, PD: 34)                         0
+
+Honorable Mention
+1445          University of Illinois Urbana-Champaign                         5 Wins (CS: 14.5, OCS: 65, PD: 2)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29       1154          University of Tenessee-Knoxville
+   26       1445          University of Illinois Urbana-Champaign             Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                 Name                                                     Team #      School
+  ∏19                  Harishma Athysivam                                         1050      Hillsdale College B
+   ∆18                 Ty Tomasoski                                               1049      Hillsdale College A
+   ∆17                 Emily Kitch                                                1154      University of Tenessee-Knoxville
+   ∆17                 Nayantara Chandrasekhar                                    1376      Emory University
+  ∏17                  Ellie Heckman                                              1123      Notre Dame B
+   ∆17                 Sonny Steinhauer                                           1445      University of Illinois Urbana-Champaign
+  ∏17                  Cymantha Jones                                             1238      Indiana University B
+  ∏16                  Aaron Sinclair                                             1045      Case Western Reserve University B
+  ∏16                  Dia Odoi                                                   1154      University of Tenessee-Knoxville
+  ∏16                  Lydia Bielski                                              1237      Indiana University A
+   ∆16                 Sapna Rajesh                                               1690      Ohio State University
+
+Outstanding Attorneys
+Points                 Name                                                     Team #      School
+  ∏18                  Danielle Wang                                              1238      Indiana University B
+∏17/∆16                Alexis Cupp                                                1179      Miami University A
+   ∆17                 Michael Lattari                                            1045      Case Western Reserve University B
+  ∏17                  Emily Kitch                                                1154      University of Tenessee-Knoxville
+  ∏17                  Hannah Moore                                               1237      Indiana University A
+  ∏17                  Tyler Condon                                               1148      University of Michigan
+   ∆16                 Jaden Hasting                                              1154      University of Tenessee-Knoxville
+   ∆16                 Isaac Dorsey                                               1238      Indiana University B
+   ∆16                 Sophia Gershman                                            1237      Indiana University A
+  ∏16                  William Adkison                                            1050      Hillsdale College B
+   ∆16                 Sarah Barreros                                             1239      Indiana University C
+  ∏16                  Disha Kumar                                                1376      Emory University
+  ∏16                  Nayantara Chandrasekhar                                    1376      Emory University
+   ∆16                 Austin Andrews                                             1513      Michigan State University
+
+
+                                                                                                                                                         Page 3 of 3

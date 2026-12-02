@@ -1,0 +1,239 @@
+                 AMTA Los Angeles, CA ORCS Tournament
+                 Hosted by University of California, Los Angeles in Los Angeles, CA
+                 March 8-9, 2025
+                 Official Tabulation Summary
+
+Team                                     Round 1          Round 2          Round 3           Round 4             Summary
+1083                                   Δ    v.  1579    Π    v.   1706   Π     v.  1513    Δ    v.  1649       4  -   4    - 0
+University of California, Davis        L          W     L          L     W           L    W           W      CS     OCS      PD
+                                        -4      +9      -10       -8      +2       -1      +1       +25       22      60     +14
+1190                                   Π    v.  1497    Δ    v.   1648   Π     v.  1706    Δ    v.  1305       5  -   3    - 0
+Stanford University                   W           W     W          W      L          W     L          L      CS     OCS      PD
+                                      +15       +1     +10        +13     -6       +12      -5      -1      21.5     56.5    +39
+1191                                   Π    v.  1648    Δ    v.   1497   Π     v.  1579    Δ    v.  1531       3  -   5    - 0
+Stanford University                   W           L     W          W      L          L     L          L      CS     OCS      PD
+                                       +1       -5      +9        +16     -7       -12      -2      -3      18.5     51.5    -3
+1232                                   Δ    v.  1706    Π    v.   1579    Δ    v.  1497    Π    v.  1263       1  -   6    - 1
+Metropolitan State University of       L          L     L          L      L          T    W           L      CS     OCS      PD
+Denver                                -18       -27     -17       -23    -30       0       +9       -4      17.5      57     -110
+1238                                   Δ    v.  1531    Π    v.   1512   Π     v.  1649    Δ    v.  1513       3  -   4    - 1
+University of California,              L          W     W          T     W           L     L          L      CS     OCS      PD
+Riverside                               -3      +1      +1        0       +4       -3       -8      -4      18.5      54     -12
+1243                                   Δ    v.  1512    Π    v.   1531    Δ    v.  1648    Π    v.  1520       1  -   7    - 0
+Pomona College                         L          W     L          L      L          L     L          L      CS     OCS      PD
+                                      -14       +9       -6       -8     -15       -13      -3      -3      16.5      48     -53
+1263                                   Δ    v.  1305    Π    v.   1349   Π     v.  1350    Δ    v.  1232       1  -   7    - 0
+Fresno State University                L          L     L          L      L          L     L          W      CS     OCS      PD
+                                      -20       -2      -22       -1     -15       -7       -9      +4        16     62.5    -72
+1305                                   Π    v.  1263    Δ    v.   1642    Δ    v.  1578    Π    v.  1190       7  -   1    - 0
+University of California, San         W           W     W          W      L          W    W           W      CS     OCS      PD
+Diego                                 +20       +2     +16        +4      -5       +8      +5       +1      15.5      76     +51
+1349                                   Π    v.  1649    Δ    v.   1263   Π     v.  1531    Δ    v.  1579       5  -   3    - 0
+University of California, Santa        L          L     W          W     W           W     L          W      CS     OCS      PD
+Barbara                                 -3      -5     +22        +1      +1       +7       -3      +7        15     59.5    +27
+1350                                   Δ    v.  1578    Π    v.   1707    Δ    v.  1263    Π    v.  1497       2  -   5    - 1
+University of California, Santa        L          L     T          L     W           W     L          L      CS     OCS      PD
+Barbara                               -10       -19       0       -17    +15       +7       -2      -4      14.5      64     -30
+1497                                   Δ    v.  1190    Π    v.   1191   Π     v.  1232    Δ    v.  1350       3  -   4    - 1
+Northern Arizona University            L          L     L          L     W           T    W           W      CS     OCS      PD
+                                      -15       -1       -9       -16    +30       0       +2       +4        12      72     -5
+1512                                   Π    v.  1243    Δ    v.   1238   Π     v.  1645    Δ    v.  1707       4  -   3    - 1
+Cal Poly, San Luis Obispo             W           L     L          T     W           W     L          W      CS     OCS      PD
+                                      +14       -9       -1       0       +7       +16      -7      +11     10.5      70     +31
+1513                                   Δ    v.  1645    Π    v.   1530    Δ    v.  1083    Π    v.  1238       6  -   2    - 0
+Cal Poly, San Luis Obispo             W           W     W          L      L          W    W           W      CS     OCS      PD
+                                      +12       +7     +16        -3      -2       +1      +8       +4      13.5      74     +43
+1520                                   Δ    v.  1530    Π    v.   1645   Π     v.  1642    Δ    v.  1243       3  -   5    - 0
+University of Colorado, Boulder        L          L     W          L      L          L    W           W      CS     OCS      PD
+                                      -23       -28     +1        -9      -9       -1      +3       +3      11.5      69     -63
+1530                                   Π    v.  1520    Δ    v.   1513   Π     v.  1707    Δ    v.  1645       5  -   3    - 0
+University of Southern California     W           W     L          W      L          L    W           W      CS     OCS      PD
+                                      +23       +28     -16       +3      -8       -4      +5       +1        15      60     +32
+
+AMTA Los Angeles, CA ORCS Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4             Summary
+  1531                                 Π    v.   1238   Δ    v.  1243    Δ    v.  1349   Π     v.  1191      5  -   3   - 0
+  University of Southern California    W          L     W          W     L          L    W          W     CS      OCS     PD
+                                        +3       -1     +6       +8       -1      -7      +2       +3     12.5    68.5    +13
+  1578                                 Π    v.   1350   Δ    v.  1649    Π    v.  1305   Δ     v.  1706      5  -   3   - 0
+  Arizona State University             W          W     W          W    W           L    L           L    CS      OCS     PD
+                                      +10        +19   +10       +5      +5       -8      -7       -2     19.5     63     +32
+  1579                                 Π    v.   1083   Δ    v.  1232    Δ    v.  1191   Π     v.  1349      6  -   2   - 0
+  Arizona State University             W          L     W          W    W          W     W           L    CS      OCS     PD
+                                        +4       -9    +17       +23     +7       +12     +3       -7     13.5     73     +50
+  1642                                 Δ    v.   1707   Π    v.  1305    Δ    v.  1520   Π     v.  1648      4  -   3   - 1
+  University of Washington             T          W     L          L    W          W     W           L    CS      OCS     PD
+                                         0       +2     -16      -4      +9       +1      +1       -3       19     57     -10
+  1645                                 Π    v.   1513   Δ    v.  1520    Δ    v.  1512   Π     v.  1530      1  -   7   - 0
+  Claremont McKenna College            L          L     L          W     L          L    L           L    CS      OCS     PD
+                                       -12       -7      -1      +9       -7      -16     -5       -1     18.5    50.5    -40
+  1648                                 Δ    v.   1191   Π    v.  1190    Π    v.  1243   Δ     v.  1642      4  -   4   - 0
+  University of Arizona                L          W     L          L    W          W     L          W     CS      OCS     PD
+                                        -1       +5     -10      -13    +15       +13     -1       +3     13.5    75.5    +11
+  1649                                 Δ    v.   1349   Π    v.  1578    Δ    v.  1238   Π     v.  1083      3  -   5   - 0
+  University of Arizona                W          W     L          L     L         W     L           L    CS      OCS     PD
+                                        +3       +5     -10      -5       -4      +3      -1       -25    17.5     75     -34
+  1706                                 Π    v.   1232   Δ    v.  1083    Δ    v.  1190   Π     v.  1578      7  -   1   - 0
+  University of California, Los        W          W     W          W    W           L    W          W     CS      OCS     PD
+  Angeles                             +18        +27   +10       +8      +6       -12     +7       +2     15.5    80.5    +66
+  1707                                 Π    v.   1642   Δ    v.  1350    Δ    v.  1530   Π     v.  1512      4  -   2   - 2
+  University of California, Los        T          L     T          W    W          W     W           L    CS      OCS     PD
+  Angeles                                0       -2       0      +17     +8       +4      +7       -11    16.5     59     +23
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+AMTA Los Angeles, CA ORCS Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Ryne Cannon
+          Robson Hauser
+
+                                                        Outstanding Trial Teams
+                                  Earning bids to the 40th National Championship Tournament
+                                                        April 4-6, 2025, Cleveland, OH
+
+Team         School                                                      Record
+1706         University of California, Los Angeles                       7 Wins (CS: 15.5, OCS: 80.5, PD: 66)                     0
+1305         University of California, San Diego                         7 Wins (CS: 15.5, OCS: 76, PD: 51)                       0
+1513         Cal Poly, San Luis Obispo                                   6 Wins (CS: 13.5, OCS: 74, PD: 43)                       0
+1579         Arizona State University                                    6 Wins (CS: 13.5, OCS: 73, PD: 50)                       0
+1190         Stanford University                                         5 Wins (CS: 21.5, OCS: 56.5, PD: 39)                     0
+1578         Arizona State University                                    5 Wins (CS: 19.5, OCS: 63, PD: 32)                       0
+
+Honorable Mention
+1707         University of California, Los Angeles                       5 Wins (CS: 16.5, OCS: 59, PD: 23)
+1530         University of Southern California                           5 Wins (CS: 15, OCS: 60, PD: 32)
+1349         University of California, Santa Barbara                     5 Wins (CS: 15, OCS: 59.5, PD: 27)
+1531         University of Southern California                           5 Wins (CS: 12.5, OCS: 68.5, PD: 13)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1497           Northern Arizona Univ ersity
+   29     1350           University of California, Santa Barbara         Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #      School
+  ∆20                 Joe Beining                                           1579       Arizona State University
+  ∆18                 Emma Rose Maloney                                     1706       University of California, Los Angeles
+  ∆17                 Morgan Soundy                                         1707       University of California, Los Angeles
+  ∏17                 Alyse Saucedo                                         1531       University of Southern California
+  ∆16                 Cailin Clements                                       1350       University of California, Santa Barbara
+  ∆16                 Mira Wakefield                                        1512       Cal Poly, San Luis Obispo
+  ∏16                 Lannah Garcia                                         1305       University of California, San Diego
+
+
+
+
+
+
+
+                                                                                                                                                   Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                                  Team #      School
+∏20/∆19                Max Newsom                                             1190       Stanford University
+   ∆19                 Stella Lopresti-Busick                                 1305       University of California, San Diego
+   ∆19                 Sophia Leddy                                           1707       University of California, Los Angeles
+   ∆19                 Zachary Manner                                         1512       Cal Poly, San Luis Obispo
+   ∆18                 Lola Deibert                                           1578       Arizona State University
+   ∆18                 Siyona Roychoudhury                                    1083       University of California, Davis
+   ∆17                 Alyse Saucedo                                          1531       University of Southern California
+   ∆17                 Will Barrett                                           1579       Arizona State University
+  ∏17                  Lora Dohler                                            1530       University of Southern California
+  ∏17                  Emily Michie                                           1707       University of California, Los Angeles
+  ∏17                  Daniela Dibble                                         1513       Cal Poly, San Luis Obispo
+   ∆17                 Grace Jin                                              1191       Stanford University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                      Page 4 of 4

@@ -1,0 +1,102 @@
+                  Cowtown Classic Invitational
+                  Hosted by the University of California, Davis in Davis, CA
+                  November 9-10, 2024
+                  Official Tabulation Summary
+
+Team                                        Round 1            Round 2            Round 3             Round 4              Summary
+1085                                      Δ     v.  1512     Π     v.  1501     Π     v.  1513     Δ     v.  1190        3  -    5    - 0
+University of California, Davis           W           W      L            L     W            L     L            L     CS      OCS       PD
+                                           +9       +9       -18       -12       +8       -2        -6       -4       20.5     56.5     -16
+1133                                      Δ     v.  1513     Π     v.  1565     Π     v.  1555     Δ     v.  1001        0  -    7    - 1
+San Jose State University                 T            L     L            L     L            L     L            L     CS      OCS       PD
+                                            0       -1       -18       -29       -8       -16      -11       -31      18.5      57      -114
+1144                                      Δ     v.  1501     Π     v.  1513     Π     v.  1001     Δ     v.  1679        2  -    6    - 0
+University of California, Merced          L            L     L            L     L            L     W           W      CS      OCS       PD
+                                          -30       -24      -10       -14      -23       -10       +3       +2       18.5      51      -106
+1190                                      Π     v.  1555     Δ     v.  1679     Δ     v.  1500     Π     v.  1085        6  -    2    - 0
+Stanford University                       W           W      W           W      L            L     W           W      CS      OCS       PD
+                                          +13       +12      +16       +20      -11       -5        +6       +4         15     73.5     +55
+1500                                      Π     v.  1001     Δ     v.  1555     Π     v.  1190     Δ     v.  1513        8  -    0    - 0
+University of California, Berkeley A      W           W      W           W      W           W      W           W      CS      OCS       PD
+                                          +20       +2        +4       +10     +11        +5      +21        +16      20.5     59.5     +89
+1501                                      Π     v.  1144     Δ     v.  1085     Δ     v.  1565     Π     v.  1512        8  -    0    - 0
+University of California, Berkeley B      W           W      W           W      W           W      W           W      CS      OCS       PD
+                                          +30       +24      +18       +12     +15        +15       +4       +7         11     68.5     +125
+1512                                      Π     v.  1085     Δ     v.  1001     Π     v.  1679     Δ     v.  1501        2  -    6    - 0
+Cal Poly, San Luis Obispo A               L            L     L            L     W           W      L            L     CS      OCS       PD
+                                           -9       -9        -9       -9      +24        +21       -4       -7         17      58      -2
+1513                                      Π     v.  1133     Δ     v.  1144     Δ     v.  1085     Π     v.  1500        4  -    3    - 1
+Cal Poly, San Luis Obispo B               T           W      W           W      L           W      L            L     CS      OCS       PD
+                                            0       +1       +10       +14       -8       +2       -21       -16      13.5      78      -18
+1555                                      Δ     v.  1190     Π     v.  1500     Δ     v.  1133     Π     v.  1565        4  -    4    - 0
+University of California, Santa Cruz      L            L     L            L     W           W      W           W      CS      OCS       PD
+                                          -13       -12       -4       -10       +8       +16       +6       +6       18.5     66.5     -3
+1565                                      Π     v.  1679     Δ     v.  1133     Π     v.  1501     Δ     v.  1555        4  -    4    - 0
+Santa Clara University                    W           W      W           W      L            L     L            L     CS      OCS       PD
+                                          +17       +21      +18       +29      -15       -15       -6       -6       12.5      62      +43
+1679                                      Δ     v.  1565     Π     v.  1190     Δ     v.  1512     Π     v.  1144        0  -    8    - 0
+University of Nevada, Reno                L            L     L            L     L            L     L            L     CS      OCS       PD
+                                          -17       -21      -16       -20      -24       -21       -3       -2         14      63      -124
+1001                                      Δ     v.  1500     Π     v.  1512     Δ     v.  1144     Π     v.  1133        6  -    2    - 0
+Bye-Bust                                  L            L     W           W      W           W      W           W      CS      OCS       PD
+                                          -20       -2        +9       +9      +23        +10     +11        +31      12.5     74.5     +71
+
+Tabulation Room Notes
+Round 3 coin flip: Heads - Right Side is Defense
+
+                                                              Outstanding Trial Teams
+
+Team         School                                                           Record
+1500         University of California, Berkeley A                             8 Wins (CS: 20.5, OCS: 59.5, PD: 89)          0
+1501         University of California, Berkeley B                             8 Wins (CS: 11, OCS: 68.5, PD: 125)           0
+1190         Stanford University                                              6 Wins (CS: 15, OCS: 73.5, PD: 55)            0
+
+Honorable Mention
+1513         Cal Poly, San Luis Obispo B                                      4.5 Wins (CS: 13.5, OCS: 78, PD: -18)
+1555         University of California, Santa Cruz                             4 Wins (CS: 18.5, OCS: 66.5, PD: -3)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27      1555           University of California, Santa Cruz
+   27      1512           Cal Poly, San Luis Obispo A                         Honorable Mention
+
+
+Outstanding Witnesses
+Points                 Name                                                     Team #       School
+  ∆18                  Mira Wakefield                                             1513       Cal Poly, San Luis Obispo B
+  ∏17                  Kylynn Mireles                                             1513       Cal Poly, San Luis Obispo B
+  ∏16                  Bell Royer                                                 1501       University of California, Berkeley B
+  ∆16                  Sophia Fingerman                                           1501       University of California, Berkeley B
+  ∏16                  Amaralyn Ewey                                              1500       University of California, Berkeley A
+  ∏16                  Preston Veravanich                                         1190       Stanford University
+  ∏16                  Jacob Molina                                               1501       University of California, Berkeley B
+  ∏15                  Amani Sharma                                               1555       University of California, Santa Cruz
+  ∆/∏                  Amani Sharma                                               1001       Bye-Bust
+  ∆/∏                  Bell Royer                                                 1501       University of California, Berkeley B
+
+Outstanding Attorneys
+Points                 Name                                                     Team #       School
+  ∆20                  Kylynn Mireles                                             1513       Cal Poly, San Luis Obispo B
+  ∏20                  Daniela Dibble                                             1512       Cal Poly, San Luis Obispo A
+  ∆20                  Jacob Molina                                               1501       University of California, Berkeley B
+  ∆19                  Avery Forristal                                            1512       Cal Poly, San Luis Obispo A
+  ∆18                  Lillian Henderson                                          1565       Santa Clara University
+  ∏18                  Nate Pascuzzi                                              1001       Bye-Bust
+  ∏17                  Shivani Dharanipragada                                     1565       Santa Clara University
+  ∏17                  Lucy Cavalluzzi                                            1500       University of California, Berkeley A
+  ∏17                  Emma Kay                                                   1500       University of California, Berkeley A
+  ∏17                  Sophia Fingerman                                           1501       University of California, Berkeley B
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                        Page 3 of 3

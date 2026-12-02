@@ -1,0 +1,180 @@
+                MockFrog Invitational
+                Hosted by Texas Christian University  in Fort Worth, TX
+                October 25th - October 26th
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1090                                  Δ     v.  1493   Π     v.  1124    Δ    v.  2001    Π    v.   1495      4  -   4    - 0
+University of Texas, Arlington A      L           L    W           W     L          L     W          W      CS     OCS      PD
+                                       -3       -21    +14       +9       -3      -3      +9        +9       12      62     +11
+1091                                  Δ     v.  2001   Π     v.  1495    Δ    v.  1135    Π    v.   1124      2  -   6    - 0
+University of Texas, Arlington B      L           L     L          L     L          L     W          W      CS     OCS      PD
+                                       -2       -16    -13       -13      -7      -7     +18        +18      12      56     -22
+1124                                  Π     v.  1134    Δ    v.  1090    Π    v.  1398    Δ    v.   1091      0  -   8    - 0
+Mississippi University for Women      L           L     L          L     L          L     L           L     CS     OCS      PD
+A                                     -26       -26    -14       -9     -12       -12     -18       -18      18      52     -135
+1133                                  Π     v.  1397    Δ    v.  2003    Π    v.  2002    Δ    v.   1564      6  -   2    - 0
+Baylor University A                   L           L    W           W    W           W     W          W      CS     OCS      PD
+                                       -7       -5     +39       +39    +19       +19     +5        +5       14      76      ###
+1134                                  Δ     v.  1124   Π     v.  1493    Δ    v.  1494    Π    v.   1492      8  -   0    - 0
+Baylor University B                   W          W     W           W    W           W     W          W      CS     OCS      PD
+                                     +26        +26    +11       +11     +3       +3     +10        +10      14      76      ###
+1135                                  Π     v.  1398    Δ    v.  1564    Π    v.  1091    Δ    v.   2003      6  -   2    - 0
+Baylor University C                   W          W      L          L    W           W     W          W      CS     OCS      PD
+                                       +1       +1      -7       -7      +7       +7     +26        +26      10      66     +54
+1397                                  Δ     v.  1133   Π     v.  2001    Δ    v.  1492    Π    v.   1494      8  -   0    - 0
+Oklahoma University A                 W          W     W           W    W           W     W          W      CS     OCS      PD
+                                       +7       +5     +24       +41    +15       +15     +6        +6       18      74      ###
+1398                                  Δ     v.  1135   Π     v.  1494    Δ    v.  1124    Π    v.   2001      4  -   4    - 0
+Oklahoma University B                 L           L     L          L    W           W     W          W      CS     OCS      PD
+                                       -1       -1      -3       -3     +12       +12    +52        +52      14      68      ###
+1492                                  Π     v.  2003    Δ    v.  2002    Π    v.  1397    Δ    v.   1134      4  -   4    - 0
+Hendrix College A                     W          W     W           W     L          L     L           L     CS     OCS      PD
+                                       +7       +7      +3       +3     -15       -15     -10       -10      20      68     -30
+1493                                  Π     v.  1090    Δ    v.  1134    Π    v.  1564    Δ    v.   2002      6  -   2    - 0
+Hendrix College B                     W          W      L          L    W           W     W          W      CS     OCS      PD
+                                       +3       +21    -11       -11     +5       +5      +5        +5       16      66     +22
+1494                                  Π     v.  1564    Δ    v.  1398    Π    v.  1134    Δ    v.   1397      4  -   4    - 0
+Texas Christian University A          W          W     W           W     L          L     L           L     CS     OCS      PD
+                                       +1       +1      +3       +3       -3      -3       -6       -6       22      68     -10
+1495                                  Π     v.  2002    Δ    v.  1091    Π    v.  2003    Δ    v.   1090      2  -   6    - 0
+Texas Christian University B          L           L    W           W     L          L     L           L     CS     OCS      PD
+                                       -7       -7     +13       +13      -1      -1       -9       -9       10      60     -8
+1564                                  Δ     v.  1494   Π     v.  1135    Δ    v.  1493    Π    v.   1133      2  -   6    - 0
+Texas Tech A                          L           L    W           W     L          L     L           L     CS     OCS      PD
+                                       -1       -1      +7       +7       -5      -5       -5       -5       22      62     -8
+2001                                  Π     v.  1091    Δ    v.  1397    Π    v.  1090    Δ    v.   1398      4  -   4    - 0
+University of Texas, El Paso A        W          W      L          L    W           W     L           L     CS     OCS      PD
+                                       +2       +16    -24       -41     +3       +3      -52       -52      18      56     -145
+2002                                  Δ     v.  1495   Π     v.  1492    Δ    v.  1133    Π    v.   1493      2  -   6    - 0
+University of Texas, El Paso B        W          W      L          L     L          L     L           L     CS     OCS      PD
+                                       +7       +7      -3       -3     -19       -19      -5       -5       18      60     -40
+
+MockFrog Invitational Tab Summary
+ Team                                Round 1        Round 2        Round 3        Round 4          Summary
+ 2003                              Δ    v.  1492  Π    v.  1133  Δ    v.  1495  Π    v.  1135     2 -   6   - 0
+ University of Texas, El Paso C    L         L    L         L    W         W    L         L     CS    OCS     PD
+                                    -7      -7    -39      -39    +1      +1    -26      -26     18    54     -142
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                             Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+                                                         Outstanding Trial Teams
+Team         School                                                       Record
+1397         Oklahoma University A                                        8 Wins (CS: 18, OCS: 74, PD: 119)                         0
+1134         Bay lor Univ ersity  B                                       8 Wins (CS: 14, OCS: 76, PD: 100)                         0
+1493         Hendrix College B                                            6 Wins (CS: 16, OCS: 66, PD: 22)                          0
+
+Honorable Mention
+1133         Bay lor Univ ersity  A                                       6 Wins (CS: 14, OCS: 76, PD: 114)
+1135         Bay lor Univ ersity  C                                       6 Wins (CS: 10, OCS: 66, PD: 54)
+
+
+
+
+Outstanding Witnesses
+Points                Name                                                 Team #       School
+  ∏20                 Michael Shehata                                        1494       Texas Christian University A
+  ∆20                 Anabel White                                           1397       Oklahoma University A
+  ∏20                 Giovanni Russo                                         1397       Oklahoma University A
+  ∆20                 Megan Benner                                           1398       Oklahoma University B
+  ∏19                 Serena Issa                                            1090       University of Texas, Arlington A
+  ∏19                 Silas Coggeshall                                       1134       Bay lor Univ ersity  B
+  ∆18                 Jarrod Salgado                                         1134       Bay lor Univ ersity  B
+  ∆18                 Alexxous Walker                                        1090       University of Texas, Arlington A
+  ∆18                 Kendall Perry                                          1135       Bay lor Univ ersity  C
+  ∏18                 Beckett McCaslin                                       1493       Hendrix College B
+  ∏18                 Talia Hays-Perkins                                     1564       Texas Tech A
+  ∆18                 Vic Weekly                                             1492       Hendrix College A
+  ∆18                 Edward Stuart                                          1495       Texas Christian University B
+
+Outstanding Attorneys
+Points                Name                                                 Team #       School
+  ∏20                 Maxine Perez                                           2001       University of Texas, El Paso A
+  ∆20                 Spencer Burnfield                                      1134       Bay lor Univ ersity  B
+  ∆20                 Jackson Risher                                         1133       Bay lor Univ ersity  A
+  ∏20                 Anabel White                                           1397       Oklahoma University A
+  ∆20                 Sade Lyles                                             1564       Texas Tech A
+  ∏19                 Jude Bedenbaugh                                        1133       Bay lor Univ ersity  A
+  ∏18                 Samantha McCain                                        1091       University of Texas, Arlington B
+  ∆18                 Gracie Ross                                            1492       Hendrix College A
+  ∆18                 Natalie Weems                                          1135       Bay lor Univ ersity  C
+  ∏18                 Caroline Cole                                          1135       Bay lor Univ ersity  C
+  ∏18                 Sharis Kairuz                                          1564       Texas Tech A
+
+
+
+
+
+
+
+
+                                                                                                                                                    Page 3 of 4
+
+Page 4 of 4

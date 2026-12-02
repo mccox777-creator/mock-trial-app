@@ -1,0 +1,117 @@
+                     Mocktopia X
+                     Hosted by UCSB Mock Trial in Santa Barbara, California
+                     11/15/2025-11/16/2025
+                     Official Tabulation Summary
+
+Team                                            Round 1             Round 2             Round 3             Round 4               Summary
+1273                                          Δ     v.   1672    Π      v.  1341     Π     v.   1641     Δ     v.   1715        4  -    4    -  0
+UC Irvine A                                   W            W     W            W      L            L      L            L      CS      OCS        PD
+                                             +20         +13      +1        +4       -20        -15       -2        -9       21.50     55.00    -8
+1274                                          Δ     v.   1301    Π      v.  1419     Δ     v.   1716     Π     v.   1642        8  -    0    -  0
+UC Irvine B                                   W            W     W            W      W            W      W            W      CS      OCS        PD
+                                             +11         +18     +22        +23       +3        +2       +3         +9       16.00     70.00    +91
+1301                                          Π     v.   1274     Δ     v.  1642     Π     v.   1671     Δ     v.   1451        4  -    4    -  0
+UC Santa Barbara A                            L            L      L            L     W            W      W            W      CS      OCS        PD
+                                              -11        -18      -10       -17      +17        +7       +8         +13      14.50     57.00    -11
+1341                                          Π     v.   1671     Δ     v.  1273     Π     v.   1715     Δ     v.   1833        4  -    4    -  0
+Pomona College A                              W            W      L            L     L            L      W            W      CS      OCS        PD
+                                               +9        +6        -1       -4       -23        -16     +19         +6       11.50     61.00    -4
+1419                                          Π     v.   1833     Δ     v.  1274     Δ     v.   1642     Π     v.   1672        2  -    6    -  0
+Cal Poly Pomona A                             W            W      L            L     L            L      L            L      CS      OCS        PD
+                                               +6        +1       -22       -23      -17        -19       -6        -6       17.50     58.50    -86
+1450                                          Π     v.   1574     Δ     v.  1641     Δ     v.   1891     Π     v.   1716        2  -    6    -  0
+Cal Poly SLO A                                L            L      L            L     W            W      L            L      CS      OCS        PD
+                                               -8        -14      -13       -16       +9        +9       -10        -14      17.50     51.50    -57
+1451                                          Δ     v.   1891    Π      v.  1715     Δ     v.   1672     Π     v.   1301        2  -    6    -  0
+Cal Poly SLO B                                L            W      L            L     W            L      L            L      CS      OCS        PD
+                                               -3        +3       -11       -2        +3        -6        -8        -13      13.50     42.00    -37
+1574                                          Δ     v.   1450    Π      v.  1716     Π     v.   1833     Δ     v.   1641        4  -    4    -  0
+UC Santa Cruz A                               W            W      L            L     W            W      L            L      CS      OCS        PD
+                                               +8        +14      -22       -13      +22        +14      -25        -20      17.00     65.50    -22
+1641                                          Δ     v.   1715    Π      v.  1450     Δ     v.   1273     Π     v.   1574        8  -    0    -  0
+Stanford A                                    W            W     W            W      W            W      W            W      CS      OCS        PD
+                                               +7        +4      +13        +16      +20        +15     +25         +20      16.00     74.00    +120
+1642                                          Δ     v.   1716    Π      v.  1301     Π     v.   1419     Δ     v.   1274        4  -    3    -  1
+Stanford B                                    L            T     W            W      W            W      L            L      CS      OCS        PD
+                                              -11        0       +10        +17      +17        +19       -3        -9       19.50     66.50    +40
+1671                                          Δ     v.   1341    Π      v.  1891     Δ     v.   1301     Π     v.   1891        0  -    8    -  0
+Fresno A                                      L            L      L            L     L            L      L            L      CS      OCS        PD
+                                               -9        -6        -2       -16      -17        -7        -4        -4       8.00      26.00    -65
+1672                                          Π     v.   1273     Δ     v.  1833     Π     v.   1451     Δ     v.   1419        3  -    4    -  1
+Fresno B                                      L            L      L           T      L            W      W            W      CS      OCS        PD
+                                              -20        -13       -1       0          -3       +6       +6         +6       9.50      66.00    -19
+1715                                          Π     v.   1641     Δ     v.  1451     Δ     v.   1341     Π     v.   1273        6  -    2    -  0
+UCLA A                                        L            L     W            W      W            W      W            W      CS      OCS        PD
+                                               -7        -4      +11        +2       +23        +16      +2         +9       18.00     62.50    +52
+1716                                          Π     v.   1642     Δ     v.  1574     Π     v.   1274     Δ     v.   1450        5  -    2    -  1
+UCLA B                                        W            T     W            W      L            L      W            W      CS      OCS        PD
+                                             +11         0       +22        +13        -3       -2      +10         +14      18.50     70.00    +65
+1833                                          Δ     v.   1419    Π      v.  1672     Δ     v.   1574     Π     v.   1341        1  -    6    -  1
+Scripps A                                     L            L     W            T      L            L      L            L      CS      OCS        PD
+                                               -6        -1       +1        0        -22        -14      -19        -6       13.50     55.50    -67
+Mocktopia X Tab Summary
+
+
+
+                                                                                                                                          Page 1 of
+
+                                                           Outstanding Trial Teams
+Team      School                                                         Record
+1641      Stanford A                                                     8 Wins (CS: 16, OCS: 74, PD: 120)                      0
+1274      UC Irvine B                                                    8 Wins (CS: 16, OCS: 70, PD: 91)                       0
+1715      UCLA A                                                         6 Wins (CS: 18, OCS: 62.5, PD: 52)                     0
+1716      UCLA B                                                         5.5 Wins (CS: 18.5, OCS: 70, PD: 65)                   0
+1642      Stanford B                                                     4.5 Wins (CS: 19.5, OCS: 66.5, PD: 40)                 0
+
+Honorable Mention
+1273      UC Irvine A                                                    4 Wins (CS: 21.5, OCS: 55, PD: -8)
+1574      UC Santa Cruz A                                                4 Wins (CS: 17, OCS: 65.5, PD: -22)
+1301      UC Santa Barbara A                                             4 Wins (CS: 14.5, OCS: 57, PD: -11)
+1341      Pomona College A                                               4 Wins (CS: 11.5, OCS: 61, PD: -4)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1341        Pomona College A
+   27     1301        UC Santa Barbara A                                 Honorable Mention
+   27     1833        Scripps A                                          Honorable Mention
+
+Outstanding Witnesses
+Points                Name                                                 Team #     School
+∏19/∆0                Alex Mealman                                          1574      UC Santa Cruz A
+∆19/∏0                Teah Swartzon                                         1451      Cal Poly SLO B
+∆19/∏0                Lili Leikan                                           1716      UCLA B
+∆18/∏0                Alexi Melki                                           1715      UCLA A
+∏18/∆0                Jayden He                                             1641      Stanford A
+∏18/∆0                Anika Saraf                                           1274      UC Irvine B
+∏17/∆0                Gabriel Frank-McPheter                                1642      Stanford B
+∆17/∏0                Max Blackwell                                         1641      Stanford A
+∏17/∆0                Max Newsom                                            1641      Stanford A
+
+Outstanding Attorneys
+Points                Name                                                 Team #     School
+∆20/∏0                Max Newsom                                            1641      Stanford A
+∆20/∏0                Fatimah Patel                                         1715      UCLA A
+∏19/∆0                Melody Wu                                             1642      Stanford B
+∏19/∆0                Khushi Patel                                          1274      UC Irvine B
+∆18/∏0                Gregory Coleman                                       1672      Fresno B
+∏18/∆0                Max Blackwell                                         1641      Stanford A
+∆18/∏0                Michael Machor                                        1273      UC Irvine A
+∏18/∆0                Mia Wercinski                                         1301      UC Santa Barbara A
+∏18/∆0                Emily Michie                                          1716      UCLA B
+∆18/∏0                Anika Saraf                                           1274      UC Irvine B
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                               Page 2 of

@@ -1,0 +1,240 @@
+                AMTA Regional Tournament
+                Hosted by The Ohio State University in Columbus, OH
+                February 24-25, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1038                                  Δ     v.  1119   Π     v.  1269    Δ    v.  1420    Π    v.   1270      8  -   0    - 0
+Hillsdale College                     W          W     W           W    W           W     W          W      CS     OCS      PD
+                                       +3       +5      +6       +4     +10       +1     +44        +5       16     72.5    +78
+1039                                  Π     v.  1503    Δ    v.  1591    Δ    v.  1547    Π    v.   1221      7  -   1    - 0
+Hillsdale College                     W          W      L          W    W           W     W          W      CS     OCS      PD
+                                     +57        +42    -11       +11     +2       +15    +27        +6       15     70.5    +149
+1071                                  Π     v.  1421    Δ    v.  1334    Π    v.  1591    Δ    v.   1269      3  -   5    - 0
+Xavier University                     W           L    W           W     L          L     L           L     CS     OCS      PD
+                                       +4       -2     +15       +14      -5      -14      -5       -4       19     58.5    +3
+1072                                  Π     v.  1221    Δ    v.  1592    Δ    v.  1503    Π    v.   1598      3  -   5    - 0
+Xavier University                     L           L     L          W    W           W     L           L     CS     OCS      PD
+                                       -4       -9      -5       +1      +2       +1      -24       -12    13.5      65     -50
+1098                                  Π     v.  1270    Δ    v.  1421    Δ    v.  1118    Π    v.   1299      4  -   4    - 0
+Miami University                      W           L     L          W     L          L     W          W      CS     OCS      PD
+                                     +13        -14     -8       +2     -11       -10     +5        +7     11.5      66     -16
+1118                                  Δ     v.  1547   Π     v.  1713    Π    v.  1098    Δ    v.   1592      5  -   3    - 0
+Ohio State University                 L           L    W           W    W           W     L          W      CS     OCS      PD
+                                      -30       -38    +11       +43    +11       +10      -5       +12    16.5     62.5    +14
+1119                                  Π     v.  1038    Δ    v.  1299    Π    v.  1269    Δ    v.   1591      2  -   4    - 2
+Ohio State University                 L           L    W           W     T          L     L           T     CS     OCS      PD
+                                       -3       -5     +64       +26      0       -1       -5       0        21     60.5    +76
+1221                                  Δ     v.  1072   Π     v.  1420    Π    v.  1421    Δ    v.   1039      2  -   6    - 0
+Eastern Michigan University           W          W      L          L     L          L     L           L     CS     OCS      PD
+                                       +4       +9     -12       -5     -12       -12     -27       -6       20      60     -61
+1269                                  Π     v.  1299    Δ    v.  1038    Δ    v.  1119    Π    v.   1071      5  -   2    - 1
+Ohio University                       W          W      L          L     T          W     W          W      CS     OCS      PD
+                                     +12        +19     -6       -4       0       +1      +5        +4       15     71.5    +31
+1270                                  Δ     v.  1098   Π     v.  1549    Π    v.  1334    Δ    v.   1038      1  -   6    - 1
+Ohio University                       L          W      T          L     L          L     L           L     CS     OCS      PD
+                                      -13       +14      0       -10      -1      -7      -44       -5     19.5     54.5    -66
+1299                                  Δ     v.  1269   Π     v.  1119    Π    v.  1713    Δ    v.   1098      1  -   7    - 0
+Cedarville University                 L           L     L          L    W           L     L           L     CS     OCS      PD
+                                      -12       -19    -64       -26     +2       -1       -5       -7     15.5      61     -132
+1334                                  Δ     v.  1549   Π     v.  1071    Δ    v.  1270    Π    v.   1420      3  -   5    - 0
+Cedarville University                 L          W      L          L    W           W     L           L     CS     OCS      PD
+                                      -11       +1     -15       -14     +1       +7      -21       -16      15     67.5    -68
+1420                                  Π     v.  1592    Δ    v.  1221    Π    v.  1038    Δ    v.   1334      6  -   2    - 0
+University of Cincinnati              W          W     W           W     L          L     W          W      CS     OCS      PD
+                                     +11        +34    +12       +5     -10       -1     +21        +16      17      66     +88
+1421                                  Δ     v.  1071   Π     v.  1098    Δ    v.  1221    Π    v.   1547      4  -   4    - 0
+University of Cincinnati              L          W     W           L    W           W     L           L     CS     OCS      PD
+                                       -4       +2      +8       -2     +12       +12      -5       -9     14.5      73     +14
+1503                                  Δ     v.  1039   Π     v.  1672    Π    v.  1072    Δ    v.   1713      1  -   7    - 0
+University of Kentucky                L           L    W           L     L          L     L           L     CS     OCS      PD
+                                      -57       -42     +9       -2       -2      -1       -7       -11      14      58     -113
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1         Round 2          Round 3          Round 4            Summary
+  1547                                 Π    v.  1118    Δ    v.  1598   Π    v.  1039    Δ    v.  1421      5  -   2   - 1
+  Pennsylvania State University        W          W     T         W     L          L    W          W     CS      OCS     PD
+                                      +30       +38      0       +4      -2      -15     +5       +9     22.5     62     +69
+  1549                                 Π    v.  1334    Δ    v.  1270   Δ    v.  1598   Π     v.  1672      4  -   3   - 1
+  Pennsylvania State University        W          L     T         W     L          L    W          W     CS      OCS     PD
+                                      +11       -1       0       +10     -6      -12    +27       +46      12    66.5    +75
+  1591                                 Δ    v.  1672   Π     v.  1039   Δ    v.  1071   Π     v.  1119      6  -   1   - 1
+  Carnegie Mellon University           W          W    W          L     W          W    W           T    CS      OCS     PD
+                                      +18       +30    +11       -11    +5       +14     +5       0        14     71     +72
+  1592                                 Δ    v.  1420   Π     v.  1072   Δ    v.  1672   Π     v.  1118      4  -   4   - 0
+  Carnegie Mellon University           L          L    W          L     W          W    W           L    CS      OCS     PD
+                                       -11      -34     +5       -1     +7       +8      +5       -12      15     63     -33
+  1598                                 Δ    v.  1713   Π     v.  1547   Π    v.  1549    Δ    v.  1072      6  -   1   - 1
+  Case Western Reserve University      W          W     T         L     W          W    W          W     CS      OCS     PD
+                                      +24       +8       0       -4     +6       +12    +24       +12      16    61.5    +82
+  1672                                 Π    v.  1591    Δ    v.  1503   Π    v.  1592    Δ    v.  1549      1  -   7   - 0
+  University of Toledo                 L          L     L         W     L          L     L          L    CS      OCS     PD
+                                       -18      -30     -9       +2      -7      -8     -27       -46      16     55     -143
+  1713                                 Π    v.  1598    Δ    v.  1118   Δ    v.  1299   Π     v.  1503      3  -   5   - 0
+  Ohio Northern University             L          L     L         L     L          W    W          W     CS      OCS     PD
+                                       -24      -8     -11       -43     -2      +1      +7       +11    13.5     62     -69
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Melissa Watt
+          James Boyce
+
+                                                       Outstanding Trial Teams
+                                      Earning bids to the Opening Round Championship Series
+                                                    March 16-17, 2024, Cincinnati, OH
+
+Team        School                                                      Record
+1038        Hillsdale College                                           8 Wins (CS: 16, OCS: 72.5, PD: 78)        0
+1039        Hillsdale College                                           7 Wins (CS: 15, OCS: 70.5, PD: 149)       0
+1598        Case Western Reserve University                             6.5 Wins (CS: 16, OCS: 61.5, PD: 82)      0
+1591        Carnegie Mellon University                                  6.5 Wins (CS: 14, OCS: 71, PD: 72)        0
+1420        University of Cincinnati                                    6 Wins (CS: 17, OCS: 66, PD: 88)          0
+1547        Pennsylvania State University                               5.5 Wins (CS: 22.5, OCS: 62, PD: 69)      0
+
+Honorable Mention
+1269        Ohio University                                             5.5 Wins (CS: 15, OCS: 71.5, PD: 31)
+1118        Ohio State University                                       5 Wins (CS: 16.5, OCS: 62.5, PD: 14)
+1549        Pennsylvania State University                               4.5 Wins (CS: 12, OCS: 66.5, PD: 75)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   28     1547          Pennsylvania State University
+   28     1672          University of Toledo                            Honorable Mention
+
+
+
+Outstanding Witnesses
+Points                Name                                               Team #      School
+  ∏20                 Saba Rehman                                          1420      University of Cincinnati
+  ∏19                 Bilal Chaudhry                                       1118      Ohio State University
+  ∆19                 Riley Sargent                                        1269      Ohio University
+  ∆19                 Olivia Cimbora                                       1549      Pennsylvania State University
+  ∆19                 Robin Ghotra                                         1598      Case Western Reserve University
+  ∆18                 Naiy a Brock                                         1098      Miami University
+  ∏18                 Megan Taylor                                         1269      Ohio University
+  ∏17                 Noah Crider                                          1503      University of Kentucky
+  ∆17                 Luca Filigenzi                                       1072      Xavier University
+  ∏17                 Andrew Apollonio                                     1072      Xavier University
+  ∆17                 Abhay Liginlal                                       1591      Carnegie Mellon University
+  ∏17                 Madison Wolf                                         1421      University of Cincinnati
+
+                                                                                                                                                Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                                Team #     School
+  ∏20                  Justin Lee                                           1038      Hillsdale College
+   ∆19                 Rachel Kidder                                        1334      Cedarville University
+∆19/∏17                Clarissa Theiss                                      1547      Pennsylvania State University
+  ∏19                  Kennedy Aikey                                        1713      Ohio Northern University
+  ∏19                  Zachary Donaldson                                    1269      Ohio University
+   ∆18                 Njomëza Pema                                         1038      Hillsdale College
+   ∆18                 Alan Ly                                              1598      Case Western Reserve University
+   ∆18                 Kaleb Walters                                        1071      Xavier University
+∏17/∆17                Mackenzie Collett                                    1420      University of Cincinnati
+  ∏17                  Prisha Patel                                         1118      Ohio State University
+  ∏17                  Nathan Emslie                                        1039      Hillsdale College
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

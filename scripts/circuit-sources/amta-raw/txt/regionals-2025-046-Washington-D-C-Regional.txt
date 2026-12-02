@@ -1,0 +1,233 @@
+                AMTA Regional Tournament
+                Hosted by American University in Washington, D.C.
+                February 15-16, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+1003                                  Δ    v.   1354   Π    v.   1006   Π     v.  1071   Δ     v.  1549      4  -   3    - 1
+Patrick Henry College                 W          W     W          L     W          L     L           T     CS     OCS      PD
+                                     +18        +20    +5        -9    +10        -4      -2       0      18.5      61     +38
+1004                                  Π    v.   1401   Δ    v.   1489   Π     v.  1549   Δ     v.  1403      7  -   1    - 0
+American University                   W          W     W          L     W          W     W           W     CS     OCS      PD
+                                      +5        +13   +21        -7    +18        +24   +10        +12    15.5      75     +96
+1006                                  Π    v.   1323   Δ    v.   1003   Δ     v.  1489   Π     v.  1335      5  -   3    - 0
+American University                   W          W     L          W     W          W     L           L     CS     OCS      PD
+                                     +14        +3      -5       +9      +5       +20     -7       -6     15.5     67.5    +33
+1028                                  Δ    v.   1477   Π    v.   1488   Δ     v.  1736   Π     v.  1322      4  -   4    - 0
+George Washington University          W          W     L          L     W          W     L           L     CS     OCS      PD
+                                     +67        +26    -17       -16     +8       +3     -13       -10      17     59.5    +48
+1071                                  Δ    v.   1495   Π    v.   1403   Δ     v.  1003   Π     v.  1401      6  -   2    - 0
+Drexel University                     W          W     W          W     L          W     W           L     CS     OCS      PD
+                                      +8        +12    +3        +1     -10       +4      +4       -12    14.5      70     +10
+1072                                  Π    v.   1549   Δ    v.   1729   Δ     v.  1322   Π     v.  1488      3  -   5    - 0
+Drexel University                     L          L     W          W     L          W     L           L     CS     OCS      PD
+                                       -1       -7     +4        +11     -8       +4     -16       -14      23      57     -27
+1322                                  Δ    v.   1403   Π    v.   1495   Π     v.  1072   Δ     v.  1028      6  -   2    - 0
+Temple University                     W          L     W          W     W          L     W           W     CS     OCS      PD
+                                      +2        -10   +21        +24     +8       -4    +13        +10      13      74     +64
+1323                                  Δ    v.   1006   Π    v.   1354   Π     v.  1403   Δ     v.  1737      2  -   6    - 0
+Temple University                     L          L     W          L     L          L     L           W     CS     OCS      PD
+                                      -14       -3     +4        -5      -4       -13     -2       +4     14.5     59.5    -33
+1335                                  Π    v.   1547   Δ    v.   1549   Π     v.  1354   Δ     v.  1006      5  -   3    - 0
+Howard University                     L          L     L          W     W          W     W           W     CS     OCS      PD
+                                       -3       -8      -3       +1      +3       +3      +7       +6     17.5      67     +6
+1354                                  Π    v.   1003   Δ    v.   1323   Δ     v.  1335   Π     v.  1478      3  -   5    - 0
+Washington Adventist University       L          L     L          W     L          L     W           W     CS     OCS      PD
+                                      -18       -20     -4       +5      -3       -3    +22        +15    11.5      73     -6
+1401                                  Δ    v.   1004   Π    v.   1585   Π     v.  1729   Δ     v.  1071      4  -   4    - 0
+Georgetown University                 L          L     W          W     W          L     L           W     CS     OCS      PD
+                                       -5       -13   +20        +50   +28        -1      -4       +12    17.5     61.5    +87
+1403                                  Π    v.   1322   Δ    v.   1071   Δ     v.  1323   Π     v.  1004      3  -   5    - 0
+Georgetown University                 L          W     L          L     W          W     L           L     CS     OCS      PD
+                                       -2       +10     -3       -1      +4       +13    -10       -12      21     57.5    -1
+1477                                  Π    v.   1028   Δ    v.   1736   Δ     v.  1985   Π     v.  1495      1  -   7    - 0
+Elizabethtown College                 L          L     L          L     L          L     W           L     CS     OCS      PD
+                                      -67       -26    -26       -27     -8       -16     +3       -7       17     50.5    -174
+1478                                  Δ    v.   1488   Π    v.   1985   Π     v.  1737   Δ     v.  1354      0  -   8    - 0
+Elizabethtown College                 L          L     L          L     L          L     L           L     CS     OCS      PD
+                                      -32       -34    -32       -34    -20       -32    -22       -15    22.5      38     -221
+1488                                  Π    v.   1478   Δ    v.   1028   Π     v.  1547   Δ     v.  1072      8  -   0    - 0
+Swarthmore College                    W          W     W          W     W          W     W           W     CS     OCS      PD
+                                     +32        +34   +17        +16     +1       +6    +16        +14      12      83     +136
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4             Summary
+  1489                                 Δ    v.   1585   Π    v.  1004   Π     v.  1006   Δ    v.  1547       4  -   4   - 0
+  Swarthmore College                   W          W     L          W     L          L    L          W     CS     OCS      PD
+                                      +24        +25    -21      +7      -5       -20    -11      +1        17    70.5    0
+  1495                                 Π    v.   1071   Δ    v.  1322   Π     v.  1585   Δ    v.  1477       3  -   5   - 0
+  University of Baltimore              L          L     L          L    W          W     L          W     CS     OCS      PD
+                                        -8       -12    -21      -24    +17       +18     -3      +7        13    63.5    -26
+  1547                                 Δ    v.   1335   Π    v.  1737    Δ    v.  1488   Π    v.  1489       5  -   3   - 0
+  University of Maryland               W          W     W          W     L          L    W          L     CS     OCS      PD
+                                        +3       +8    +26       +25     -1       -6    +11       -1      20.5     58     +65
+  1549                                 Δ    v.   1072   Π    v.  1335    Δ    v.  1004   Π    v.  1003       4  -   3   - 1
+  University of Maryland               W          W     W          L     L          L    W          T     CS     OCS      PD
+                                        +1       +7     +3       -1     -18       -24     +2      0       19.5    74.5    -30
+  1585                                 Π    v.   1489   Δ    v.  1401    Δ    v.  1495   Π    v.  1985       0  -   8   - 0
+  Morgan State University              L          L     L          L     L          L    L          L     CS     OCS      PD
+                                       -24       -25    -20      -50    -17       -18    -25      -36       19    50.5    -215
+  1729                                 Δ    v.   1737   Π    v.  1072    Δ    v.  1401   Π    v.  1736       4  -   3   - 1
+  Howard University                    T          W     L          L     L         W     W          W     CS     OCS      PD
+                                         0       +13     -4      -11    -28       +1      +1      +17     12.5    69.5    -11
+  1736                                 Δ    v.   1985   Π    v.  1477   Π     v.  1028   Δ    v.  1729       2  -   6   - 0
+  Bryn Mawr College                    L          L     W          W     L          L    L          L     CS     OCS      PD
+                                       -13       -8    +26       +27     -8       -3      -1      -17     17.5    49.5    +3
+  1737                                 Π    v.   1729   Δ    v.  1547    Δ    v.  1478   Π    v.  1323       3  -   4   - 1
+  Bryn Mawr College                    T          L     L          L    W          W     W          L     CS     OCS      PD
+                                         0       -13    -26      -25    +20       +32     +2      -4      11.5     70     -14
+  1985                                 Π    v.   1736   Δ    v.  1478   Π     v.  1477   Δ    v.  1585       8  -   0   - 0
+  Bye Buster Team                      W          W     W          W    W          W     W          W     CS     OCS      PD
+                                      +13        +8    +32       +34     +8       +16   +25       +36        3     76     +172
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Norman Greenwell
+           Kyle Thomason
+
+                                                        Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                    March 8-9, 2025, Washington, D.C.
+
+Team         School                                                     Record
+1488         Swarthmore College                                         8 Wins (CS: 12, OCS: 83, PD: 136)         0
+1004         American University                                        7 Wins (CS: 15.5, OCS: 75, PD: 96)        0
+1071         Drexel University                                          6 Wins (CS: 14.5, OCS: 70, PD: 10)        0
+1322         Temple University                                          6 Wins (CS: 13, OCS: 74, PD: 64)          0
+1547         University of Maryland                                     5 Wins (CS: 20.5, OCS: 58, PD: 65)        0
+1335         Howard University                                          5 Wins (CS: 17.5, OCS: 67, PD: 6)         0
+
+Honorable Mention
+1006         American University                                        5 Wins (CS: 15.5, OCS: 67.5, PD: 33)
+1549         University of Maryland                                     4.5 Wins (CS: 19.5, OCS: 74.5, PD: -30)
+1003         Patrick Henry College                                      4.5 Wins (CS: 18.5, OCS: 61, PD: 38)
+1729         Howard University                                          4.5 Wins (CS: 12.5, OCS: 69.5, PD: -11)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   30      1478          Elizabethtown College
+
+Outstanding Witnesses
+Points                Name                                               Team #      School
+   ∆19                Chloe Jeon                                           1322      Temple University
+   ∆19                Mariam Elias-Danjuma                                 1323      Temple University
+∏18/∆17               Ashley Hibbs                                         1003      Patrick Henry College
+   ∆18                Joshua Ovadia                                        1488      Swarthmore College
+  ∏17                 Taryn Estes                                          1004      American University
+   ∆17                Lucas Ryan                                           1028      George Washington University
+   ∆17                Rose West                                            1488      Swarthmore College
+   ∆17                Sophia Burt-Gracik                                   1736      Bry n Mawr College
+   ∆17                A.J. Shpetner                                        1401      Georgetown University
+  ∏16                 Dom Passafiume                                       1322      Temple University
+   ∆16                Anna Opalsky                                         1403      Georgetown University
+  ∏16                 Nathanael Brown                                      1489      Swarthmore College
+   ∆16                Carina Laventure                                     1729      Howard University
+   ∆16                Meghna Ittycheria                                    1004      American University
+   ∆16                Nasrin Ahmed                                         1489      Swarthmore College
+                                                                                                                                                Page 3 of 4
+
+Outstanding Attorneys
+Points               Name                                              Team #     School
+ ∏20                 Nia Lampley                                        1729      Howard University
+ ∏19                 Cynthia Lu                                         1401      Georgetown University
+ ∏19                 Ayla Conn                                          1736      Bry n Mawr College
+  ∆19                Will Mueller                                       1004      American University
+  ∆18                Anna Pham                                          1006      American University
+  ∆18                Madigan Lawlor                                     1003      Patrick Henry College
+  ∆18                Ravi  Naidu                                        1489      Swarthmore College
+  ∆18                Rebecca Norton-Baker                               1323      Temple University
+ ∏17                 Viyon Houessou-Adin                                1004      American University
+  ∆17                Caden Garofalo                                     1028      George Washington University
+ ∏17                 Hailey Timmons                                     1322      Temple University
+ ∏17                 Zachary Creel                                      1322      Temple University
+ ∏17                 Devon Selmon                                       1335      Howard University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                           Page 4 of 4

@@ -1,0 +1,233 @@
+                AMTA Regional Tournament
+                Hosted by Claremont McKenna College in Claremont, CA
+                February 1-2, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1085                                  Δ     v.  1556   Π     v.  1645    Π    v.  1172    Δ    v.   1173      4  -   4    - 0
+University of California, Davis       L          W      L          L    W           L     W          W      CS     OCS      PD
+                                       -6       +16    -11       -15     +6       -7     +20        +30      16     58      +33
+1172                                  Δ     v.  1350   Π     v.  1418    Δ    v.  1085    Π    v.   1619      4  -   4    - 0
+Pepperdine University                 L           L    W           L     L          W     W          W      CS     OCS      PD
+                                      -16       -6      +9       -1       -6      +7     +25        +7       17     64      +19
+1173                                  Π     v.  1647    Δ    v.  1284    Δ    v.  1742    Π    v.   1085      2  -   6    - 0
+Pepperdine University                 L           L     L          L    W           W     L           L     CS     OCS      PD
+                                      -11       -11    -10       -1     +13       +22     -20       -30      11     72      -48
+1191                                  Δ     v.  1515   Π     v.  1555    Π    v.  1526    Δ    v.   1556      6  -   2    - 0
+Stanford University                   W          W      L          L    W           W     W          W      CS     OCS      PD
+                                       +1       +2      -1       -1     +16       +13    +11        +3       16     72      +44
+1242                                  Π     v.  1349    Δ    v.  1742    Π    v.  1245    Δ    v.   1287      4  -   4    - 0
+California State University,          L           L    W           W     L          L     W          W      CS     OCS      PD
+Northridge                             -3       -23     +6       +20      -3      -17    +11        +12      12     69      +3
+1245                                  Δ     v.  1418   Π     v.  1350    Δ    v.  1242    Π    v.   1645      4  -   4    - 0
+Pomona College                        W          W      L          L    W           W     L           L     CS     OCS      PD
+                                     +14        +2      -1       -5      +3       +17      -8       -12      21     60      +10
+1264                                  Π     v.  1742    Δ    v.  1349    Π    v.  1647    Δ    v.   1526      7  -   1    - 0
+Fresno State University               W          W      L          W    W           W     W          W      CS     OCS      PD
+                                     +12        +19     -3       +17     +2       +2      +4        +7       11     81      +60
+1265                                  Δ     v.  1287   Π     v.  1556    Δ    v.  1418    Π    v.   1582      1  -   7    - 0
+Fresno State University               W           L     L          L     L          L     L           L     CS     OCS      PD
+                                     +11        -4     -20       -12    -11       -25      -7       -21      13     54      -89
+1284                                  Δ     v.  1707   Π     v.  1173    Π    v.  1287    Δ    v.   1349      4  -   4    - 0
+Scripps College                       L           L    W           W    W           W     L           L     CS     OCS      PD
+                                      -13       -15    +10       +1     +20       +34      -8       -19      17     57      +10
+1287                                  Π     v.  1265    Δ    v.  1526    Δ    v.  1284    Π    v.   1242      2  -   6    - 0
+Mount Saint Mary's University         L          W      L          W     L          L     L           L     CS     OCS      PD
+(CA)                                  -11       +4     -29       +2     -20       -34     -11       -12      11     63      -111
+1349                                  Δ     v.  1242   Π     v.  1264    Δ    v.  1645    Π    v.   1284      6  -   2    - 0
+University of California, Santa       W          W     W           L     L          W     W          W      CS     OCS      PD
+Barbara                                +3       +23     +3       -17      -7      +10     +8        +19      21     56      +42
+1350                                  Π     v.  1172    Δ    v.  1245    Π    v.  1583    Δ    v.   1647      7  -   1    - 0
+University of California, Santa       W          W     W           W    W           L     W          W      CS     OCS      PD
+Barbara                              +16        +6      +1       +5      +3       -2      +9        +11      17     78      +49
+1418                                  Π     v.  1245    Δ    v.  1172    Π    v.  1265    Δ    v.   1583      4  -   4    - 0
+Occidental College                    L           L     L          W    W           W     L          W      CS     OCS      PD
+                                      -14       -2      -9       +1     +11       +25      -3       +1       15     68      +10
+1514                                  Δ     v.  1619   Π     v.  1583    Π    v.  1556    Δ    v.   1707      3  -   5    - 0
+Cal Poly, San Luis Obispo             W          W      L          L    W           L     L           L     CS     OCS      PD
+                                       +4       +9      -1       -6      +1       -8      -31       -7       19     61      -39
+1515                                  Π     v.  1191    Δ    v.  1582    Δ    v.  1619    Π    v.   1555      6  -   2    - 0
+Cal Poly, San Luis Obispo             L           L    W           W    W           W     W          W      CS     OCS      PD
+                                       -1       -2      +9       +7      +5       +7      +6        +2       15     68      +33
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2          Round 3          Round 4            Summary
+  1526                                  Δ    v.  1645   Π    v.   1287   Δ    v.  1191    Π    v.  1264       2 -   6    - 0
+  San Diego State University           W           L    W          L     L          L     L          L     CS     OCS      PD
+                                        +3       -1    +29        -2     -16      -13      -4      -7       21      54     -11
+  1555                                 Π     v.  1582   Δ    v.   1191   Π    v.  1707    Δ    v.  1515       4 -   4    - 0
+  University of California, Santa      W          W     W          W     L          L     L          L     CS     OCS      PD
+  Cruz                                  +2       +4      +1       +1      -1      -2       -6      -2       22      59     -3
+  1556                                 Π     v.  1085   Δ    v.   1265   Δ    v.  1514    Π    v.  1191       4 -   4    - 0
+  University of California, Santa      W           L    W          W     L          W     L          L     CS     OCS      PD
+  Cruz                                  +6       -16   +20        +12     -1      +8     -11       -3       14      64     +15
+  1582                                  Δ    v.  1555   Π    v.   1515   Π    v.  1722    Δ    v.  1265       3 -   5    - 0
+  Arizona State University              L          L    L          L     W          L    W           W     CS     OCS      PD
+                                        -2       -4      -9       -7     +5       -3      +7       +21      14      61     +8
+  1583                                 Π     v.  1722   Δ    v.   1514   Δ    v.  1350    Π    v.  1418       6 -   2    - 0
+  Arizona State University             W          W     W          W     L          W    W           L     CS     OCS      PD
+                                        +5       +15     +1       +6      -3      +2      +3       -1       17      62     +28
+  1619                                 Π     v.  1514   Δ    v.   1722   Π    v.  1515    Δ    v.  1172       2 -   6    - 0
+  Glendale Community College            L          L    W          W     L          L     L          L     CS     OCS      PD
+                                        -4       -9    +10        +7      -5      -7     -25       -7       16      62     -40
+  1645                                 Π     v.  1526   Δ    v.   1085   Π    v.  1349    Δ    v.  1245       6 -   2    - 0
+  Claremont McKenna College             L         W     W          W     W          L    W           W     CS     OCS      PD
+                                        -3       +1    +11        +15    +7       -10     +8       +12      16      79     +41
+  1647                                  Δ    v.  1173   Π    v.   1707   Δ    v.  1264    Π    v.  1350       3 -   5    - 0
+  Claremont McKenna College            W          W     L          W     L          L     L          L     CS     OCS      PD
+                                       +11       +11     -9       +2      -2      -2       -9      -11      23      53     -9
+  1707                                 Π     v.  1284   Δ    v.   1647   Δ    v.  1555    Π    v.  1514       7 -   1    - 0
+  University of California, Los        W          W     W          L     W          W    W           W     CS     OCS      PD
+  Angeles                              +13       +15     +9       -2     +1       +2     +31       +7       14      81     +76
+  1722                                  Δ    v.  1583   Π    v.   1619   Δ    v.  1582    Π    v.  1742       3 -   5    - 0
+  Biola Univeristy                      L          L    L          L     L          W    W           W     CS     OCS      PD
+                                        -5       -15    -10       -7      -5      +3      +8       +20      11      63     -11
+  1742                                  Δ    v.  1264   Π    v.   1242   Π    v.  1173    Δ    v.  1722       0 -   8    - 0
+  Rio Hondo College                     L          L    L          L     L          L     L          L     CS     OCS      PD
+                                       -12       -19     -6       -20    -13      -22      -8      -20      16      45     -120
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Diane Michalak
+          Jeremy Zarzycki
+
+                                                       Outstanding Trial Teams
+                            Earning bids to the Opening Round Championship Series Tournament
+                                                     March 8-9, 2025, Los Angeles, CA
+
+Team        School                                                      Record
+1350        University of California, Santa Barbara                     7 Wins (CS: 17, OCS: 78, PD: 49)          0
+1707        University of California, Los Angeles                       7 Wins (CS: 14, OCS: 81, PD: 76)          0
+1264        Fresno State University                                     7 Wins (CS: 11, OCS: 81, PD: 60)          0
+1349        University of California, Santa Barbara                     6 Wins (CS: 21, OCS: 56, PD: 42)          0
+1583        Arizona State University                                    6 Wins (CS: 17, OCS: 62, PD: 28)          0
+1645        Claremont McKenna College                                   6 Wins (CS: 16, OCS: 79, PD: 41)          0
+
+Honorable Mention
+1191        Stanford University                                         6 Wins (CS: 16, OCS: 72, PD: 44)
+1515        Cal Poly, San Luis Obispo                                   6 Wins (CS: 15, OCS: 68, PD: 33)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   27     1742          Rio Hondo College
+
+
+
+Outstanding Witnesses
+Points                Name                                               Team #      School
+  ∏19                 Natalie  Kim                                         1284      Scripps College
+  ∏18                 Austin Bennett                                       1191      Stanford University
+  ∏18                 Preston Veravanich                                   1191      Stanford University
+  ∆18                 Ismail Iftikhar                                      1645      Claremont McKenna College
+  ∆18                 Andrew Abasi                                         1242      California State University, Northridge
+  ∏18                 Chloe Thompson                                       1526      San Diego State University
+  ∆17                 Kate Garvey                                          1515      Cal Poly, San Luis Obispo
+  ∆17                 Hannah Momtaz                                        1515      Cal Poly, San Luis Obispo
+  ∆17                 Crawford Patten                                      1556      University of California, Santa Cruz
+  ∆17                 Pranav Kalavath                                      1582      Arizona State University
+  ∆17                 Radha Bhaskarwar                                     1582      Arizona State University
+  ∏17                 Lucas Brown                                          1722      Biola Univ eristy
+
+
+
+
+                                                                                                                                                Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                                Team #      School
+  ∏20                  Ana  Chung                                           1284       Scripps College
+   ∆20                 Andre Mirzayan                                       1350       University of California, Santa Barbara
+   ∆19                 Dashiell Fairborn                                    1245       Pomona College
+   ∆19                 Eliza Gunter                                         1645       Claremont McKenna College
+   ∆19                 James Miser jr                                       1264       Fresno State University
+   ∆18                 Hannah Goudz                                         1515       Cal Poly, San Luis Obispo
+   ∆18                 Sophia Baniameri                                     1582       Arizona State University
+  ∏18                  Haley Farrokhi                                       1707       University of California, Los Angeles
+ ∏17.5                 Maria Galstyan                                       1619       Glendale Community College
+   ∆17                 Alex Mealman                                         1556       University of California, Santa Cruz
+  ∏17                  Madalyn Palay                                        1418       Occidental College
+  ∏17                  Kyrsten Su                                           1645       Claremont McKenna College
+  ∏17                  Mia Wercinski                                        1349       University of California, Santa Barbara
+   ∆17                 Sophia Leddy                                         1707       University of California, Los Angeles
+∏17/∆17                Dominic Bloom                                        1172       Pepperdine University
+  ∏17                  Aaliyah Rivera                                       1264       Fresno State University
+   ∆17                 Jaxson Sharpe                                        1645       Claremont McKenna College
+   ∆17                 Pateel  Hagopian                                     1242       California State University, Northridge
+   ∆17                 Lisette Barron                                       1514       Cal Poly, San Luis Obispo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

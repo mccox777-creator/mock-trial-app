@@ -1,0 +1,240 @@
+                AMTA Regional Tournament
+                Hosted by University of Notre Dame in South Bend, IN
+                February 28 - March 1, 2026
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4             Summary
+1051                                  Π    v.   1399   Δ     v.  1123   Π     v.  1221    Δ    v.  1739       6  -   1   -  1
+Hillsdale College                     W          L     W          W      T          W    W           W     CS      OCS      PD
+                                     +20        -5      +8       +23      0       +14     +9       +11     15.5    73.5     +80
+1070                                  Δ    v.   1221   Π     v.  1307   Π     v.  1513    Δ    v.  1123       5  -   3   -  0
+DePaul University                     L          W     W          W      L          L    W           W     CS      OCS      PD
+                                       -3       +3    +17        +32    -13       -5      +1       +15     16.5     65      +47
+1122                                  Π    v.   1147   Δ     v.  1146   Π     v.  1738    Δ    v.  1221       8  -   0   -  0
+University of Notre Dame              W          W     W          W     W           W    W           W     CS      OCS      PD
+                                       +1       +2    +11        +4      +5       +2      +8       +9      18.5    75.5     +42
+1123                                  Δ    v.   1306   Π     v.  1051    Δ    v.  1399   Π     v.  1070       4  -   4   -  0
+University of Notre Dame              W          W     L           L    W           W     L          L     CS      OCS      PD
+                                       +9       +14     -8       -23     +5       +13     -1       -15     18.5    65.5     -6
+1139                                  Δ    v.   1514   Π     v.  1162    Δ    v.  1356   Π     v.  1220       4  -   4   -  0
+Northern Illinois University          L          L     W          W     W           W     L          L     CS      OCS      PD
+                                       -3       -11     +7       +11    +21       +19     -6       -10       15     68      +28
+1140                                  Π    v.   1220   Δ     v.  1147    Δ    v.  1307   Π     v.  1361       4  -   4   -  0
+Northern Illinois University          L          L     L           L    W           W    W           W     CS      OCS      PD
+                                      -36       -9     -29       -22    +13       +12    +14       +11       17     63      -46
+1146                                  Δ    v.   1162   Π     v.  1122    Δ    v.  1807   Π     v.  1306       6  -   2   -  0
+University of Michigan                W          W     L           L    W           W    W           W     CS      OCS      PD
+                                     +19        +9     -11       -4     +13       +22    +13       +7        15    65.5     +68
+1147                                  Δ    v.   1122   Π     v.  1140   Π     v.  1514    Δ    v.  1400       5  -   3   -  0
+University of Michigan                L          L     W          W     W           W    W           L     CS      OCS      PD
+                                       -1       -2    +29        +22     +5       +11    +10       -1        21    70.5     +73
+1162                                  Π    v.   1146   Δ     v.  1139   Π     v.  1329    Δ    v.  1514       2  -   6   -  0
+Lewis University                      L          L     L           L    W           W     L          L     CS      OCS      PD
+                                      -19       -9      -7       -11    +18       +6      -9       -4        14     57      -35
+1220                                  Δ    v.   1140   Π     v.  1514   Π     v.  1400    Δ    v.  1139       8  -   0   -  0
+Northwood University                  W          W     W          W     W           W    W           W     CS      OCS      PD
+                                     +36        +9    +15        +17    +22       +2      +6       +10       17     67      ###
+1221                                  Π    v.   1070   Δ     v.  1739    Δ    v.  1051   Π     v.  1122       3  -   4   -  1
+Northwood University                  W          L     W          W      T          L     L          L     CS      OCS      PD
+                                       +3       -3      +8       +8       0       -14     -8       -9      23.5    64.5     -15
+1306                                  Π    v.   1123   Δ     v.  1399   Π     v.  1711    Δ    v.  1146       3  -   5   -  0
+Lake Forest College                   L          L     L          W     W           W     L          L     CS      OCS      PD
+                                       -9       -14     -2       +8      +1       +1     -13       -7        16     67      -35
+1307                                  Π    v.   1739   Δ     v.  1070   Π     v.  1140    Δ    v.  1329       2  -   6   -  0
+Lake Forest College                   L          L     L           L     L          L    W           W     CS      OCS      PD
+                                      -12       -8     -17       -32    -13       -12    +21       +22       13    55.5     -51
+1329                                  Δ    v.   1807   Π     v.  1361    Δ    v.  1162   Π     v.  1307       0  -   8   -  0
+Elmhurst University                   L          L     L           L     L          L     L          L     CS      OCS      PD
+                                      -24       -57     -7       -18    -18       -6     -21       -22        8     56      -173
+1356                                  Π    v.   1400   Δ     v.  1513   Π     v.  1139    Δ    v.  1711       1  -   7   -  0
+North Central College                 L          L     L          W      L          L     L          L     CS      OCS      PD
+                                       -5       -11    -46       +3     -21       -19    -11       -16       18     57      -126
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4             Summary
+  1361                                 Π    v.   1738   Δ    v.  1329   Π     v.  1739   Δ    v.  1140       2  -   6   - 0
+  Western Michigan University          L          L     W          W     L          L    L          L     CS     OCS      PD
+                                       -48       -13    +7       +18     -4       -28    -14      -11       12     55     -93
+  1399                                 Δ    v.   1051   Π    v.  1306   Π     v.  1123   Δ    v.  1738       4  -   4   - 0
+  Purdue University                    L          W     W          L     L          L    W          W     CS     OCS      PD
+                                       -20       +5     +2       -8      -5       -13     +1      +1      17.5     66     -37
+  1400                                 Δ    v.   1356   Π    v.  1711    Δ    v.  1220   Π    v.  1147       5  -   3   - 0
+  Purdue University                    W          W     W          W     L          L    L          W     CS     OCS      PD
+                                        +5       +11    +5       +6     -22       -2     -10      +1        16     72     -6
+  1513                                 Δ    v.   1711   Π    v.  1356    Δ    v.  1070   Π    v.  1807       7  -   1   - 0
+  Michigan State University            W          W     W          L    W          W     W          W     CS     OCS      PD
+                                        +5       +6    +46       -3     +13       +5      +4      +26       10    67.5     ###
+  1514                                 Π    v.   1139   Δ    v.  1220    Δ    v.  1147   Π    v.  1162       4  -   4   - 0
+  Michigan State University            W          W     L          L     L          L    W          W     CS     OCS      PD
+                                        +3       +11    -15      -17     -5       -11     +9      +4        19     67     -21
+  1711                                 Π    v.   1513   Δ    v.  1400    Δ    v.  1306   Π    v.  1356       2  -   6   - 0
+  DePaul University                    L          L     L          L     L          L    W          W     CS     OCS      PD
+                                        -5       -6      -5      -6      -1       -1    +11       +16       16     60     +3
+  1738                                 Δ    v.   1361   Π    v.  1807    Δ    v.  1122   Π    v.  1399       4  -   4   - 0
+  Illinois State University            W          W     W          W     L          L    L          L     CS     OCS      PD
+                                      +48        +13    +7       +8      -5       -2      -1      -1        16     65     +67
+  1739                                 Δ    v.   1307   Π    v.  1221    Δ    v.  1361   Π    v.  1051       4  -   4   - 0
+  Illinois State University            W          W     L          L    W          W     L          L     CS     OCS      PD
+                                      +12        +8      -8      -8      +4       +28     -9      -11       14     64     +16
+  1807                                 Π    v.   1329   Δ    v.  1738   Π     v.  1146   Δ    v.  1513       2  -   6   - 0
+  University of Cincinnati             W          W     L          L     L          L    L          L     CS     OCS      PD
+                                      +24        +57     -7      -8     -13       -22     -4      -26       17     49     +1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Alexandra Foley
+           Diane Michalak
+
+                                                         Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                       March 20 - 22, 2026, Geneva, IL
+
+Team          School                                                      Record
+1122          University of Notre Dame                                    8 Wins (CS: 18.5, OCS: 75.5, PD: 42)                      0
+1220          Northwood Univ ersity                                       8 Wins (CS: 17, OCS: 67, PD: 117)                         0
+1513          Michigan State University                                   7 Wins (CS: 10, OCS: 67.5, PD: 102)                       0
+1051          Hillsdale College                                           6.5 Wins (CS: 15.5, OCS: 73.5, PD: 80)                    0
+1146          University of Michigan                                      6 Wins (CS: 15, OCS: 65.5, PD: 68)                        0
+1147          University of Michigan                                      5 Wins (CS: 21, OCS: 70.5, PD: 73)                        0
+
+Honorable Mention
+1070          DePaul University                                           5 Wins (CS: 16.5, OCS: 65, PD: 47)
+1400          Purdue University                                           5 Wins (CS: 16, OCS: 72, PD: -6)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    29     1307           Lake Forest College
+
+
+
+Outstanding Witnesses
+Points                 Name                                                 Team #      School
+   ∆18                 Wilson Carrington                                     1739       Illinois State University
+  ∏18                  Conrad Waldie                                         1220       Northwood Univ ersity
+   ∆18                 Ellie Heckman                                         1123       University of Notre Dame
+   ∆18                 Seth Taylor                                           1513       Michigan State University
+   ∆18                 Tyler Gordon                                          1139       Northern I llinois Univ ersity
+  ∏18                  Ian Earl                                              1147       University of Michigan
+   ∆17                 Nolen Heinrichs                                       1307       Lake Forest College
+  ∏17                  Colin McLaughlin                                      1513       Michigan State University
+   ∆16                 Benjamin Cly mer                                      1356       North Central College
+   ∆16                 Andrew Brandt                                         1147       University of Michigan
+
+Outstanding Attorneys
+Points                 Name                                                 Team #      School
+∆19/∏18                Barrett Tefft                                         1220       Northwood Univ ersity
+   ∆19                 Zoe Littlejohn                                        1139       Northern I llinois Univ ersity
+∏18/∆17                Austin Andrews                                        1513       Michigan State University
+   ∆18                 Leah Carcasson                                        1738       Illinois State University
+                                                                                                                                                     Page 3 of 4
+
+∆18                 Matthew Mrosla                                        1122      University of Notre Dame
+∆17                 Austin Miller                                         1739      Illinois State University
+∏17                 William Adkison                                       1051      Hillsdale College
+∏17                 Isabella Casab                                        1514      Michigan State University
+∏17                 Faith Love                                            1739      Illinois State University
+∆17                 Ella Schuberg                                         1051      Hillsdale College
+∆17                 Dady Lo                                               1361      Western Michigan University
+∏17                 RJ Lane                                               1400      Purdue University
+∆17                 Ryan Brogan                                           1122      University of Notre Dame
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                 Page 4 of 4

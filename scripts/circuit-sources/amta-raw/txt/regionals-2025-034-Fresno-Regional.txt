@@ -1,0 +1,235 @@
+                 AMTA Regional Tournament
+                 Hosted by Fresno State University in Fresno, CA
+                 February 22-23, 2025
+                 Official Tabulation Summary
+
+Team                                    Round 1           Round 2          Round 3           Round 4             Summary
+1077                                   Δ    v.  1263    Π    v.   1133   Δ     v.  1686   Π     v.  1530       4  -   3    - 1
+University of California, Irvine       L          W     T          L     W          W     W           L     CS      OCS      PD
+                                       -6       +9       0        -2    +13        +16     +4       -12     16.5     74      +22
+1078                                   Δ    v.  1985    Π    v.   1532   Δ     v.  1133   Π     v.  1190       4  -   4    - 0
+University of California, Irvine      W           W    W           L     L          W      L          L     CS      OCS      PD
+                                       +4       +21    +12        -6      -7       +6      -9       -19     18.5    59.5     +2
+1083                                  Π     v.  1144    Δ    v.   1720   Δ     v.  1513   Π     v.  1133       7  -   1    - 0
+University of California, Davis       W           W    W           W     L          W     W           W     CS      OCS      PD
+                                      +10       +8      +8        +2     -12       +4     +11       +4      13.5    70.5     +35
+1084                                  Π     v.  1720    Δ    v.   1144   Π     v.  1512    Δ    v.  1192       4  -   4    - 0
+University of California, Davis       W           W    W           W     L           L     L          L     CS      OCS      PD
+                                       +7       +1     +51        +10     -7       -3      -8       -2        16     65      +49
+1133                                  Π     v.  1565    Δ    v.   1077   Π     v.  1078    Δ    v.  1083       4  -   3    - 1
+San Jose State University             W           W     T          W     W           L     L          L     CS      OCS      PD
+                                      +18       +13      0        +2      +7       -6     -11       -4      18.5     63      +19
+1144                                   Δ    v.  1083    Π    v.   1084   Δ     v.  1564   Π     v.  1679       0  -   8    - 0
+University of California, Merced       L          L     L          L     L           L     L          L     CS      OCS      PD
+                                      -10       -8     -51        -10    -24       -24     -7       -6        17    53.5     -140
+1190                                  Π     v.  1351    Δ    v.   1503   Π     v.  1680    Δ    v.  1078       7  -   1    - 0
+Stanford University                   W           W     L          W     W          W     W           W     CS      OCS      PD
+                                      +15       +2       -8       +6    +10        +6      +9       +19       12    76.5     +59
+1192                                  Π     v.  1564    Δ    v.   1502   Δ     v.  1530   Π     v.  1084       7  -   1    - 0
+Stanford University                   W           W    W           W     L          W     W           W     CS      OCS      PD
+                                      +10       +10     +1        +5      -6       +10     +8       +2        18    66.5     +40
+1263                                  Π     v.  1077    Δ    v.   1565   Π     v.  1532    Δ    v.  1512       5  -   3    - 0
+Fresno State University               W           L    W           W     W           L     L          W     CS      OCS      PD
+                                       +6       -9      +5        +5    +12        -8     -11       +1      18.5     61      +1
+1351                                   Δ    v.  1190    Π    v.   1513   Δ     v.  1679   Π     v.  1564       2  -   6    - 0
+University of California, Santa        L          L     L          L     W          W      L          L     CS      OCS      PD
+Barbara                               -15       -2       -5       -13   +13        +29     -6       -10       20     53      -9
+1502                                   Δ    v.  1530    Π    v.   1192   Δ     v.  1720   Π     v.  1686       4  -   4    - 0
+University of California, Berkeley     L          L     L          L     W          W     W           W     CS      OCS      PD
+                                       -1       -1       -1       -5    +12        +12    +10       +8        16     73      +34
+1503                                   Δ    v.  1513    Π    v.   1190   Π     v.  1755    Δ    v.  1680       4  -   4    - 0
+University of California, Berkeley     L          L    W           L     W           L    W           W     CS      OCS      PD
+                                       -1       -7      +8        -6      +1       -5      +6       +18       18     59      +14
+1512                                  Π     v.  1686    Δ    v.   1680   Δ     v.  1084   Π     v.  1263       7  -   1    - 0
+Cal Poly, San Luis Obispo             W           W    W           W     W          W     W           L     CS      OCS      PD
+                                      +25       +8     +27        +27     +7       +3     +11       -1        12     72      +107
+1513                                  Π     v.  1503    Δ    v.   1351   Π     v.  1083    Δ    v.  1532       7  -   1    - 0
+Cal Poly, San Luis Obispo             W           W    W           W     W           L    W           W     CS      OCS      PD
+                                       +1       +7      +5        +13   +12        -4      +2       +26       17    69.5     +62
+1530                                  Π     v.  1502    Δ    v.   1564   Π     v.  1192    Δ    v.  1077       6  -   2    - 0
+University of Southern California     W           W    W           W     W           L     L          W     CS      OCS      PD
+                                       +1       +1     +10        +13     +6       -10     -4       +12     19.5    65.5     +29
+
+AMTA Regional Tournament Tab Summary
+  Team                                    Round 1         Round 2          Round 3          Round 4             Summary
+  1532                                  Π    v.  1679    Δ    v.  1078    Δ    v.  1263   Π     v.  1513      4  -   4   -  0
+  University of Southern California    W           W     L         W      L         W     L           L     CS     OCS      PD
+                                       +37       +8     -12       +6     -12       +8      -2       -26      18     63      +7
+  1564                                  Δ    v.  1192   Π     v.  1530   Π     v.  1144   Δ     v.  1351      4  -   4   -  0
+  Santa Clara University                L          L     L          L    W          W     W          W      CS     OCS      PD
+                                       -10       -10    -10       -13    +24       +24     +6       +10      15    74.5     +21
+  1565                                  Δ    v.  1133   Π     v.  1263   Π     v.  1985   Δ     v.  1755      3  -   5   -  0
+  Santa Clara University                L          L     L          L    W           L    W          W      CS     OCS      PD
+                                       -18       -13     -5       -5      +9       -10   +12        +17    14.5     58      -13
+  1679                                  Δ    v.  1532   Π     v.  1985   Π     v.  1351   Δ     v.  1144      2  -   6   -  0
+  University of Nevada, Reno            L          L     L          L     L          L    W          W      CS     OCS      PD
+                                       -37       -8     -30       -24    -13       -29     +7       +6        9     66      -128
+  1680                                  Δ    v.  1755   Π     v.  1512    Δ    v.  1190   Π     v.  1503      2  -   6   -  0
+  University of Nevada, Reno           W           W     L          L     L          L    L           L     CS     OCS      PD
+                                        +2       +2     -27       -27    -10       -6      -6       -18      20     52      -90
+  1686                                  Δ    v.  1512   Π     v.  1755   Π     v.  1077   Δ     v.  1502      1  -   7   -  0
+  San Jose State University             L          L    W           L     L          L    L           L     CS     OCS      PD
+                                       -25       -8      +1       -14    -13       -16    -10       -8     17.5    54.5     -93
+  1720                                  Δ    v.  1084   Π     v.  1083   Π     v.  1502   Δ     v.  1985      2  -   6   -  0
+  University of California, Santa       L          L     L          L     L          L    W          W      CS     OCS      PD
+  Cruz                                   -7      -1      -8       -2     -12       -12     +2       +12      18    56.5     -28
+  1755                                  Π    v.  1680    Δ    v.  1686    Δ    v.  1503   Π     v.  1565      2  -   6   -  0
+  Fresno State University               L          L     L         W      L         W     L           L     CS     OCS      PD
+                                         -2      -2      -1       +14     -1       +5     -12       -17      10     70      -16
+  1985                                  Π    v.  1078    Δ    v.  1679    Δ    v.  1565   Π     v.  1720      3  -   5   -  0
+  Bye Buster Team                       L          L    W          W      L         W     L           L     CS     OCS      PD
+                                         -4      -21    +30       +24     -9       +10     -2       -12      11     60      +16
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                           Page 2 of 4
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+7th place after round 3: 4.5 Wins
+AMTA Representatives
+           Ryne Cannon
+           Elyssa Creary-Scher
+
+                                                          Outstanding Trial Teams
+                               Earning bids to the Opening Round Championship Series Tournament
+                                                        March 8-9, 2025, Los Angeles, CA
+
+Team          School                                                       Record
+1192          Stanford University                                          7 Wins (CS: 18, OCS: 66.5, PD: 40)          0
+1513          Cal Poly, San Luis Obispo                                    7 Wins (CS: 17, OCS: 69.5, PD: 62)          0
+1083          University of California, Davis                              7 Wins (CS: 13.5, OCS: 70.5, PD: 35)        0
+1190          Stanford University                                          7 Wins (CS: 12, OCS: 76.5, PD: 59)          0
+1512          Cal Poly, San Luis Obispo                                    7 Wins (CS: 12, OCS: 72, PD: 107)           0
+1530          University of Southern California                            6 Wins (CS: 19.5, OCS: 65.5, PD: 29)        0
+
+Honorable Mention
+1263          Fresno State University                                      5 Wins (CS: 18.5, OCS: 61, PD: 1)
+1133          San Jose State University                                    4.5 Wins (CS: 18.5, OCS: 63, PD: 19)
+1077          University of California, Irvine                             4.5 Wins (CS: 16.5, OCS: 74, PD: 22)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    29     1686           San Jose State University
+
+
+
+Outstanding Witnesses
+Points                 Name                                                  Team #      School
+   ∆20                 Amelia Flint                                           1513       Cal Poly, San Luis Obispo
+∏19/∆19                Max Blackwell                                          1190       Stanford University
+  ∏19                  Mira Wakefield                                         1512       Cal Poly, San Luis Obispo
+   ∆18                 Amanda Shea                                            1512       Cal Poly, San Luis Obispo
+  ∏18                  Max Razmjoo                                            1192       Stanford University
+  ∏17                  Liam Drobish                                           1077       University of California, Irvine
+   ∆16                 Jeffrey Everett                                        1502       University of California, Berkeley
+   ∆16                 Colt Coelho                                            1680       University of Nevada, Reno
+   ∆16                 Owen Grossman                                          1192       Stanford University
+  ∏16                  Dahlia Paul                                            1144       University of California, Merced
+   ∆16                 Jacob Montiel                                          1720       University of California, Santa Cruz
+
+
+
+
+
+
+                                                                                                                                                      Page 3 of 4
+
+Outstanding Attorneys
+Points                 Name                                                 Team #      School
+   ∆20                 Anessa Sarieddine                                      1755      Fresno State University
+∆20/∏17                Max Newsom                                             1190      Stanford University
+   ∆19                 Aidan O'Herin                                          1502      University of California, Berkeley
+   ∆19                 Kylynn Mireles                                         1513      Cal Poly, San Luis Obispo
+  ∏19                  Kylie Price                                            1192      Stanford University
+  ∏18                  Sarayu Unnam                                           1565      Santa Clara University
+   ∆18                 Joshua Marucci                                         1532      University of Southern California
+   ∆18                 Adhya Krishnamurthy                                    1084      University of California, Davis
+  ∏18                  Jeffrey Everett                                        1502      University of California, Berkeley
+  ∏17                  Evan Fine                                              1564      Santa Clara University
+  ∏17                  Spencer Smith                                          1084      University of California, Davis
+  ∏17                  Simona Forster                                         1083      University of California, Davis
+  ∏17                  Malcolm Lange                                          1083      University of California, Davis
+  ∏17                  Jordan Schleifer                                       1512      Cal Poly, San Luis Obispo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                      Page 4 of 4

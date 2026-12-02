@@ -1,0 +1,240 @@
+                AMTA Regional Tournament
+                Hosted by Emory University in Atlanta, GA
+                February 22-23, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+1110                                  Π     v.  1750    Δ    v.  1740    Δ    v.  1741    Π    v.  1749       7  -   1    - 0
+Georgia Tech                          W           L    W           W    W           W     W          W     CS      OCS      PD
+                                       +9       -7      +9       +13    +14       +4      +6       +8        17    68.5     +56
+1112                                  Π     v.  1177    Δ    v.  1357    Π    v.  1508    Δ    v.  1631       2  -   6    - 0
+Georgia Tech                          W           L     L          L     L          L     L          W     CS      OCS      PD
+                                       +1       -5     -10       -31      -3      -11      -1      +9        17     55      -51
+1177                                  Δ     v.  1112   Π     v.  1421    Δ    v.  1359    Π    v.  1741       3  -   3    - 2
+University of Georgia                 L          W      T          W     T          W     L          L     CS      OCS      PD
+                                       -1       +5       0       +5       0       +3      -25      -6        14     67      -19
+1178                                  Π     v.  1218    Δ    v.  1434    Δ    v.  1749    Π    v.  1421       7  -   1    - 0
+University of Georgia                 W           L    W           W    W           W     W          W     CS      OCS      PD
+                                       +7       -12     +4       +11     +5       +11    +33       +13     11.5     77      +72
+1218                                  Δ     v.  1178   Π     v.  1252    Π    v.  1677    Δ    v.  1740       3  -   5    - 0
+University of Central Florida         L          W     W           L    W           L     L          L     CS      OCS      PD
+                                       -7       +12    +12       -1      +1       -3       -7      -21       20     49      -14
+1252                                  Π     v.  1434    Δ    v.  1218    Δ    v.  1421    Π    v.  1685       2  -   6    - 0
+Georgia College & State               L           L     L          W     L          W     L          L     CS      OCS      PD
+University                            -15       -11    -12       +1       -2      +6       -1      -6      11.5     75      -40
+1266                                  Π     v.  1629    Δ    v.  1359    Π    v.  1740    Δ    v.  1676       1  -   7    - 0
+University of Tennessee,              L           L     L          W     L          L     L          L     CS      OCS      PD
+Chattanooga                            -7       -8      -4       +5     -14       -5       -5      -10     25.5     48      -48
+1267                                  Δ     v.  1685   Π     v.  1631    Π    v.  1676    Δ    v.  1677       4  -   4    - 0
+University of Tennessee,              W          W     W           W     L          L     L          L     CS      OCS      PD
+Chattanooga                            +4       +10     +4       +3     -21       -18      -4      -7        19    54.5     -29
+1357                                  Δ     v.  1421   Π     v.  1112    Π    v.  1629    Δ    v.  1508       7  -   1    - 0
+University of Florida                 W          W     W           W    W           L     W          W     CS      OCS      PD
+                                     +15        +13    +10       +31     +1       -4     +12       +14     12.5     69      +92
+1359                                  Δ     v.  1631   Π     v.  1266    Π    v.  1177    Δ    v.  1750       5  -   2    - 1
+University of Florida                 W          W     W           L     T          L     W          W     CS      OCS      PD
+                                       +7       +11     +4       -5       0       -3     +21       +15       11    70.5     +50
+1421                                  Π     v.  1357    Δ    v.  1177    Π    v.  1252    Δ    v.  1178       1  -   6    - 1
+Berry College                         L           L     T          L    W           L     L          L     CS      OCS      PD
+                                      -15       -13      0       -5      +2       -6      -33      -13       20    49.5     -83
+1434                                  Δ     v.  1252   Π     v.  1178    Π    v.  1750    Δ    v.  1629       4  -   4    - 0
+Georgia State University              W          W      L          L    W           L     L          W     CS      OCS      PD
+                                     +15        +11     -4       -11     +6       -16      -1      +4        18    57.5     +4
+1508                                  Π     v.  1677    Δ    v.  1750    Δ    v.  1112    Π    v.  1357       3  -   5    - 0
+Mercer University                     L           L     L          W    W           W     L          L     CS      OCS      PD
+                                      -17       -18     -9       +15     +3       +11     -12      -14       17     64      -41
+1509                                  Π     v.  1676    Δ    v.  1629    Δ    v.  1685    Π    v.  1700       3  -   5    - 0
+Mercer University                     L           L     L          L     L          W     W          W     CS      OCS      PD
+                                      -11       -14     -8       -20    -24       +2     +43       +31       17     58      -1
+1629                                  Δ     v.  1266   Π     v.  1509    Δ    v.  1357    Π    v.  1434       6  -   2    - 0
+Florida State University              W          W     W           W     L          W     W          L     CS      OCS      PD
+                                       +7       +8      +8       +20      -1      +4      +1       -4        15     73      +43
+
+AMTA Regional Tournament Tab Summary
+  Team                                   Round 1          Round 2         Round 3          Round 4             Summary
+  1631                                 Π    v.   1359   Δ    v.  1267    Δ    v.  1700   Π    v.  1112       3  -   5   - 0
+  Florida State University             L          L     L          L    W          W     W          L     CS     OCS      PD
+                                        -7       -11     -4      -3     +25       +26     +1      -9      11.5     62     +18
+  1676                                 Δ    v.   1509   Π    v.  1685    Δ    v.  1267   Π    v.  1266       8  -   0   - 0
+  University of South Carolina         W          W     W          W    W          W     W          W     CS     OCS      PD
+                                      +11        +14   +10       +21    +21       +18     +5      +10       11    78.5    +110
+  1677                                 Δ    v.   1508   Π    v.  1741    Δ    v.  1218   Π    v.  1267       5  -   3   - 0
+  University of South Carolina         W          W     L          L     L         W     W          W     CS     OCS      PD
+                                      +17        +18     -7      -6      -1       +3      +4      +7        15     75     +35
+  1685                                 Π    v.   1267   Δ    v.  1676   Π     v.  1509   Δ    v.  1252       3  -   5   - 0
+  Georgia State University             L          L     L          L    W           L    W          W     CS     OCS      PD
+                                        -4       -10    -10      -21    +24       -2      +1      +6        17    58.5    -16
+  1700                                 Π    v.   1740   Δ    v.  1749   Π     v.  1631   Δ    v.  1509       0  -   8   - 0
+  Western Carolina University          L          L     L          L     L          L    L          L     CS     OCS      PD
+                                       -28       -57    -37      -46    -25       -26    -43      -31       15    58.5    -293
+  1740                                 Δ    v.   1700   Π    v.  1110    Δ    v.  1266   Π    v.  1218       6  -   2   - 0
+  Emory University                     W          W     L          L    W          W     W          W     CS     OCS      PD
+                                      +28        +57     -9      -13    +14       +5      +7      +21       11    77.5    +110
+  1741                                 Π    v.   1749   Δ    v.  1677   Π     v.  1110   Δ    v.  1177       5  -   3   - 0
+  Emory University                     W          L     W          W     L          L    W          W     CS     OCS      PD
+                                      +21        -3     +7       +6     -14       -4    +25       +6        19     65     +44
+  1749                                 Δ    v.   1741   Π    v.  1700   Π     v.  1178   Δ    v.  1110       3  -   5   - 0
+  Spelman College                      L          W     W          W     L          L    L          L     CS     OCS      PD
+                                       -21       +3    +37       +46     -5       -11     -6      -8        19    62.5    +35
+  1750                                 Δ    v.   1110   Π    v.  1508    Δ    v.  1434   Π    v.  1359       3  -   5   - 0
+  Spelman College                      L          W     W          L     L         W     L          L     CS     OCS      PD
+                                        -9       +7     +9       -15     -6       +16    -21      -15     19.5     63     -34
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         Page 2 of 4
+
+AMTA Regional Tournament Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Tails - Lower # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+           Dan Haughey
+           Missi Watt
+
+                                                        Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                     March 14-16, 2025, Greenville, SC
+
+Team         School                                                     Record
+1676         University of South Carolina                               8 Wins (CS: 11, OCS: 78.5, PD: 110)       0
+1110         Georgia Tech                                               7 Wins (CS: 17, OCS: 68.5, PD: 56)        0
+1357         University of Florida                                      7 Wins (CS: 12.5, OCS: 69, PD: 92)        0
+1178         University of Georgia                                      7 Wins (CS: 11.5, OCS: 77, PD: 72)        0
+1629         Florida State University                                   6 Wins (CS: 15, OCS: 73, PD: 43)          0
+1740         Emory University                                           6 Wins (CS: 11, OCS: 77.5, PD: 110)       0
+
+Honorable Mention
+1359         University of Florida                                      5.5 Wins (CS: 11, OCS: 70.5, PD: 50)
+1741         Emory University                                           5 Wins (CS: 19, OCS: 65, PD: 44)
+1677         University of South Carolina                               5 Wins (CS: 15, OCS: 75, PD: 35)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+    30     1740          Emory University
+
+
+
+Outstanding Witnesses
+Points                Name                                                Team #     School
+   ∆20                AJ Coots                                             1359      University of Florida
+   ∆20                Lucy Carlson                                         1740      Emory University
+∆19/∏17               Zierin Thomas                                        1676      University of South Carolina
+   ∆19                Ava Ghiz                                             1629      Florida State University
+   ∆17                Olivia Jordan                                        1110      Georgia Tech
+   ∆17                Shreeya Jajoo                                        1178      University of Georgia
+   ∆17                Alexina  Harvey                                      1508      Mercer University
+   ∆17                Luke Netto                                           1177      University of Georgia
+  ∏17                 Kaitlyn Fowler                                       1218      University of Central Florida
+   ∆16                Kyra Bomberger                                       1741      Emory University
+
+
+
+
+
+
+                                                                                                                                                Page 3 of 4
+
+Outstanding Attorneys
+Points                Name                                                Team #      School
+  ∏20                 Sia Matreja                                           1677      University of South Carolina
+  ∆19                 Jeet Patel                                            1357      University of Florida
+  ∆19                 Gurvin Anand                                          1110      Georgia Tech
+  ∆18                 Tia Myers                                             1676      University of South Carolina
+  ∆18                 Isabel Fraire                                         1434      Georgia State University
+  ∏17                 Leslie Lemus                                          1676      University of South Carolina
+  ∆17                 Landon Watson                                         1676      University of South Carolina
+  ∏17                 AJ Coots                                              1359      University of Florida
+  ∆17                 Pranay Mamileti                                       1740      Emory University
+  ∆17                 Avery Dolins                                          1740      Emory University
+  ∏17                 Joshua Loewenstern                                    1629      Florida State University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                  Page 4 of 4

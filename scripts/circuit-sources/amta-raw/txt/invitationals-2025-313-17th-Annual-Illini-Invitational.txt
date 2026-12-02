@@ -1,0 +1,394 @@
+                17th Annual Illini Invitational
+                Hosted by The University of Illinois at Urbana-Champaign in Champaign, Illinois
+                October 19-20, 2024
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3           Round 4            Summary
+1010                                  Π    v.   1058   Δ     v.  1373   Δ     v.  1372   Π     v.  1462       8 -    0   - 0
+Miami A                               W          W     W          W     W          W     W           W     CS     OCS      PD
+                                     +16        +18   +25        +19     +1       +16    +27       +10       13     75      ###
+1011                                  Δ    v.   1288   Π     v.  1412   Δ     v.  1014   Π     v.  1013       5 -    3   - 0
+Miami B                               W          L     W           L    L          W     W           W     CS     OCS      PD
+                                     +10        -2      +6       -1      -7       +3     +12       +22       17     62     +43
+1013                                  Π    v.   1445   Δ     v.  1099   Π     v.  1561    Δ    v.  1011       2 -    6   - 0
+Loyola A                              L          L     W          W     L           L     L          L     CS     OCS      PD
+                                       -9       -12     +2       +18    -26       -8     -12       -22       15     64     -69
+1014                                  Π    v.   1373   Δ     v.  1058   Π     v.  1011    Δ    v.  1572       4 -    4   - 0
+Loyola B                              W          L     W          W     W           L     L          L     CS     OCS      PD
+                                      +2        -11     +2       +10     +7       -3     -13       -11       12    74.5    -17
+1043                                  Δ    v.   1462   Π     v.  1562   Π     v.  1444    Δ    v.  1365       1 -    7   - 0
+Case Western                          L          L     L           L    W           L     L          L     CS     OCS      PD
+                                       -1       -1      -8       -7      +3       -2      -4       -1        18    60.5    -21
+1058                                  Δ    v.   1010   Π     v.  1014   Π     v.  1246    Δ    v.  1444       0 -    8   - 0
+Cornell A                             L          L     L           L    L           L     L          L     CS     OCS      PD
+                                      -16       -18     -2       -10     -8       -3     -13       -13       19    47.5    -83
+1059                                  Δ    v.   1412   Π     v.  1288   Δ     v.  1099   Π     v.  1373       2 -    5   - 1
+Cornell B                             L          L     L           L    W           T    W           L     CS     OCS      PD
+                                       -9       -19    -26       -25     +5       0       +6       -20     13.5     67     -88
+1099                                  Δ    v.   1413   Π     v.  1013   Π     v.  1059    Δ    v.  1246       0 -    7   - 1
+Northern Illinois                     L          L     L           L    L           T     L          L     CS     OCS      PD
+                                      -19       -23     -2       -18     -5       0       -2       -9        13     54     -78
+1246                                  Δ    v.   1572   Π     v.  1573   Δ     v.  1058   Π     v.  1099       4 -    4   - 0
+Arkansas                              L          L     L           L    W          W     W           W     CS     OCS      PD
+                                      -15       -11    -31       -18     +8       +3      +2       +9      10.5     70     -53
+1288                                  Π    v.   1011   Δ     v.  1059   Δ     v.  1413   Π     v.  1573       5 -    3   - 0
+Bellarmine                            L          W     W          W     L          W     W           L     CS     OCS      PD
+                                      -10       +2    +26        +25     -1       +6      +3       -7        17     64     +44
+1365                                  Δ    v.   1562   Π     v.  1372   Δ     v.  1373   Π     v.  1043       4 -    3   - 1
+Notre Dame                            L          T     L           L    W          W     W           W     CS     OCS      PD
+                                       -9       0       -7       -4     +15       +3      +4       +1      14.5     73     +3
+1372                                  Π    v.   1444   Δ     v.  1365   Π     v.  1010    Δ    v.  1445       6 -    2   - 0
+Northwestern A                        W          W     W          W     L           L    W           W     CS     OCS      PD
+                                      +8        +10     +7       +4      -1       -16     +7       +2      19.5     57     +21
+1373                                  Δ    v.   1014   Π     v.  1010   Π     v.  1365    Δ    v.  1059       2 -    6   - 0
+Northwestern B                        L          W     L           L    L           L     L          W     CS     OCS      PD
+                                       -2       +11    -25       -19    -15       -3      -6       +20       19     53     -39
+1412                                  Π    v.   1059   Δ     v.  1011   Π     v.  1572    Δ    v.  1562       6 -    2   - 0
+Illinois A                            W          W     L          W     W          W      L          W     CS     OCS      PD
+                                      +9        +19     -6       +1      +1       +3      -2       +5        18    66.5    +30
+1413                                  Π    v.   1099   Δ     v.  1445   Π     v.  1288    Δ    v.  1561       4 -    3   - 1
+Illinois B                            W          W     L          W     W           L     L          T     CS     OCS      PD
+                                     +19        +23     -4       +2      +1       -6     -11       0         15     64     +24
+
+17th Annual Illini Invitational Tab Summary
+  Team                                    Round 1          Round 2           Round 3          Round 4             Summary
+  1444                                   Δ    v.  1372   Π     v.  1462    Δ    v.  1043    Π    v.  1058       3  -   5    - 0
+  Iowa A                                 L          L     L          L     L          W    W           W     CS      OCS      PD
+                                         -8       -10     -4       -12      -3      +2     +13       +13       12     74      -9
+  1445                                   Δ    v.  1013   Π     v.  1413    Δ    v.  1573    Π    v.  1372       4  -   4    - 0
+  Iowa B                                W          W     W           L    W           L     L          L     CS      OCS      PD
+                                         +9       +12     +4       -2      +1       -2       -7      -2      17.5     68      +13
+  1462                                  Π     v.  1043    Δ    v.  1444    Π    v.  1562    Δ    v.  1010       5  -   3    - 0
+  Washington University in St.          W          W     W           W    W           L     L          L     CS      OCS      PD
+  Louis                                  +1       +1      +4       +12     +4       -13    -27       -10     17.5    59.5     -28
+  1561                                   Δ    v.  1573   Π     v.  1572    Δ    v.  1013    Π    v.  1413       5  -   2    - 1
+  Michigan State A                       L         W     W           L    W           W    W           T     CS      OCS      PD
+                                         -1       +1      +3       -5     +26       +8     +11       0       16.5     68      +43
+  1562                                  Π     v.  1365    Δ    v.  1043    Δ    v.  1462    Π    v.  1412       5  -   2    - 1
+  Michigan State B                      W           T    W           W     L          W    W           L     CS      OCS      PD
+                                         +9       0       +8       +7       -4      +13     +2       -5      16.5     68      +30
+  1572                                  Π     v.  1246    Δ    v.  1561    Δ    v.  1412    Π    v.  1014       5  -   3    - 0
+  The Ohio State University A           W          W      L          W     L          L    W           W     CS      OCS      PD
+                                        +15       +11     -3       +5       -1      -3     +13       +11     19.5     57      +48
+  1573                                  Π     v.  1561    Δ    v.  1246    Π    v.  1445    Δ    v.  1288       5  -   3    - 0
+  The Ohio State University A           W           L    W           W     L          W     L          W     CS      OCS      PD
+                                         +1       -1     +31       +18      -1      +2       -3      +7      18.5    61.5     +54
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+  0                                           v.               v.               v.               v.             0  -   0    - 0
+  0                                                                                                          CS      OCS      PD
+                                                                                                             -         -      0
+                                                                                                                            Page 2 of 7
+
+17th Annual Illini Invitational Tab Summary
+  Team                                       Round 1           Round 2           Round 3           Round 4              Summary
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+  0                                             v.                v.                v.                v.              0  -    0   -  0
+  0                                                                                                                CS      OCS       PD
+                                                                                                                   -         -       0
+                                                                                                                                   Page 3 of 7
+
+17th Annual Illini Invitational Tab Summary
+  Team                                       Round 1           Round 2           Round 3           Round 4              Summary
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+  0                                             v.                v.                v.                v.              0  -   0    - 0
+  0                                                                                                                CS      OCS      PD
+                                                                                                                   -         -      0
+                                                                                                                                   Page 4 of 7
+
+17th Annual Illini Invitational Tab Summary
+  Team                                 Round 1         Round 2         Round 3         Round 4            Summary
+  0                                       v.              v.              v.              v.            0  -   0   - 0
+  0                                                                                                   CS    OCS      PD
+                                                                                                      -       -      0
+  0                                       v.              v.              v.              v.            0  -   0   - 0
+  0                                                                                                   CS    OCS      PD
+                                                                                                      -       -      0
+  0                                       v.              v.              v.              v.            0  -   0   - 0
+  0                                                                                                   CS    OCS      PD
+                                                                                                      -       -      0
+  0                                       v.              v.              v.              v.            0  -   0   - 0
+  0                                                                                                   CS    OCS      PD
+                                                                                                      -       -      0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                   Page 5 of 7
+
+17th Annual Illini Invitational Tab Summary
+
+
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Tails - Left Side is Defense
+4th place after round 3: 4.5 Wins
+AMTA Representatives
+          0
+          0
+          0
+
+                                                         Outstanding Trial Teams
+                             Earning bids to the Opening Round Championship Series Tournament
+                                                                             ,
+
+Team         School                                                       Record
+1010         Miami A                                                      8 Wins (CS: 13, OCS: 75, PD: 132)          0
+1372         Northwestern A                                               6 Wins (CS: 19.5, OCS: 57, PD: 21)         0
+1412         Illinois A                                                   6 Wins (CS: 18, OCS: 66.5, PD: 30)         0
+1561         Michigan State A                                             5.5 Wins (CS: 16.5, OCS: 68, PD: 43)       0
+1562         Michigan State B                                             5.5 Wins (CS: 16.5, OCS: 68, PD: 30)       0
+1572         The Ohio State University A                                  5 Wins (CS: 19.5, OCS: 57, PD: 48)         0
+1573         The Ohio State University A                                  5 Wins (CS: 18.5, OCS: 61.5, PD: 54)       0
+1462         Washington University in St. Louis                           5 Wins (CS: 17.5, OCS: 59.5, PD: -28)      0
+1288         Bellarmine                                                   5 Wins (CS: 17, OCS: 64, PD: 44)           0
+1011         Miami B                                                      5 Wins (CS: 17, OCS: 62, PD: 43)           0
+1413         Illinois B                                                   4.5 Wins (CS: 15, OCS: 64, PD: 24)         0
+1365         Notre Dame                                                   4.5 Wins (CS: 14.5, OCS: 73, PD: 3)        0
+1445         Iowa B                                                       4 Wins (CS: 17.5, OCS: 68, PD: 13)         0
+1014         Loyola B                                                     4 Wins (CS: 12, OCS: 74.5, PD: -17)        0
+1246         Arkansas                                                     4 Wins (CS: 10.5, OCS: 70, PD: -53)        0
+
+Honorable Mention
+1561         Michigan State A                                             5.5 Wins (CS: 16.5, OCS: 68, PD: 43)
+1562         Michigan State B                                             5.5 Wins (CS: 16.5, OCS: 68, PD: 30)
+1572         The Ohio State University A                                  5 Wins (CS: 19.5, OCS: 57, PD: 48)
+1573         The Ohio State University A                                  5 Wins (CS: 18.5, OCS: 61.5, PD: 54)
+1462         Washington University in St. Louis                           5 Wins (CS: 17.5, OCS: 59.5, PD: -28)
+1288         Bellarmine                                                   5 Wins (CS: 17, OCS: 64, PD: 44)
+1011         Miami B                                                      5 Wins (CS: 17, OCS: 62, PD: 43)
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1365           Notre Dame
+   29     1373           Northwestern B                                   Honorable Mention
+
+
+
+                     Be sure that all potential indiv idual award winners in the roster fields on the Tournament I nfo tab!
+                                                                                                                                                    Page 6 of 7
+
+Outstanding Witnesses
+Points               Name                                            Team #     School
+∆19/∏0               Zainab Shaikh                                    1014      Loyola B
+∆18/∏0               Avery Ferguson                                   1246      Arkansas
+∆18/∏0               Seth Taylor                                      1561      Michigan State A
+∏18/∆0               Clair Humphrey                                   1372      Northwestern A
+∆18/∏0               Luiza Zernon                                     1412      Illinois A
+∆18/∏0               Iris McKenzie                                    1573      The Ohio State University A
+∆17/∏0               Alexandra Mayfield                               1288      Bellarmine
+∏17/∆0               Emma Troy                                        1413      Illinois B
+∆17/∏0               Quinen Schackley                                 1365      Notre Dame
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+
+Outstanding Attorneys
+Points               Name                                            Team #     School
+∆20/∏0               Clair Humphrey                                   1372      Northwestern A
+∏19/∆0               Aarushi Raizada                                  1412      Illinois A
+∏19/∆0               Garrett Travers                                  1573      The Ohio State University A
+∏18/∆0               Anna Fleck                                       1413      Illinois B
+∆18/∏0               Norah Weidk opf                                  1288      Bellarmine
+∆18/∏0               Rj Schoen                                        1561      Michigan State A
+∏18/∆0               Aashki Gupta                                     1043      Case Western
+∆18/∏0               Rachel Ruish                                     1059      Cornell B
+∏17/∆0               Samantha Salem                                   1572      The Ohio State University A
+∏17/∆0               Sean Reilly                                      1562      Michigan State B
+∏17/∆0               Kathyrn Morris                                   1010      Miami A
+∆17/∏0               Collette S-Freeman                               1573      The Ohio State University A
+∏17/∆0               Nicole Chung                                     1444      Iowa A
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+  ∆/∏                0                                                  0       0
+
+
+
+
+
+
+
+
+                                                                                                                                       Page 7 of 7

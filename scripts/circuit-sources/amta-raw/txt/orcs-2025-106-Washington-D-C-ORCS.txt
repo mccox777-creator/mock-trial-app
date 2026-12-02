@@ -1,0 +1,167 @@
+                AMTA Washington, D.C. ORCS Tournament
+                Hosted by George Washington University in Washington, D.C.
+                March 8-9, 2025
+                Official Tabulation Summary
+
+Team                                    Round 1          Round 2          Round 3          Round 4             Summary
+1001                                  Δ    v.  1322    Π    v.  1692    Δ    v.  1182    Π    v.  1453       5  -   3   -  0
+Patrick Henry College                W           W     L          L     L          W     W          W     CS      OCS      PD
+                                      +8       +6      -20      -3       -2      +4      +8       +6      16.5     60      +7
+1002                                  Δ    v.  1594    Π    v.  1290    Π    v.  1592    Δ    v.  1005       3  -   4   -  1
+Patrick Henry College                W           W     W          L     L          T     L          L     CS      OCS      PD
+                                      +5       +1      +4       -14      -6      0       -14      -13     18.5    56.5     -37
+1004                                  Δ    v.  1291    Π    v.  1198    Δ    v.  1095    Π    v.  1197       7  -   1   -  0
+American University                  W           W     W          W     L          W     W          W     CS      OCS      PD
+                                     +17       +11    +12       +5       -6      +9      +7       +3        15    73.5     +58
+1005                                  Δ    v.  1071    Π    v.  1488    Δ    v.  1547    Π    v.  1002       5  -   3   -  0
+American University                  W           W     W          L     L          L     W          W     CS      OCS      PD
+                                     +15       +7      +3       -6      -18      -7     +14       +13       14     68      +21
+1071                                  Π    v.  1005    Δ    v.  1592    Π    v.  1145    Δ    v.  1322       1  -   6   -  1
+Drexel University                     L          L     L          L     L          T     L          W     CS      OCS      PD
+                                     -15       -7       -6      -3      -25      0       -11      +9        15    57.5     -58
+1095                                  Δ    v.  1597    Π    v.  1703    Π    v.  1004    Δ    v.  1592       5  -   2   -  1
+Haverford College                    W           W     W          T     W          L     L          W     CS      OCS      PD
+                                      +2       +1      +9       0       +6       -9       -5      +23     18.5     59      +27
+1145                                  Π    v.  1453    Δ    v.  1452    Δ    v.  1071    Π    v.  1703       1  -   6   -  1
+Binghamton University                 L          L     L          L     W          T     L          L     CS      OCS      PD
+                                     -13       -8      -17      -15    +25       0       -21      -9      15.5    55.5     -58
+1182                                  Δ    v.  1198    Π    v.  1291    Π    v.  1001    Δ    v.  1335       5  -   2   -  1
+University of Maryland,               L          W     W          W     W          L     W          T     CS      OCS      PD
+Baltimore County                       -1      +1      +9       +1      +2       -4      +2       0       14.5     70      +10
+1197                                  Δ    v.  1703    Π    v.  1597    Π    v.  1452    Δ    v.  1004       4  -   3   -  1
+William & Mary                       W           T     W          W     W          L     L          L     CS      OCS      PD
+                                      +7       0      +11       +7      +7       -6       -7      -3        19    55.5     +16
+1198                                  Π    v.  1182    Δ    v.  1004    Δ    v.  1703    Π    v.  1291       4  -   4   -  0
+William & Mary                       W           L     L          L     L          W     W          W     CS      OCS      PD
+                                      +1       -1      -12      -5      -13      +3     +15       +3      17.5    63.5     -9
+1290                                  Π    v.  1335    Δ    v.  1002    Δ    v.  1692    Π    v.  1595       6  -   2   -  0
+Rutgers University                   W           L     L          W     W          W     W          W     CS      OCS      PD
+                                      +5       -23      -4      +14    +17       +2      +7       +6        14     77      +24
+1291                                  Π    v.  1004    Δ    v.  1182    Π    v.  1597    Δ    v.  1198       1  -   7   -  0
+Rutgers University                    L          L     L          L     W          L     L          L     CS      OCS      PD
+                                     -17       -11      -9      -1      +4       -7      -15      -3      18.5     60      -59
+1322                                  Π    v.  1001    Δ    v.  1547    Δ    v.  1594    Π    v.  1071       3  -   5   -  0
+Temple University                     L          L     L          W     L          W     W          L     CS      OCS      PD
+                                       -8      -6      -17      +13      -2      +11    +11       -9      12.5    62.5     -7
+1335                                  Δ    v.  1290    Π    v.  1594    Δ    v.  1453    Π    v.  1182       4  -   3   -  1
+Howard University                     L          W     W          W     L          W     L          T     CS      OCS      PD
+                                       -5      +23     +2       +2       -4      +3       -2      0       17.5    54.5     +19
+1452                                  Δ    v.  1595    Π    v.  1145    Δ    v.  1197    Π    v.  1547       6  -   2   -  0
+Princeton University                  L          W     W          W     L          W     W          W     CS      OCS      PD
+                                       -1      +9     +17       +15      -7      +6      +8       +3        12    73.5     +50
+
+AMTA Washington, D.C. ORCS Tournament Tab Summary
+  Team                                   Round 1         Round 2          Round 3          Round 4           Summary
+  1453                                 Δ    v.  1145   Π     v.  1595   Π    v.  1335    Δ    v.  1001      4  -   4   - 0
+  Princeton University                 W          W    W          L     W          L     L          L    CS      OCS     PD
+                                      +13       +8     +15       -1     +4       -3      -8       -6       13    70.5    +22
+  1488                                 Π    v.  1592    Δ    v.  1005   Δ    v.  1595   Π     v.  1692      5  -   3   - 0
+  Swarthmore College                   W          L     L         W     W          W    W           L    CS      OCS     PD
+                                       +1       -2      -3       +6    +12       +5      +3       -15    16.5    70.5    +7
+  1547                                 Δ    v.  1692   Π     v.  1322   Π    v.  1005    Δ    v.  1452      4  -   4   - 0
+  University of Maryland               L          W    W          L     W          W     L          L    CS      OCS     PD
+                                        -7      +8     +17       -13   +18       +7      -8       -3       18    58.5    +19
+  1592                                 Δ    v.  1488   Π     v.  1071   Δ    v.  1002   Π     v.  1095      5  -   2   - 1
+  Fordham University, Lincoln          L          W    W          W     W          T    W           L    CS      OCS     PD
+  Center                                -1      +2      +6       +3     +6       0       +5       -23    15.5    68.5    -2
+  1594                                 Π    v.  1002    Δ    v.  1335   Π    v.  1322    Δ    v.  1597      2  -   6   - 0
+  University of Richmond               L          L     L         L     W          L     L         W     CS      OCS     PD
+                                        -5      -1      -2       -2     +2       -11     -4       +8       13    61.5    -15
+  1595                                 Π    v.  1452    Δ    v.  1453   Π    v.  1488    Δ    v.  1290      2  -   6   - 0
+  University of Richmond               W          L     L         W     L          L     L          L    CS      OCS     PD
+                                       +1       -9     -15       +1     -12      -5      -7       -6       21    55.5    -52
+  1597                                 Π    v.  1095    Δ    v.  1197   Δ    v.  1291   Π     v.  1594      2  -   6   - 0
+  Villanova University                 L          L     L         L     L          W    W           L    CS      OCS     PD
+                                        -2      -1     -11       -7      -4      +7      +4       -8       13     69     -22
+  1692                                 Π    v.  1547    Δ    v.  1001   Π    v.  1290    Δ    v.  1488      4  -   4   - 0
+  Johns Hopkins University             W          L    W          W     L          L     L         W     CS      OCS     PD
+                                       +7       -8     +20       +3     -17      -2      -3       +15      20     65     +15
+  1703                                 Π    v.  1197    Δ    v.  1095   Π    v.  1198    Δ    v.  1145      3  -   3   - 2
+  University of Massachusetts,         L          T     L         T     W          L    W          W     CS      OCS     PD
+  Amherst                               -7      0       -9       0     +13       -3     +21       +9     15.5    70.5    +24
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        Page 2 of 3
+
+AMTA Washington, D.C. ORCS Tournament Tab Summary
+
+Tabulation Room Notes
+Opening coin flip: Heads - Higher # = Better Rank
+Round 3 coin flip: Heads - Right Side is Defense
+7th place after round 3: 4 Wins
+AMTA Representatives
+          Josh Leckrone
+          Elise Wilson
+
+                                                      Outstanding Trial Teams
+                                Earning bids to the 40th National Championship Tournament
+                                                     April 4-6, 2025, Cleveland, OH
+
+Team        School                                                    Record
+1004        American University                                       7 Wins (CS: 15, OCS: 73.5, PD: 58)                     0
+1290        Rutgers University                                        6 Wins (CS: 14, OCS: 77, PD: 24)                       0
+1452        Princeton University                                      6 Wins (CS: 12, OCS: 73.5, PD: 50)                     0
+1095        Haverford College                                         5.5 Wins (CS: 18.5, OCS: 59, PD: 27)                   0
+1592        Fordham University, Lincoln Center                        5.5 Wins (CS: 15.5, OCS: 68.5, PD: -2)                 0
+1182        University of Maryland, Baltimore County                  5.5 Wins (CS: 14.5, OCS: 70, PD: 10)                   0
+
+
+
+Spirit of AMTA Award
+Awarded to the team that best exemplifies the ideals of honesty, civility and fair play
+
+   29     1182          University of Maryland, Baltimore County
+
+Outstanding Witnesses
+Points               Name                                               Team #     School
+ ∏20                 Taryn Estes                                         1004      American University
+  ∆18                Rose West                                           1488      Swarthmore College
+ ∏18                 Sophia Vernon                                       1452      Princeton University
+  ∆18                David Zhou                                          1692      Johns Hopkins University
+  ∆18                Isabella Klink                                      1703      University of Massachusetts, Amherst
+  ∆16                Khalil Daniels                                      1335      Howard University
+  ∆16                PJ Wise                                             1592      Fordham University, Lincoln Center
+
+Outstanding Attorneys
+Points               Name                                               Team #     School
+  ∆20                Jonathan Shanahan                                   1290      Rutgers University
+  ∆18                Adrian Duran Rey                                    1488      Swarthmore College
+ ∏18                 Will Mueller                                        1004      American University
+ ∏18                 Sophie Glaser                                       1453      Princeton University
+  ∆18                Maya Silberman                                      1592      Fordham University, Lincoln Center
+ ∏18                 Abby Bacall                                         1452      Princeton University
+  ∆17                Abhay Desai                                         1597      Villanova University
+ ∏17                 Kiley Smith                                         1197      William & Mary
+  ∆17                Amanda Parks                                        1004      American University
+ ∏17                 Jacob Purdue                                        1592      Fordham University, Lincoln Center
+                                                                                                                                             Page 3 of 3
