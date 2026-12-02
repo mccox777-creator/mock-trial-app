@@ -292,7 +292,7 @@ const ALIASES = [
   [/^(catholic|catholic university( of america)?)$/, 'Catholic University'],
   [/^(university of )?southern ca$/, 'USC'],
   [/^st thomas (houston|tx)$/, 'St. Thomas (TX)'], [/^st thomas (mn|minnesota)$/, 'St. Thomas (MN)'],
-  [/^harvard( college| university)?$/, 'Harvard'], [/^ole miss$/, 'Mississippi'], [/^wash u st louis$/, 'WashU'], [/^fresno( state)?$/, 'Fresno State'], [/^santa clara( uni)?$/, 'Santa Clara'], [/^kennesaw( state)?$/, 'Kennesaw State'], [/^oregon state( black| orange)?$/, 'Oregon State'], [/^howard( team)?$/, 'Howard'], [/^fordham college lincoln center$|^fordham college at lincoln center$/, 'Fordham Lincoln Center'], [/^siena( college| university)?$/, 'Siena'], [/^utica( college| university)?$/, 'Utica'],
+  [/^harvard( college| university)?$/, 'Harvard'], [/^(unh|new hampshire|university of new hampshire)$/, 'New Hampshire'], [/^iu bloomington$/, 'Indiana'], [/^(uwf|west florida|university of west florida)$/, 'West Florida'], [/^winona( state)?$/, 'Winona State'], [/^(suny )?fredonia$/, 'SUNY Fredonia'], [/^mesa$/, 'Colorado Mesa'], [/^central$/, 'Central College'], [/^ole miss$/, 'Mississippi'], [/^wash u st louis$/, 'WashU'], [/^fresno( state)?$/, 'Fresno State'], [/^santa clara( uni)?$/, 'Santa Clara'], [/^kennesaw( state)?$/, 'Kennesaw State'], [/^oregon state( black| orange)?$/, 'Oregon State'], [/^howard( team)?$/, 'Howard'], [/^fordham college lincoln center$|^fordham college at lincoln center$/, 'Fordham Lincoln Center'], [/^siena( college| university)?$/, 'Siena'], [/^utica( college| university)?$/, 'Utica'],
   [/^(college of )?st benedict ?s? ?st john ?s$/, "Saint Benedict/Saint John's"],
   [/^(bryn mawr|bryn mawr college|bryn mawr mock trial)$/, 'Bryn Mawr College'], [/^muhlenberg( college| mock trial)?$/, 'Muhlenberg College'],
   [/^(west chester|west chester university( of pennsylvania)?)$/, 'West Chester'],
@@ -442,14 +442,17 @@ function amtaEvents(toSchool) {
     const fall = /Aug|Sep|Oct|Nov|Dec/.test(dates) && !/Jan|Feb|Mar|Apr|May/.test(dates);
     // The printed award list (Outstanding Trial Teams, then Honorable Mention) is the official order. Where a PDF
     // didn't print one, order the results grid AMTA's way: wins, then CS, then OCS, then PD.
-    let standings = (r.ranked ?? []).map(cleanRawKeepNumber);
+    // "St. Thomas" alone is St. Thomas (Houston) at Texas events and St. Thomas (Minnesota) elsewhere.
+    const inTexas = /, TX$/.test(regionOf(r.site) ?? '') || /SMU|Rice|Houston|TCU|Baylor|Texas/.test(r.listing ?? '');
+    const thomas = (t) => t.replace(/^(University of )?St\.? Thomas(?= [A-D]\b| \(#|$)/, inTexas ? 'St. Thomas (TX)' : 'St. Thomas (MN)');
+    let standings = (r.ranked ?? []).map(cleanRawKeepNumber).map(thomas);
     if (!standings.length && r.team_records?.length) {
       standings = [...r.team_records]
         .sort((a, b) => wins(b.record) - wins(a.record) || +b.CS - +a.CS || +b.OCS - +a.OCS || parseFloat(b.PD) - parseFloat(a.PD))
         .slice(0, 8)
-        .map((t) => cleanRawKeepNumber(t.team));
+        .map((t) => thomas(cleanRawKeepNumber(t.team)));
     }
-    const participants = [...(r.teams ?? []), ...(r.team_records ?? []).map((t) => t.team)].map(cleanRawKeepNumber);
+    const participants = [...(r.teams ?? []), ...(r.team_records ?? []).map((t) => t.team)].map(cleanRawKeepNumber).map(thomas);
     const listingName = (r.listing ?? '').split('|')[0].trim();
     const name = KIND_NAME[r.kind] ?? (listingName || r.name);
     const site = r.kind === 'invitationals' ? null : (r.site || listingName.replace(/\s+(Regional|ORCS).*$/i, '')) || null;
