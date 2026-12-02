@@ -7,6 +7,10 @@ import { schoolStates, stateName, circuitOf } from './circuits';
 import { tierInGroup } from './elo';
 import { useLevelData, useStore } from './store';
 import type { Level, PastEvent, Program } from './types';
+import homeStates from '../data/school-states.json';
+
+/** Home states for schools in the shipped college and high school records (built by npm run history:build). */
+const HOME_STATES = homeStates as Record<'collegiate' | 'high_school', Record<string, string>>;
 
 export interface RatingGroup {
   id: string;
@@ -48,7 +52,7 @@ export function makeGrouper(level: Level, ranked: { school: string }[], programs
       allLabel: 'All schools',
     };
   }
-  const states = schoolStates(programs, events);
+  const states = schoolStates(programs, events, HOME_STATES[level as 'collegiate' | 'high_school'] ?? {});
   const count = new Map<string, number>();
   const place = new Map<string, { n: number; of: number }>();
   for (const r of ranked) {

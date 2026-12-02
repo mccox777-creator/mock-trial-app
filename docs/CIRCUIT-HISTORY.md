@@ -14,7 +14,10 @@ its `source` URL and, where something was inferred or partial, a `note` (those e
 - Placement-only results: the listed order counts as finishing order (1st beats 2nd beats 3rd), no tie marking, even
   where a tab summary shows teams level on wins (Chris, 2026-11-30).
 - Only published places are recorded. Everyone else in a published field is a participant with no place.
-- `region` is "City, ST" (or the state) so the ratings can group schools by state.
+- `region` is "City, ST" (or the state) where the competition was held. A school's own state comes from
+  `src/data/school-states.json` (built from `scripts/circuit-sources/college-states.json`, kept by hand, and from the
+  high school state championships each school entered), not from where it competed: colleges travel to other states'
+  invitationals, and the national high school championship moves each year.
 - One name per school. AMTA writes schools several ways ("University of Maryland, Balt. County", "UMBC"); the name map is
   at the top of `scripts/build-circuit-history.mjs`. Tab summaries list team numbers, not A/B; two teams from one school
   get A, B in team-number order. C and later teams are "3", "4" because the ratings drop a trailing A, B or digit.

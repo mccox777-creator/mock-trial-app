@@ -546,6 +546,25 @@ function highSchool() {
   return order(uniqueIds(out));
 }
 
+/**
+ * Each school's home state, for the college and high school sections' by-state groups. Event locations can't give it:
+ * a college travels to invitationals all over, and a high school's national championship is held in another state.
+ * College: hand-kept list in circuit-sources/college-states.json. High school: the state whose championship it entered,
+ * or the state the national championship lists it under.
+ */
+function homeStates(h) {
+  const { states, nationals } = read('./circuit-sources/high-school.json');
+  const toSchool = (s) => HS_NAMES[s] ?? s;
+  const hs = {};
+  for (const e of states) {
+    if (!/^[A-Z]{2}$/.test(e.state ?? '')) continue;
+    const raws = [...(e.standings ?? []), ...(e.participants ?? [])].filter(Boolean);
+    for (const [, t] of labelTeams(raws, toSchool)) hs[t.school] = e.state;
+  }
+  for (const y of nationals.years) for (const s of y.standings) hs[splitTeam(toSchool(s.school)).base] = s.state;
+  return { collegiate: read('./circuit-sources/college-states.json'), high_school: Object.fromEntries(Object.entries(hs).sort()) };
+}
+
 const write = (file, events) => writeFileSync(here(`../src/data/${file}`), JSON.stringify(events) + '\n');
 const c = collegiate();
 const h = highSchool();
@@ -553,3 +572,4 @@ write('history-collegiate.json', c);
 write('history-high-school.json', h);
 console.log(`collegiate: ${c.length} events, ${c.reduce((n, e) => n + e.results.length, 0)} placings`);
 console.log(`high school: ${h.length} events, ${h.reduce((n, e) => n + e.results.length, 0)} placings`);
+writeFileSync(here('../src/data/school-states.json'), JSON.stringify(homeStates(h), null, 1) + '\n');
