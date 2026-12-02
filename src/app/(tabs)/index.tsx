@@ -8,7 +8,7 @@ import { useHistory, useLevelData, useStore } from '../../lib/store';
 import { nowLocal, todayLocal } from '../../lib/format';
 import { teamName } from '../../lib/scoring';
 import { useBlocked } from '../../lib/blocked';
-import { LEVELS } from '../../lib/types';
+import { LEVELS, canSwitchCircuit } from '../../lib/types';
 import { space, useTheme, useWide } from '../../lib/theme';
 
 /** The front page: what's on, who's on top, and what's new, like a league's home page. */
@@ -44,7 +44,7 @@ export default function HomeScreen() {
   return (
     <Screen bleed>
       <ScoreTicker d={d} />
-      {!wide && !me?.level ? (
+      {!wide && canSwitchCircuit(me) ? (
         <Section pad="tight" style={{ paddingBottom: 0 }}>
           <LevelSwitcher />
         </Section>

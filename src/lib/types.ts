@@ -568,6 +568,11 @@ export interface PastEvent {
   source?: 'TCPR';
 }
 
+/** True when this person may look around every circuit: visitors who aren't signed in yet, and the site owner. Everyone else is locked to their own. */
+export function canSwitchCircuit(me: Profile | null | undefined): boolean {
+  return !me?.level || !!me.isOwner;
+}
+
 /** Admin for this level: the owner covers every level, an admin only their own. */
 export function isAdminFor(me: Profile | null | undefined, level: Level): boolean {
   if (!me?.isAdmin) return false;

@@ -5,7 +5,7 @@ import { Body, Button, Field, Label, Screen, Segmented } from '../../components/
 import { DateTimeField } from '../../components/DateField';
 import { newId, useStore } from '../../lib/store';
 import { isValidDateTime } from '../../lib/format';
-import { LEVELS, type CaseKind, type Level } from '../../lib/types';
+import { LEVELS, canSwitchCircuit, type CaseKind, type Level } from '../../lib/types';
 
 export default function NewCaseScreen() {
   const { me, level: current, save } = useStore();
@@ -21,7 +21,7 @@ export default function NewCaseScreen() {
 
   return (
     <Screen>
-      {!me.level && (
+      {canSwitchCircuit(me) && (
         <View style={{ gap: 6 }}>
           <Label>Circuit</Label>
           <Segmented<Level> value={level} onChange={setLevel} options={LEVELS.map((l) => ({ id: l.id, label: l.label }))} />
