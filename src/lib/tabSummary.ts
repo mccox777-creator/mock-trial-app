@@ -3,6 +3,7 @@
 import type { Ballot, Match, Team, Tournament } from './types';
 import { prelimStandings } from './elims';
 import { ballotsText, signed } from './format';
+import { coinOf, sideCoinOf, teamNumberOf } from './amta';
 
 export interface TabRound {
   round: number;
@@ -15,6 +16,8 @@ export interface TabRound {
 
 export interface TabRow {
   rank: number;
+  /** AMTA team number, when the tab room entered one. */
+  number?: number;
   team: string;
   rounds: TabRound[];
   ballots: number;
@@ -26,7 +29,11 @@ export interface TabRow {
 
 export function tabSummary(t: Tournament, matches: Match[], ballots: Ballot[], teams: Team[]): TabRow[] {
   const mine = matches.filter((m) => m.tournamentId === t.id && m.round <= t.prelimRounds);
-  const nameOf = (id: string) => teams.find((x) => x.id === id)?.name ?? 'Unknown team';
+  const nameOf = (id: string) => {
+    const name = teams.find((x) => x.id === id)?.name ?? 'Unknown team';
+    const n = teamNumberOf(t, id);
+    return n ? `${name} (#${n})` : name;
+  };
   const standings = prelimStandings(t, mine, ballots);
   return standings.map((s) => {
     const rounds: TabRound[] = [];
@@ -47,7 +54,7 @@ export function tabSummary(t: Tournament, matches: Match[], ballots: Ballot[], t
       rounds.push({ round, side: isP ? 'P' : 'D', opponent: nameOf(isP ? m.dTeamId : m.pTeamId), ballots: marks, won });
     }
     const lost = s.ballotsPossible - s.ballots;
-    return { rank: s.rank, team: nameOf(s.teamId), rounds, ballots: s.ballots, record: `${ballotsText(s.ballots)}-${ballotsText(lost)}`, cs: s.cs, ocs: s.ocs, pd: s.pointDiff };
+    return { rank: s.rank, number: teamNumberOf(t, s.teamId), team: teams.find((x) => x.id === s.teamId)?.name ?? 'Unknown team', rounds, ballots: s.ballots, record: `${ballotsText(s.ballots)}-${ballotsText(lost)}`, cs: s.cs, ocs: s.ocs, pd: s.pointDiff };
   });
 }
 
@@ -58,15 +65,22 @@ const cell = (v: string | number) => {
 
 /** The tab summary as CSV, ready for a spreadsheet. */
 export function tabSummaryCsv(t: Tournament, rows: TabRow[]): string {
-  const head = ['Rank', 'Team'];
+  const head = ['Rank', 'Team #', 'Team'];
   for (let r = 1; r <= t.prelimRounds; r++) head.push(`R${r} Side`, `R${r} Opponent`, `R${r} Ballots`);
   head.push('Ballots won', 'Ballot record', 'CS', 'OCS', 'PD');
   const lines = [head.map(cell).join(',')];
   for (const row of rows) {
-    const out: (string | number)[] = [row.rank, row.team];
+    const out: (string | number)[] = [row.rank, row.number ?? '', row.team];
     for (const r of row.rounds) out.push(r.side, r.opponent, r.ballots.join('; '));
     out.push(ballotsText(row.ballots), row.record, ballotsText(row.cs), ballotsText(row.ocs), row.pd);
     lines.push(out.map(cell).join(','));
+  }
+  // The tab room's coin flips, which AMTA's summary records.
+  const coin = coinOf(t);
+  if (coin) lines.push('', [cell('Coin flip before Round 1'), cell(`${coin} (${coin === 'heads' ? 'larger' : 'smaller'} team number ranks better in a tie)`)].join(','));
+  for (let r = 3; r <= t.prelimRounds; r += 2) {
+    const side = sideCoinOf(t, r);
+    if (side) lines.push([cell(`Round ${r} side flip`), cell(`${side} (left column is ${side === 'heads' ? 'plaintiff/prosecution' : 'defense'})`)].join(','));
   }
   return lines.join('\n') + '\n';
 }

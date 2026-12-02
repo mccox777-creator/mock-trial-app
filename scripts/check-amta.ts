@@ -14,6 +14,8 @@ interface Tab { file: string; kind: 'regionals' | 'orcs'; bpr: number; bids: num
 
 const tabs: Tab[] = JSON.parse(readFileSync(new URL('./fixtures/amta-tab-summaries.json', import.meta.url), 'utf8'));
 const BYE_BUSTER = '1985';
+/** The season a tab summary comes from, by the year it ends: "regionals-2025-…" is the 2024–25 season. */
+const season = (tab: Tab) => Number(tab.file.split('-')[1]);
 
 function rebuild(tab: Tab) {
   const matches: Match[] = [];
@@ -40,8 +42,8 @@ const settings = (coin: 'heads' | 'tails', bids: number): PairingSettings => ({
   coin, numberOf: Number, amtaBids: bids, isByeBuster: (id) => id === BYE_BUSTER,
 });
 
-const rounds: Record<number, { exact: number; total: number; trials: number; same: number }> = {};
-for (const r of [2, 3, 4]) rounds[r] = { exact: 0, total: 0, trials: 0, same: 0 };
+const rounds: Record<number, { exact: number; total: number; trials: number; same: number; missed: string[] }> = {};
+for (const r of [2, 3, 4]) rounds[r] = { exact: 0, total: 0, trials: 0, same: 0, missed: [] };
 let placedTabs = 0;
 let placedExact = 0;
 
@@ -55,18 +57,21 @@ for (const tab of tabs) {
       const key = (p: string, d: string) => (r === 3 ? [p, d].sort().join('|') : `${p}|${d}`);
       const actual = new Set(matches.filter((m) => m.round === r).map((m) => key(m.pTeamId, m.dTeamId)));
       let best = 0;
-      for (const coin of coins) {
-        const res = suggestPairings({
-          ...settings(coin, r === 4 ? tab.bids ?? 0 : 0), teamIds: ids, round: r, priorMatches: matches.filter((m) => m.round < r), ballots, seed: 1,
-          schoolOf: (id) => school.get(id),
-        });
-        best = Math.max(best, res.pairs.filter((p) => actual.has(key(p.pTeamId, p.dTeamId))).length);
-      }
+      // A sheet that prints no bid winners (Waco 2025) doesn't say how many bids there were: try the usual counts.
+      for (const bids of r !== 4 ? [0] : tab.bids ? [tab.bids] : [5, 6, 7])
+        for (const coin of coins) {
+          const res = suggestPairings({
+            ...settings(coin, bids), amtaSeason: season(tab), teamIds: ids, round: r, priorMatches: matches.filter((m) => m.round < r), ballots, seed: 1,
+            schoolOf: (id) => school.get(id),
+          });
+          best = Math.max(best, res.pairs.filter((p) => actual.has(key(p.pTeamId, p.dTeamId))).length);
+        }
       const s = rounds[r];
       s.total++;
       s.trials += actual.size;
       s.same += best;
       if (best === actual.size) s.exact++;
+      else s.missed.push(`${tab.file} (${actual.size - best} of ${actual.size} trials differ)`);
     }
 
   const ranked = tab.ranked.filter((id) => school.has(id));
@@ -85,14 +90,18 @@ const pct = (a: number, b: number) => `${Math.round((100 * a) / b)}%`;
 for (const r of [2, 3, 4]) {
   const s = rounds[r];
   console.log(`Regional Round ${r}: ${s.exact} of ${s.total} rounds paired exactly as AMTA did (${pct(s.exact, s.total)}), ${pct(s.same, s.trials)} of trials`);
+  if (process.argv.includes('--list')) for (const m of s.missed) console.log(`    ${m}`);
 }
 console.log(`Final placement: ${placedExact} of ${placedTabs} Regionals and ORCS list their award-winning teams in the app's order (${pct(placedExact, placedTabs)})`);
 
-// Floors, so a change that drifts from AMTA's practice fails loudly. The rest are tab-room quirks (late teams, stand-in
-// teams, hand corrections) the summaries don't record.
-assert.ok(rounds[2].exact / rounds[2].total >= 0.9, 'Round 2 pairing drifted from AMTA');
-assert.ok(rounds[3].exact / rounds[3].total >= 0.93, 'Round 3 pairing drifted from AMTA');
-assert.ok(rounds[4].exact / rounds[4].total >= 0.75, 'Regional Round 4 pairing drifted from AMTA');
-assert.ok(rounds[4].same / rounds[4].trials >= 0.9, 'Regional Round 4 trials drifted from AMTA');
-assert.ok(placedExact / placedTabs >= 0.95, 'Final placement drifted from AMTA');
+// Floors at today's results, so any change that drifts from AMTA's practice fails loudly. Run with --list to name the
+// rounds that differ. The ones looked at so far are the tab room's, not the app's: a sheet that prints a team on
+// plaintiff two rounds running (Utica 2026), a hybrid Bye-Buster team the sheet doesn't number 1985 (Utica 2026),
+// a 6-win team left in the Primary Bracket and a caveat team pulled down (Jackson 2024), same-school or repeat
+// trials the sheet shows AMTA allowing, and swaps the Tab Manual's least-difference order doesn't produce.
+assert.ok(rounds[2].exact / rounds[2].total >= 0.93, 'Round 2 pairing drifted from AMTA');
+assert.ok(rounds[3].exact / rounds[3].total >= 0.96, 'Round 3 pairing drifted from AMTA');
+assert.ok(rounds[4].exact / rounds[4].total >= 0.84, 'Regional Round 4 pairing drifted from AMTA');
+assert.ok(rounds[4].same / rounds[4].trials >= 0.94, 'Regional Round 4 trials drifted from AMTA');
+assert.ok(placedExact / placedTabs >= 0.97, 'Final placement drifted from AMTA');
 console.log('\namta checks passed');
