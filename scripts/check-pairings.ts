@@ -1,6 +1,6 @@
 // Checks for the pairing engine. Run with: npm run check:pairings
 import assert from 'node:assert/strict';
-import { computeStandings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
+import { amtaPlacement, computeStandings, suggestPairings, type PairingSettings } from '../src/lib/scoring.ts';
 import { bracketOrder, elimDraw, elimOutcome, finalPlaces, roundName } from '../src/lib/elims.ts';
 import { ballotsBack, released } from '../src/lib/judging.ts';
 import { nextRoundTime } from '../src/lib/format.ts';
@@ -331,6 +331,24 @@ check('AMTA Round 3: snake R1 v R2, R4 v R3, coin flip for sides', () => {
   const leftIsP = r.pairs[0].pTeamId === o[0];
   assert.equal(r.pairs[1].pTeamId === o[3], leftIsP);
   assert.ok(r.notes.some((n) => n.startsWith('Coin flip')));
+});
+
+check('AMTA placement: head-to-head, then CS, then OCS, then PD', () => {
+  // t1 and t2 tie on ballots; t2 beat t1 head-to-head, so t2 places first even with a lower CS.
+  const r1 = scored(1, [['t1', 't3', [5, 5]], ['t2', 't4', [5, 5]]]);
+  const r2 = scored(2, [['t2', 't1', [3, 3]], ['t4', 't3', [5, 5]]]);
+  const r3 = scored(3, [['t1', 't4', [2, 2]], ['t3', 't2', [-1, -1]]]);
+  const m = [...r1.m, ...r2.m, ...r3.m];
+  const b = [...r1.b, ...r2.b, ...r3.b];
+  const placed = amtaPlacement(computeStandings(m, b, 'amta'), m, b, { coin: 'heads' });
+  assert.ok(placed.findIndex((s) => s.teamId === 't2') < placed.findIndex((s) => s.teamId === 't1'));
+  assert.deepEqual(placed.map((s) => s.rank), [1, 2, 3, 4]);
+});
+
+check('AMTA: the Bye-Buster team ranks last for pairing whatever its record', () => {
+  const r1 = scored(1, [['bb', 't1', [9, 9]], ['t2', 't3', [1, 1]]]);
+  const r = suggestPairings({ ...amta, teamIds: ['bb', 't1', 't2', 't3'], round: 2, priorMatches: r1.m, ballots: r1.b, seed: 1, nameOf: (id) => (id === 'bb' ? 'Bye-Buster' : id) });
+  assert.equal(r.order[r.order.length - 1], 'bb');
 });
 
 check('AMTA: four rounds over many fields never break a rule and balance sides 2-2', () => {

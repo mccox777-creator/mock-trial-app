@@ -166,6 +166,14 @@ export interface PairingSettings {
   rankBy?: RankBy;
   /** Fixes the competition's coin flip (AMTA tiebreak). Usually the competition id. */
   coinKey?: string;
+  /** The coin flip's result, when the organizer flipped a real coin. Otherwise it comes from coinKey. */
+  coin?: 'heads' | 'tails';
+  /** Regional Round 4 under AMTA rules: the number of bids, which sets the Primary and Secondary Brackets. 0 or unset: high-high. */
+  amtaBids?: number;
+  /** AMTA's Bye-Buster team. Defaults to a team named "Bye-Buster" (or "Bye Buster"). */
+  isByeBuster?: (teamId: string) => boolean;
+  /** AMTA team numbers (1001–1999), when teams have them. Otherwise a stable stand-in from coinKey. */
+  numberOf?: (teamId: string) => number | undefined;
 }
 
 export interface PairingResult {
@@ -217,7 +225,7 @@ export function suggestPairings(
   // Seed order: random, or by standings when power-matching.
   let order = shuffle([...teamIds], rand);
   const standings = computeStandings(priorMatches, ballots, opts.rankBy ?? 'ballots', opts.credit);
-  if (opts.rankBy === 'amta') coinOrder(standings, opts.coinKey ?? '');
+  if (opts.rankBy === 'amta') coinOrder(standings, opts);
   const pos = new Map(standings.map((s, i) => [s.teamId, i]));
   const wins = new Map(standings.map((s) => [s.teamId, s.wins + s.ties / 2]));
   if (powered) order = order.sort((a, b) => (pos.get(a) ?? 999) - (pos.get(b) ?? 999));
@@ -384,13 +392,73 @@ export function suggestPairings(
 export function amtaCoin(coinKey: string): 'heads' | 'tails' {
   return hash(`coin|${coinKey}`) % 2 === 0 ? 'heads' : 'tails';
 }
-function teamNumber(coinKey: string, teamId: string) {
-  return hash(`${coinKey}|${teamId}`);
+/**
+ * AMTA final placement after the last round (Tab Manual, "Tiebreaking After Round 4"): ballots won, then for teams
+ * still tied, in order: head-to-head, CS, OCS, point differential, point differential dropping each team's most and
+ * least favorable ballots (1, 2, 3 of each; 4 and 5 more with three ballots a round), total raw points, the same
+ * drops on raw points, and finally the coin flip. Head-to-head is checked again at every level. Every place is unique.
+ */
+export function amtaPlacement(rows: Standing[], matches: Match[], ballots: Ballot[], c: Coin = {}): Standing[] {
+  const diffs = new Map<string, number[]>();
+  const raws = new Map<string, number[]>();
+  const won = new Map<string, number>(); // "a|b" -> ballots a won against b
+  const met = new Map<string, number>(); // "a|b" -> ballots in their trial(s)
+  let perRound = 0;
+  for (const m of matches) {
+    const mine = ballots.filter((b) => b.matchId === m.id);
+    if (!mine.length) continue;
+    perRound = Math.max(perRound, mine.length);
+    for (const b of mine) {
+      for (const [me, opp, mine2, theirs] of [[m.pTeamId, m.dTeamId, b.pScore, b.dScore], [m.dTeamId, m.pTeamId, b.dScore, b.pScore]] as const) {
+        diffs.set(me, [...(diffs.get(me) ?? []), mine2 - theirs]);
+        raws.set(me, [...(raws.get(me) ?? []), mine2]);
+        won.set(`${me}|${opp}`, (won.get(`${me}|${opp}`) ?? 0) + (mine2 > theirs ? 1 : mine2 === theirs ? 0.5 : 0));
+        met.set(`${me}|${opp}`, (met.get(`${me}|${opp}`) ?? 0) + 1);
+      }
+    }
+  }
+  const trimmed = (xs: number[] | undefined, k: number) => [...(xs ?? [])].sort((a, b) => a - b).slice(k, Math.max(k, (xs?.length ?? 0) - k)).reduce((a, b) => a + b, 0);
+  const deepest = perRound >= 3 ? 5 : 3;
+  const heads = (c.coin ?? amtaCoin(c.coinKey ?? '')) === 'heads';
+  const byId = new Map(rows.map((r) => [r.teamId, r]));
+  const criteria: ((id: string) => number)[] = [
+    (id) => byId.get(id)!.cs,
+    (id) => byId.get(id)!.ocs,
+    (id) => byId.get(id)!.pointDiff,
+    ...Array.from({ length: deepest }, (_, i) => (id: string) => trimmed(diffs.get(id), i + 1)),
+    (id) => trimmed(raws.get(id), 0),
+    ...Array.from({ length: deepest }, (_, i) => (id: string) => trimmed(raws.get(id), i + 1)),
+    (id) => (heads ? 1 : -1) * teamNumber(c, id),
+  ];
+  // A head-to-head victory: more than half the ballots in their trial (W-W or W-T; W-W-L, W-T-T with three ballots).
+  const beat = (a: string, b: string) => met.has(`${a}|${b}`) && (won.get(`${a}|${b}`) ?? 0) > met.get(`${a}|${b}`)! / 2;
+  const order = (group: string[], level: number): string[] => {
+    if (group.length <= 1) return group;
+    const boss = group.find((a) => group.every((b) => b === a || beat(a, b)));
+    if (boss) return [boss, ...order(group.filter((x) => x !== boss), level)];
+    if (level >= criteria.length) return group;
+    const f = criteria[level];
+    const values = [...new Set(group.map(f))].sort((a, b) => b - a);
+    return values.flatMap((v) => order(group.filter((x) => f(x) === v), level + 1));
+  };
+  const byBallots = [...new Set(rows.map((r) => r.ballots))].sort((a, b) => b - a);
+  const ids = byBallots.flatMap((v) => order(rows.filter((r) => r.ballots === v).map((r) => r.teamId), 0));
+  return ids.map((id, i) => ({ ...byId.get(id)!, rank: i + 1 }));
+}
+
+/** AMTA's Bye-Buster team fills an odd field. The app spots it by name. */
+export function isByeBusterName(name: string) {
+  return /\bbye[\s-]*(buster|team)\b/i.test(name);
+}
+
+type Coin = Pick<PairingSettings, 'coinKey' | 'coin' | 'numberOf'>;
+function teamNumber(c: Coin, teamId: string) {
+  return c.numberOf?.(teamId) ?? hash(`${c.coinKey ?? ''}|${teamId}`);
 }
 /** Breaks the remaining ties in an AMTA standings list with the coin flip, in place. */
-function coinOrder(rows: Standing[], coinKey: string) {
-  const heads = amtaCoin(coinKey) === 'heads';
-  rows.sort((a, b) => a.rank - b.rank || (heads ? teamNumber(coinKey, b.teamId) - teamNumber(coinKey, a.teamId) : teamNumber(coinKey, a.teamId) - teamNumber(coinKey, b.teamId)));
+function coinOrder(rows: Standing[], c: Coin) {
+  const heads = (c.coin ?? amtaCoin(c.coinKey ?? '')) === 'heads';
+  rows.sort((a, b) => a.rank - b.rank || (heads ? teamNumber(c, b.teamId) - teamNumber(c, a.teamId) : teamNumber(c, a.teamId) - teamNumber(c, b.teamId)));
 }
 function hash(s: string) {
   let h = 2166136261;
@@ -411,16 +479,18 @@ function hash(s: string) {
  */
 function amtaPairings(opts: Parameters<typeof suggestPairings>[0]): PairingResult | null {
   const { teamIds, round, priorMatches, ballots } = opts;
-  const coinKey = opts.coinKey ?? '';
   const name = opts.nameOf ?? ((id: string) => id);
   const rand = mulberry32(opts.seed ?? round * 7919);
   const standings = computeStandings(priorMatches, ballots, 'amta', opts.credit);
-  coinOrder(standings, coinKey);
+  coinOrder(standings, opts);
   const known = new Set(standings.map((s) => s.teamId));
   // Teams with no scored trial yet (late entries) go to the bottom, in coin order.
-  const extra = teamIds.filter((id) => !known.has(id)).sort((a, b) => teamNumber(coinKey, b) - teamNumber(coinKey, a));
-  const ranked = [...standings.map((s) => s.teamId).filter((id) => teamIds.includes(id)), ...extra];
-  const stat = new Map(standings.map((s) => [s.teamId, s]));
+  const extra = teamIds.filter((id) => !known.has(id)).sort((a, b) => teamNumber(opts, b) - teamNumber(opts, a));
+  // The Bye-Buster team (AMTA's stand-in for an odd field) always counts as a ballot record of -1 for pairing and swaps,
+  // so it ranks last. Its real record still counts toward its opponents' CS.
+  const isBB = opts.isByeBuster ?? ((id: string) => isByeBusterName(name(id)));
+  const ranked = [...standings.map((s) => s.teamId).filter((id) => teamIds.includes(id)), ...extra].sort((a, b) => Number(isBB(a)) - Number(isBB(b)));
+  const stat = new Map(standings.map((s) => [s.teamId, isBB(s.teamId) ? { ...s, ballots: -1 } : s]));
   const rank = (id: string) => ranked.indexOf(id) + 1;
   const label = (id: string) => `${name(id)} (#${rank(id)})`;
   const notes: string[] = [];
@@ -455,8 +525,8 @@ function amtaPairings(opts: Parameters<typeof suggestPairings>[0]): PairingResul
   }
 
   const sideConstrained = round % 2 === 0;
-  let left: string[];
-  let right: string[];
+  // Cards. Each card has a column (P/D stacks in side-constrained rounds; one column in Round 3) and a rank in it.
+  let columns: string[][];
   if (sideConstrained) {
     // Needs Plaintiff: played defense last round. Needs Defense: played plaintiff last round.
     const needP = pool.filter((id) => lastSide.get(id) === 'd');
@@ -466,103 +536,196 @@ function amtaPairings(opts: Parameters<typeof suggestPairings>[0]): PairingResul
     if (needP.length !== needD.length) return null;
     needP.sort((a, b) => rank(a) - rank(b));
     needD.sort((a, b) => rank(a) - rank(b));
-    left = needP;
-    right = needD;
+    columns = [needP, needD];
   } else {
-    left = [];
-    right = [];
-    for (let i = 0; i < pool.length; i += 2) {
-      const [hi, lo] = [pool[i], pool[i + 1]];
-      // Snake: R1 R2 / R4 R3 / R5 R6 / R8 R7.
-      if ((i / 2) % 2 === 0) {
-        left.push(hi);
-        right.push(lo);
-      } else {
-        left.push(lo);
-        right.push(hi);
-      }
-    }
+    columns = [[...pool]];
+  }
+  const n = pool.length / 2;
+  const ballotsOf = (id: string) => stat.get(id)?.ballots ?? -1;
+
+  /** Trials as [left, right] cards. Side-constrained: left is P, right is D. */
+  type Deal = { trials: [string, string][]; groups: { from: number; to: number; canUse: (id: string) => boolean; name?: string }[] };
+  const any = () => true;
+  const highHigh = (P: string[], D: string[]) => P.map((p, i) => [p, D[i]] as [string, string]);
+  const highLow = (P: string[], D: string[]) => P.map((p, i) => [p, D[D.length - 1 - i]] as [string, string]);
+  let deal: Deal;
+  const bids = opts.amtaBids ?? 0;
+  if (!sideConstrained) {
+    // Round 3 snake: R1 v R2, R4 v R3, R5 v R6, R8 v R7.
+    const R = columns[0];
+    deal = { trials: Array.from({ length: n }, (_, t) => (t % 2 === 0 ? [R[2 * t], R[2 * t + 1]] : [R[2 * t + 1], R[2 * t]]) as [string, string]), groups: [{ from: 0, to: n, canUse: any }] };
+  } else if (round === 4 && bids > 0) {
+    deal = regionalRound4(columns[0], columns[1], bids);
+  } else {
+    deal = { trials: highHigh(columns[0], columns[1]), groups: [{ from: 0, to: n, canUse: any }] };
   }
 
-  // Resolve impermissibles top to bottom by swapping within a column.
-  const swapped = new Set<string>();
-  const gap = (a: string, b: string) => {
-    const x = stat.get(a);
-    const y = stat.get(b);
-    return [Math.abs((x?.ballots ?? 0) - (y?.ballots ?? 0)), round >= 3 ? Math.abs((x?.cs ?? 0) - (y?.cs ?? 0)) : 0, Math.abs((x?.pointDiff ?? 0) - (y?.pointDiff ?? 0)), rank(a) + rank(b)];
+  /**
+   * Regional Round 4 (Tab Manual, "Pairing Round 4 At Regional Tournaments"): teams far above or below the bid line go
+   * into a Secondary Bracket paired high-high; the rest, still fighting for bids, form a Primary Bracket where the
+   * Needs Defense side is flipped (high-low). Impermissibles in the Secondary Bracket are fixed first.
+   */
+  function regionalRound4(P: string[], D: string[], x: number): Deal {
+    const records = [...P, ...D].filter((id) => !isBB(id)).map(ballotsOf).sort((p, q) => q - p);
+    const firstOut = records[Math.min(x, records.length - 1)];
+    const lastIn = records[Math.min(x - 1, records.length - 1)];
+    const high = (id: string) => ballotsOf(id) >= firstOut + 2.5;
+    const low = (id: string) => ballotsOf(id) <= firstOut - 2;
+    const caveat = (id: string) => Math.abs(ballotsOf(id) - lastIn) <= 1;
+    const secP = new Set(P.filter((id) => high(id) || low(id)));
+    const secD = new Set(D.filter((id) => high(id) || low(id)));
+    const pullDown = new Set<string>();
+    for (let guard = 0; guard < P.length + D.length; guard++) {
+      const primP = P.filter((id) => !secP.has(id));
+      const primD = D.filter((id) => !secD.has(id));
+      if (primP.length === primD.length) break;
+      const [longer, longSec, shortCol, shortSec] = primP.length > primD.length ? [primP, secP, D, secD] : [primD, secD, P, secP];
+      const bottom = longer[longer.length - 1];
+      if (!caveat(bottom)) {
+        longSec.add(bottom);
+        pullDown.add(bottom);
+        notes.push(`${label(bottom)} moves down to the Secondary Bracket to even the brackets.`);
+        continue;
+      }
+      // Pull up the best team on the short side that went down from the bottom of the Primary Bracket.
+      const up = shortCol.find((id) => shortSec.has(id) && (low(id) || pullDown.has(id)));
+      if (!up) break;
+      shortSec.delete(up);
+      notes.push(`${label(up)} moves up to the Primary Bracket to even the brackets (${label(bottom)} is within a ballot of the last bid).`);
+    }
+    const primP = P.filter((id) => !secP.has(id));
+    const primD = D.filter((id) => !secD.has(id));
+    if (primP.length !== primD.length) {
+      notes.push('The brackets could not be evened, so the round is dealt as one bracket, high-low.');
+      return { trials: highLow(P, D), groups: [{ from: 0, to: n, canUse: any }] };
+    }
+    const sP = P.filter((id) => secP.has(id));
+    const sD = D.filter((id) => secD.has(id));
+    notes.push(`Bid line: ${x} bids, so "First Out" is ${firstOut} ballots and "Last In" is ${lastIn}. Primary Bracket ${primP.length * 2} teams (high-low), Secondary ${sP.length * 2} (high-high).`);
+    // Cards that could sit in the Secondary Bracket may be used to fix it, even from the Primary (2025 rule).
+    const eligible = (id: string) => secP.has(id) || secD.has(id) || low(id) || !caveat(id);
+    return {
+      trials: [...highHigh(sP, sD), ...highLow(primP, primD)],
+      groups: [
+        { from: 0, to: sP.length, canUse: eligible, name: 'Secondary' },
+        { from: sP.length, to: n, canUse: (id) => !secP.has(id) && !secD.has(id), name: 'Primary' },
+      ],
+    };
+  }
+
+  // Resolve impermissibles from the top down (Tab Manual, "Resolving Impermissible Matches"): compare each of the two
+  // cards with the cards of adjacent rank in its own column, never with each other. Pick the least different: ballots,
+  // then CS (Rounds 3 and 4), then point differential, then the greater sum of ranks, then the defense side. Swap even
+  // if that makes a new impermissible, and keep going. Two cards swap only once a round; jump ranks only when every
+  // adjacent card has already swapped.
+  const colOf = new Map<string, number>();
+  columns.forEach((c, i) => c.forEach((id) => colOf.set(id, i)));
+  const rankIn = new Map<string, number>();
+  columns.forEach((c) => c.forEach((id, i) => rankIn.set(id, i)));
+  const byRank = columns.map((c) => [...c]);
+  const swapList = new Set<string>();
+  const swapKey = (x: string, y: string) => [x, y].sort().join('|');
+  const diff = (x: string, y: string) => {
+    const a = stat.get(x);
+    const b = stat.get(y);
+    return [Math.abs(ballotsOf(x) - ballotsOf(y)), round >= 3 ? Math.abs((a?.cs ?? 0) - (b?.cs ?? 0)) : 0, Math.abs((a?.pointDiff ?? 0) - (b?.pointDiff ?? 0))];
   };
-  const better = (g: number[], h: number[]) => {
-    for (let i = 0; i < g.length; i++) if (g[i] !== h[i]) return g[i] < h[i];
+  const place = new Map<string, [number, 0 | 1]>();
+  const index = () => deal.trials.forEach(([l, r], t) => (place.set(l, [t, 0]), place.set(r, [t, 1])));
+  index();
+  const resolve = (g: Deal['groups'][number]): boolean => {
+    for (let guard = 0; guard < n * n * 4 + 20; guard++) {
+      let t = -1;
+      for (let k = g.from; k < g.to; k++)
+        if (problem(...deal.trials[k])) {
+          t = k;
+          break;
+        }
+      if (t < 0) return true;
+      const [x, y] = deal.trials[t];
+      const why = problem(x, y)!;
+      type Option = { from: string; to: string; d: number[]; sum: number; defense: boolean };
+      let options: Option[] = [];
+      const longest = Math.max(...byRank.map((c) => c.length));
+      for (let dist = 1; options.length === 0 && dist <= longest; dist++) {
+        for (const from of [x, y]) {
+          const c = colOf.get(from)!;
+          const i = rankIn.get(from)!;
+          for (const j of [i - dist, i + dist]) {
+            const other = byRank[c][j];
+            if (!other || other === x || other === y || swapList.has(swapKey(from, other)) || !g.canUse(other)) continue;
+            options.push({ from, to: other, d: diff(from, other), sum: i + j + 2, defense: sideConstrained && c === 1 });
+          }
+        }
+      }
+      if (options.length === 0) return false;
+      options = options.sort((p, q) => p.d[0] - q.d[0] || p.d[1] - q.d[1] || p.d[2] - q.d[2] || q.sum - p.sum || Number(q.defense) - Number(p.defense));
+      const { from: u, to: v } = options[0];
+      notes.push(`${label(x)} v ${label(y)} is not allowed because ${why}. Swapped ${label(u)} with ${label(v)}.`);
+      swapList.add(swapKey(u, v));
+      // The two cards trade places and ranks.
+      const [tu, su] = place.get(u)!;
+      const [tv, sv] = place.get(v)!;
+      deal.trials[tu][su] = v;
+      deal.trials[tv][sv] = u;
+      const c = colOf.get(u)!;
+      const [ru, rv] = [rankIn.get(u)!, rankIn.get(v)!];
+      byRank[c][ru] = v;
+      byRank[c][rv] = u;
+      rankIn.set(u, rv);
+      rankIn.set(v, ru);
+      index();
+    }
     return false;
   };
-  let guard = left.length * left.length + 10;
-  for (let k = 0; k < left.length && guard > 0; k++) {
-    const why = problem(left[k], right[k]);
-    if (!why) continue;
-    guard--;
-    let best: { col: string[]; j: number; g: number[] } | null = null;
-    for (const col of [left, right]) {
-      for (let j = 0; j < col.length; j++) {
-        if (j === k) continue;
-        const key = [col[k], col[j]].sort().join('|');
-        if (swapped.has(key)) continue;
-        const L = [...left];
-        const R = [...right];
-        const c = col === left ? L : R;
-        [c[k], c[j]] = [c[j], c[k]];
-        if (problem(L[k], R[k]) || problem(L[j], R[j])) continue;
-        const g = gap(col[k], col[j]);
-        if (!best || better(g, best.g)) best = { col, j, g };
-      }
-    }
-    if (!best) {
-      notes.push(`No swap fixes ${label(left[k])} v ${label(right[k])} (${why}). Change it by hand if your rules call for it.`);
-      continue;
-    }
-    const { col, j } = best;
-    const moved = col[k];
-    notes.push(`${label(left[k])} v ${label(right[k])} is not allowed because ${why}. Swapped ${label(moved)} with ${label(col[j])}.`);
-    swapped.add([col[k], col[j]].sort().join('|'));
-    [col[k], col[j]] = [col[j], col[k]];
-    k = Math.min(k, j) - 1; // re-check from the higher of the two changed trials
+  let ok = deal.groups.every(resolve);
+  if (!ok && deal.groups.length > 1) {
+    notes.push('An impermissible could not be fixed inside the brackets, so the round is re-dealt as one bracket, high-low.');
+    deal = { trials: highLow(columns[0], columns[1]), groups: [{ from: 0, to: n, canUse: any }] };
+    columns.forEach((c, i) => ((byRank[i] = [...c]), c.forEach((id, r) => rankIn.set(id, r))));
+    swapList.clear();
+    index();
+    ok = resolve(deal.groups[0]);
   }
+  if (!ok) {
+    // The swaps ran out (rare, in small or crowded fields). Re-deal by nearest rank, keeping sides and every rule.
+    const redealt = nearestDeal(deal.trials);
+    if (!redealt) return null; // the caller pairs by rank, letting sides give way, and says so
+    deal = { trials: redealt, groups: [] };
+    notes.push('The Tab Manual swaps could not fix every trial, so the app re-dealt the round by nearest rank with the same sides and rules.');
+  }
+  const left = deal.trials.map(([l]) => l);
+  const right = deal.trials.map(([, r]) => r);
 
-  // Single swaps can run out in a small or crowded field. Then re-deal the round by nearest rank, keeping the columns
-  // (and so the sides) and every rule, and say so.
-  if (left.some((a, i) => problem(a, right[i]))) {
+  /** Backtracking deal: each left card, in order, takes the nearest-placed right card (or, in Round 3, nearest-ranked card) it may meet. */
+  function nearestDeal(start: [string, string][]): [string, string][] | null {
     let budget = 50000;
-    const deal = (L: string[], R: string[]): [string, string][] | null => {
+    const L0 = start.map(([l]) => l);
+    const R0 = start.map(([, r]) => r);
+    const side = (L: string[], R: string[]): [string, string][] | null => {
       if (L.length === 0) return [];
       if (--budget < 0) return null;
       const [a, ...restL] = L;
-      const i = left.length - L.length;
-      const options = sideConstrained ? R.map((b) => ({ b, d: Math.abs(right.indexOf(b) - i) })) : [...restL, ...R].map((b) => ({ b, d: Math.abs(rank(b) - rank(a)) }));
-      for (const { b } of options.sort((x, y) => x.d - y.d)) {
+      const i = L0.length - L.length;
+      for (const b of [...R].sort((x, y) => Math.abs(R0.indexOf(x) - i) - Math.abs(R0.indexOf(y) - i))) {
         if (problem(a, b)) continue;
-        const tail = sideConstrained ? deal(restL, R.filter((x) => x !== b)) : dealOpen([...restL, ...R].filter((x) => x !== b));
+        const tail = side(restL, R.filter((x) => x !== b));
         if (tail) return [[a, b], ...tail];
       }
       return null;
     };
-    const dealOpen = (rest: string[]): [string, string][] | null => {
+    const open = (rest: string[]): [string, string][] | null => {
       if (rest.length === 0) return [];
       if (--budget < 0) return null;
-      const sorted = [...rest].sort((x, y) => rank(x) - rank(y));
-      const [a, ...others] = sorted;
-      for (const b of others.sort((x, y) => Math.abs(rank(x) - rank(a)) - Math.abs(rank(y) - rank(a)))) {
+      const [a, ...others] = [...rest].sort((x, y) => rank(x) - rank(y));
+      for (const b of [...others].sort((x, y) => Math.abs(rank(x) - rank(a)) - Math.abs(rank(y) - rank(a)))) {
         if (problem(a, b)) continue;
-        const tail = dealOpen(others.filter((x) => x !== b));
+        const tail = open(others.filter((x) => x !== b));
         if (tail) return [[a, b], ...tail];
       }
       return null;
     };
-    const redealt = sideConstrained ? deal(left, right) : dealOpen([...left, ...right]);
-    if (redealt) {
-      left = redealt.map(([a]) => a);
-      right = redealt.map(([, b]) => b);
-      for (let i = notes.length - 1; i >= 0; i--) if (notes[i].startsWith('No swap fixes')) notes.splice(i, 1);
-      notes.push('No single swap fixed every trial, so the round was re-dealt by nearest rank with the same sides and rules.');
-    } else return null;
+    return sideConstrained ? side(L0, R0) : open([...L0, ...R0]);
   }
 
   let pairs: { pTeamId: string; dTeamId: string }[];
@@ -587,7 +750,7 @@ function shuffle<T>(xs: T[], rand: () => number): T[] {
 /** A competition's pairing settings, with defaults for older rows. */
 export function pairingSettings(t: Tournament): PairingSettings {
   if (t.powerStyle === 'amta' && t.pairingMethod === 'power')
-    return { method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta', coinKey: t.id };
+    return { method: 'power', randomRounds: 1, sideConstraint: 'flip_even', powerStyle: 'amta', bracketed: false, avoidSameSchool: true, rankBy: 'amta', coinKey: t.id, amtaBids: Number(t.rules?.amtaBids) || 0 };
   return {
     method: t.pairingMethod,
     randomRounds: t.randomRounds,
@@ -620,7 +783,8 @@ export const SIDE_RULES = [
 /** One line describing how a competition pairs rounds. */
 export function describePairing(t: Tournament): string {
   const s = pairingSettings(t);
-  if (s.powerStyle === 'amta') return 'AMTA Tab Manual: Round 1 drawn at random, then power-matched by ballots, CS and point differential · sides switch in Rounds 2 and 4, coin flip in Round 3 · no rematches · no same-school trials';
+  if (s.powerStyle === 'amta')
+    return `AMTA Tab Manual: Round 1 drawn at random, then power-matched by ballots, CS and point differential · sides switch in Rounds 2 and 4, coin flip in Round 3${s.amtaBids ? ` · Round 4 in Regional bid brackets (${s.amtaBids} bids)` : ''} · no rematches · no same-school trials`;
   const first = s.randomRounds === 1 ? 'Round 1' : `Rounds 1–${s.randomRounds}`;
   const how =
     s.method === 'power'

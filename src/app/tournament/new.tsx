@@ -354,7 +354,19 @@ export default function TournamentWizard() {
                 {d.powerStyle === 'amta' && d.pairingMethod === 'power' ? (
                   <View style={{ gap: 6 }}>
                     <Label>Rank teams by</Label>
-                    <Body muted>AMTA rules: ballots won, then combined strength (the ballots won by every opponent), then point differential. After Round 1, ballots then point differential.</Body>
+                    <Body muted>AMTA rules: ballots won, then head-to-head, combined strength (the ballots won by every opponent), opponents' combined strength, point differential and the Tab Manual's deeper tiebreakers. For pairing: ballots, CS, point differential.</Body>
+                    <Field
+                      label="Bids to the next level (Regionals only)"
+                      value={d.rules.amtaBids ? String(d.rules.amtaBids) : ''}
+                      onChangeText={(v) => {
+                        const n = Number(v.replace(/\D/g, ''));
+                        const rest = Object.fromEntries(Object.entries(d.rules).filter(([k]) => k !== 'amtaBids'));
+                        set('rules', n > 0 ? { ...rest, amtaBids: Math.min(n, 20) } : rest);
+                      }}
+                      keyboardType="number-pad"
+                      placeholder="Leave blank for invitationals"
+                    />
+                    <Body muted>With bids set, Round 4 uses the Regional Primary and Secondary Brackets. Blank: Round 4 is high-high, as at invitationals and Nationals.</Body>
                   </View>
                 ) : (
                   <View style={{ gap: 6 }}>
