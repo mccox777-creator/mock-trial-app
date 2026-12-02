@@ -7,8 +7,11 @@ import { useHistory, useStore } from '../../lib/store';
 import { isAdminFor } from '../../lib/types';
 import { circuitPoints, finishText, schoolHistory, seasonsOf } from '../../lib/history';
 import { PROVISIONAL_UNDER, START, eloFor, fmtChange, tierInGroup } from '../../lib/elo';
+import { useGrouper } from '../../lib/groups';
 import { ENROLLMENT_SOURCE, divisionTiers, enrollmentOf } from '../../lib/divisions';
 import { space } from '../../lib/theme';
+
+const NONE: { school: string }[] = [];
 
 export default function SchoolHistoryScreen() {
   const { name } = useLocalSearchParams<{ name: string }>();
@@ -26,12 +29,14 @@ export default function SchoolHistoryScreen() {
     });
   }, [events, name]);
   const elo = useMemo(() => (events ? eloFor(events) : null), [events]);
+  const grouper = useGrouper(elo?.ranked ?? NONE, events);
   if (!events) return <Loading />;
   if (!name || rows.length === 0) return <Screen><Empty title="No past results" body="This school has no recorded competitions in this circuit." /></Screen>;
   const total = bySeason.reduce((a, s) => a + (s.row?.points ?? 0), 0);
   const mine = elo?.rows.get(name);
   const rank = mine ? elo!.ranked.indexOf(mine) + 1 : 0;
-  const peer = mine && elo ? divisionTiers(elo.ranked, tierInGroup).get(name!) : undefined;
+  const peer = mine && elo && grouper.kind === 'size' ? divisionTiers(elo.ranked, tierInGroup).get(name!) : undefined;
+  const stateLine = grouper.kind === 'state' ? grouper.placeLine(name!) : undefined;
 
   return (
     <Screen>
@@ -45,6 +50,7 @@ export default function SchoolHistoryScreen() {
             <Body muted>{mine.provisional ? `Provisional · ranked after ${PROVISIONAL_UNDER} competitions` : `#${rank} of ${elo!.ranked.length}`}</Body>
           </Row>
           <Body muted>{`Peak ${Math.round(mine.peak)} · started at ${START} · ${mine.events} competitions rated`}</Body>
+          {stateLine && <Body muted>{stateLine}</Body>}
           {peer && (
             <Body muted>{`${peer.division.short} · Tier ${peer.tier} (#${peer.place} of ${peer.of}) · ${enrollmentOf(name!)} JD students (ABA ${ENROLLMENT_SOURCE.year})`}</Body>
           )}

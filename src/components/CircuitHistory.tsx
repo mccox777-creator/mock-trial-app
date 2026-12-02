@@ -32,7 +32,7 @@ export function CircuitHistory() {
   }, [events, pick, q]);
 
   if (!events) return <Loading />;
-  if (events.length === 0) return <Empty title={error ? 'Could not load past results' : 'No past results for this circuit yet'} body={error ?? 'Past competitions appear here once their results are imported.'} />;
+  if (events.length === 0) return <Empty title={error ? 'Could not load past results' : 'No past results for this circuit yet'} body={error ?? 'Past competitions appear here once their results are imported, emailed to results@mocktrialcentral.com and approved, or run in the app and closed.'} />;
 
   const needle = q.trim().toLowerCase();
   const shown = q.trim() ? table.filter((r) => r.school.toLowerCase().includes(q.trim().toLowerCase())) : showAll ? table : table.slice(0, 25);

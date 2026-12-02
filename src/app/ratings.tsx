@@ -6,7 +6,8 @@ import { chronological, eloFor, GAMES_PER_EVENT, PROVISIONAL_UNDER, SCALE_SHIFT,
 import { DIVISIONS_TEXT } from '../lib/divisions';
 import { useHistory, useStore } from '../lib/store';
 import { isAdminFor } from '../lib/types';
-import { RATINGS_FAQ } from '../lib/ratingsFaq';
+import { ratingsFaq } from '../lib/ratingsFaq';
+import { circuitOf } from '../lib/circuits';
 import { PRIVACY_CONTACT } from './privacy';
 
 /** Where the site publishes the rating data (public/ratings-data in the repository). */
@@ -76,11 +77,12 @@ export default function RatingsMethod() {
 
 /** What everyone sees: the FAQ (Chris, 2026-11-30). The formulas, K values, worked example and data downloads are for admins only. */
 function RatingsSummary() {
+  const { level } = useStore();
   const ask = () => Linking.openURL(`mailto:${PRIVACY_CONTACT}?subject=${encodeURIComponent('Mock Trial ELO Ratings: full method')}`);
   return (
     <Screen>
       <H1>Mock Trial ELO Ratings: FAQ</H1>
-      {RATINGS_FAQ.map((f) => (
+      {ratingsFaq(level).map((f) => (
         <Card key={f.q}>
           <H2>{f.q}</H2>
           <Body>{f.a}</Body>
@@ -97,6 +99,18 @@ function RatingsSummary() {
 
 function RatingsMath() {
   const { events } = useHistory();
+  const { level } = useStore();
+  const law = level === 'law_school';
+  // Steps 1-5 are the same in every circuit. Groups and the record differ outside law school.
+  const steps = law
+    ? STEPS
+    : STEPS.map((s) =>
+        s.title === '6. Classes'
+          ? { title: '6. Classes and groups', body: [`Under ${PROVISIONAL_UNDER} competitions a rating is provisional: the school is listed separately, without a rank, until it has ${PROVISIONAL_UNDER}. Schools are grouped by state (from the school's listing in the app, or else the state where it competed most in the record). Groups are display only; places in a state count ranked schools only.`] }
+          : s.title.startsWith('1.')
+            ? { ...s, body: [`A school gets a rating of ${START} at its first competition in the record.`, ...s.body.slice(1)] }
+            : s,
+      );
   const example = useMemo(() => {
     if (!events?.length) return null;
     const { ranked, byEvent } = eloFor(events);
@@ -121,7 +135,7 @@ function RatingsMath() {
         The Mock Trial ELO Ratings use the Elo system from chess. Every rule is below, with the full data and a script that recomputes every rating from scratch.
       </Body>
 
-      {STEPS.map((s) => (
+      {steps.map((s) => (
         <Card key={s.title}>
           <H2>{s.title}</H2>
           {s.body.map((b) => (
@@ -156,11 +170,12 @@ function RatingsMath() {
       ) : null}
 
       <Label>The data</Label>
-      {DATA_NOTES.map((t) => (
+      {(law ? DATA_NOTES : [circuitOf(level).recordText]).map((t) => (
         <Body key={t} muted>
           {t}
         </Body>
       ))}
+      {!law && <Body muted>The published downloads below cover the law school record only.</Body>}
 
       <Label>Check it yourself</Label>
       <Card>

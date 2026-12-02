@@ -2,16 +2,22 @@ import { useMemo, useState } from 'react';
 import { router } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Body, Button, Card, Label, Segmented } from './ui';
-import { PROVISIONAL_UNDER, eloFor, recentElo, termLabel, tierInGroup } from '../lib/elo';
+import { PROVISIONAL_UNDER, START, eloFor, recentElo, termLabel } from '../lib/elo';
 import type { PastEvent } from '../lib/types';
-import { DIVISIONS, DIVISIONS_TEXT, ENROLLMENT_SOURCE, divisionOf, divisionTiers, inDivision, type DivisionId } from '../lib/divisions';
+import { ENROLLMENT_SOURCE } from '../lib/divisions';
+import { useGrouper } from '../lib/groups';
+import { circuitOf } from '../lib/circuits';
+import { useStore } from '../lib/store';
 import { radius, space, useTheme } from '../lib/theme';
 
 const W = [32, undefined, 60, 64];
 
-/** School Elo ratings: overall top 25 with a button for the rest, plus a top 20 for each size division, and a link to how they're calculated. */
+/** School Elo ratings: overall top 25 with a button for the rest, plus a top 20 for each group (size division in law school, state in
+ * collegiate and high school), and a link to the FAQ. */
 export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings, as of the latest results' }: { events: PastEvent[]; filter?: string; title?: string }) {
   const c = useTheme();
+  const { level } = useStore();
+  const circuit = circuitOf(level);
   const [span, setSpan] = useState<'all' | 'recent'>('all');
   const today = new Date().toISOString().slice(0, 10);
   const allTime = useMemo(() => eloFor(events), [events]);
@@ -20,19 +26,17 @@ export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings,
   const recentText = [...recent.terms].reverse().map(termLabel).join(', ');
   const [showAll, setShowAll] = useState(false);
   const [showProv, setShowProv] = useState(false);
-  const [tier, setTier] = useState<DivisionId | 'all'>('all');
-  const peers = useMemo(() => divisionTiers(ranked, tierInGroup), [ranked]);
-  const sub = (school: string) => {
-    const p = peers.get(school);
-    return p ? `${p.division.short} · Tier ${p.tier}` : undefined;
-  };
-  const div = DIVISIONS.find((d) => d.id === tier) ?? null;
-  const list = div ? inDivision(ranked, div.id) : ranked;
+  const [tier, setTier] = useState<string>('all');
+  const grouper = useGrouper(ranked, events);
+  const sub = grouper.placeLine;
+  const div = grouper.groups.find((d) => d.id === tier) ?? null;
+  const inGroup = <T extends { school: string }>(rows: T[]) => (div ? rows.filter((r) => grouper.groupOf(r.school)?.id === div.id) : rows);
+  const list = inGroup(ranked);
   const top = div ? 20 : 25;
   const shown = filter ? list.filter((r) => r.school.toLowerCase().includes(filter)) : showAll ? list : list.slice(0, top);
-  const provList = div ? inDivision(provisional, div.id) : provisional;
+  const provList = inGroup(provisional);
   const provShown = filter ? provList.filter((r) => r.school.toLowerCase().includes(filter)) : showProv ? provList : [];
-  const chip = (id: DivisionId | 'all', label: string) => {
+  const chip = (id: string, label: string) => {
     const on = id === tier;
     return (
       <Pressable
@@ -60,17 +64,19 @@ export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings,
           setShowProv(false);
         }}
         options={[
-          { id: 'all', label: 'All results (2023 on)' },
+          { id: 'all', label: circuit.allResultsLabel },
           { id: 'recent', label: 'Last 3 terms' },
         ]}
       />
       {span === 'recent' && (
-        <Body muted>{`Recent form: the same rules run from scratch on only ${recentText}, with every school starting again at 2000. Competitions this term count as their results come in.`}</Body>
+        <Body muted>{`Recent form: the same rules run from scratch on only ${recentText}, with every school starting again at ${START}. Competitions this term count as their results come in.`}</Body>
       )}
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm, alignItems: 'center' }}>
-        {chip('all', 'All schools')}
-        {DIVISIONS.map((d) => chip(d.id, d.short))}
-      </ScrollView>
+      {grouper.groups.length > 0 && (
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm, alignItems: 'center' }}>
+          {chip('all', grouper.allLabel)}
+          {grouper.groups.map((d) => chip(d.id, d.short))}
+        </ScrollView>
+      )}
       <Card style={{ padding: 0, overflow: 'hidden' }}>
         <PointsRow head cells={['#', 'School', 'ELO', div ? 'Overall' : 'Comps']} widths={W} />
         {shown.map((r) => (
@@ -101,7 +107,7 @@ export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings,
                   key={r.school}
                   widths={W}
                   cells={['', r.school, `${Math.round(r.rating)}*`, String(r.events)]}
-                  sub={divisionOf(r.school)?.short}
+                  sub={grouper.groupOf(r.school)?.short}
                   onPress={() => router.push({ pathname: '/history/school', params: { name: r.school } })}
                 />
               ))}
@@ -112,11 +118,11 @@ export function EloTable({ events, filter = '', title = 'Mock Trial ELO Ratings,
       )}
       {div ? (
         <Body muted>
-          {`Divisions group schools by size, the way college sports do (total JD enrollment: ${DIVISIONS_TEXT}; ABA ${ENROLLMENT_SOURCE.year} Standard 509 reports). Every school keeps one rating from all its competitions, so wins over bigger or smaller schools still count. Overall is its place among all schools. Under each school: its division and its tier in that division (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5).`}
+          {`${grouper.explain}${grouper.kind === 'size' ? ` Every school keeps one rating from all its competitions, so wins over bigger or smaller schools still count. Enrollment from the ABA ${ENROLLMENT_SOURCE.year} Standard 509 reports.` : ''} Overall is its place among all schools.`}
         </Body>
       ) : (
         <Body muted>
-          {`Every school starts at 2000 and gains or loses points for each of its teams finishing ahead of or behind other schools' teams, more for beating a higher-rated school. Schools with fewer than ${PROVISIONAL_UNDER} competitions are listed separately as provisional until they have ${PROVISIONAL_UNDER}. Under each school: its size division (JD students: ${DIVISIONS_TEXT}) and its tier in that division (top 5% Tier 1, then 13% Tier 2, 25% Tier 3, 50% Tier 4, the rest Tier 5). Competitions run in the app count as soon as they close with published results.`}
+          {`Every school starts at ${START} and gains or loses points for each of its teams finishing ahead of or behind other schools' teams, more for beating a higher-rated school. Schools with fewer than ${PROVISIONAL_UNDER} competitions are listed separately as provisional until they have ${PROVISIONAL_UNDER}. ${grouper.explain} Competitions run in the app count as soon as they close with published results.`}
         </Body>
       )}
       <Button small kind="secondary" title="Mock Trial ELO Ratings FAQ" onPress={() => router.push('/ratings')} />

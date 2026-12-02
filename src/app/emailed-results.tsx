@@ -5,7 +5,7 @@ import { Body, Button, Card, Empty, Field, H1, H2, Label, Loading, Mono, Pill, R
 import { clearHistoryCache, useHistory, useStore } from '../lib/store';
 import { fmtDateTime } from '../lib/format';
 import { finishText, schoolOfTeam } from '../lib/history';
-import { isAdminFor, type EmailedResult, type PastEvent } from '../lib/types';
+import { LEVELS, isAdminFor, type EmailedResult, type Level, type PastEvent } from '../lib/types';
 
 const STATUS: Record<EmailedResult['status'], { text: string; tone: 'neutral' | 'good' | 'warn' | 'bad' }> = {
   pending: { text: 'Waiting', tone: 'warn' },
@@ -86,7 +86,7 @@ export default function EmailedResultsScreen() {
 }
 
 function EmailCard({ r, canDecide, onChanged, onError }: { r: EmailedResult; canDecide: boolean; onChanged: () => Promise<void>; onError: (e: string | null) => void }) {
-  const { backend, refresh } = useStore();
+  const { backend, refresh, me } = useStore();
   const { events } = useHistory();
   const [open, setOpen] = useState(r.status === 'pending');
   const [draft, setDraft] = useState<PastEvent | null>(r.draft);
@@ -139,6 +139,19 @@ function EmailCard({ r, canDecide, onChanged, onError }: { r: EmailedResult; can
         <Pill text={r.fromVerified ? 'Sender verified' : 'Sender not verified'} tone={r.fromVerified ? 'good' : 'bad'} />
         <Pill text={r.senderIsOrganizer ? 'Approved organizer' : r.senderUserId ? 'Has an account' : 'No account'} tone={r.senderIsOrganizer ? 'good' : 'neutral'} />
       </Row>
+      {me?.isOwner && (r.status === 'pending' || r.status === 'unreadable') ? (
+        <View style={{ gap: 4 }}>
+          <Label>Circuit</Label>
+          <Segmented<Level>
+            value={r.level}
+            onChange={(lvl) => lvl !== r.level && act(() => backend.admin.moveEmailedResult(r.id, lvl))}
+            options={LEVELS.map((l) => ({ id: l.id, label: l.label }))}
+          />
+          {!r.senderUserId && <Body muted>No account sent this, so it was filed under law school. Move it if it belongs to another circuit.</Body>}
+        </View>
+      ) : (
+        <Body muted>{`Circuit: ${LEVELS.find((l) => l.id === r.level)?.label ?? r.level}`}</Body>
+      )}
       {!r.fromVerified && <Body muted>Cloudflare could not confirm this email really came from that address. Treat it as possibly fake.</Body>}
       {!open && <Button small kind="ghost" title="Show" onPress={() => setOpen(true)} />}
       {open && (

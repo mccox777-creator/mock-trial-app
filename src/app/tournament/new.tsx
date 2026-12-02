@@ -1,3 +1,4 @@
+import { circuitOf } from '../../lib/circuits';
 import { useEffect, useRef, useState } from 'react';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
@@ -280,7 +281,7 @@ export default function TournamentWizard() {
                 </View>
               )}
               <Field label="Competition name" value={d.name} onChangeText={(v) => set('name', v)} placeholder="Winter Trial Classic" error={errors.name} />
-              <Field label="Host school or organization" value={d.hostName} onChangeText={(v) => set('hostName', v)} placeholder="Pinecrest Law Center" error={errors.hostName} />
+              <Field label="Host school or organization" value={d.hostName} onChangeText={(v) => set('hostName', v)} placeholder={circuitOf(d.level).hostExample} error={errors.hostName} />
               <Pair wide={wide}>
                 <DateField label="First day" value={d.startDate} onChange={(v) => setD((x) => ({ ...x, startDate: v, endDate: !isValidDate(x.endDate) || x.endDate < v ? v : x.endDate }))} min={existing ? undefined : todayLocal()} error={errors.startDate} />
                 <DateField label="Last day" value={d.endDate} onChange={(v) => set('endDate', v)} min={isValidDate(d.startDate) ? d.startDate : undefined} error={errors.endDate} />
@@ -412,7 +413,7 @@ export default function TournamentWizard() {
               </Panel>
               <Panel title="Rules">
                 <Body muted>Tick the rules that apply. They appear on the competition page so teams, coaches and judges work from the same list.</Body>
-                <RulesChecklist rules={d.rules} onChange={(v) => set('rules', v)} />
+                <RulesChecklist rules={d.rules} onChange={(v) => set('rules', v)} level={d.level} />
                 <Field label="Other rules (optional)" value={d.customRules} onChangeText={(v) => set('customRules', v)} multiline placeholder="One per line. For example: no objections during opening statements." />
                 {errors.rules && <Body style={{ color: c.bad }}>{errors.rules}</Body>}
               </Panel>

@@ -2,15 +2,16 @@ import { Pressable, Text, TextInput, View } from 'react-native';
 import { Label } from './ui';
 import { RULE_GROUPS, type RuleDef, type RuleSet } from '../lib/rules';
 import { radius, space, useTheme } from '../lib/theme';
+import type { Level } from '../lib/types';
 
 /** The organizer's rules checklist: tick what applies, fill in any minutes or limits. */
-export function RulesChecklist({ rules, onChange }: { rules: RuleSet; onChange: (next: RuleSet) => void }) {
+export function RulesChecklist({ rules, onChange, level }: { rules: RuleSet; onChange: (next: RuleSet) => void; level?: Level }) {
   return (
     <View style={{ gap: space.lg }}>
       {RULE_GROUPS.map((g) => (
         <View key={g.title} style={{ gap: space.sm }}>
           <Label>{g.title}</Label>
-          {g.rules.map((r) => (
+          {g.rules.filter((r) => !level || !r.levels || r.levels.includes(level) || rules[r.id]).map((r) => (
             <RuleRow key={r.id} rule={r} rules={rules} onChange={onChange} />
           ))}
         </View>

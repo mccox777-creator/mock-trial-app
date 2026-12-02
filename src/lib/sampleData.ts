@@ -110,7 +110,7 @@ function playTournament(t: Tournament, teamIds: string[], seed: number, roundsTo
   const rand = mulberry32(seed);
   const days = [t.startDate, t.startDate, t.endDate, t.endDate];
   for (let round = 1; round <= t.prelimRounds; round++) {
-    const { pairs } = suggestPairings({ ...pairingSettings(t), teamIds, round, priorMatches: matches, ballots, seed: seed + round, schoolOf: (id) => teams.find((x) => x.id === id)?.programId });
+    const { pairs } = suggestPairings({ ...pairingSettings(t), teamIds, round, priorMatches: matches, ballots, seed: seed + round, schoolOf: (id) => [...teams, ...otherCircuits.teams].find((x) => x.id === id)?.programId });
     pairs.forEach((p, i) => {
       const id = `${t.id}-r${round}-${i + 1}`;
       const hour = round % 2 === 1 ? '09:00' : '14:00';
@@ -118,7 +118,7 @@ function playTournament(t: Tournament, teamIds: string[], seed: number, roundsTo
       if (round > roundsToScore) return;
       for (let b = 1; b <= t.ballotsPerRound; b++) {
         const base = 92 + Math.floor(rand() * 10);
-        let edge = Math.round((strength[p.pTeamId] - strength[p.dTeamId]) * 1.6 + (rand() - 0.5) * 12);
+        let edge = Math.round(((strength[p.pTeamId] ?? 0) - (strength[p.dTeamId] ?? 0)) * 1.6 + (rand() - 0.5) * 12);
         if (edge === 0) edge = rand() < 0.5 ? 1 : -1; // judges rarely tie; keep the sample realistic
         ballots.push({
           id: `${id}-b${b}`, matchId: id, judge: `Ballot ${b}`, judgeId: null, source: 'paper', sheet: null,
@@ -131,8 +131,56 @@ function playTournament(t: Tournament, teamIds: string[], seed: number, roundsTo
   return { matches, ballots };
 }
 
+// A small fictional collegiate and high school season, so demo mode shows those circuits too: five finished
+// competitions each (enough to rank every school) and one open for registration. Schools are listed with a state,
+// which is how those circuits group the ratings.
+const otherCircuits = (() => {
+  const defs = [
+    {
+      level: 'collegiate' as const, key: 'col', host: 'University',
+      schools: [['Lakeshore University', 'IL', 6], ['Ridgeview College', 'IL', 4], ['Harbor State University', 'TX', 5], ['Pinecrest University', 'TX', 2], ['Sterling College', 'OH', 3], ['Granite University', 'OH', 1], ['Bayside University', 'CA', 4], ['Summit College', 'CA', 0]],
+      names: ['Autumn Classic', 'Prairie Invitational', 'Lone Star Open', 'Buckeye Challenge', 'Winter Regional'],
+      next: 'Spring Championship Series',
+    },
+    {
+      level: 'high_school' as const, key: 'hs', host: 'High School',
+      schools: [['Lakeshore High School', 'TX', 6], ['Ridgeview Academy', 'TX', 4], ['Harbor Prep', 'TX', 3], ['Pinecrest High School', 'TX', 1], ['Sterling High School', 'GA', 5], ['Granite Hills High School', 'GA', 2], ['Oak Park High School', 'GA', 3], ['Bayside High School', 'GA', 0]],
+      names: ['Fall Scrimmage', 'County Invitational', 'District Qualifier', 'Peach State Classic', 'Regional Championship'],
+      next: 'State Championship',
+    },
+  ];
+  const progs: Program[] = [];
+  const tms: Team[] = [];
+  const ts: Tournament[] = [];
+  for (const d of defs) {
+    for (const [name, state, power] of d.schools as [string, string, number][]) {
+      const id = `${d.key}-${name.toLowerCase().replace(/[^a-z]+/g, '-')}`;
+      progs.push({ id, name, region: state, level: d.level });
+      tms.push({ id: `${id}-a`, programId: id, name: `${name.split(' ')[0]} A`, level: d.level });
+      strength[`${id}-a`] = power;
+    }
+    d.names.forEach((name, i) => {
+      const day = `2026-${String(9 + Math.floor(i / 2)).padStart(2, '0')}-${i % 2 ? '20' : '06'}`;
+      ts.push(tournament({
+        id: `${d.key}-${i + 1}`, level: d.level, name, status: 'final', resultsPublished: true, ballotsReturned: true, finalizedAt: `${day}T20:00`,
+        hostName: `${(d.schools[i] as string[])[0]}`, city: (d.schools[i] as string[])[1], startDate: day, endDate: day, prelimRounds: 3, ballotsPerRound: 3,
+        rules: { ...COMMON_RULES, inventionRule: false, fre: false }, description: 'Fictional sample competition.',
+      }));
+    });
+    ts.push(tournament({
+      id: `${d.key}-next`, level: d.level, name: d.next, status: 'registration_open', hostName: (d.schools[0] as string[])[0], city: (d.schools[0] as string[])[1],
+      startDate: '2027-02-19', endDate: '2027-02-20', registrationDeadline: '2027-01-29', teamCap: 16, entryFee: d.level === 'high_school' ? 150 : 300,
+      description: 'Fictional sample competition, open for registration.',
+    }));
+  }
+  return { programs: progs, teams: tms, tournaments: ts };
+})();
+
 const harvest = playTournament(tournaments[0], teams.slice(0, 10).map((t) => t.id), 101, 4);
 const lakes = playTournament(tournaments[1], teams.map((t) => t.id), 202, 4);
+const otherPlayed = otherCircuits.tournaments
+  .filter((t) => t.status === 'final')
+  .map((t, i) => playTournament(t, otherCircuits.teams.filter((x) => x.level === t.level).map((x) => x.id), 300 + i * 17, 3));
 
 // Invented rosters: one coach per school and six students per team, the same people at both fall competitions.
 const FIRST = ['Avery', 'Jordan', 'Riley', 'Morgan', 'Casey', 'Quinn', 'Rowan', 'Emerson', 'Parker', 'Sasha', 'Devon', 'Reese'];
@@ -180,10 +228,16 @@ const awards = [
 ];
 
 export const sampleData: AppData = {
-  programs,
-  teams,
-  tournaments,
+  programs: [...programs, ...otherCircuits.programs],
+  teams: [...teams, ...otherCircuits.teams],
+  tournaments: [...tournaments, ...otherCircuits.tournaments],
   registrations: [
+    ...otherCircuits.tournaments.filter((t) => t.status === 'final').flatMap((t) =>
+      otherCircuits.teams.filter((x) => x.level === t.level).map((team) => ({
+        id: `reg-${t.id}-${team.id}`, tournamentId: t.id, teamId: team.id, status: 'approved' as const,
+        contactName: 'Team coach', contactEmail: 'coach@example.edu', submittedBy: 'demo-coach', createdAt: '2026-08-20T10:00',
+      })),
+    ),
     ...[
       ['harvest-invitational', teams.slice(0, 10)],
       ['great-lakes-cup', teams],
@@ -217,8 +271,8 @@ export const sampleData: AppData = {
     background: background as 'attorney', rounds: [1, 2, 3, 4], conflicts, status: (i === 7 ? 'pending' : 'approved') as 'approved',
     createdAt: '2026-11-18T12:00',
   })),
-  matches: [...harvest.matches, ...lakes.matches],
-  ballots: [...harvest.ballots, ...lakes.ballots],
+  matches: [...harvest.matches, ...lakes.matches, ...otherPlayed.flatMap((x) => x.matches)],
+  ballots: [...harvest.ballots, ...lakes.ballots, ...otherPlayed.flatMap((x) => x.ballots)],
   cases: [
     {
       id: 'state-v-delacroix', level: 'law_school', title: 'State v. Delacroix', docket: 'No. 2026-CR-0412', kind: 'criminal',

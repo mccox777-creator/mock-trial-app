@@ -6,6 +6,8 @@ import { fmtDate, nowLocal } from '../../lib/format';
 import type { Program, Registration, Team } from '../../lib/types';
 import { RosterEditor, blankRow, rosterProblem, saveRoster, type RosterDraft } from '../../components/Roster';
 import { lastRoster } from '../../lib/stats';
+import { STATES, circuitOf, stateCode } from '../../lib/circuits';
+import { CLASS_YEARS_BY_LEVEL } from '../../lib/types';
 
 export default function RegisterScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -16,6 +18,7 @@ export default function RegisterScreen() {
   const [teamId, setTeamId] = useState(myTeams[0]?.id ?? '');
   const [school, setSchool] = useState('');
   const [teamLabel, setTeamLabel] = useState('');
+  const [schoolState, setSchoolState] = useState('');
   const [contactName, setContactName] = useState(me?.name ?? '');
   const [contactEmail, setContactEmail] = useState(me?.email ?? '');
   const [note, setNote] = useState('');
@@ -23,6 +26,7 @@ export default function RegisterScreen() {
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const level = t?.level ?? 'law_school';
+  const circuit = circuitOf(level);
   const [roster, setRoster] = useState<RosterDraft[]>([]);
   // Start from the team's last roster (class years may need a bump), or a blank one.
   useEffect(() => {
@@ -43,6 +47,9 @@ export default function RegisterScreen() {
   async function submit() {
     setErr(null);
     if (mode === 'new' && (!school.trim() || !teamLabel.trim())) return setErr('Enter both the school and the team name.');
+    const known = mode === 'new' ? data!.programs.find((p) => p.name.toLowerCase() === school.trim().toLowerCase() && p.level === t!.level) : undefined;
+    const st = stateCode(schoolState);
+    if (mode === 'new' && circuit.askState && !known && !st) return setErr('Enter the school\'s state, for example TX or Texas.');
     if (mode === 'existing' && !teamId) return setErr('Choose a team.');
     if (!contactName.trim() || !/^\S+@\S+\.\S+$/.test(contactEmail.trim())) return setErr('Enter a contact name and a valid email address.');
     if (!roster.some((r) => r.role === 'coach' && r.name.trim())) return setErr('List at least one coach.');
@@ -53,9 +60,10 @@ export default function RegisterScreen() {
     try {
       let tid = teamId;
       if (mode === 'new') {
-        let program = data!.programs.find((p) => p.name.toLowerCase() === school.trim().toLowerCase() && p.level === t!.level);
+        let program = known;
         if (!program) {
-          program = { id: newId('prog'), name: school.trim(), level: t!.level, region: '' } satisfies Program;
+          // Collegiate and high school ratings group schools by state, so a new school gives its state.
+          program = { id: newId('prog'), name: school.trim(), level: t!.level, region: st ?? '' } satisfies Program;
           await save('programs', program);
         }
         const team: Team = { id: newId('team'), programId: program.id, name: teamLabel.trim(), level: t!.level };
@@ -109,7 +117,10 @@ export default function RegisterScreen() {
         <Segmented value={teamId} onChange={setTeamId} options={myTeams.map((x) => ({ id: x.id, label: x.name }))} />
       ) : (
         <>
-          <Field label="School" value={school} onChangeText={setSchool} placeholder="Lakeshore School of Law" />
+          <Field label="School" value={school} onChangeText={setSchool} placeholder={circuit.schoolExample} />
+          {circuit.askState && !data.programs.some((p) => p.name.toLowerCase() === school.trim().toLowerCase() && p.level === level) && (
+            <Field label="State" value={schoolState} onChangeText={setSchoolState} placeholder="TX" autoCapitalize="characters" hint={stateCode(schoolState) ? STATES.find((x) => x.code === stateCode(schoolState))!.name : 'Where the school is. Ratings list schools by state.'} />
+          )}
           <Field label="Team name" value={teamLabel} onChangeText={setTeamLabel} placeholder="Lakeshore A" />
         </>
       )}
@@ -122,7 +133,7 @@ export default function RegisterScreen() {
       <Card>
         <Label>Roster</Label>
         <Body muted>
-          {level === 'law_school' ? 'List your coaches and students. Mark each student 2L or 3L as of this competition, and the parts they play. ' : 'List your coaches and students, and the parts each student plays. '}
+          {`List your coaches and students. Mark each student's year as of this competition (${CLASS_YEARS_BY_LEVEL[level].map((y) => y.label).join(', ')}) and the parts they play. `}
           You can change names until the competition locks. Rosters and awards become public with the results{level === 'high_school' ? ', except at high school competitions, where only the organizer and your team see them' : ''}.
         </Body>
         <RosterEditor rows={roster} onChange={setRoster} level={level} kind={data.cases.find((c) => c.id === t.caseId)?.kind} />

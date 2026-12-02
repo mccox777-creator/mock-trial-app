@@ -3,6 +3,7 @@
 // src/lib/closedCompetitions.ts and src/lib/elims.ts.
 import { PROVISIONAL_UNDER, START } from './elo';
 import { DIVISIONS_TEXT } from './divisions';
+import type { Level } from './types';
 
 export const RATINGS_FAQ: { q: string; a: string }[] = [
   {
@@ -102,3 +103,61 @@ export const RATINGS_FAQ: { q: string; a: string }[] = [
     a: 'Email the competition and the correct finish to results@mocktrialcentral.com. Once an admin confirms it, every rating after that competition is recalculated.',
   },
 ];
+
+/** Questions that only make sense for the law school record (size divisions, LSAT, the TCPR backstop, known gaps). */
+const LAW_ONLY = new Set([
+  'Do LSAT scores, GPA or US News rankings factor in?',
+  'What are the divisions and tiers?',
+  'Why divisions by enrollment only?',
+  'Are there known gaps in the data?',
+  'How do you know it’s accurate?',
+  'What about competitions you don’t track?',
+]);
+
+/** Answers that change outside law school. Same rules, different record and groups. */
+const OTHER: Record<Exclude<Level, 'law_school'>, Record<string, string>> = {
+  collegiate: {
+    'What are the Mock Trial ELO Ratings?':
+      'A rating for every collegiate mock trial program, built only from competition results. It works like the Elo ratings used in chess: a school gains points when its teams finish ahead of other schools’ teams and loses points when they finish behind. Beating a higher-rated school earns more, and losing to a lower-rated one costs more.',
+    'Which results count?':
+      'Collegiate competitions in the record. Competitions run in this app count automatically once they close with published results. Organizers can also email results to results@mocktrialcentral.com, and an admin checks each email before it counts. Past results are being added, and every rating is recalculated when they are.',
+    'What is the “Last 3 terms” view?': `Recent form. It runs the same rules from scratch on only the current term and the two before it, with every school starting again at ${START}. Results from the current term count as they come in.`,
+  },
+  high_school: {
+    'What are the Mock Trial ELO Ratings?':
+      'A rating for every high school mock trial program, built only from competition results. It works like the Elo ratings used in chess: a school gains points when its teams finish ahead of other schools’ teams and loses points when they finish behind. Beating a higher-rated school earns more, and losing to a lower-rated one costs more. Ratings are for schools only: no student is ever named.',
+    'Which results count?':
+      'High school competitions in the record: invitationals, district and state championships. Competitions run in this app count automatically once they close with published results. Organizers can also email results to results@mocktrialcentral.com, and an admin checks each email before it counts. Past results are being added, and every rating is recalculated when they are.',
+    'What is the “Last 3 terms” view?': `Recent form. It runs the same rules from scratch on only the current term and the two before it, with every school starting again at ${START}. Results from the current term count as they come in.`,
+  },
+};
+
+const STATE_QS: Record<Exclude<Level, 'law_school'>, { q: string; a: string }[]> = {
+  collegiate: [
+    {
+      q: 'Why can I filter by state?',
+      a: 'So a program can compare itself with its neighbors. The national list compares every school with every other; a state filter only narrows the list. A school’s state comes from its listing in the app, or from where it competes most.',
+    },
+  ],
+  high_school: [
+    {
+      q: 'Why are schools listed by state?',
+      a: 'High school mock trial runs state by state, with each state’s own case and championship, so each state has its own list. A school’s rating still counts every competition it entered, including invitationals out of state. A school’s state comes from its listing in the app, or from where it competes most.',
+    },
+    {
+      q: 'Are students named anywhere?',
+      a: 'No. High school rosters, awards and student records are never public. Only the organizer and the team itself see them.',
+    },
+  ],
+};
+
+/** The FAQ for one circuit. */
+export function ratingsFaq(level: Level): { q: string; a: string }[] {
+  if (level === 'law_school') return RATINGS_FAQ;
+  const over = OTHER[level];
+  const out = RATINGS_FAQ.filter((f) => !LAW_ONLY.has(f.q)).map((f) => ({ q: f.q, a: over[f.q] ?? f.a }));
+  // Put the state questions after the provisional one.
+  const at = out.findIndex((f) => f.q === 'Why are some schools listed as provisional?') + 1;
+  out.splice(at, 0, ...STATE_QS[level]);
+  return out;
+}

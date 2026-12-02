@@ -4,13 +4,14 @@ import { router } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 import { Body, Card, Empty, H2, Label, LevelSwitcher, Loading, Mono, Screen } from '../../components/ui';
 import { Chips } from '../../components/Chips';
-import { useLevelData } from '../../lib/store';
+import { useLevelData, useStore } from '../../lib/store';
+import { circuitOf } from '../../lib/circuits';
 import {
   awardKindLabel, awardSeasons, headToHead, peopleStats, rankCoaches, rankPeople, schoolAwards, schoolRecords, sideText, winPct, type PersonStats,
 } from '../../lib/stats';
 import { seasonOf } from '../../lib/judging';
 import { teamName } from '../../lib/scoring';
-import { AWARD_KINDS, type AwardKind } from '../../lib/types';
+import { AWARD_KINDS, classYearLabel, type AwardKind } from '../../lib/types';
 import { space, useTheme } from '../../lib/theme';
 
 type Tab = 'awards' | 'records' | 'students' | 'coaches' | 'h2h';
@@ -27,7 +28,12 @@ const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
 export default function StatsScreen() {
   const d = useLevelData();
   const c = useTheme();
-  const [tab, setTab] = useState<Tab>('awards');
+  const { level } = useStore();
+  // High school: students are minors, so only school records and head-to-head are shown (awards and rosters stay private).
+  const publicPeople = circuitOf(level).publicPeople;
+  const tabs = publicPeople ? TABS : TABS.filter((x) => x.id === 'records' || x.id === 'h2h');
+  const [picked, setTab] = useState<Tab>('awards');
+  const tab: Tab = tabs.some((x) => x.id === picked) ? picked : tabs[0].id;
   const [kind, setKind] = useState<AwardKind | 'all'>('all');
   const [span, setSpan] = useState<string>('all');
   const [a, setA] = useState<string | null>(null);
@@ -56,7 +62,8 @@ export default function StatsScreen() {
   return (
     <Screen>
       <LevelSwitcher />
-      <Chips value={tab} onChange={setTab} options={TABS} />
+      <Chips value={tab} onChange={setTab} options={tabs} />
+      {!publicPeople && <Body muted>High school students are minors, so awards, rosters and student records stay private to the organizer and each team. School records and head-to-head results are public.</Body>}
 
       {tab === 'awards' && (
         <>
@@ -99,7 +106,7 @@ export default function StatsScreen() {
           <Card>
             {list.map((p, i) =>
               line(p.key, i + 1, p.name,
-                [programName(p.programId), p.classYear && p.classYear !== 'other' ? p.classYear : null, plural(p.events.length, 'comp'), `${p.wins}-${p.losses}`, p.titles ? plural(p.titles, 'title') : null].filter(Boolean).join(' · '),
+                [programName(p.programId), p.classYear && p.classYear !== 'other' ? classYearLabel(p.classYear) : null, plural(p.events.length, 'comp'), `${p.wins}-${p.losses}`, p.titles ? plural(p.titles, 'title') : null].filter(Boolean).join(' · '),
                 plural(p.awards.length, 'award'), () => open(p)))}
           </Card>
         );

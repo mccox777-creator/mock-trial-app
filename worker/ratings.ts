@@ -4,7 +4,7 @@ import type { Ballot, Level, Match, PastEvent, Program, Team, Tournament } from 
 import { START, eloFor, recentElo, termLabel, tierInGroup, chronological, type EloRow } from '../src/lib/elo';
 import { closedCompetitionEvents } from '../src/lib/closedCompetitions';
 import { schoolOfTeam } from '../src/lib/history';
-import { DIVISIONS, ENROLLMENT_SOURCE, divisionOf, divisionTiers, enrollmentOf, type DivisionId } from '../src/lib/divisions';
+import { DIVISIONS, ENROLLMENT_SOURCE, divisionOf as lawDivisionOf, divisionTiers, enrollmentOf as lawEnrollmentOf, type DivisionId } from '../src/lib/divisions';
 
 export interface LiveData {
   pastEvents: PastEvent[];
@@ -114,21 +114,26 @@ export function leaderboard(level: Level, events: PastEvent[], limit: number, li
     competitions: counted.size,
     latest: latest ? { name: latest.name, season: latest.season, term: latest.term } : null,
     live,
-    ...board(all, events, limit),
+    ...board(all, events, limit, level === 'law_school'),
     recent: {
       label: 'Last 3 terms',
       terms: [...recent.terms].reverse().map(termLabel),
       start: START,
       competitions: rCounted.size,
       latest: rLatest ? { name: rLatest.name, season: rLatest.season, term: rLatest.term } : null,
-      ...board(recent, events, limit),
+      ...board(recent, events, limit, level === 'law_school'),
     },
     enrollmentSource: ENROLLMENT_SOURCE,
   };
 }
 
-/** One list of ratings (all results, or the last few terms): overall top, provisional schools, and each division's top. */
-function board({ ranked, provisional }: { ranked: EloRow[]; provisional: EloRow[] }, events: PastEvent[], limit: number): Board {
+/**
+ * One list of ratings (all results, or the last few terms): overall top, provisional schools, and each division's top.
+ * Size divisions use ABA JD enrollment, so only law school has them (sized); collegiate and high school get none.
+ */
+function board({ ranked, provisional }: { ranked: EloRow[]; provisional: EloRow[] }, events: PastEvent[], limit: number, sized: boolean): Board {
+  const divisionOf = (school: string) => (sized ? lawDivisionOf(school) : null);
+  const enrollmentOf = (school: string) => (sized ? lawEnrollmentOf(school) : null);
   const byId = new Map(events.map((e) => [e.id, e]));
   const place = new Map<DivisionId, number>();
   const next = (id: DivisionId | null) => {
@@ -156,7 +161,7 @@ function board({ ranked, provisional }: { ranked: EloRow[]; provisional: EloRow[
       divisionRank: next(division),
     };
   });
-  const peers = divisionTiers(rows, tierInGroup);
+  const peers = sized ? divisionTiers(rows, tierInGroup) : new Map();
   for (const r of rows) {
     const p = peers.get(r.school);
     if (p) {
@@ -167,7 +172,7 @@ function board({ ranked, provisional }: { ranked: EloRow[]; provisional: EloRow[
   return {
     ratings: rows.slice(0, limit),
     provisional: provisional.map((r) => ({ school: r.school, rating: Math.round(r.rating), events: r.events, division: divisionOf(r.school)?.id ?? null })),
-    divisions: DIVISIONS.map((d) => {
+    divisions: (sized ? DIVISIONS : []).map((d) => {
       const mine = rows.filter((r) => r.division === d.id);
       return { id: d.id, label: d.label, short: d.short, min: d.min, max: d.max, schools: mine.length, ratings: mine.slice(0, limit) };
     }),

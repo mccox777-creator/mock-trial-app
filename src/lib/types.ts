@@ -6,8 +6,8 @@ export type Level = 'law_school' | 'collegiate' | 'high_school';
 
 export const LEVELS: { id: Level; label: string; short: string; live: boolean }[] = [
   { id: 'law_school', label: 'Law School', short: 'Law', live: true },
-  { id: 'collegiate', label: 'Collegiate', short: 'College', live: false },
-  { id: 'high_school', label: 'High School', short: 'HS', live: false },
+  { id: 'collegiate', label: 'Collegiate', short: 'College', live: true },
+  { id: 'high_school', label: 'High School', short: 'HS', live: true },
 ];
 
 export type UserRole = 'competitor' | 'coach' | 'director';
@@ -428,14 +428,47 @@ export interface Recording {
   createdAt: string;
 }
 
-/** A student's year of law school at the time of one competition. 'other': LLM, part-time 4L, and the like. */
-export type ClassYear = '2L' | '3L' | 'other';
+/**
+ * A student's year at the time of one competition. Law school: 2L, 3L, or 'other' (LLM, part-time 4L, and the like).
+ * Collegiate: fr/so/jr/sr. High school: grades 9 to 12. 'other' works in every circuit.
+ */
+export type ClassYear = '2L' | '3L' | 'fr' | 'so' | 'jr' | 'sr' | '9' | '10' | '11' | '12' | 'other';
 
-export const CLASS_YEARS: { id: ClassYear; label: string }[] = [
-  { id: '2L', label: '2L' },
-  { id: '3L', label: '3L' },
-  { id: 'other', label: 'Other' },
-];
+/** The class years offered in each circuit, in order. The first one is the default for a new student. */
+export const CLASS_YEARS_BY_LEVEL: Record<Level, { id: ClassYear; label: string }[]> = {
+  law_school: [
+    { id: '2L', label: '2L' },
+    { id: '3L', label: '3L' },
+    { id: 'other', label: 'Other' },
+  ],
+  collegiate: [
+    { id: 'fr', label: 'First-year' },
+    { id: 'so', label: 'Sophomore' },
+    { id: 'jr', label: 'Junior' },
+    { id: 'sr', label: 'Senior' },
+    { id: 'other', label: 'Other' },
+  ],
+  high_school: [
+    { id: '9', label: '9th' },
+    { id: '10', label: '10th' },
+    { id: '11', label: '11th' },
+    { id: '12', label: '12th' },
+  ],
+};
+
+/** Law school's list, kept for older code. */
+export const CLASS_YEARS = CLASS_YEARS_BY_LEVEL.law_school;
+
+/** "2L", "Junior", "11th grade", "Other". */
+export function classYearLabel(y: ClassYear): string {
+  if (y === 'other') return 'Other';
+  if (/^\d+$/.test(y)) return `${y}th grade`;
+  for (const list of Object.values(CLASS_YEARS_BY_LEVEL)) {
+    const hit = list.find((x) => x.id === y);
+    if (hit) return hit.label;
+  }
+  return y;
+}
 
 /** What a student does at a competition: attorney or witness, for the plaintiff/prosecution (p) or the defense (d). */
 export type TrialRole = 'p_attorney' | 'p_witness' | 'd_attorney' | 'd_witness';

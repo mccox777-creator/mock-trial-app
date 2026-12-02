@@ -156,6 +156,8 @@ export interface Backend {
     rejectEmailedResult(id: number, note?: string): Promise<void>;
     /** Takes an approved one back out of the record. */
     undoEmailedResult(id: number): Promise<void>;
+    /** Owner only: file a waiting email under another circuit (law school is the default for senders with no account). */
+    moveEmailedResult(id: number, level: Level): Promise<void>;
     /** A short-lived link to a file that came with an email. */
     emailedFileLink(path: string): Promise<string>;
   };
@@ -168,7 +170,7 @@ const EMPTY: AppData = {
 
 // ---------- Demo backend: sample season, saved on the device ----------
 
-const DEMO_KEY = 'mocktrial.demo.v6';
+const DEMO_KEY = 'mocktrial.demo.v7';
 const DEMO_USER_KEY = 'mocktrial.demo.user';
 const DEMO_PREFS_KEY = 'mocktrial.demo.prefs';
 const DEMO_INBOX: Notice[] = [
@@ -220,6 +222,7 @@ const DEMO_ADMIN: Backend['admin'] = {
   },
   rejectEmailedResult: async () => {},
   undoEmailedResult: async () => {},
+  moveEmailedResult: async () => {},
   emailedFileLink: async () => {
     throw new Error('Not in the demo.');
   },
@@ -781,6 +784,10 @@ function supabaseBackend(url: string, anonKey: string): Backend {
       async undoEmailedResult(id) {
         const { error } = await sb.rpc('undo_emailed_result', { p_id: id });
         if (error) throw new Error(error.message);
+      },
+      async moveEmailedResult(id, level) {
+        const { error } = await sb.rpc('move_emailed_result', { p_id: id, p_level: level });
+        if (error) throw new Error(/function .* does not exist|schema cache/i.test(error.message) ? 'Run migration 0020_college_high_school.sql first.' : error.message);
       },
       async emailedFileLink(path) {
         const { data, error } = await sb.storage.from('emailed-results').createSignedUrl(path, 600);
